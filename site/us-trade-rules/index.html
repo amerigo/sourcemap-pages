@@ -170,6 +170,12 @@ form.lead .checks { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 form.lead .checks label { font-weight: 400; font-size: 0.92rem; }
 form.lead .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 form.lead .small { color: var(--ink-soft); font-size: 0.85rem; margin: 0; }
+form.lead .consent label { font-weight: 400; font-size: 0.92rem; display: flex; gap: 10px; align-items: flex-start; }
+form.lead .consent input { margin-top: 4px; }
+form.lead details.privacy { font-size: 0.85rem; color: var(--ink-soft); }
+form.lead details.privacy summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+form.lead details.privacy p { margin: 8px 0 0; max-width: 72ch; }
+form.lead details.privacy a { color: inherit; }
 .notice { padding: 20px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 
 footer.site { margin-top: 64px; color: var(--ink-soft); font-size: 0.88rem; max-width: 72ch; }
@@ -252,7 +258,14 @@ footer.site p { margin: 0 0 10px; }
         </fieldset>
         <div class="full"><label>What do you need help with? (optional)<textarea name="message" rows="3" maxlength="2000"></textarea></label></div>
         <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <p class="small full">Sourcemap uses these details to reply to your request. By sending this form, you agree that Sourcemap may email you about its products, services, and events. You can unsubscribe at any time.</p>
+        <div class="full consent"><label><input type="checkbox" name="marketing" value="yes"> Email me about Sourcemap products, services, and events. I can unsubscribe at any time.</label></div>
+        <details class="full privacy">
+          <summary>Privacy notice</summary>
+          <p>Sourcemap, Inc. is the controller of the details you send. We use them to reply to your request, as a step toward a possible contract with you. We send marketing emails only if you tick the box above, on the basis of your consent, and you can withdraw it at any time.</p>
+          <p>Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. GitHub hosts this page and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.</p>
+          <p>We keep your details while we consider you a prospective customer, and for 10 days after you opt out of marketing emails. To access, correct, or delete your details, email <a href="mailto:info@sourcemap.com">info@sourcemap.com</a>. Read the full <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">privacy policy</a>.</p>
+          <p>This page sets no cookies and stores nothing in your browser.</p>
+        </details>
         <div class="full"><button class="btn" type="submit">Send</button></div>
         <p class="small full" id="lead-msg" role="status"></p>
       </form>
@@ -263,7 +276,7 @@ footer.site p { margin: 0 0 10px; }
 
   <footer class="site">
     <p>This page summarizes public documents and links to each source. It is not legal advice.</p>
-    <p>Sourcemap Inc., 250 Broadway, 24th Floor, New York, NY 10007, USA. <a href="https://sourcemap.com">sourcemap.com</a></p>
+    <p>Sourcemap Inc., 250 Broadway, 24th Floor, New York, NY 10007, USA. <a href="https://sourcemap.com">sourcemap.com</a> · <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">Privacy policy</a></p>
     <p>&copy; <span id="year">2026</span> Sourcemap Inc. All rights reserved.</p>
   </footer>
 </div>
@@ -434,12 +447,10 @@ const now = new Date();
 const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
 const daysTo = s => Math.round((utc(s) - today) / DAY);
 
-// Browser storage can be unavailable. The page works without it.
-const store = {
-  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
-};
-const lastVisit = store.get("smap-rules-last-visit");
+// The page stores nothing in the browser. An entry is marked New for 14 days after publication.
+const NEW_DAYS = 14;
+// Change this date whenever the privacy notice under the form changes.
+const PRIVACY_NOTICE_VERSION = "2026-11-30";
 
 let filter = "all";
 const answers = {};
@@ -469,9 +480,7 @@ function renderHero(generated, fresh) {
   const head = next
     ? (n === 0 ? `Today: ${next.short}` : `${n} ${n === 1 ? "day" : "days"} until ${next.short}`)
     : "Deadlines and changes for importers and federal suppliers";
-  const visit = lastVisit
-    ? (fresh ? `${fresh} ${fresh === 1 ? "change" : "changes"} since your last visit.` : "No changes since your last visit.")
-    : "";
+  const visit = fresh ? `${fresh} new ${fresh === 1 ? "document" : "documents"} in the last ${NEW_DAYS} days.` : "";
   $("hero").innerHTML = `<p class="title">Sourcemap | US supply chain rules</p>
     <h1>${next ? `<span class="mark s-${urgency(next)}" aria-hidden="true"></span>` : ""}${esc(head)}</h1>
     <p class="lede">Executive Orders 14411 and 14415, the CBP importer rulemakings, the FCC component rule, Section 232 metals duties, Section 301 forced labor duties, and CBP forced labor enforcement. Kept up to date by Sourcemap.</p>
@@ -510,7 +519,7 @@ function renderDates() {
 }
 
 let LOG = SEED;
-function isFresh(e) { return lastVisit && e.added ? e.added > lastVisit : lastVisit && e.date > lastVisit.slice(0, 10); }
+function isFresh(e) { const age = (today - utc(String(e.date).slice(0, 10))) / DAY; return age >= 0 && age < NEW_DAYS; }
 let logOpen = false;
 const LOG_SHORT = 5;
 function renderLog() {
@@ -520,7 +529,7 @@ function renderLog() {
     const meta = [e.type, e.summary].filter(Boolean).join(". ").replace(/\.\.$/, ".");
     return `<article class="lrow">
       <span class="ldate">${esc(fmt(e.date))}</span>
-      <span><a href="${esc(e.url)}" rel="noopener">${esc(e.title)}</a>${isFresh(e) ? '<span class="new">New</span>' : ""} <span class="lmeta">${esc(meta)}</span></span>
+      <span><a href="${esc(e.url)}" rel="noopener">${esc(e.title)}</a>${isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : ""} <span class="lmeta">${esc(meta)}</span></span>
       <span class="tag">${esc(RULE[e.rule] ? RULE[e.rule].short : "")}</span>
     </article>`;
   }).join("");
@@ -637,8 +646,9 @@ $("lead").addEventListener("submit", async e => {
     name: data.get("name"), email, company: data.get("company"), role: data.get("role"),
     rules: data.getAll("rules").map(id => RULE[id].short).join(", "), message: data.get("message"),
     check: QUESTIONS.filter(q => answers[q.id]).map(q => `${q.id}: ${answers[q.id]}`).join("; "),
-    // The sheet records that the marketing notice was on the form when the lead was sent.
-    page: location.href + " | Marketing notice shown", referrer: document.referrer,
+    // The sheet records the marketing choice and the version of the privacy notice the person saw.
+    page: `${location.href} | Marketing consent: ${data.get("marketing") === "yes" ? "yes" : "no"} | Privacy notice ${PRIVACY_NOTICE_VERSION}`,
+    referrer: document.referrer,
   };
   if (!CONFIG.LEAD_ENDPOINT) {
     msg.innerHTML = `This form is not connected yet. Use <a href="${esc(CONFIG.DEMO_URL)}" style="color:inherit">sourcemap.com/demo</a> to reach the team.`;
@@ -667,7 +677,6 @@ function start(data) {
   const fresh = LOG.entries.filter(isFresh).length;
   renderHero(String(LOG.generated).slice(0, 10), fresh);
   renderLog();
-  store.set("smap-rules-last-visit", new Date().toISOString());
 }
 
 $("year").textContent = new Date().getUTCFullYear();
