@@ -30,6 +30,12 @@ WATCHES = [
     # only documents whose title has one of these phrases.
     {"rule": "fcc", "term": '"Covered List" "equipment authorization"', "agency": "federal-communications-commission",
      "title_any": ["Covered", "Communications Supply Chain", "Importation and Marketing"]},
+    {"rule": "s232", "term": '"section 232" aluminum steel copper',
+     "title_any": ["Aluminum, Steel, and Copper", "Aluminum, Steel and Copper"]},
+    {"rule": "s301", "term": '"forced labor" "section 301"', "agency": "trade-representative-office-of-united-states",
+     "title_any": ["Forced Labor"]},
+    {"rule": "forcedlabor", "term": '"forced labor" "1307"', "agency": "u-s-customs-and-border-protection",
+     "title_any": ["Forced Labor", "Withhold Release", "Finding"]},
 ]
 
 TYPES = {"Rule": "Rule", "Proposed Rule": "Proposed rule", "Notice": "Notice",
@@ -80,6 +86,10 @@ def build(results_by_watch, curated, previous, today):
         for doc in docs:
             # The first search that finds a document decides its rule.
             entries.setdefault(doc["document_number"], to_entry(doc, watch["rule"], today))
+    # A hand-written entry also replaces an automatic one with the same title, because a
+    # presidential document can appear under a second document number.
+    titles = {e["title"].strip().lower() for e in curated}
+    entries = {k: v for k, v in entries.items() if v["title"].strip().lower() not in titles}
     for e in curated:
         entries[e["doc"]] = dict(e)
     for doc, e in entries.items():
