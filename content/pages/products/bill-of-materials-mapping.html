@@ -1,0 +1,27 @@
+---
+title: Bill of materials n-tier mapping
+description: Every part in a bill of materials mapped to its suppliers and origins, with evidence where duty is assessed.
+order: 2
+menu: BOM n-tier mapping
+---
+<section class="hero">
+  <h1>Bill of materials n-tier mapping</h1>
+  <p class="lede">Sourcemap maps every part in a bill of materials to its suppliers and origins, and validates the result against product information systems.</p>
+  <div class="actions"><a class="btn" href="https://www.sourcemap.com/demo">Book a demo</a></div>
+</section>
+
+<section class="block">
+  <h2>Method</h2>
+  <ol class="steps">
+    <li>Start from the bills of materials you already have. Product hierarchies arrive through the API, with article identifiers, HTS codes, parent and child parts, and tier 1 suppliers. Requests to suppliers go out at the part level, and the map updates when the catalog changes.</li>
+    <li>Send one request for every applicable regulation. A rules engine reads each part&#x27;s HS code, declared materials, and facility location, and asks suppliers only for what applies: melt and pour country for metals, plot geolocation for deforestation rules, and chain of custody documents for forced labor enforcement. Suppliers answer once. New rules are added without restarting collection.</li>
+    <li>Attach evidence where duty is assessed. Each part has its documents: mill test certificates, signed declarations for articles with no metal content, weight records, and custody records for each shipment.</li>
+    <li>Roll up from part to article. Part data adds up to the finished article: material content by weight, origin-weighted duty exposure, and reports for customs or audit. Parts with unknown origin are flagged before customs applies a worst-case rate to the whole article value.</li>
+    <li>Answer a customs request on time. When customs questions metal content, it typically asks within 20 days for the calculation method, a weight and value breakdown, the preparer&#x27;s identity, supporting documents, invoices, packing lists, schematics, and photos. The roll-up produces that package.</li>
+  </ol>
+</section>
+
+<section class="block">
+  <h2>Customer feedback</h2>
+  <!-- testimonials:analyst-us,itsec-gr,eng-lk -->
+</section>

@@ -5,26 +5,35 @@
 // standard library, so there are no packages to install or update.
 //
 // Inputs
-//   content/site.json      site name, nav, post tags, launch switch
-//   content/pages/**.html  pages wrapped in the shared template; the folder path is the URL
-//   content/posts/*.html   one file per post; the file name is the URL slug
-//   templates/base.html    shared header, footer and <head>
-//   static/                copied to the site root unchanged (CSS, fonts, logo, _redirects)
-//   site/                  standalone pages copied unchanged (us-trade-rules)
+//   content/site.json          site name, menus, post tags, launch switch
+//   content/testimonials.json  customer quotes, shown with <!-- testimonials:... -->
+//   content/pages/**.html      pages wrapped in the shared template; the folder path is the URL
+//   content/posts/*.html       one file per post; the file name is the URL slug
+//   templates/base.html        shared header, footer and <head>
+//   static/                    copied to the site root unchanged (CSS, fonts, logo, _redirects)
+//   site/                      standalone pages copied unchanged (us-trade-rules)
 //
 // Each page and post starts with a front matter block:
 //   ---
 //   title: Page title
 //   description: One sentence for search results and link previews
 //   date: 2026-11-24          (posts)
-//   tags: news, events        (posts)
-//   order: 10                 (optional, sorts pages within a section)
+//   tags: news, press         (posts)
+//   order: 10                 (optional, sorts pages within a section and its menu)
+//   menu: Short label         (optional, label used in the menu)
 //   ---
 //
 // Markers a page body can use:
-//   <!-- list:products -->    cards for every page in content/pages/products/
-//   <!-- posts:3 -->          the 3 latest posts
-//   <!-- posts:news:5 -->     the 5 latest posts tagged news
+//   <!-- list:products -->              cards for every page in content/pages/products/
+//   <!-- posts:3 -->                    the 3 latest posts
+//   <!-- posts:news:5 -->               the 5 latest posts tagged news
+//   <!-- testimonials:all -->           every quote in content/testimonials.json
+//   <!-- testimonials:ferrero,mars -->  the quotes with those ids
+//
+// Accessibility: after rendering, every page is checked for the problems a build
+// can detect (missing alt text, untitled frames, heading order, empty links and
+// buttons, duplicate ids, unlabeled form fields). Any failure stops the build,
+// so Netlify keeps the previous version live.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -32,6 +41,7 @@ import path from "node:path";
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "_site");
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, "content/site.json"), "utf8"));
+const quotes = JSON.parse(fs.readFileSync(path.join(ROOT, "content/testimonials.json"), "utf8"));
 
 // Netlify sets URL to the site's main address. Locally the build uses a placeholder.
 const BASE = (process.env.URL || site.url || "http://localhost:8080").replace(/\/$/, "");
@@ -79,10 +89,12 @@ function longDate(iso) {
   return d.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
-function write(urlPath, html) {
-  const file = path.join(OUT, urlPath, urlPath.endsWith(".xml") || urlPath.endsWith(".txt") ? "" : "index.html");
+const outputs = new Map(); // url -> html, checked for accessibility before writing
+
+function write(urlPath, content) {
+  const file = path.join(OUT, urlPath, /\.(xml|txt)$/.test(urlPath) ? "" : "index.html");
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, content);
 }
 
 // ---------- read content ----------
@@ -90,10 +102,15 @@ function write(urlPath, html) {
 const pagesDir = path.join(ROOT, "content/pages");
 const pages = walk(pagesDir).filter((f) => f.endsWith(".html")).map((f) => {
   const rel = path.relative(pagesDir, f).replace(/\\/g, "/");
-  // products/index.html -> /products/ ; products/traceability.html -> /products/traceability/
+  // products/index.html -> /products/ ; products/eudr.html -> /products/eudr/
   const url = "/" + rel.replace(/index\.html$/, "").replace(/\.html$/, "/");
   return { ...parse(f), url, section: url.split("/")[1] || "" };
 });
+const pageUrls = new Set(pages.map((p) => p.url));
+
+const sectionPages = (section) => pages
+  .filter((p) => p.section === section && p.url !== `/${section}/`)
+  .sort((a, b) => a.meta.order - b.meta.order || a.meta.title.localeCompare(b.meta.title));
 
 const posts = walk(path.join(ROOT, "content/posts")).filter((f) => f.endsWith(".html")).map((f) => {
   const p = parse(f);
@@ -101,49 +118,97 @@ const posts = walk(path.join(ROOT, "content/posts")).filter((f) => f.endsWith(".
   for (const t of p.meta.tags) {
     if (!site.tags[t]) throw new Error(`${f}: unknown tag "${t}". Allowed: ${Object.keys(site.tags).join(", ")}`);
   }
-  const slug = path.basename(f, ".html");
-  return { ...p, url: `/posts/${slug}/` };
+  return { ...p, url: `/posts/${path.basename(f, ".html")}/` };
 }).filter((p) => p.meta.draft !== "true" && p.meta.date <= TODAY)
   .sort((a, b) => b.meta.date.localeCompare(a.meta.date));
 
+for (const q of quotes) {
+  if (!q.id || !q.quote || !q.who) throw new Error(`content/testimonials.json: every quote needs id, quote and who (${JSON.stringify(q).slice(0, 80)})`);
+}
+
 // ---------- rendering ----------
 
-function postCard(p) {
-  const tags = p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
+const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
+
+function postCard(p, h) {
   return `<article class="card">
-  <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tags}</p>
-  <h3><a href="${p.url}">${esc(p.meta.title)}</a></h3>
+  <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
+  <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
   ${p.meta.description ? `<p>${esc(p.meta.description)}</p>` : ""}
 </article>`;
 }
 
-function pageCard(p) {
+function pageCard(p, h) {
   return `<article class="card">
-  <h3><a href="${p.url}">${esc(p.meta.title)}</a></h3>
+  <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
   ${p.meta.description ? `<p>${esc(p.meta.description)}</p>` : ""}
 </article>`;
 }
+
+function quoteCard(q) {
+  const source = q.source_url
+    ? `<a href="${esc(q.source_url)}" rel="noopener">${esc(q.source || "Source")}</a>`
+    : esc(q.source || "");
+  return `<figure class="quote">
+  <blockquote><p>${esc(q.quote)}</p></blockquote>
+  <figcaption>${esc(q.who)}${source ? `<span class="src">${source}</span>` : ""}</figcaption>
+</figure>`;
+}
+
+// Cards use h2 on pages with no h2 above the marker, h3 under an h2.
+const cardLevel = (before) => (/<h2[\s>]/.test(before) ? 3 : 2);
 
 function expandMarkers(body) {
-  return body
-    .replace(/<!--\s*list:([a-z0-9-]+)\s*-->/g, (_, section) => {
-      const kids = pages.filter((p) => p.section === section && p.url !== `/${section}/`)
-        .sort((a, b) => a.meta.order - b.meta.order || a.meta.title.localeCompare(b.meta.title));
-      return kids.length ? `<div class="grid">${kids.map(pageCard).join("\n")}</div>` : "";
-    })
-    .replace(/<!--\s*posts:(?:([a-z]+):)?(\d+)\s*-->/g, (_, tag, n) => {
+  let out = "";
+  let rest = body;
+  const re = /<!--\s*(list|posts|testimonials):([a-z0-9,:-]+)\s*-->/;
+  let m;
+  while ((m = rest.match(re))) {
+    out += rest.slice(0, m.index);
+    const h = cardLevel(out);
+    const [kind, arg] = [m[1], m[2]];
+    if (kind === "list") {
+      const kids = sectionPages(arg);
+      out += kids.length ? `<div class="grid">${kids.map((p) => pageCard(p, h)).join("\n")}</div>` : "";
+    } else if (kind === "posts") {
+      const [tag, n] = arg.includes(":") ? arg.split(":") : [null, arg];
       const list = posts.filter((p) => !tag || p.meta.tags.includes(tag)).slice(0, Number(n));
-      return list.length ? `<div class="grid">${list.map(postCard).join("\n")}</div>` : "";
-    });
+      out += list.length ? `<div class="grid">${list.map((p) => postCard(p, h)).join("\n")}</div>` : "";
+    } else {
+      const list = arg === "all" ? quotes : arg.split(",").map((id) => {
+        const q = quotes.find((x) => x.id === id);
+        if (!q) throw new Error(`Unknown testimonial id "${id}"`);
+        return q;
+      });
+      out += `<div class="quotes">${list.map(quoteCard).join("\n")}</div>`;
+    }
+    rest = rest.slice(m.index + m[0].length);
+  }
+  return out + rest;
+}
+
+// Menus: a top-level link, plus a button that shows its sub-pages (see static/assets/nav.js).
+function menuItems(item) {
+  if (item.children) return item.children;
+  if (item.section) return sectionPages(item.section).map((p) => ({ label: p.meta.menu || p.meta.title, href: p.url }));
+  return [];
+}
+
+function renderNav(url) {
+  return site.nav.map((item, i) => {
+    const kids = menuItems(item);
+    const active = url.startsWith(item.href) || kids.some((k) => url.startsWith(k.href));
+    const current = url === item.href ? ' aria-current="page"' : "";
+    const top = `<a href="${item.href}"${current}${active ? ' class="active"' : ""}>${esc(item.label)}</a>`;
+    if (!kids.length) return `<li>${top}</li>`;
+    const id = `menu-${i}`;
+    const list = kids.map((k) => `<li><a href="${k.href}"${url === k.href ? ' aria-current="page"' : ""}>${esc(k.label)}</a></li>`).join("");
+    return `<li class="has-menu">${top}<button type="button" class="sub" aria-expanded="false" aria-controls="${id}"><span class="sr-only">${esc(item.label)} pages</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul id="${id}" class="submenu" hidden>${list}</ul></li>`;
+  }).join("\n        ");
 }
 
 function structuredData({ url, title, description, type, date }) {
-  const org = {
-    "@type": "Organization",
-    name: "Sourcemap",
-    url: BASE + "/",
-    logo: BASE + "/assets/logo.png",
-  };
+  const org = { "@type": "Organization", name: "Sourcemap", url: BASE + "/", logo: BASE + "/assets/logo.png" };
   const data = type === "home"
     ? { "@context": "https://schema.org", ...org, description }
     : type === "post"
@@ -154,10 +219,6 @@ function structuredData({ url, title, description, type, date }) {
 
 function render({ url, title, description, body, type = "page", date }) {
   const fullTitle = url === "/" ? `Sourcemap | ${title}` : `${title} | Sourcemap`;
-  const nav = site.nav.map((n) => {
-    const current = url.startsWith(n.href) && n.href !== "/" ? ' aria-current="page"' : "";
-    return `<a href="${n.href}"${current}>${esc(n.label)}</a>`;
-  }).join("\n        ");
   const vars = {
     title: esc(fullTitle),
     og_title: esc(title),
@@ -167,12 +228,51 @@ function render({ url, title, description, body, type = "page", date }) {
     og_type: type === "post" ? "article" : "website",
     robots: site.launched ? "index, follow, max-image-preview:large" : "noindex, nofollow",
     jsonld: structuredData({ url, title, description: description || site.description, type, date }),
-    nav,
+    nav: renderNav(url),
     demo: esc(site.demo_url),
     year: TODAY.slice(0, 4),
     content: body,
   };
-  return TEMPLATE.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in vars ? vars[k] : ""));
+  const html = TEMPLATE.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in vars ? vars[k] : ""));
+  outputs.set(url, html);
+  return html;
+}
+
+// ---------- accessibility checks ----------
+
+function checkAccessibility(url, html) {
+  const problems = [];
+  const main = html.replace(/<script[\s\S]*?<\/script>/g, "");
+  for (const img of main.match(/<img\b[^>]*>/g) || []) {
+    if (!/\salt="[^"]*"/.test(img)) problems.push(`image without alt text: ${img.slice(0, 80)}`);
+  }
+  for (const f of main.match(/<iframe\b[^>]*>/g) || []) {
+    if (!/\stitle="[^"]+"/.test(f)) problems.push(`frame without a title: ${f.slice(0, 80)}`);
+  }
+  const headings = [...main.matchAll(/<h([1-6])[\s>]/g)].map((m) => Number(m[1]));
+  if (headings.filter((h) => h === 1).length !== 1) problems.push(`page needs exactly one h1 (found ${headings.filter((h) => h === 1).length})`);
+  for (let i = 1; i < headings.length; i++) {
+    if (headings[i] > headings[i - 1] + 1) problems.push(`heading jumps from h${headings[i - 1]} to h${headings[i]}`);
+  }
+  for (const a of main.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)) {
+    const text = a[1].replace(/<img\b[^>]*alt="([^"]*)"[^>]*>/g, "$1").replace(/<[^>]+>/g, "").trim();
+    if (!text && !/aria-label="[^"]+"/.test(a[0])) problems.push(`link without text: ${a[0].slice(0, 80)}`);
+  }
+  for (const b of main.matchAll(/<button\b[^>]*>([\s\S]*?)<\/button>/g)) {
+    const text = b[1].replace(/<[^>]+>/g, "").trim();
+    if (!text && !/aria-label="[^"]+"/.test(b[0])) problems.push(`button without a name: ${b[0].slice(0, 80)}`);
+  }
+  const ids = [...main.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  for (const id of new Set(ids.filter((id, i) => ids.indexOf(id) !== i))) problems.push(`duplicate id "${id}"`);
+  for (const input of main.match(/<(input|select|textarea)\b[^>]*>/g) || []) {
+    if (/type="(hidden|submit|button)"/.test(input)) continue;
+    const id = (input.match(/\sid="([^"]+)"/) || [])[1];
+    const labelled = /aria-label(ledby)?="[^"]+"/.test(input) || (id && new RegExp(`<label[^>]*for="${id}"`).test(main));
+    if (!labelled) problems.push(`form field without a label: ${input.slice(0, 80)}`);
+  }
+  if (!/<html[^>]*\slang="[a-z]{2}/.test(html)) problems.push("page language not set");
+  if (!/<main\b/.test(html)) problems.push("no <main> landmark");
+  return problems.map((p) => `${url}: ${p}`);
 }
 
 // ---------- build ----------
@@ -188,35 +288,45 @@ copyDir(path.join(ROOT, "static"), OUT);
 const sitemap = [];
 
 for (const p of pages) {
-  write(p.url, render({ url: p.url, title: p.meta.title, description: p.meta.description, body: expandMarkers(p.body), type: p.url === "/" ? "home" : "page" }));
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body: expandMarkers(p.body), type: p.url === "/" ? "home" : "page" });
   sitemap.push(p.url);
 }
 
 for (const p of posts) {
-  const tags = p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
   const body = `<article class="post">
-  <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tags}</p>
+  <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
   <h1>${esc(p.meta.title)}</h1>
   ${expandMarkers(p.body)}
 </article>`;
-  write(p.url, render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date }));
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date });
   sitemap.push(p.url);
 }
 
-// All posts, then one page per tag that has posts.
+// All posts, then one page per tag. A page in content/pages at the same address replaces the generated one.
 const listing = (heading, list) => `<section class="hero"><h1>${esc(heading)}</h1></section>
 <section class="block">
-${list.length ? `<div class="grid">${list.map(postCard).join("\n")}</div>` : "<p>No posts yet.</p>"}
+${list.length ? `<div class="grid">${list.map((p) => postCard(p, 2)).join("\n")}</div>` : "<p>No posts yet.</p>"}
 </section>`;
 
-write("/posts/", render({ url: "/posts/", title: "News and insights", description: site.posts_description, body: listing("News and insights", posts) }));
-sitemap.push("/posts/");
+if (!pageUrls.has("/posts/")) {
+  render({ url: "/posts/", title: "All posts", description: site.posts_description, body: listing("All posts", posts) });
+  sitemap.push("/posts/");
+}
 for (const [tag, label] of Object.entries(site.tags)) {
+  const url = `/${tag}/`;
+  if (pageUrls.has(url)) continue;
   const list = posts.filter((p) => p.meta.tags.includes(tag));
   if (!list.length) continue;
-  write(`/${tag}/`, render({ url: `/${tag}/`, title: label, description: `${label} from Sourcemap.`, body: listing(label, list) }));
-  sitemap.push(`/${tag}/`);
+  render({ url, title: label, description: `${label} from Sourcemap.`, body: listing(label, list) });
+  sitemap.push(url);
 }
+
+const problems = [...outputs].flatMap(([url, html]) => checkAccessibility(url, html));
+if (problems.length) {
+  console.error(`Accessibility check failed. Nothing was published.\n${problems.join("\n")}`);
+  process.exit(1);
+}
+for (const [url, html] of outputs) write(url, html);
 
 // Standalone pages go in the sitemap too.
 for (const f of walk(path.join(ROOT, "site"))) {
@@ -239,13 +349,14 @@ write("/robots.txt", site.launched
 
 // A plain-text guide to the site for AI tools (llmstxt.org).
 const llmLine = (p) => `- [${p.meta.title}](${BASE}${p.url})${p.meta.description ? `: ${p.meta.description}` : ""}`;
-const sections = site.nav.filter((n) => n.href.startsWith("/") && n.href !== "/posts/");
 let llms = `# Sourcemap\n\n> ${site.description}\n\n`;
-for (const n of sections) {
-  const list = pages.filter((p) => p.url.startsWith(n.href));
-  if (list.length) llms += `## ${n.label}\n\n${list.map(llmLine).join("\n")}\n\n`;
+for (const item of site.nav.filter((n) => n.section)) {
+  const list = sectionPages(item.section);
+  if (list.length) llms += `## ${item.label}\n\n${list.map(llmLine).join("\n")}\n\n`;
 }
+const company = pages.filter((p) => ["about", "testimonials", "accessibility"].includes(p.section));
+if (company.length) llms += `## Company\n\n${company.map(llmLine).join("\n")}\n\n`;
 if (posts.length) llms += `## Posts\n\n${posts.slice(0, 30).map(llmLine).join("\n")}\n`;
 write("/llms.txt", llms);
 
-console.log(`Built ${pages.length} pages and ${posts.length} posts into _site/ for ${BASE} (launched: ${site.launched})`);
+console.log(`Built ${pages.length} pages and ${posts.length} posts into _site/ for ${BASE} (launched: ${site.launched}). Accessibility checks passed.`);

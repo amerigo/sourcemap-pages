@@ -1,5 +1,53 @@
-# Old URL                     New URL                         Status
+# Old URL                                        New URL                                          Status
 # One rule per line. 301 tells search engines the move is permanent.
-# The Framer URL map goes here before sourcemap.com moves to Netlify.
-# Example:
-# /blog/old-post-name         /posts/2026-03-new-name/        301
+# These take effect once sourcemap.com points at Netlify.
+
+# Products (old Platform menu)
+/technology/supply-chain-mapping                 /products/supply-chain-mapping/                  301
+/technology/bill-of-materials-n-tier-mapping     /products/bill-of-materials-mapping/             301
+/technology/transaction-traceability             /products/transaction-traceability/              301
+/technology/supplier-watchlist-monitoring        /products/watchlist-monitoring/                  301
+/technology/supplier-engagement                  /products/supplier-engagement/                   301
+/technology/ai-document-review                   /products/document-review/                       301
+/technology/erp-integration                      /products/integrations/                          301
+
+# Solutions
+/solutions/csddd                                 /solutions/csddd/                                301
+/solutions/forced-labor-due-diligence            /solutions/forced-labor/                         301
+/solutions/supply-due-diligence                  /solutions/due-diligence/                        301
+/solutions/upstream-quality-assurance            /solutions/upstream-quality/                     301
+/solutions/corporate-responsibility              /solutions/responsible-sourcing/                 301
+/solutions/supply-chain-resilience               /solutions/resilience/                           301
+
+# Industries (on the old site under /solutions/)
+/solutions/food-agriculture                      /industries/food-agriculture/                    301
+/solutions/apparel-footwear-luxury               /industries/apparel-footwear-luxury/             301
+/solutions/automotive-industrial                 /industries/automotive-industrial/               301
+/solutions/life-sciences-personal-care           /industries/life-sciences-personal-care/         301
+/solutions/electronics-energy-critical-minerals  /industries/electronics-energy-minerals/         301
+
+# Company
+/company/about-us                                /about/                                          301
+/company/news                                    /news/                                           301
+/customer-stories                                /testimonials/                                   301
+
+# Posts
+/company/news/featured-in-wwf-preferred-by-nature%E2%80%99s-new-traceability-tools-navigator  /posts/2026-10-20-wwf-traceability-tools-navigator/  301
+/company/news/is-fashion-ready-for-europe-s-upcoming-wave-of-sustainability-and-traceability-regulations  /posts/2026-10-20-sourcing-journal-fashion-regulation/  301
+/company/news/sourcemap-in-the-guardian-powering-ferrero%E2%80%99s-responsible-sourcing-at-scale  /posts/2026-08-19-guardian-ferrero-responsible-sourcing/  301
+/company/news/sourcemap-profiled-in-yespress  /posts/2026-08-11-yespress-profile/  301
+/company/news/foodnavigator-s-coverage-of-ferrero-s-sustainability-report-highlights-sourcemap-s-role-in-the-company-s-traceability-and-deforestation-monitoring-program.  /posts/2026-07-08-foodnavigator-ferrero-traceability/  301
+/company/news/ferrero-names-sourcemap-in-its-public-sourcing-approach  /posts/2026-06-16-ferrero-sourcing-approach/  301
+/company/news/sourcemap-named-in-hershey-s-2025-responsible-business-report  /posts/2026-06-15-hershey-2025-responsible-business-report/  301
+/company/news/sourcemap-named-no.-1-traceability-platform-in-sustainableatlas%E2%80%99s-2026-rankings  /posts/2026-06-08-sustainableatlas-2026-rankings/  301
+/company/news/sourcemap-recognized-by-ciocoverage-for-supply-chain-innovation  /posts/2026-06-01-ciocoverage-supply-chain-innovation/  301
+/company/news/dutch-government-trade-agency-names-sourcemap-a-leading-platform-for-cocoa-traceability-compliance  /posts/2026-04-27-cbi-cocoa-traceability/  301
+/company/news/sourcemap-recognized-as-a-key-player-in-the-global-esg-traceability-market  /posts/2026-04-21-esg-traceability-market-report/  301
+/company/news/sourcemap-named-in-peer-reviewed-research-on-tariff-uncertainty-and-sme-supply-chains  /posts/2026-04-20-tariff-uncertainty-research/  301
+/customer-stories/ferrero-ranks-first-of-101-companies-on-wwf-s-2026-palm-oil-buyers-scorecard/  /posts/2026-11-04-ferrero-wwf-palm-oil-scorecard/  301
+/customer-stories/woolworths-achieves-100-palm-oil-transparency-with-sourcemap/  /posts/2026-10-22-woolworths-palm-oil-transparency/  301
+/customer-stories/a-decade-in-the-making-sourcemap-and-hershey-from-2016-to-the-2025-responsible-business-report/  /posts/2026-06-15-hershey-decade-partnership/  301
+/customer-stories/partnering-for-transparency-sourcemap-featured-in-ag1%E2%80%99s-2024-impact-report/  /posts/2026-01-12-ag1-2024-impact-report/  301
+/customer-stories/ibm-x-sourcemap-partnership-explained-by-jonah-smith/  /posts/2025-07-17-ibm-partnership-jonah-smith/  301
+/customer-stories/woolworths-and-sourcemap-partner-to-trace-the-seafood-supply-chain/  /posts/2024-12-16-woolworths-seafood-supply-chain/  301
+/customer-stories/interview-with-luc-beerens-global-sustainability-director-at-mars-inc-customer-testimonial/  /posts/2020-08-03-mars-luc-beerens-interview/  301

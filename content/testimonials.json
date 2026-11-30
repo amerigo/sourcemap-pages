@@ -1,0 +1,70 @@
+[
+  {
+    "id": "ferrero",
+    "quote": "We partner with Sourcemap, a leading provider of supply chain mapping and digital transparency solutions.",
+    "who": "Ferrero",
+    "source": "Our Sourcing Approach",
+    "source_url": "https://www.ferrero.com/int/en/people-planet/source-our-ingredients-sustainably/our-sourcing-approach"
+  },
+  {
+    "id": "woolworths",
+    "quote": "Sourcemap has quickly become a mission-critical partner.",
+    "who": "Latiefa Behardien, Chief Technology and Sustainability Officer, Woolworths Food",
+    "source": "September 2024"
+  },
+  {
+    "id": "mars",
+    "quote": "Sourcemap puts all of this important [raw material] information together and makes it easily accessible.",
+    "who": "Luc Beerens, Global Sustainability Director, Mars Inc.",
+    "source": "August 2020"
+  },
+  {
+    "id": "hershey",
+    "quote": "Hershey continues to collaborate with suppliers and industry partners, including Earthworm Foundation, Sourcemap…",
+    "who": "The Hershey Company",
+    "source": "2025 Responsible Business Report",
+    "source_url": "https://www.thehersheycompany.com/content/dam/hershey-corporate/documents/pdf/hershey-2025-responsible-business-report.pdf"
+  },
+  {
+    "id": "ag1",
+    "quote": "We are committed to having industry-leading tracing of 100% of our ingredients back to origin by 2030.",
+    "who": "AG1",
+    "source": "2025 Impact Report",
+    "source_url": "https://drinkag1.com/impact-report"
+  },
+  {
+    "id": "analyst-us",
+    "quote": "A great tool to easily connect global brands and suppliers worldwide.",
+    "who": "Data Analyst, manufacturing company ($500M–$1B), United States"
+  },
+  {
+    "id": "itsec-gr",
+    "quote": "The platform provides strong visibility into supply chain data and helps centralize supplier information in a structured way.",
+    "who": "IT Security Engineer, telecommunications company ($500M–$1B), Greece"
+  },
+  {
+    "id": "eng-lk",
+    "quote": "It has helped improve supply chain transparency and traceability across multiple tiers.",
+    "who": "Engineer, financial services company ($3B–$10B), Sri Lanka"
+  },
+  {
+    "id": "itmgr-us",
+    "quote": "Helped map, verify, and monitor supply chain needs from finished product to raw material.",
+    "who": "IT Manager, services company (under $50M), United States"
+  },
+  {
+    "id": "risk-uk",
+    "quote": "Its been a huge step up for our supply chain transparency and catching compliance issues before becoming real problems…",
+    "who": "Manager, IT Security and Risk Management, retail company ($50M–$250M), United States and United Kingdom"
+  },
+  {
+    "id": "itassoc-nl",
+    "quote": "The platform has been reliable and useful in the day to day operations.",
+    "who": "IT Associate, consumer goods company ($50M–$250M), Netherlands"
+  },
+  {
+    "id": "support-telecom",
+    "quote": "Overall, the experience has been positive, especially in terms of supply chain visibility, compliance support…",
+    "who": "Customer Service and Support Associate, telecommunications company (under $50M)"
+  }
+]
