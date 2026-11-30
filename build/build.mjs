@@ -204,8 +204,10 @@ for (const p of posts) {
 }
 
 // All posts, then one page per tag that has posts.
-const listing = (heading, list) => `<h1>${esc(heading)}</h1>
-${list.length ? `<div class="grid">${list.map(postCard).join("\n")}</div>` : "<p>No posts yet.</p>"}`;
+const listing = (heading, list) => `<section class="hero"><h1>${esc(heading)}</h1></section>
+<section class="block">
+${list.length ? `<div class="grid">${list.map(postCard).join("\n")}</div>` : "<p>No posts yet.</p>"}
+</section>`;
 
 write("/posts/", render({ url: "/posts/", title: "News and insights", description: site.posts_description, body: listing("News and insights", posts) }));
 sitemap.push("/posts/");
