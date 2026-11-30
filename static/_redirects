@@ -1,0 +1,5 @@
+# Old URL                     New URL                         Status
+# One rule per line. 301 tells search engines the move is permanent.
+# The Framer URL map goes here before sourcemap.com moves to Netlify.
+# Example:
+# /blog/old-post-name         /posts/2026-03-new-name/        301

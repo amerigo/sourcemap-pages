@@ -1,0 +1,24 @@
+{
+  "name": "Sourcemap",
+  "description": "Sourcemap is supply chain traceability and compliance software. It maps supply chains to the source, collects supplier evidence, and cross-checks it against trade intelligence.",
+  "posts_description": "News, events, webinars, and customer stories from Sourcemap.",
+  "launched": false,
+  "indexed_before_launch": ["/us-trade-rules/"],
+  "og_image": "/assets/logo.png",
+  "nav": [
+    { "label": "Products", "href": "/products/" },
+    { "label": "Industries", "href": "/industries/" },
+    { "label": "News", "href": "/posts/" },
+    { "label": "US trade rules", "href": "/us-trade-rules/" }
+  ],
+  "demo_url": "https://www.sourcemap.com/demo",
+  "tags": {
+    "news": "News",
+    "awards": "Awards",
+    "blog": "Blog",
+    "testimonials": "Testimonials",
+    "events": "Events",
+    "downloads": "Downloads",
+    "webinars": "Webinars"
+  }
+}
