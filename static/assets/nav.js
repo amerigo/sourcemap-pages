@@ -15,11 +15,37 @@
     });
   }
 
+  // On screens with a mouse, a dropdown opens when the pointer rests on it and closes shortly after it leaves.
+  // A click opens it too; a click on a dropdown that hover opened keeps it open.
+  var canHover = window.matchMedia("(hover: hover) and (min-width: 1001px)");
+  var byHover = null;
   toggles.forEach(function (button) {
     button.addEventListener("click", function () {
       var open = button.getAttribute("aria-expanded") !== "true";
+      if (byHover === button) { open = true; byHover = null; }
       if (button.classList.contains("sub")) closeSubmenus(button);
       setOpen(button, open);
+    });
+  });
+  document.querySelectorAll("header.site .has-menu").forEach(function (item) {
+    var button = item.querySelector("button.sub");
+    var timer;
+    item.addEventListener("mouseenter", function () {
+      if (!canHover.matches) return;
+      clearTimeout(timer);
+      if (button.getAttribute("aria-expanded") !== "true") {
+        closeSubmenus(button);
+        setOpen(button, true);
+        byHover = button;
+      }
+    });
+    item.addEventListener("mouseleave", function () {
+      if (!canHover.matches) return;
+      timer = setTimeout(function () {
+        if (item.contains(document.activeElement) && byHover !== button) return;
+        setOpen(button, false);
+        if (byHover === button) byHover = null;
+      }, 250);
     });
   });
 

@@ -283,16 +283,20 @@ function menuItems(item) {
   return [];
 }
 
+// Each top-level item is one button that opens its dropdown on hover or click (static/assets/nav.js).
+// The dropdown starts with the section's own page, so it stays reachable.
 function renderNav(url) {
   return site.nav.map((item, i) => {
     const kids = menuItems(item);
-    const active = url.startsWith(item.href) || kids.some((k) => url.startsWith(k.href));
     const current = url === item.href ? ' aria-current="page"' : "";
-    const top = `<a href="${item.href}"${current}${active ? ' class="active"' : ""}>${esc(item.label)}</a>`;
-    if (!kids.length) return `<li>${top}</li>`;
+    if (!kids.length) return `<li><a href="${item.href}"${current}>${esc(item.label)}</a></li>`;
+    const links = kids.some((k) => k.href === item.href)
+      ? kids
+      : [{ label: `All ${item.label.toLowerCase()}`, href: item.href }, ...kids];
+    const active = links.some((k) => url.startsWith(k.href));
     const id = `menu-${i}`;
-    const list = kids.map((k) => `<li><a href="${k.href}"${url === k.href ? ' aria-current="page"' : ""}>${esc(k.label)}</a></li>`).join("");
-    return `<li class="has-menu">${top}<button type="button" class="sub" aria-expanded="false" aria-controls="${id}"><span class="sr-only">${esc(item.label)} pages</span><svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul id="${id}" class="submenu" hidden>${list}</ul></li>`;
+    const list = links.map((k) => `<li><a href="${k.href}"${url === k.href ? ' aria-current="page"' : ""}>${esc(k.label)}</a></li>`).join("");
+    return `<li class="has-menu"><button type="button" class="sub top${active ? " active" : ""}" aria-expanded="false" aria-controls="${id}">${esc(item.label)}<svg aria-hidden="true" focusable="false" width="12" height="12" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul id="${id}" class="submenu" hidden>${list}</ul></li>`;
   }).join("\n        ");
 }
 
