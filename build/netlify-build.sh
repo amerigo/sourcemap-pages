@@ -12,5 +12,12 @@ curl -fsS "${URL}/us-trade-rules/updates.json" -o "$UPDATES" 2>/dev/null \
 # 2. Add new Federal Register documents. If the Federal Register is down, the previous list is kept.
 python3 scripts/fetch_updates.py "$UPDATES" || echo "Federal Register fetch failed; the previous list is kept."
 
-# 3. Build the site into _site/.
+# 3. The same for the EU page, from EUR-Lex.
+EU_UPDATES=site/eu-supply-chain-rules/updates.json
+curl -fsS "${URL}/eu-supply-chain-rules/updates.json" -o "$EU_UPDATES" 2>/dev/null \
+  || curl -fsS "https://amerigo.github.io/sourcemap-pages/eu-supply-chain-rules/updates.json" -o "$EU_UPDATES" 2>/dev/null \
+  || echo "No previous EU update list found; starting fresh."
+python3 scripts/fetch_eu_updates.py "$EU_UPDATES" || echo "EUR-Lex fetch failed; the previous list is kept."
+
+# 4. Build the site into _site/.
 node build/build.mjs

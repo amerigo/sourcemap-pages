@@ -40,5 +40,5 @@
   // The small-screen menu starts closed only when this script runs.
   var menu = document.getElementById("site-nav");
   var toggle = document.querySelector("header.site .menu-toggle");
-  if (menu && toggle && window.matchMedia("(max-width: 860px)").matches) setOpen(toggle, false);
+  if (menu && toggle && window.matchMedia("(max-width: 1000px)").matches) setOpen(toggle, false);
 })();
