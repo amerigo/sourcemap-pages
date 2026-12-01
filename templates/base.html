@@ -9,7 +9,9 @@
 <link rel="canonical" href="{{canonical}}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12213F" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
 <meta property="og:type" content="{{og_type}}">
 <meta property="og:site_name" content="Sourcemap">
 <meta property="og:title" content="{{og_title}}">
@@ -25,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="bar">
-    <a class="logo" href="/"><img src="/assets/logo.png" alt="Sourcemap home" width="160" height="31"></a>
+    <a class="logo" href="/"><picture><source srcset="/assets/logo-white.png" media="(prefers-color-scheme: dark)"><img src="/assets/logo.png" alt="Sourcemap home" width="164" height="32"></picture></a>
     <nav aria-label="Main">
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <ul id="site-nav" class="menu">
@@ -40,10 +42,37 @@
 {{content}}
   </main>
   <footer class="site">
-    <ul class="certs" aria-label="Security certifications"><li><svg aria-hidden="true" focusable="false" width="22" height="26" viewBox="0 0 22 26"><path d="M11 1 2 4.5v7.2c0 6 3.9 10.6 9 12.8 5.1-2.2 9-6.8 9-12.8V4.5L11 1Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6.5 12.8 3.2 3.2 5.8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>SOC 2</strong> Type II</span></li><li><svg aria-hidden="true" focusable="false" width="22" height="26" viewBox="0 0 22 26"><path d="M11 1 2 4.5v7.2c0 6 3.9 10.6 9 12.8 5.1-2.2 9-6.8 9-12.8V4.5L11 1Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6.5 12.8 3.2 3.2 5.8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ISO/IEC 27001</strong> certified</span></li></ul>
-    <p>Sourcemap Inc., 250 Broadway, 24th Floor, New York, NY 10007, USA. Sourcemap Europe SAS, 34 Boulevard des Italiens, 75009 Paris, France.</p>
-    <p><a href="mailto:info@sourcemap.com">info@sourcemap.com</a> · <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">Privacy policy</a> · <a href="/accessibility/">Accessibility</a></p>
-    <p>&copy; {{year}} Sourcemap Inc. All rights reserved.</p>
+    <div class="foot">
+      <div>
+        <picture><source srcset="/assets/logo-white.png" media="(prefers-color-scheme: dark)"><img class="foot-logo" src="/assets/logo.png" alt="Sourcemap" width="140" height="27" loading="lazy"></picture>
+        <p><a href="mailto:info@sourcemap.com">info@sourcemap.com</a></p>
+        <ul class="certs" aria-label="Security certifications"><li><svg aria-hidden="true" focusable="false" width="22" height="26" viewBox="0 0 22 26"><path d="M11 1 2 4.5v7.2c0 6 3.9 10.6 9 12.8 5.1-2.2 9-6.8 9-12.8V4.5L11 1Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6.5 12.8 3.2 3.2 5.8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>SOC 2</strong> Type II</span></li><li><svg aria-hidden="true" focusable="false" width="22" height="26" viewBox="0 0 22 26"><path d="M11 1 2 4.5v7.2c0 6 3.9 10.6 9 12.8 5.1-2.2 9-6.8 9-12.8V4.5L11 1Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m6.5 12.8 3.2 3.2 5.8-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>ISO/IEC 27001</strong> certified</span></li></ul>
+      </div>
+      <nav aria-label="Footer">
+        <h2>Navigation</h2>
+        <ul>
+          <li><a href="/products/">Products</a></li>
+          <li><a href="/solutions/">Solutions</a></li>
+          <li><a href="/industries/">Industries</a></li>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/supply-chain-rules/">Supply chain rules</a></li>
+          <li><a href="{{demo}}">Book a demo</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>New York</h2>
+        <address>Sourcemap Inc.<br>250 Broadway, 24th Floor<br>New York, NY 10007, USA</address>
+      </div>
+      <div>
+        <h2>Paris</h2>
+        <address>Sourcemap Europe SAS<br>34 Boulevard des Italiens<br>75009 Paris, France</address>
+      </div>
+    </div>
+    <div class="legal">
+      <span>&copy; {{year}} Sourcemap Inc.</span>
+      <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">Privacy policy</a>
+      <a href="/accessibility/">Accessibility</a>
+    </div>
   </footer>
 </div>
 </body>
