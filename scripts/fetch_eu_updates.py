@@ -19,6 +19,9 @@ import urllib.request
 ENDPOINT = "https://publications.europa.eu/webapi/rdf/sparql"
 SINCE = "2026-06-01"
 
+# The French page at site/fr/eu-supply-chain-rules/ reads the same file. It uses title_fr where
+# present, and the hand-written entries in curated_eu.json carry title_fr and summary_fr.
+
 # CELEX number of each base act, tagged with the rule it belongs to on the page.
 WATCHES = {
     "32023R1115": "eudr",
@@ -34,7 +37,7 @@ WATCHES = {
 
 QUERY = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
-SELECT DISTINCT ?base ?celex ?date ?title WHERE {
+SELECT DISTINCT ?base ?celex ?date ?title ?title_fr WHERE {
   VALUES ?base { %s }
   ?baseWork cdm:resource_legal_id_celex ?base .
   { ?act cdm:resource_legal_amends_resource_legal ?baseWork }
@@ -47,6 +50,11 @@ SELECT DISTINCT ?base ?celex ?date ?title WHERE {
     ?expr cdm:expression_belongs_to_work ?act ;
           cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> ;
           cdm:expression_title ?title .
+  }
+  OPTIONAL {
+    ?exprFr cdm:expression_belongs_to_work ?act ;
+          cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/FRA> ;
+          cdm:expression_title ?title_fr .
   }
 }
 ORDER BY DESC(?date)
@@ -108,6 +116,10 @@ def to_entries(rows):
             "date": row["date"]["value"][:10], "rule": WATCHES[base], "type": kind(celex, title),
             "title": title, "summary": "",
             "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:" + celex, "doc": celex})
+        # The French page shows the official French title when EUR-Lex has one.
+        title_fr = " ".join(row.get("title_fr", {}).get("value", "").split()).split("#")[0].strip()
+        if title_fr and not entries[celex].get("title_fr"):
+            entries[celex]["title_fr"] = title_fr
     return entries
 
 
