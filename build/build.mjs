@@ -64,6 +64,7 @@ const langOf = (url) => {
 const version = (rel) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "static", rel))).digest("hex").slice(0, 8);
 const CSS_V = version("assets/site.css");
 const JS_V = version("assets/nav.js");
+const TRACKER_CSS_V = version("assets/tracker-theme.css");
 
 // ---------- helpers ----------
 
@@ -443,6 +444,27 @@ if (problems.length) {
   process.exit(1);
 }
 for (const [url, html] of outputs) write(url, html);
+
+// The rules trackers in site/ keep their own design. The build adds the theme switch, the language
+// menu and a white logo for the dark theme, so pages uploaded to site/ get them without edits.
+const THEME_BTN = TEMPLATE.match(/<button type="button" class="icon-btn theme-btn"[\s\S]*?<\/button>/)[0];
+for (const f of walk(path.join(ROOT, "site"))) {
+  const rel = path.relative(path.join(ROOT, "site"), f).replace(/\\/g, "/");
+  if (!rel.endsWith("/index.html")) continue;
+  const url = "/" + rel.replace(/index\.html$/, "");
+  let html = fs.readFileSync(f, "utf8");
+  if (!html.includes('<nav class="hnav">')) continue;
+  const L = strings("en");
+  const head = `<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/tracker-theme.css?v=${TRACKER_CSS_V}">
+<script src="/assets/nav.js?v=${JS_V}" defer></script>
+</head>`;
+  const btn = THEME_BTN.replace(/\{\{t_(\w+)\}\}/g, (_, k) => esc(L[k]));
+  html = html.replace("</head>", head)
+    .replace(/(<header class="site">[\s\S]*?<img )(src="data:image\/png;base64,[^"]*" alt="([^"]*)")>/, '$1class="on-light" $2><img class="on-dark" src="/assets/logo-white.png" alt="$3" width="160">')
+    .replace('<nav class="hnav">', `<nav class="hnav"><div class="tools">${langMenu(url, "en")}${btn}</div>`);
+  write(url, html);
+}
 
 // Standalone pages go in the sitemap too.
 for (const f of walk(path.join(ROOT, "site"))) {
