@@ -48,6 +48,10 @@
         {
           "label": "Awards",
           "href": "/awards/"
+        },
+        {
+          "label": "Events",
+          "href": "/events/"
         }
       ]
     }

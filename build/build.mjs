@@ -180,11 +180,13 @@ for (const q of quotes) {
 
 const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
 
+const SINGULAR = { events: "Event", awards: "Award", testimonials: "Customer story", webinars: "Webinar", downloads: "Download" };
+
 // Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
 function postCard(p, h) {
   const tag = p.meta.tags[0];
   return `<article class="card post-card" data-tags="${p.meta.tags.join(" ")}">
-  <p class="post-top"><span class="tag">${esc(site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
+  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
   ${p.meta.source ? `<p class="source">${esc(p.meta.source)}</p>` : ""}
 </article>`;
@@ -302,8 +304,18 @@ function renderNav(url) {
 
 function structuredData({ url, title, description, type, date }) {
   const org = { "@type": "Organization", name: "Sourcemap", url: BASE + "/", logo: BASE + "/assets/logo.png" };
+  // Offices, for search engines. Keep in step with the footer in templates/base.html.
+  const offices = {
+    email: "info@sourcemap.com",
+    telephone: "+1-212-401-4067",
+    address: [
+      { "@type": "PostalAddress", streetAddress: "250 Broadway, 24th Floor", addressLocality: "New York", addressRegion: "NY", postalCode: "10007", addressCountry: "US" },
+      { "@type": "PostalAddress", streetAddress: "3838 N Ravenswood Ave, Suite 263", addressLocality: "Chicago", addressRegion: "IL", postalCode: "60613", addressCountry: "US" },
+      { "@type": "PostalAddress", streetAddress: "34 Boulevard des Italiens", addressLocality: "Paris", postalCode: "75009", addressCountry: "FR" },
+    ],
+  };
   const data = type === "home"
-    ? { "@context": "https://schema.org", ...org, description }
+    ? { "@context": "https://schema.org", ...org, ...offices, description }
     : type === "post"
       ? { "@context": "https://schema.org", "@type": "Article", headline: title, description, datePublished: date, url: BASE + url, publisher: org }
       : { "@context": "https://schema.org", "@type": "WebPage", name: title, description, url: BASE + url, publisher: org };
