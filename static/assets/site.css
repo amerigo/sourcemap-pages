@@ -171,3 +171,10 @@ footer.site a:hover { color: var(--blue-deep); }
 
 .grid.plain { list-style: none; padding: 0; }
 .grid.plain > li { max-width: none; }
+
+/* Customer logo bar */
+section.logos { margin-top: 40px; }
+section.logos h2 { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
+section.logos ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(96px, 100%), 1fr)); gap: 8px 16px; align-items: center; }
+section.logos li { max-width: none; }
+section.logos img { display: block; width: 100%; max-width: 150px; height: auto; margin: 0 auto; mix-blend-mode: multiply; }
