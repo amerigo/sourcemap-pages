@@ -118,6 +118,11 @@ header.site nav { flex: 1; display: flex; justify-content: flex-end; }
 button.sub { background: none; border: 0; color: var(--head); cursor: pointer; min-width: 28px; min-height: 28px; display: inline-flex; align-items: center; justify-content: center; border-radius: 4px; }
 button.sub:hover { background: var(--panel); }
 button.sub[aria-expanded="true"] svg { transform: rotate(180deg); }
+button.sub.top { gap: 6px; padding: 12px 4px; font: 700 15px "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--head); }
+button.sub.top:hover, button.sub.top[aria-expanded="true"] { background: none; color: var(--accent); }
+button.sub.top.active { color: var(--accent); }
+/* An invisible strip bridges the gap, so the pointer can move from the button into the dropdown. */
+.has-menu .submenu::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
 .submenu { position: absolute; top: 100%; right: -12px; min-width: 270px; list-style: none; margin: 4px 0 0; padding: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; box-shadow: var(--shadow); }
 .submenu li { max-width: none; }
 .submenu a { display: block; padding: 8px 10px; font-weight: 400; font-size: 14.5px; border-radius: 4px; }
@@ -233,6 +238,7 @@ section.press ul { list-style: none; margin: 0; padding: 14px 0; display: flex; 
 section.press li { max-width: none; }
 section.press a { display: inline-block; padding: 6px 0; color: var(--head); font-weight: 700; font-size: 1rem; text-decoration: none; }
 section.press a:hover { color: var(--accent); text-decoration: underline; }
+@media (min-width: 1001px) { section.press ul { flex-wrap: nowrap; justify-content: space-between; gap: 12px; } section.press li { white-space: nowrap; } section.press a { font-size: clamp(12.5px, 1.22vw, 15px); } }
 
 /* ---------- About ---------- */
 
@@ -274,12 +280,12 @@ ul.certs strong { margin-right: 4px; }
 }
 @media (max-width: 1000px) {
   header.site .bar { flex-wrap: wrap; gap: 12px; padding-top: 10px; padding-bottom: 10px; min-height: 0; }
-  header.site nav { order: 3; flex-basis: 100%; justify-content: flex-start; }
+  header.site nav { order: 3; flex-basis: 100%; flex-direction: column; align-items: flex-start; }
   header.site .btn { margin-left: auto; padding: 0 16px; min-height: 44px; font-size: 14px; }
   .menu-toggle { display: inline-block; }
   #site-nav { flex-direction: column; gap: 0; width: 100%; margin-top: 8px; }
   .menu > li { flex-wrap: wrap; border-top: 1px solid var(--line); }
-  .menu > li > a { flex: 1; }
+  .menu > li > a, button.sub.top { flex: 1; justify-content: space-between; text-align: left; }
   .submenu { position: static; flex-basis: 100%; box-shadow: none; border: 0; margin: 0 0 8px; padding: 0 0 0 12px; min-width: 0; background: transparent; }
   button.sub { min-width: 44px; min-height: 44px; }
   header.site .tools { margin-left: auto; }
