@@ -3,7 +3,7 @@
   "description": "Sourcemap is supply chain traceability and compliance software. It maps supply chains to the source, collects supplier evidence, and cross-checks it against trade intelligence.",
   "posts_description": "News, press, awards, and customer stories from Sourcemap.",
   "launched": false,
-  "indexed_before_launch": ["/us-trade-rules/"],
+  "indexed_before_launch": ["/us-trade-rules/", "/eu-supply-chain-rules/"],
   "og_image": "/assets/logo.png",
   "demo_url": "https://www.sourcemap.com/demo",
   "nav": [
