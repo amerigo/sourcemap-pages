@@ -67,13 +67,27 @@ def query():
         return json.load(resp)["results"]["bindings"]
 
 
+# Routine items that say nothing about what companies must do.
+SKIP_TITLES = (
+    "summary of european commission decisions on authorisations",
+    "council decision of",  # board appointments and similar
+    "list of authorisation decisions taken by the eea efta states",
+)
+
+
 def kind(celex, title):
     t = title.lower()
     if "delegated" in t:
         return "Delegated act"
     if "implementing" in t:
         return "Implementing act"
-    return TYPES.get(celex[5:6], "Act") if len(celex) > 5 else "Act"
+    if t.startswith("commission notice"):
+        return "Guidance" if "guid" in t else "Notice"
+    if t.startswith("report from the commission"):
+        return "Commission report"
+    if t.startswith("list of"):
+        return "Notice"
+    return TYPES.get(celex[5:6], "Act") if len(celex) > 5 and celex[0] == "3" else "Notice"
 
 
 def to_entries(rows):
@@ -82,11 +96,14 @@ def to_entries(rows):
         celex = row["celex"]["value"]
         base = row["base"]["value"]
         # Corrigenda and consolidated versions are left out. The base act itself is not news.
-        if celex == base or celex.startswith("0") or "R(" in celex:
+        # Corrigenda, consolidated versions, and EEA texts are left out. The base act itself is not news.
+        if celex == base or celex[0] in "0E" or "R(" in celex:
             continue
         title = " ".join(row.get("title", {}).get("value", celex).split())
         if "#" in title:  # Some titles have a short title after a separator.
             title = title.split("#")[0].strip()
+        if title.lower().startswith(SKIP_TITLES):
+            continue
         entries.setdefault(celex, {
             "date": row["date"]["value"][:10], "rule": WATCHES[base], "type": kind(celex, title),
             "title": title, "summary": "",
