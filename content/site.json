@@ -3,24 +3,54 @@
   "description": "Sourcemap is supply chain traceability and compliance software. It maps supply chains to the source, collects supplier evidence, and cross-checks it against trade intelligence.",
   "posts_description": "News, press, awards, and customer stories from Sourcemap.",
   "launched": false,
-  "indexed_before_launch": ["/us-trade-rules/", "/eu-supply-chain-rules/"],
+  "indexed_before_launch": [
+    "/us-trade-rules/",
+    "/eu-supply-chain-rules/"
+  ],
   "og_image": "/assets/logo.png",
   "demo_url": "https://www.sourcemap.com/demo",
   "nav": [
-    { "label": "Products", "href": "/products/", "section": "products" },
-    { "label": "Solutions", "href": "/solutions/", "section": "solutions" },
-    { "label": "Industries", "href": "/industries/", "section": "industries" },
-    { "label": "About", "href": "/about/", "children": [
-      { "label": "About Sourcemap", "href": "/about/" },
-      { "label": "News", "href": "/news/" },
-      { "label": "Testimonials", "href": "/testimonials/" },
-      { "label": "Press", "href": "/press/" },
-      { "label": "Awards", "href": "/awards/" }
-    ] },
-    { "label": "Supply chain rules", "href": "/supply-chain-rules/", "children": [
-      { "label": "US supply chain rules", "href": "/us-trade-rules/" },
-      { "label": "EU supply chain rules", "href": "/eu-supply-chain-rules/" }
-    ] }
+    {
+      "label": "Products",
+      "href": "/products/",
+      "section": "products"
+    },
+    {
+      "label": "Solutions",
+      "href": "/solutions/",
+      "section": "solutions"
+    },
+    {
+      "label": "Industries",
+      "href": "/industries/",
+      "section": "industries"
+    },
+    {
+      "label": "About",
+      "href": "/about/",
+      "children": [
+        {
+          "label": "About Sourcemap",
+          "href": "/about/"
+        },
+        {
+          "label": "News",
+          "href": "/news/"
+        },
+        {
+          "label": "Testimonials",
+          "href": "/testimonials/"
+        },
+        {
+          "label": "Press",
+          "href": "/press/"
+        },
+        {
+          "label": "Awards",
+          "href": "/awards/"
+        }
+      ]
+    }
   ],
   "tags": {
     "news": "News",
@@ -31,5 +61,59 @@
     "events": "Events",
     "downloads": "Downloads",
     "webinars": "Webinars"
+  },
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "flag": "🇺🇸",
+      "home": "/"
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "flag": "🇫🇷",
+      "home": "/fr/"
+    }
+  ],
+  "strings": {
+    "en": {
+      "skip": "Skip to content",
+      "demo": "Book a demo",
+      "nav": "Navigation",
+      "privacy": "Privacy policy",
+      "access": "Accessibility",
+      "to_dark": "Switch to dark theme",
+      "to_light": "Switch to light theme",
+      "language": "Language",
+      "all": "All",
+      "filter": "Filter by type",
+      "showing": "Showing {n} items",
+      "none": "No items of this type yet."
+    },
+    "fr": {
+      "skip": "Aller au contenu",
+      "demo": "Réserver une démo",
+      "nav": "Navigation",
+      "privacy": "Politique de confidentialité",
+      "access": "Accessibilité",
+      "to_dark": "Passer au thème sombre",
+      "to_light": "Passer au thème clair",
+      "language": "Langue",
+      "all": "Tout",
+      "filter": "Filtrer par type",
+      "showing": "{n} éléments affichés",
+      "none": "Aucun élément de ce type pour l’instant.",
+      "tags": {
+        "testimonials": "Témoignages clients",
+        "news": "Actualités",
+        "press": "Presse",
+        "awards": "Distinctions",
+        "events": "Événements",
+        "blog": "Blog",
+        "webinars": "Webinaires",
+        "downloads": "Téléchargements"
+      }
+    }
   }
 }

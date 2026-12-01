@@ -33,7 +33,7 @@
   // A click or focus outside the menu closes any open sub-menu.
   ["click", "focusin"].forEach(function (type) {
     document.addEventListener(type, function (e) {
-      if (!e.target.closest || !e.target.closest("li.has-menu")) closeSubmenus(null);
+      if (!e.target.closest || !e.target.closest(".has-menu")) closeSubmenus(null);
     });
   });
 
@@ -42,3 +42,66 @@
   var toggle = document.querySelector("header.site .menu-toggle");
   if (menu && toggle && window.matchMedia("(max-width: 1000px)").matches) setOpen(toggle, false);
 })();
+
+// Theme: follows the device until the visitor picks one; the choice stays in this browser only.
+(function () {
+  var btn = document.querySelector(".theme-btn");
+  if (!btn) return;
+  var root = document.documentElement;
+  var media = window.matchMedia("(prefers-color-scheme: dark)");
+  function current() { return root.getAttribute("data-theme") || (media.matches ? "dark" : "light"); }
+  function label() {
+    btn.setAttribute("aria-label", current() === "dark" ? btn.dataset.labelLight : btn.dataset.labelDark);
+  }
+  btn.hidden = false;
+  label();
+  btn.addEventListener("click", function () {
+    var next = current() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+    label();
+  });
+  if (media.addEventListener) media.addEventListener("change", label);
+})();
+
+// Post feeds: filter buttons by type. Without this script, the first items show with no filters.
+document.querySelectorAll(".feed").forEach(function (feed) {
+  var bar = feed.querySelector(".filters");
+  var status = feed.querySelector("[data-feed-status]");
+  var items = Array.prototype.slice.call(feed.querySelectorAll(".post-card"));
+  var limit = Number(feed.getAttribute("data-limit")) || 0;
+  var lang = document.documentElement.lang;
+  var words = lang === "fr" ? "{n} éléments affichés" : "Showing {n} items";
+  function apply(f) {
+    var shown = 0;
+    items.forEach(function (it) {
+      var match = f === "all" || it.getAttribute("data-tags").split(" ").indexOf(f) > -1;
+      var show = match && (!limit || shown < limit);
+      it.hidden = !show;
+      if (show) shown++;
+    });
+    bar.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-f") === f ? "true" : "false"); });
+    if (status) status.textContent = words.replace("{n}", shown);
+  }
+  bar.hidden = false;
+  bar.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-f]");
+    if (b) apply(b.getAttribute("data-f"));
+  });
+});
+
+// Videos load from YouTube only after the visitor presses play.
+document.querySelectorAll(".video[data-src]").forEach(function (box) {
+  var btn = box.querySelector("button");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.src = box.getAttribute("data-src") + "?autoplay=1";
+    f.title = box.getAttribute("data-title");
+    f.allow = "autoplay; fullscreen";
+    f.allowFullscreen = true;
+    box.textContent = "";
+    box.appendChild(f);
+    f.focus();
+  });
+});
