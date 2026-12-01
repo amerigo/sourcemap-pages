@@ -218,3 +218,11 @@ ul.certs strong { font-weight: 700; margin-right: 4px; }
   .flow > li + li::before { left: calc(50% - 1px); top: -24px; width: 2px; height: 18px; }
   .flow > li + li::after { left: calc(50% - 6px); top: -10px; border: 6px solid transparent; border-top-color: var(--blue-deep); border-bottom: 0; }
 }
+
+/* Press mentions */
+section.press { margin-top: 28px; }
+section.press h2 { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 8px; }
+section.press ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center; }
+section.press li { max-width: none; }
+section.press a { display: inline-block; padding: 6px 0; color: var(--ink); font-weight: 700; font-size: 1.05rem; text-decoration: none; }
+section.press a:hover { color: var(--blue-deep); text-decoration: underline; }
