@@ -180,11 +180,13 @@ for (const q of quotes) {
 
 const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
 
+const SINGULAR = { events: "Event", awards: "Award", testimonials: "Customer story", webinars: "Webinar", downloads: "Download" };
+
 // Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
 function postCard(p, h) {
   const tag = p.meta.tags[0];
   return `<article class="card post-card" data-tags="${p.meta.tags.join(" ")}">
-  <p class="post-top"><span class="tag">${esc(site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
+  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
   ${p.meta.source ? `<p class="source">${esc(p.meta.source)}</p>` : ""}
 </article>`;

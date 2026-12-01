@@ -348,4 +348,7 @@ ul.certs strong { margin-right: 4px; }
 @media (max-width: 640px) { .posts { grid-template-columns: 1fr; } }
 @media (forced-colors: active) { .chip, .icon-btn, .post-card { border: 1px solid CanvasText; } .chip[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
 
-h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
+h1, h2, h3 { overflow-wrap: break-word; }
+h1 { hyphens: auto; }
+
+@media (min-width: 861px) { .gallery { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
