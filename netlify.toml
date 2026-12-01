@@ -11,12 +11,6 @@
 [functions]
   directory = "netlify/functions"
 
-# Fonts, logo and stylesheet are cached for a day.
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=86400"
-
 [[headers]]
   for = "/*"
   [headers.values]

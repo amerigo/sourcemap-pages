@@ -37,6 +37,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "_site");
@@ -47,6 +48,12 @@ const quotes = JSON.parse(fs.readFileSync(path.join(ROOT, "content/testimonials.
 const BASE = (process.env.URL || site.url || "http://localhost:8080").replace(/\/$/, "");
 const TEMPLATE = fs.readFileSync(path.join(ROOT, "templates/base.html"), "utf8");
 const TODAY = new Date().toISOString().slice(0, 10);
+
+// A short fingerprint of each shared file goes in its link (site.css?v=1a2b3c4d),
+// so browsers fetch a new copy as soon as the file changes.
+const version = (rel) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "static", rel))).digest("hex").slice(0, 8);
+const CSS_V = version("assets/site.css");
+const JS_V = version("assets/nav.js");
 
 // ---------- helpers ----------
 
@@ -231,6 +238,8 @@ function render({ url, title, description, body, type = "page", date }) {
     nav: renderNav(url),
     demo: esc(site.demo_url),
     year: TODAY.slice(0, 4),
+    css_v: CSS_V,
+    js_v: JS_V,
     content: body,
   };
   const html = TEMPLATE.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in vars ? vars[k] : ""));
