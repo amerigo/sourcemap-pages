@@ -50,20 +50,6 @@
           "href": "/awards/"
         }
       ]
-    },
-    {
-      "label": "Supply chain rules",
-      "href": "/supply-chain-rules/",
-      "children": [
-        {
-          "label": "US supply chain rules",
-          "href": "/us-trade-rules/"
-        },
-        {
-          "label": "EU supply chain rules",
-          "href": "/eu-supply-chain-rules/"
-        }
-      ]
     }
   ],
   "tags": {
