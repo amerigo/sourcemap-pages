@@ -68,12 +68,12 @@
 }
 
 /* Logos and icons that change with the theme */
-.on-dark, .theme-btn .i-sun { display: none; }
-:root[data-theme="dark"] .on-light, :root[data-theme="dark"] .theme-btn .i-moon { display: none; }
-:root[data-theme="dark"] .on-dark, :root[data-theme="dark"] .theme-btn .i-sun { display: block; }
+.on-dark, .theme-btn .i-sun { display: none !important; }
+:root[data-theme="dark"] .on-light, :root[data-theme="dark"] .theme-btn .i-moon { display: none !important; }
+:root[data-theme="dark"] .on-dark, :root[data-theme="dark"] .theme-btn .i-sun { display: block !important; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .on-light, :root:not([data-theme="light"]) .theme-btn .i-moon { display: none; }
-  :root:not([data-theme="light"]) .on-dark, :root:not([data-theme="light"]) .theme-btn .i-sun { display: block; }
+  :root:not([data-theme="light"]) .on-light, :root:not([data-theme="light"]) .theme-btn .i-moon { display: none !important; }
+  :root:not([data-theme="light"]) .on-dark, :root:not([data-theme="light"]) .theme-btn .i-sun { display: block !important; }
 }
 
 /* ---------- Base ---------- */
