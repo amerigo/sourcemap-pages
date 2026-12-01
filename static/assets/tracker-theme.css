@@ -24,6 +24,7 @@
 :root[data-theme="dark"] header.site { background: rgba(18, 33, 63, 0.9); }
 :root[data-theme="dark"] .btn:hover { background: #0A5BCC; border-color: #0A5BCC; }
 :root[data-theme="dark"] .btn.quiet, :root[data-theme="dark"] .chip { background: transparent; }
+:root[data-theme="dark"] .chip[aria-pressed="true"] { background: #FFFFFF; border-color: #FFFFFF; color: #12213F; }
 :root[data-theme="dark"] .btn.quiet:hover { background: var(--panel); }
 :root[data-theme="dark"] section.block, :root[data-theme="dark"] .grid4 > div { border-color: rgba(255, 255, 255, 0.08); }
 :root[data-theme="dark"] .grid4 > div { background: var(--surface); }
@@ -51,6 +52,7 @@
   :root:not([data-theme="light"]) header.site { background: rgba(18, 33, 63, 0.9); }
   :root:not([data-theme="light"]) .btn:hover { background: #0A5BCC; border-color: #0A5BCC; }
   :root:not([data-theme="light"]) .btn.quiet, :root:not([data-theme="light"]) .chip { background: transparent; }
+  :root:not([data-theme="light"]) .chip[aria-pressed="true"] { background: #FFFFFF; border-color: #FFFFFF; color: #12213F; }
   :root:not([data-theme="light"]) .btn.quiet:hover { background: var(--panel); }
   :root:not([data-theme="light"]) section.block, :root:not([data-theme="light"]) .grid4 > div { border-color: rgba(255, 255, 255, 0.08); }
   :root:not([data-theme="light"]) .grid4 > div { background: var(--surface); }
