@@ -49,6 +49,16 @@ const BASE = (process.env.URL || site.url || "http://localhost:8080").replace(/\
 const TEMPLATE = fs.readFileSync(path.join(ROOT, "templates/base.html"), "utf8");
 const TODAY = new Date().toISOString().slice(0, 10);
 
+// Languages: English at the root, others under /<code>/. A translated page names its English page
+// in front matter (translation_of: /about/). The language menu links to the translation when there
+// is one, and to that language's home page when there is not.
+const LANGS = site.languages || [{ code: "en", label: "English", flag: "", home: "/" }];
+const strings = (lang) => ({ ...site.strings.en, ...(site.strings[lang] || {}) });
+const langOf = (url) => {
+  const seg = url.split("/")[1];
+  return LANGS.some((l) => l.code === seg && l.code !== "en") ? seg : "en";
+};
+
 // A short fingerprint of each shared file goes in its link (site.css?v=1a2b3c4d),
 // so browsers fetch a new copy as soon as the file changes.
 const version = (rel) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "static", rel))).digest("hex").slice(0, 8);
@@ -115,6 +125,39 @@ const pages = walk(pagesDir).filter((f) => f.endsWith(".html")).map((f) => {
 });
 const pageUrls = new Set(pages.map((p) => p.url));
 
+// url -> { en: "/about/", fr: "/fr/a-propos/" }
+const translations = new Map();
+for (const p of pages) {
+  const lang = langOf(p.url);
+  const key = lang === "en" ? p.url : p.meta.translation_of;
+  if (lang !== "en" && !key) continue;
+  if (lang !== "en" && !pageUrls.has(key)) throw new Error(`${p.url}: translation_of ${key} is not a page`);
+  const group = translations.get(key) || {};
+  group[lang] = p.url;
+  translations.set(key, group);
+}
+const groupOf = (url) => [...translations.values()].find((g) => Object.values(g).includes(url)) || {};
+
+function langMenu(url, lang) {
+  if (LANGS.length < 2) return "";
+  const group = groupOf(url);
+  const cur = LANGS.find((l) => l.code === lang);
+  const L = strings(lang);
+  const items = LANGS.map((l) => {
+    const href = group[l.code] || l.home;
+    return `<li><a href="${href}" hreflang="${l.code}" lang="${l.code}"${l.code === lang ? ' aria-current="true"' : ""}><span aria-hidden="true">${l.flag}</span> ${esc(l.label)}</a></li>`;
+  }).join("");
+  return `<div class="has-menu lang"><button type="button" class="sub icon-btn lang-btn" aria-expanded="false" aria-controls="lang-menu"><span aria-hidden="true">${cur.flag}</span><span class="sr-only">${L.language}: ${esc(cur.label)}</span></button><ul id="lang-menu" class="submenu" hidden>${items}</ul></div>`;
+}
+
+function alternates(url) {
+  const group = groupOf(url);
+  const codes = Object.keys(group);
+  if (codes.length < 2) return "";
+  return codes.map((c) => `<link rel="alternate" hreflang="${c}" href="${BASE + group[c]}">`).join("\n")
+    + (group.en ? `\n<link rel="alternate" hreflang="x-default" href="${BASE + group.en}">` : "");
+}
+
 const sectionPages = (section) => pages
   .filter((p) => p.section === section && p.url !== `/${section}/`)
   .sort((a, b) => a.meta.order - b.meta.order || a.meta.title.localeCompare(b.meta.title));
@@ -137,12 +180,49 @@ for (const q of quotes) {
 
 const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
 
+// Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
 function postCard(p, h) {
-  return `<article class="card">
-  <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
+  const tag = p.meta.tags[0];
+  return `<article class="card post-card" data-tags="${p.meta.tags.join(" ")}">
+  <p class="post-top"><span class="tag">${esc(site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
-  ${p.meta.description ? `<p>${esc(p.meta.description)}</p>` : ""}
+  ${p.meta.source ? `<p class="source">${esc(p.meta.source)}</p>` : ""}
 </article>`;
+}
+
+// A customer quote shown among the posts.
+function quotePost(q) {
+  const source = q.source_url ? `<a href="${esc(q.source_url)}" rel="noopener">${esc(q.source || "Source")}</a>` : esc(q.source || "");
+  return `<figure class="card post-card quote-post" data-tags="testimonials">
+  <p class="post-top"><span class="tag">Testimonial</span></p>
+  <blockquote><p>${esc(q.quote)}</p></blockquote>
+  <figcaption>${esc(q.who)}${source ? `<span class="src">${source}</span>` : ""}</figcaption>
+</figure>`;
+}
+
+// Posts and customer quotes, newest posts first, with a quote after every fourth post.
+// Filter buttons appear once the script runs; without it, the first `limit` items show.
+const FILTER_ORDER = ["testimonials", "news", "press", "awards", "events", "blog", "webinars", "downloads"];
+function feed(limit, h, lang = "en") {
+  const items = [];
+  let qi = 0;
+  posts.forEach((p, i) => {
+    items.push({ html: postCard(p, h), tags: p.meta.tags });
+    if (i % 4 === 0 && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
+  });
+  while (qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
+  const present = FILTER_ORDER.filter((t) => items.some((it) => it.tags.includes(t)));
+  const L = strings(lang);
+  const chips = [`<button type="button" class="chip" data-f="all" aria-pressed="true">${L.all}</button>`]
+    .concat(present.map((t) => `<button type="button" class="chip" data-f="${t}" aria-pressed="false">${esc((L.tags || {})[t] || site.tags[t])}</button>`)).join("");
+  const cards = items.map((it, i) => (limit && i >= limit ? it.html.replace(/^<(article|figure) /, "<$1 hidden ") : it.html)).join("\n");
+  return `<div class="feed"${limit ? ` data-limit="${limit}"` : ""}>
+  <div class="filters" role="group" aria-label="${L.filter}" hidden>${chips}</div>
+  <p class="sr-only" aria-live="polite" data-feed-status></p>
+  <div class="posts"${lang !== "en" ? ' lang="en"' : ""}>
+${cards}
+  </div>
+</div>`;
 }
 
 function pageCard(p, h) {
@@ -165,10 +245,10 @@ function quoteCard(q) {
 // Cards use h2 on pages with no h2 above the marker, h3 under an h2.
 const cardLevel = (before) => (/<h2[\s>]/.test(before) ? 3 : 2);
 
-function expandMarkers(body) {
+function expandMarkers(body, lang = "en") {
   let out = "";
   let rest = body;
-  const re = /<!--\s*(list|posts|testimonials):([a-z0-9,:-]+)\s*-->/;
+  const re = /<!--\s*(list|posts|testimonials|feed):([a-z0-9,:-]+)\s*-->/;
   let m;
   while ((m = rest.match(re))) {
     out += rest.slice(0, m.index);
@@ -180,7 +260,9 @@ function expandMarkers(body) {
     } else if (kind === "posts") {
       const [tag, n] = arg.includes(":") ? arg.split(":") : [null, arg];
       const list = posts.filter((p) => !tag || p.meta.tags.includes(tag)).slice(0, Number(n));
-      out += list.length ? `<div class="grid">${list.map((p) => postCard(p, h)).join("\n")}</div>` : "";
+      out += list.length ? `<div class="posts">${list.map((p) => postCard(p, h)).join("\n")}</div>` : "";
+    } else if (kind === "feed") {
+      out += feed(arg === "all" ? 0 : Number(arg), h, lang);
     } else {
       const list = arg === "all" ? quotes : arg.split(",").map((id) => {
         const q = quotes.find((x) => x.id === id);
@@ -225,6 +307,8 @@ function structuredData({ url, title, description, type, date }) {
 }
 
 function render({ url, title, description, body, type = "page", date }) {
+  const lang = langOf(url);
+  const L = strings(lang);
   const fullTitle = url === "/" ? `Sourcemap | ${title}` : `${title} | Sourcemap`;
   const vars = {
     title: esc(fullTitle),
@@ -241,6 +325,12 @@ function render({ url, title, description, body, type = "page", date }) {
     css_v: CSS_V,
     js_v: JS_V,
     content: body,
+    lang,
+    home: (LANGS.find((l) => l.code === lang) || LANGS[0]).home,
+    alternates: alternates(url),
+    langmenu: langMenu(url, lang),
+    nav_lang: lang === "en" ? "" : ' lang="en"',
+    ...Object.fromEntries(Object.entries(L).filter(([, v]) => typeof v === "string").map(([k, v]) => [`t_${k}`, esc(v)])),
   };
   const html = TEMPLATE.replace(/\{\{(\w+)\}\}/g, (_, k) => (k in vars ? vars[k] : ""));
   outputs.set(url, html);
@@ -297,7 +387,7 @@ copyDir(path.join(ROOT, "static"), OUT);
 const sitemap = [];
 
 for (const p of pages) {
-  render({ url: p.url, title: p.meta.title, description: p.meta.description, body: expandMarkers(p.body), type: p.url === "/" ? "home" : "page" });
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body: expandMarkers(p.body, langOf(p.url)), type: p.url === "/" ? "home" : "page" });
   sitemap.push(p.url);
 }
 
@@ -314,11 +404,12 @@ for (const p of posts) {
 // All posts, then one page per tag. A page in content/pages at the same address replaces the generated one.
 const listing = (heading, list) => `<section class="hero"><h1>${esc(heading)}</h1></section>
 <section class="block">
-${list.length ? `<div class="grid">${list.map((p) => postCard(p, 2)).join("\n")}</div>` : "<p>No posts yet.</p>"}
+${list.length ? `<div class="posts">${list.map((p) => postCard(p, 2)).join("\n")}</div>` : "<p>No posts yet.</p>"}
 </section>`;
 
 if (!pageUrls.has("/posts/")) {
-  render({ url: "/posts/", title: "All posts", description: site.posts_description, body: listing("All posts", posts) });
+  render({ url: "/posts/", title: "News, press, and customer stories", description: site.posts_description,
+    body: `<section class="hero"><p class="eyebrow">Resources</p><h1>News, press, and customer stories</h1></section>\n<section class="block">\n${feed(0, 2)}\n</section>` });
   sitemap.push("/posts/");
 }
 for (const [tag, label] of Object.entries(site.tags)) {
