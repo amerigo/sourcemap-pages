@@ -5,7 +5,8 @@
   "launched": false,
   "indexed_before_launch": [
     "/us-trade-rules/",
-    "/eu-supply-chain-rules/"
+    "/eu-supply-chain-rules/",
+    "/fr/eu-supply-chain-rules/"
   ],
   "og_image": "/assets/logo.png",
   "demo_url": "https://www.sourcemap.com/demo",

@@ -140,8 +140,9 @@ for (const p of pages) {
 const groupOf = (url) => [...translations.values()].find((g) => Object.values(g).includes(url)) || {};
 
 function langMenu(url, lang) {
-  if (LANGS.length < 2) return "";
+  // The flag shows only on pages that exist in more than one language.
   const group = groupOf(url);
+  if (Object.keys(group).length < 2) return "";
   const cur = LANGS.find((l) => l.code === lang);
   const L = strings(lang);
   const items = LANGS.map((l) => {
@@ -447,6 +448,27 @@ for (const [url, html] of outputs) write(url, html);
 
 // The rules trackers in site/ keep their own design. The build adds the theme switch, the language
 // menu and a white logo for the dark theme, so pages uploaded to site/ get them without edits.
+// A tracker in site/<lang>/<path>/ is the translation of site/<path>/.
+const trackerFiles = walk(path.join(ROOT, "site")).map((f) => path.relative(path.join(ROOT, "site"), f).replace(/\\/g, "/")).filter((r) => r.endsWith("/index.html"));
+for (const rel of trackerFiles) {
+  const lang = rel.split("/")[0];
+  if (!LANGS.some((l) => l.code === lang && l.code !== "en")) continue;
+  const en = "/" + rel.slice(lang.length + 1).replace(/index\.html$/, "");
+  if (!trackerFiles.includes(en.slice(1) + "index.html")) continue;
+  const group = translations.get(en) || { en };
+  group[lang] = "/" + rel.replace(/index\.html$/, "");
+  translations.set(en, group);
+  // A changed deadline or a new rule in the English page means the translation needs the same change.
+  const keys = (f) => {
+    const src = fs.readFileSync(path.join(ROOT, "site", f), "utf8");
+    return [...src.matchAll(/\bd: "(\d{4}-\d{2}-\d{2})", rule: "(\w+)"/g)].map((m) => m[1] + " " + m[2])
+      .concat([...src.matchAll(/^\s*id: "(\w+)", short:/gm)].map((m) => "rule " + m[1])).sort().join("\n");
+  };
+  if (keys(en.slice(1) + "index.html") !== keys(rel)) {
+    console.warn(`Translation check: site/${rel} has different deadlines or rules from site${en}index.html. Update the translation.`);
+  }
+}
+
 const THEME_BTN = TEMPLATE.match(/<button type="button" class="icon-btn theme-btn"[\s\S]*?<\/button>/)[0];
 for (const f of walk(path.join(ROOT, "site"))) {
   const rel = path.relative(path.join(ROOT, "site"), f).replace(/\\/g, "/");
@@ -454,15 +476,22 @@ for (const f of walk(path.join(ROOT, "site"))) {
   const url = "/" + rel.replace(/index\.html$/, "");
   let html = fs.readFileSync(f, "utf8");
   if (!html.includes('<nav class="hnav">')) continue;
-  const L = strings("en");
+  const lang = langOf(url);
+  const L = strings(lang);
   const head = `<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/tracker-theme.css?v=${TRACKER_CSS_V}">
 <script src="/assets/nav.js?v=${JS_V}" defer></script>
 </head>`;
   const btn = THEME_BTN.replace(/\{\{t_(\w+)\}\}/g, (_, k) => esc(L[k]));
-  html = html.replace("</head>", head)
+  // Visitors can now save a theme choice in the browser, so the privacy notice says so.
+  if (html.includes("This page sets no cookies and stores nothing in your browser.")) {
+    html = html.replace("This page sets no cookies and stores nothing in your browser.", "This page sets no cookies. If you pick a light or dark theme, your browser remembers that choice.")
+      .replace(/const PRIVACY_NOTICE_VERSION = "[^"]*";/, 'const PRIVACY_NOTICE_VERSION = "2026-12-01";');
+  }
+  const alt = alternates(url);
+  html = html.replace("</head>", (alt ? alt + "\n" : "") + head)
     .replace(/(<header class="site">[\s\S]*?<img )(src="data:image\/png;base64,[^"]*" alt="([^"]*)")>/, '$1class="on-light" $2><img class="on-dark" src="/assets/logo-white.png" alt="$3" width="160">')
-    .replace('<nav class="hnav">', `<nav class="hnav"><div class="tools">${langMenu(url, "en")}${btn}</div>`);
+    .replace('<nav class="hnav">', `<nav class="hnav"><div class="tools">${langMenu(url, lang)}${btn}</div>`);
   write(url, html);
 }
 
