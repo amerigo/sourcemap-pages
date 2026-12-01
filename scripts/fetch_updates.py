@@ -36,6 +36,11 @@ WATCHES = [
      "title_any": ["Forced Labor"]},
     {"rule": "forcedlabor", "term": '"forced labor" "1307"', "agency": "u-s-customs-and-border-protection",
      "title_any": ["Forced Labor", "Withhold Release", "Finding"]},
+    {"rule": "critical", "term": '"critical minerals" "section 232"', "title_any": ["Critical Mineral"]},
+    {"rule": "critical", "term": '"critical minerals"', "agency": "trade-representative-office-of-united-states",
+     "title_any": ["Critical Mineral"]},
+    {"rule": "conflict", "term": '"conflict minerals"', "agency": "securities-and-exchange-commission",
+     "title_any": ["Conflict Minerals", "Form SD", "Specialized Disclosure"]},
 ]
 
 TYPES = {"Rule": "Rule", "Proposed Rule": "Proposed rule", "Notice": "Notice",
