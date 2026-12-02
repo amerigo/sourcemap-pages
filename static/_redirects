@@ -79,3 +79,7 @@
 /events/2024-supply-chain-transparency-conference  /posts/2024-10-29-2024-supply-chain-transparency-conference/  301
 /events/towards-zero-deforestation-2030-brazil-s-policies-for-a-sustainable-amazon  /posts/2024-09-24-towards-zero-deforestation-2030-brazil/  301
 /events/webinar-anticiper-la-conformit%C3%A9-%C3%A0-la-directive-cs3d-pour-les-industries-du-textile-et-du-cuir-comment-se-pr%C3%A9parer-%C3%A0-la-future-r%C3%A9glementation  /posts/2024-07-16-cs3d-textile-leather-webinar/  301
+
+# The blog is now Articles
+/blog  /articles/  301
+/blog/*  /articles/  301
