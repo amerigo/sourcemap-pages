@@ -484,3 +484,16 @@ section.press a { font-weight: 600; }
 @media (forced-colors: active) { .chip[aria-pressed="true"] { border-bottom-color: Highlight; background: transparent; color: CanvasText; forced-color-adjust: auto; } }
 @media (min-width: 1001px) { section.press ul { gap: 0; } section.press li + li { padding-left: 10px; } section.press a { font-size: clamp(12px, 1.1vw, 14px); } }
 @media (max-width: 1000px) { section.press li + li { border-left: 0; padding-left: 0; } }
+
+/* Home header: the 2007 laptop supply chain map as a full-width background */
+:root { --hero-map: url("/assets/images/hero-map-light.webp"); --hero-fade: rgba(255, 255, 255, 0.82); }
+:root[data-theme="dark"] { --hero-map: url("/assets/images/hero-map-dark.webp"); --hero-fade: rgba(18, 33, 63, 0.82); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --hero-map: url("/assets/images/hero-map-dark.webp"); --hero-fade: rgba(18, 33, 63, 0.82); }
+}
+html, body { overflow-x: clip; }
+.hero.hero-map { position: relative; isolation: isolate; min-height: clamp(380px, 46vw, 560px); display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 6vw, 80px) 0 clamp(40px, 5vw, 64px); }
+.hero.hero-map::before { content: ""; position: absolute; z-index: -2; top: 0; bottom: 0; left: 50%; width: 100vw; margin-left: -50vw; background: var(--hero-map) center 42% / cover no-repeat; }
+.hero.hero-map::after { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; margin-left: -50vw; background: linear-gradient(90deg, var(--hero-fade) 0%, var(--hero-fade) 30%, transparent 70%); }
+.hero.hero-map .copy { max-width: 620px; }
+@media (max-width: 760px) { .hero.hero-map::after { background: var(--hero-fade); } }
