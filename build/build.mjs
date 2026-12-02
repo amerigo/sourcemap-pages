@@ -187,11 +187,12 @@ const SINGULAR = { events: "Event", awards: "Award", testimonials: "Customer sto
 // Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
 function postCard(p, h, lead = false) {
   const tag = p.meta.tags.find((t) => CATEGORIES.includes(t)) || p.meta.tags[0];
+  const img = p.meta.image ? `<img class="thumb" src="${esc(p.meta.image)}" alt="" width="480" height="320" loading="lazy" decoding="async">` : `<span class="thumb" aria-hidden="true"></span>`;
   return `<article class="card post-card${lead ? " lead" : ""}" data-tags="${p.meta.tags.join(" ")}">
-  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
+  ${img}
+  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
   ${lead && p.meta.description ? `<p class="summary">${esc(p.meta.description)}</p>` : ""}
-  ${p.meta.source ? `<p class="source">${esc(p.meta.source)}</p>` : ""}
 </article>`;
 }
 
@@ -335,7 +336,7 @@ function structuredData({ url, title, description, type, date }) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
-function render({ url, title, description, body, type = "page", date }) {
+function render({ url, title, description, body, type = "page", date, image }) {
   const lang = langOf(url);
   const L = strings(lang);
   const fullTitle = url === "/" ? `Sourcemap | ${title}` : `${title} | Sourcemap`;
@@ -344,7 +345,7 @@ function render({ url, title, description, body, type = "page", date }) {
     og_title: esc(title),
     description: esc(description || site.description),
     canonical: BASE + url,
-    og_image: BASE + (site.og_image || "/assets/logo.png"),
+    og_image: BASE + (image || site.og_image || "/assets/logo.png"),
     og_type: type === "post" ? "article" : "website",
     robots: site.launched ? "index, follow, max-image-preview:large" : "noindex, nofollow",
     jsonld: structuredData({ url, title, description: description || site.description, type, date }),
@@ -424,9 +425,10 @@ for (const p of posts) {
   const body = `<article class="post">
   <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
   <h1>${esc(p.meta.title)}</h1>
+  ${p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
   ${expandMarkers(p.body)}
 </article>`;
-  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date });
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date, image: p.meta.image });
   sitemap.push(p.url);
 }
 

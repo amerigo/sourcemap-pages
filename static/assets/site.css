@@ -542,3 +542,32 @@ section.testimonials figure.quote figcaption .src { font-weight: 400; text-trans
   section.testimonials figure.quote, section.testimonials figure.quote:first-child { padding: 22px 0; border-left: 0; border-top: 1px solid var(--line); }
   section.testimonials figure.quote:first-child { border-top: 0; }
 }
+
+/* Feed rows with thumbnails: image, type, title. Dates and sources stay on the post page. */
+.post-card { grid-template-columns: 120px 150px minmax(0, 1fr); align-items: center; gap: 4px 20px; padding-top: 10px; padding-bottom: 10px; }
+.post-card .thumb { grid-column: 1; grid-row: 1 / span 2; display: block; width: 120px; height: 80px; object-fit: cover; background: var(--panel); }
+.post-card .tag { grid-column: 2; grid-row: 1 / span 2; }
+.post-card h2, .post-card h3 { grid-column: 3; grid-row: 1 / span 2; font-size: 1rem; }
+.post-card.lead { grid-template-columns: 300px minmax(0, 1fr); align-items: start; gap: 6px 28px; padding-top: 20px; padding-bottom: 20px; }
+.post-card.lead .thumb { grid-row: 1 / span 3; width: 300px; height: 200px; }
+.post-card.lead .tag { grid-column: 2; grid-row: 1; }
+.post-card.lead h2, .post-card.lead h3 { grid-column: 2; grid-row: 2; font-size: 1.45rem; }
+.post-card.lead .summary { grid-column: 2; grid-row: 3; font-size: 0.98rem; }
+.post-card:hover .thumb { opacity: 0.9; }
+article.post .post-image { display: block; width: 100%; max-width: 760px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 8px 0 24px; }
+@media (max-width: 1000px) {
+  .post-card { grid-template-columns: 104px minmax(0, 1fr); }
+  .post-card .thumb { width: 104px; height: 70px; }
+  .post-card .tag { grid-column: 2; grid-row: 1; align-self: end; }
+  .post-card h2, .post-card h3 { grid-column: 2; grid-row: 2; align-self: start; }
+  .post-card.lead { grid-template-columns: 220px minmax(0, 1fr); }
+  .post-card.lead .thumb { width: 220px; height: 147px; }
+}
+@media (max-width: 640px) {
+  .post-card, .post-card.lead { grid-template-columns: 88px minmax(0, 1fr); gap: 2px 14px; }
+  .post-card .thumb, .post-card.lead .thumb { grid-column: 1; grid-row: 1 / span 2; width: 88px; height: 59px; }
+  .post-card .tag, .post-card.lead .tag { grid-column: 2; grid-row: 1; }
+  .post-card h2, .post-card h3, .post-card.lead h2, .post-card.lead h3 { grid-column: 2; grid-row: 2; font-size: 0.98rem; }
+  .post-card.lead .summary { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 640px) { .post-card .post-top { display: contents; } }
