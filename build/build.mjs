@@ -263,8 +263,16 @@ function expandMarkers(body, lang = "en") {
     const h = cardLevel(out);
     const [kind, arg] = [m[1], m[2]];
     if (kind === "list") {
-      const kids = sectionPages(arg);
-      out += kids.length ? `<div class="grid">${kids.map((p) => pageCard(p, h)).join("\n")}</div>` : "";
+      // list:section, or list:section:style. Styles for the home page: index (name beside description),
+      // columns (two columns of names with descriptions), row (one ruled row of names).
+      const [section, style] = arg.split(":");
+      const kids = sectionPages(section);
+      const link = (p) => `<a href="${p.url}">${esc(p.meta.title)}</a>`;
+      if (!kids.length) out += "";
+      else if (style === "index") out += `<dl class="index">${kids.map((p) => `<div><dt>${link(p)}</dt><dd>${esc(p.meta.description || "")}</dd></div>`).join("")}</dl>`;
+      else if (style === "columns") out += `<ul class="columns">${kids.map((p) => `<li>${link(p)}<span>${esc(p.meta.description || "")}</span></li>`).join("")}</ul>`;
+      else if (style === "row") out += `<ul class="row-list">${kids.map((p) => `<li>${link(p)}<span>${esc(p.meta.description || "")}</span></li>`).join("")}</ul>`;
+      else out += `<div class="grid">${kids.map((p) => pageCard(p, h)).join("\n")}</div>`;
     } else if (kind === "posts") {
       const [tag, n] = arg.includes(":") ? arg.split(":") : [null, arg];
       const list = posts.filter((p) => !tag || p.meta.tags.includes(tag)).slice(0, Number(n));
