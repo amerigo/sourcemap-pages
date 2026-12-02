@@ -185,16 +185,18 @@ const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${e
 const SINGULAR = { events: "Event", awards: "Award", testimonials: "Customer story", webinars: "Webinar", downloads: "Download" };
 
 // Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
-function postCard(p, h) {
+function postCard(p, h, lead = false) {
   const tag = p.meta.tags.find((t) => CATEGORIES.includes(t)) || p.meta.tags[0];
-  return `<article class="card post-card" data-tags="${p.meta.tags.join(" ")}">
-  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
+  const img = p.meta.image ? `<img class="thumb" src="${esc(p.meta.image)}" alt="" width="480" height="320" loading="lazy" decoding="async">` : `<span class="thumb" aria-hidden="true"></span>`;
+  return `<article class="card post-card${lead ? " lead" : ""}" data-tags="${p.meta.tags.join(" ")}">
+  ${img}
+  <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
-  ${p.meta.source ? `<p class="source">${esc(p.meta.source)}</p>` : ""}
+  ${lead && p.meta.description ? `<p class="summary">${esc(p.meta.description)}</p>` : ""}
 </article>`;
 }
 
-// A customer quote shown among the posts.
+// A customer quote shown among the posts (not used by the feed since December 2026).
 function quotePost(q) {
   const source = q.source_url ? `<a href="${esc(q.source_url)}" rel="noopener">${esc(q.source || "Source")}</a>` : esc(q.source || "");
   return `<figure class="card post-card quote-post" data-tags="testimonials">
@@ -204,21 +206,18 @@ function quotePost(q) {
 </figure>`;
 }
 
-// Posts and customer quotes, newest posts first, with a quote after every fourth post.
+// Articles and news, newest first. Customer stories and quotes are kept out of the feed:
+// they have their own section (<!-- testimonials:... --> and /testimonials/).
+// The newest article leads the feed in a larger row.
 // Filter buttons appear once the script runs; without it, the first `limit` items show.
-const FILTER_ORDER = ["articles", "testimonials", "news", "press", "awards", "events", "webinars", "downloads"];
+const FILTER_ORDER = ["articles", "news", "press", "awards", "events", "webinars", "downloads"];
 // Articles carry "articles" plus one category. On /articles/ the filters are the categories.
 const CATEGORIES = ["regulatory", "industry", "insights"];
 function feed(limit, h, lang = "en", scope = "") {
-  const items = [];
-  let qi = 0;
-  const scoped = scope ? posts.filter((p) => p.meta.tags.includes(scope)) : posts;
-  const withQuotes = !scope;
-  scoped.forEach((p, i) => {
-    items.push({ html: postCard(p, h), tags: p.meta.tags });
-    if (withQuotes && i % 4 === 0 && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
-  });
-  while (withQuotes && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
+  const scoped = scope ? posts.filter((p) => p.meta.tags.includes(scope)) : posts.filter((p) => !p.meta.tags.includes("testimonials"));
+  const lead = scope ? null : scoped.find((p) => p.meta.tags.includes("articles"));
+  const ordered = lead ? [lead, ...scoped.filter((p) => p !== lead)] : scoped;
+  const items = ordered.map((p) => ({ html: postCard(p, h, p === lead), tags: p.meta.tags }));
   const present = (scope === "articles" ? CATEGORIES : FILTER_ORDER).filter((t) => items.some((it) => it.tags.includes(t)));
   const L = strings(lang);
   const chips = [`<button type="button" class="chip" data-f="all" aria-pressed="true">${L.all}</button>`]
@@ -337,7 +336,7 @@ function structuredData({ url, title, description, type, date }) {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
-function render({ url, title, description, body, type = "page", date }) {
+function render({ url, title, description, body, type = "page", date, image }) {
   const lang = langOf(url);
   const L = strings(lang);
   const fullTitle = url === "/" ? `Sourcemap | ${title}` : `${title} | Sourcemap`;
@@ -346,7 +345,7 @@ function render({ url, title, description, body, type = "page", date }) {
     og_title: esc(title),
     description: esc(description || site.description),
     canonical: BASE + url,
-    og_image: BASE + (site.og_image || "/assets/logo.png"),
+    og_image: BASE + (image || site.og_image || "/assets/logo.png"),
     og_type: type === "post" ? "article" : "website",
     robots: site.launched ? "index, follow, max-image-preview:large" : "noindex, nofollow",
     jsonld: structuredData({ url, title, description: description || site.description, type, date }),
@@ -426,9 +425,10 @@ for (const p of posts) {
   const body = `<article class="post">
   <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
   <h1>${esc(p.meta.title)}</h1>
+  ${p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
   ${expandMarkers(p.body)}
 </article>`;
-  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date });
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date, image: p.meta.image });
   sitemap.push(p.url);
 }
 
@@ -440,7 +440,7 @@ ${list.length ? `<div class="posts">${list.map((p) => postCard(p, 2)).join("\n")
 
 if (!pageUrls.has("/posts/")) {
   render({ url: "/posts/", title: "News, press, and customer stories", description: site.posts_description,
-    body: `<section class="hero"><p class="eyebrow">Resources</p><h1>News, press, and customer stories</h1></section>\n<section class="block">\n${feed(0, 2)}\n</section>` });
+    body: `<section class="hero"><p class="eyebrow">Resources</p><h1>Articles and news</h1></section>\n<section class="block">\n${feed(0, 2)}\n</section>` });
   sitemap.push("/posts/");
 }
 for (const [tag, label] of Object.entries(site.tags)) {

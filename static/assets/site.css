@@ -497,3 +497,77 @@ html, body { overflow-x: clip; }
 .hero.hero-map::after { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; margin-left: -50vw; background: linear-gradient(90deg, var(--hero-fade) 0%, var(--hero-fade) 30%, transparent 70%); }
 .hero.hero-map .copy { max-width: 620px; }
 @media (max-width: 760px) { .hero.hero-map::after { background: var(--hero-fade); } }
+
+/* December 2026: round header buttons, whole rows that act as buttons, lead article, customer stories */
+:root { --row-hover: rgba(18, 33, 63, 0.055); }
+:root[data-theme="dark"] { --row-hover: rgba(255, 255, 255, 0.08); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --row-hover: rgba(255, 255, 255, 0.08); } }
+
+.icon-btn { width: 36px; min-width: 36px; padding: 0; border-radius: 50% !important; }
+@media (pointer: coarse) { .icon-btn { width: 44px; min-width: 44px; } }
+
+/* The whole row highlights and opens the page; the title link covers the row. */
+.post-card, dl.index > div, ul.columns li, ul.row-list li, .grid > .card { position: relative; transition: background-color 0.12s; }
+.post-card h2 a, .post-card h3 a, dl.index dt a, ul.columns a, ul.row-list a, .grid > .card h2 a, .grid > .card h3 a { text-decoration: none; color: var(--head); }
+.post-card h2 a::after, .post-card h3 a::after, dl.index dt a::after, ul.columns a::after, ul.row-list a::after, .grid > .card h2 a::after, .grid > .card h3 a::after { content: ""; position: absolute; inset: 0; }
+.post-card:hover, dl.index > div:hover, ul.columns li:hover, ul.row-list li:hover, .grid > .card:hover { background: var(--row-hover); }
+.post-card:hover h2 a, .post-card:hover h3 a, dl.index > div:hover dt a, ul.columns li:hover a, ul.row-list li:hover a, .grid > .card:hover h2 a, .grid > .card:hover h3 a { color: var(--accent); text-decoration: none; }
+.post-card a:focus-visible, dl.index dt a:focus-visible, ul.columns a:focus-visible, ul.row-list a:focus-visible, .grid > .card a:focus-visible { outline: none; }
+.post-card a:focus-visible::after, dl.index dt a:focus-visible::after, ul.columns a:focus-visible::after, ul.row-list a:focus-visible::after, .grid > .card a:focus-visible::after { outline: 3px solid var(--accent); outline-offset: -3px; }
+.post-card, dl.index > div, ul.columns li { padding-left: 12px; padding-right: 12px; }
+ul.row-list li:first-child { padding-left: 16px; }
+@media (max-width: 1000px) { ul.row-list li, ul.row-list li:first-child { padding-left: 12px; } }
+@media (forced-colors: active) { .post-card:hover, dl.index > div:hover, ul.columns li:hover, ul.row-list li:hover, .grid > .card:hover { outline: 2px solid Highlight; } }
+
+/* The newest article leads the feed */
+.post-card.lead { grid-template-columns: 128px 128px minmax(0, 1fr) 190px; padding-top: 18px; padding-bottom: 18px; border-top: 2px solid var(--rule-strong); }
+.post-card.lead h2, .post-card.lead h3 { font-size: 1.3rem; font-weight: 700; line-height: 1.3; }
+.post-card.lead .summary { grid-column: 3; grid-row: 2; margin: 4px 0 0; font-size: 0.92rem; }
+@media (max-width: 1000px) { .post-card.lead { grid-template-columns: 112px minmax(0, 1fr); } .post-card.lead .summary { grid-column: 2; grid-row: 3; } }
+@media (max-width: 640px) { .post-card.lead { grid-template-columns: 1fr; } .post-card.lead .summary { grid-column: 1; grid-row: auto; } }
+
+/* Links under a section, side by side */
+p.more { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 14px; }
+
+/* Customer stories: large quotes in a ruled row, set apart from the news */
+section.testimonials .quotes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 8px; border-top: 2px solid var(--rule-strong); border-bottom: 1px solid var(--line); }
+section.testimonials figure.quote { display: flex; flex-direction: column; padding: 24px 28px 22px; border: 0; border-left: 1px solid var(--line); background: transparent; }
+section.testimonials figure.quote:first-child { border-left: 0; padding-left: 0; }
+section.testimonials figure.quote blockquote { position: relative; font-family: Georgia, "Times New Roman", serif; font-style: normal; font-size: 1.22rem; line-height: 1.45; color: var(--head); margin-bottom: 18px; }
+section.testimonials figure.quote blockquote::before { content: "\201C"; display: block; font-size: 3rem; line-height: 0.8; color: var(--accent); margin-bottom: 4px; }
+section.testimonials figure.quote figcaption { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-weight: 700; color: var(--head); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; }
+section.testimonials figure.quote figcaption .src { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--body); }
+@media (max-width: 900px) {
+  section.testimonials .quotes { grid-template-columns: 1fr; }
+  section.testimonials figure.quote, section.testimonials figure.quote:first-child { padding: 22px 0; border-left: 0; border-top: 1px solid var(--line); }
+  section.testimonials figure.quote:first-child { border-top: 0; }
+}
+
+/* Feed rows with thumbnails: image, type, title. Dates and sources stay on the post page. */
+.post-card { grid-template-columns: 120px 150px minmax(0, 1fr); align-items: center; gap: 4px 20px; padding-top: 10px; padding-bottom: 10px; }
+.post-card .thumb { grid-column: 1; grid-row: 1 / span 2; display: block; width: 120px; height: 80px; object-fit: cover; background: var(--panel); }
+.post-card .tag { grid-column: 2; grid-row: 1 / span 2; }
+.post-card h2, .post-card h3 { grid-column: 3; grid-row: 1 / span 2; font-size: 1rem; }
+.post-card.lead { grid-template-columns: 300px minmax(0, 1fr); align-items: start; gap: 6px 28px; padding-top: 20px; padding-bottom: 20px; }
+.post-card.lead .thumb { grid-row: 1 / span 3; width: 300px; height: 200px; }
+.post-card.lead .tag { grid-column: 2; grid-row: 1; }
+.post-card.lead h2, .post-card.lead h3 { grid-column: 2; grid-row: 2; font-size: 1.45rem; }
+.post-card.lead .summary { grid-column: 2; grid-row: 3; font-size: 0.98rem; }
+.post-card:hover .thumb { opacity: 0.9; }
+article.post .post-image { display: block; width: 100%; max-width: 760px; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 8px 0 24px; }
+@media (max-width: 1000px) {
+  .post-card { grid-template-columns: 104px minmax(0, 1fr); }
+  .post-card .thumb { width: 104px; height: 70px; }
+  .post-card .tag { grid-column: 2; grid-row: 1; align-self: end; }
+  .post-card h2, .post-card h3 { grid-column: 2; grid-row: 2; align-self: start; }
+  .post-card.lead { grid-template-columns: 220px minmax(0, 1fr); }
+  .post-card.lead .thumb { width: 220px; height: 147px; }
+}
+@media (max-width: 640px) {
+  .post-card, .post-card.lead { grid-template-columns: 88px minmax(0, 1fr); gap: 2px 14px; }
+  .post-card .thumb, .post-card.lead .thumb { grid-column: 1; grid-row: 1 / span 2; width: 88px; height: 59px; }
+  .post-card .tag, .post-card.lead .tag { grid-column: 2; grid-row: 1; }
+  .post-card h2, .post-card h3, .post-card.lead h2, .post-card.lead h3 { grid-column: 2; grid-row: 2; font-size: 0.98rem; }
+  .post-card.lead .summary { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 640px) { .post-card .post-top { display: contents; } }
