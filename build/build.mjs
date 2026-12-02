@@ -64,6 +64,7 @@ const langOf = (url) => {
 const version = (rel) => crypto.createHash("sha1").update(fs.readFileSync(path.join(ROOT, "static", rel))).digest("hex").slice(0, 8);
 const CSS_V = version("assets/site.css");
 const JS_V = version("assets/nav.js");
+const LEAD_V = version("assets/lead.js");
 const TRACKER_CSS_V = version("assets/tracker-theme.css");
 
 // ---------- helpers ----------
@@ -178,6 +179,94 @@ for (const q of quotes) {
   if (!q.id || !q.quote || !q.who) throw new Error(`content/testimonials.json: every quote needs id, quote and who (${JSON.stringify(q).slice(0, 80)})`);
 }
 
+
+// ---------- lead forms ----------
+// One form for "Book a demo", "Request a consultation" and "Get in touch". It opens in place
+// (static/assets/lead.js), asks for a work email first, turns away free and throwaway email
+// providers, then shows the rest. Requests go to the Google Form behind the leads sheet,
+// which posts each one to Slack #demo-requests. Field names are the Google Form entry ids,
+// so the form still submits if the script does not run.
+const LEAD_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSdaaMzG6w41Gdw0E1lulXqEZCd7qa4PC3qNEICF9CCx7b4FXQ/formResponse";
+const ENTRY = { name: "entry.1908064722", email: "entry.514159524", company: "entry.1492191937", role: "entry.435172543",
+  request: "entry.599431733", message: "entry.772619566", check: "entry.789080800", page: "entry.2097769473", referrer: "entry.992871004" };
+const LEAD_PRIVACY_VERSION = "2026-12-02";
+const LEAD_TEXT = {
+  en: {
+    demo: "Book a demo", consultation: "Request a consultation", contact: "Get in touch",
+    lede: { demo: "See how Sourcemap maps your supply chain to the source.", consultation: "Talk to a Sourcemap specialist about your supply chain and the rules that apply to it.", contact: "Ask the Sourcemap team a question." },
+    email: "Work email", next: "Continue", name: "Name", company: "Company", role: "Role (optional)", type: "Request",
+    message: "What would you like to cover? (optional)", marketing: "Email me about Sourcemap products, services, and events. I can unsubscribe at any time.",
+    send: "Send request", close: "Close",
+    privacy: "Privacy notice",
+    notice: [
+      "Sourcemap, Inc. is the controller of the details you send. We use them to reply to your request, as a step toward a possible contract with you. We send marketing emails only if you tick the box above, on the basis of your consent, and you can withdraw it at any time.",
+      "Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. Netlify hosts this site and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.",
+      "We keep your details while we consider you a prospective customer, and for 10 days after you opt out of marketing emails. To access, correct, or delete your details, email <a href=\"mailto:info@sourcemap.com\">info@sourcemap.com</a>. Read the full <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\">privacy policy</a>.",
+      "This site sets no cookies and stores nothing in your browser except your theme choice.",
+    ],
+  },
+  fr: {
+    demo: "Réserver une démo", consultation: "Demander un rendez-vous", contact: "Nous contacter",
+    lede: { demo: "Découvrez comment Sourcemap cartographie votre chaîne d’approvisionnement jusqu’à la source.", consultation: "Échangez avec un spécialiste Sourcemap sur votre chaîne d’approvisionnement et les règles qui s’y appliquent.", contact: "Posez votre question à l’équipe Sourcemap." },
+    email: "E-mail professionnel", next: "Continuer", name: "Nom", company: "Entreprise", role: "Fonction (facultatif)", type: "Demande",
+    message: "Que souhaitez-vous aborder ? (facultatif)", marketing: "Recevoir des e-mails sur les produits, services et événements Sourcemap. Je peux me désinscrire à tout moment.",
+    send: "Envoyer la demande", close: "Fermer",
+    privacy: "Avis de confidentialité",
+    notice: [
+      "Sourcemap, Inc. est responsable du traitement des données que vous envoyez. Nous les utilisons pour répondre à votre demande, en vue d’un éventuel contrat avec vous. Nous n’envoyons d’e-mails marketing que si vous cochez la case ci-dessus, sur la base de votre consentement, que vous pouvez retirer à tout moment.",
+      "Google (Forms et Sheets) reçoit et conserve le formulaire, et Slack prévient notre équipe. Netlify héberge ce site et enregistre les adresses IP des visiteurs pour des raisons de sécurité. Ces prestataires peuvent traiter les données aux États-Unis. Sourcemap adhère au Data Privacy Framework UE–États-Unis.",
+      "Nous conservons vos données tant que nous vous considérons comme un client potentiel, et 10 jours après votre désinscription des e-mails marketing. Pour accéder à vos données, les corriger ou les supprimer, écrivez à <a href=\"mailto:info@sourcemap.com\">info@sourcemap.com</a>. Lire la <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\" hreflang=\"en\">politique de confidentialité</a> complète (en anglais).",
+      "Ce site ne dépose aucun cookie et ne conserve rien dans votre navigateur, sauf votre choix de thème.",
+    ],
+  },
+};
+const LEAD_KINDS = ["demo", "consultation", "contact"];
+let leadCount = 0;
+
+// The form itself. `kind` picks the heading and the request type selected at first.
+function leadForm(kind, lang = "en", { heading = true, h = 2 } = {}) {
+  const T = LEAD_TEXT[lang] || LEAD_TEXT.en;
+  const id = `lead-${++leadCount}`;
+  const radios = LEAD_KINDS.map((k) => `<span><input type="radio" id="${id}-${k}" name="${ENTRY.request}" value="${esc(LEAD_TEXT.en[k])}"${k === kind ? " checked" : ""}><label for="${id}-${k}">${esc(T[k])}</label></span>`).join("");
+  return `<form class="lead-form" id="${id}" action="${LEAD_ENDPOINT}" method="post" data-kind="${kind}" data-lang="${lang}" data-privacy="${LEAD_PRIVACY_VERSION}" novalidate>
+  ${heading ? `<h${h} class="lead-title" id="${id}-t">${esc(T[kind])}</h${h}>
+  <p class="lead-lede">${esc(T.lede[kind])}</p>` : ""}
+  <div class="lead-step1">
+    <label for="${id}-email">${esc(T.email)}</label>
+    <div class="lead-row"><input id="${id}-email" type="email" name="${ENTRY.email}" autocomplete="email" required maxlength="160" aria-describedby="${id}-emsg"><button type="button" class="btn lead-next" hidden>${esc(T.next)}</button></div>
+    <p class="lead-msg" id="${id}-emsg" role="status"></p>
+  </div>
+  <div class="lead-step2">
+    <div class="lead-grid">
+      <div><label for="${id}-name">${esc(T.name)}</label><input id="${id}-name" type="text" name="${ENTRY.name}" autocomplete="name" required maxlength="120"></div>
+      <div><label for="${id}-co">${esc(T.company)}</label><input id="${id}-co" type="text" name="${ENTRY.company}" autocomplete="organization" required maxlength="160"></div>
+      <div class="full"><label for="${id}-role">${esc(T.role)}</label><input id="${id}-role" type="text" name="${ENTRY.role}" autocomplete="organization-title" maxlength="120"></div>
+      <fieldset class="full lead-type"><legend>${esc(T.type)}</legend>${radios}</fieldset>
+      <div class="full"><label for="${id}-msg">${esc(T.message)}</label><textarea id="${id}-msg" name="${ENTRY.message}" rows="3" maxlength="2000"></textarea></div>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><label for="${id}-web">Website</label><input id="${id}-web" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+    <div class="lead-consent"><input type="checkbox" id="${id}-mkt" name="marketing" value="yes"><label for="${id}-mkt">${esc(T.marketing)}</label></div>
+    <input type="hidden" name="${ENTRY.page}" value="">
+    <input type="hidden" name="${ENTRY.check}" value="">
+    <input type="hidden" name="${ENTRY.referrer}" value="">
+    <details class="lead-privacy"><summary>${esc(T.privacy)}</summary>${T.notice.map((n) => `<p>${n}</p>`).join("")}</details>
+    <div class="lead-actions"><button class="btn" type="submit">${esc(T.send)}</button></div>
+    <p class="lead-msg lead-status" role="status"></p>
+  </div>
+</form>`;
+}
+
+// A button that reveals the form below it. Without the script, the form shows open.
+function leadReveal(kind, lang = "en", h = 2) {
+  const T = LEAD_TEXT[lang] || LEAD_TEXT.en;
+  leadCount++;
+  const pid = `reveal-${leadCount}`;
+  return `<div class="lead-reveal">
+  <button type="button" class="btn lead-open" aria-expanded="true" aria-controls="${pid}" hidden>${esc(T[kind])}</button>
+  <div class="lead-panel" id="${pid}">${leadForm(kind, lang, { h })}</div>
+</div>`;
+}
+
 // ---------- rendering ----------
 
 const tagLinks = (p) => p.meta.tags.map((t) => `<a class="tag" href="/${t}/">${esc(site.tags[t])}</a>`).join("");
@@ -255,7 +344,7 @@ const cardLevel = (before) => (/<h2[\s>]/.test(before) ? 3 : 2);
 function expandMarkers(body, lang = "en") {
   let out = "";
   let rest = body;
-  const re = /<!--\s*(list|posts|testimonials|feed):([a-z0-9,:-]+)\s*-->/;
+  const re = /<!--\s*(list|posts|testimonials|feed|form):([a-z0-9,:-]+)\s*-->/;
   let m;
   while ((m = rest.match(re))) {
     out += rest.slice(0, m.index);
@@ -276,6 +365,11 @@ function expandMarkers(body, lang = "en") {
       const [tag, n] = arg.includes(":") ? arg.split(":") : [null, arg];
       const list = posts.filter((p) => !tag || p.meta.tags.includes(tag)).slice(0, Number(n));
       out += list.length ? `<div class="posts">${list.map((p) => postCard(p, h)).join("\n")}</div>` : "";
+    } else if (kind === "form") {
+      // form:demo, form:consultation or form:contact (open), form:contact:plain (no heading), or form:consultation:button (opens on click)
+      const [k, style] = arg.split(":");
+      if (!LEAD_KINDS.includes(k)) throw new Error(`Unknown form "${k}"`);
+      out += style === "button" ? leadReveal(k, lang, h) : leadForm(k, lang, { h, heading: style !== "plain" });
     } else if (kind === "feed") {
       const [n, scope] = arg.split(":");
       out += feed(n === "all" ? 0 : Number(n), h, lang, scope || "");
@@ -350,7 +444,9 @@ function render({ url, title, description, body, type = "page", date, image }) {
     robots: site.launched ? "index, follow, max-image-preview:large" : "noindex, nofollow",
     jsonld: structuredData({ url, title, description: description || site.description, type, date }),
     nav: renderNav(url),
-    demo: esc(site.demo_url),
+    demo: lang === "fr" ? "/fr/contact/" : "/contact/",
+    js_lead: LEAD_V,
+    leadpanel: leadForm("demo", lang, { h: 2 }),
     year: TODAY.slice(0, 4),
     css_v: CSS_V,
     js_v: JS_V,
@@ -416,8 +512,12 @@ copyDir(path.join(ROOT, "static"), OUT);
 
 const sitemap = [];
 
+const CTA_SECTIONS = ["products", "solutions", "industries"];
 for (const p of pages) {
-  render({ url: p.url, title: p.meta.title, description: p.meta.description, body: expandMarkers(p.body, langOf(p.url)), type: p.url === "/" ? "home" : "page" });
+  let body = expandMarkers(p.body, langOf(p.url));
+  // Every product, solution and industry page ends with a consultation request that opens in place.
+  if (CTA_SECTIONS.includes(p.section) && !/lead-form/.test(body)) body += `\n<section class="block lead-cta">\n${leadReveal("consultation", langOf(p.url))}\n</section>`;
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: p.url === "/" ? "home" : "page" });
   sitemap.push(p.url);
 }
 

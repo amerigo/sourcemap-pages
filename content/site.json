@@ -101,7 +101,9 @@
       "all": "All",
       "filter": "Filter by type",
       "showing": "Showing {n} items",
-      "none": "No items of this type yet."
+      "none": "No items of this type yet.",
+      "close": "Close form",
+      "contact": "Get in touch"
     },
     "fr": {
       "skip": "Aller au contenu",
@@ -125,7 +127,9 @@
         "blog": "Blog",
         "webinars": "Webinaires",
         "downloads": "Téléchargements"
-      }
+      },
+      "close": "Fermer le formulaire",
+      "contact": "Nous contacter"
     }
   }
 }
