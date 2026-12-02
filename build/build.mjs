@@ -186,7 +186,7 @@ const SINGULAR = { events: "Event", awards: "Award", testimonials: "Customer sto
 
 // Feed cards: a type label and date, the title, then the source (outlet, customer, or awarding body).
 function postCard(p, h) {
-  const tag = p.meta.tags[0];
+  const tag = p.meta.tags.find((t) => CATEGORIES.includes(t)) || p.meta.tags[0];
   return `<article class="card post-card" data-tags="${p.meta.tags.join(" ")}">
   <p class="post-top"><span class="tag">${esc(SINGULAR[tag] || site.tags[tag] || tag)}</span><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time></p>
   <h${h}><a href="${p.url}">${esc(p.meta.title)}</a></h${h}>
@@ -206,16 +206,20 @@ function quotePost(q) {
 
 // Posts and customer quotes, newest posts first, with a quote after every fourth post.
 // Filter buttons appear once the script runs; without it, the first `limit` items show.
-const FILTER_ORDER = ["testimonials", "news", "press", "awards", "events", "blog", "webinars", "downloads"];
-function feed(limit, h, lang = "en") {
+const FILTER_ORDER = ["articles", "testimonials", "news", "press", "awards", "events", "webinars", "downloads"];
+// Articles carry "articles" plus one category. On /articles/ the filters are the categories.
+const CATEGORIES = ["regulatory", "industry", "insights"];
+function feed(limit, h, lang = "en", scope = "") {
   const items = [];
   let qi = 0;
-  posts.forEach((p, i) => {
+  const scoped = scope ? posts.filter((p) => p.meta.tags.includes(scope)) : posts;
+  const withQuotes = !scope;
+  scoped.forEach((p, i) => {
     items.push({ html: postCard(p, h), tags: p.meta.tags });
-    if (i % 4 === 0 && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
+    if (withQuotes && i % 4 === 0 && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
   });
-  while (qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
-  const present = FILTER_ORDER.filter((t) => items.some((it) => it.tags.includes(t)));
+  while (withQuotes && qi < quotes.length) items.push({ html: quotePost(quotes[qi++]), tags: ["testimonials"] });
+  const present = (scope === "articles" ? CATEGORIES : FILTER_ORDER).filter((t) => items.some((it) => it.tags.includes(t)));
   const L = strings(lang);
   const chips = [`<button type="button" class="chip" data-f="all" aria-pressed="true">${L.all}</button>`]
     .concat(present.map((t) => `<button type="button" class="chip" data-f="${t}" aria-pressed="false">${esc((L.tags || {})[t] || site.tags[t])}</button>`)).join("");
@@ -259,14 +263,23 @@ function expandMarkers(body, lang = "en") {
     const h = cardLevel(out);
     const [kind, arg] = [m[1], m[2]];
     if (kind === "list") {
-      const kids = sectionPages(arg);
-      out += kids.length ? `<div class="grid">${kids.map((p) => pageCard(p, h)).join("\n")}</div>` : "";
+      // list:section, or list:section:style. Styles for the home page: index (name beside description),
+      // columns (two columns of names with descriptions), row (one ruled row of names).
+      const [section, style] = arg.split(":");
+      const kids = sectionPages(section);
+      const link = (p) => `<a href="${p.url}">${esc(p.meta.title)}</a>`;
+      if (!kids.length) out += "";
+      else if (style === "index") out += `<dl class="index">${kids.map((p) => `<div><dt>${link(p)}</dt><dd>${esc(p.meta.description || "")}</dd></div>`).join("")}</dl>`;
+      else if (style === "columns") out += `<ul class="columns">${kids.map((p) => `<li>${link(p)}<span>${esc(p.meta.description || "")}</span></li>`).join("")}</ul>`;
+      else if (style === "row") out += `<ul class="row-list">${kids.map((p) => `<li>${link(p)}<span>${esc(p.meta.description || "")}</span></li>`).join("")}</ul>`;
+      else out += `<div class="grid">${kids.map((p) => pageCard(p, h)).join("\n")}</div>`;
     } else if (kind === "posts") {
       const [tag, n] = arg.includes(":") ? arg.split(":") : [null, arg];
       const list = posts.filter((p) => !tag || p.meta.tags.includes(tag)).slice(0, Number(n));
       out += list.length ? `<div class="posts">${list.map((p) => postCard(p, h)).join("\n")}</div>` : "";
     } else if (kind === "feed") {
-      out += feed(arg === "all" ? 0 : Number(arg), h, lang);
+      const [n, scope] = arg.split(":");
+      out += feed(n === "all" ? 0 : Number(n), h, lang, scope || "");
     } else {
       const list = arg === "all" ? quotes : arg.split(",").map((id) => {
         const q = quotes.find((x) => x.id === id);

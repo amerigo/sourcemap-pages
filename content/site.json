@@ -31,11 +31,15 @@
       "href": "/about/",
       "children": [
         {
+          "label": "Articles",
+          "href": "/articles/"
+        },
+        {
           "label": "About Sourcemap",
           "href": "/about/"
         },
         {
-          "label": "News",
+          "label": "Company news",
           "href": "/news/"
         },
         {
@@ -58,11 +62,14 @@
     }
   ],
   "tags": {
-    "news": "News",
+    "articles": "Articles",
+    "regulatory": "Regulatory updates",
+    "industry": "Industry news",
+    "insights": "Insights",
+    "news": "Company news",
     "press": "Press",
     "awards": "Awards",
     "testimonials": "Customer stories",
-    "blog": "Blog",
     "events": "Events",
     "downloads": "Downloads",
     "webinars": "Webinars"
