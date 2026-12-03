@@ -108,6 +108,10 @@
         return;
       }
       const type = form.querySelector(".lead-type input:checked")?.value || "";
+      const interests = [...form.querySelectorAll('input[name="interest"]:checked')].map((c) => c.value);
+      // The request type and interests share one column in the leads sheet.
+      const req = form.querySelector(".lead-type input:checked");
+      if (req) req.value = interests.length ? `${type} | Interests: ${interests.join("; ")}` : type;
       const consent = data.get("marketing") === "yes" ? "yes" : "no";
       const hidden = form.querySelectorAll('input[type="hidden"]');
       // page | check | referrer, in the order build.mjs writes them
@@ -128,6 +132,7 @@
           // Google Forms does not answer cross-site checks, so the page cannot read its reply.
           await fetch(form.action, { method: "POST", mode: "no-cors", body });
         }
+        if (req) req.value = type;
         form.reset();
         step2.hidden = true;
         next.hidden = false;
@@ -141,6 +146,7 @@
         form.replaceChildren(done);
         done.focus();
       } catch {
+        if (req) req.value = type;
         status.textContent = T.failed;
         button.disabled = false;
       }

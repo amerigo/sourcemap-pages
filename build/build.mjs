@@ -194,7 +194,7 @@ const LEAD_TEXT = {
   en: {
     demo: "Book a demo", consultation: "Request a consultation", contact: "Get in touch",
     lede: { demo: "See how Sourcemap maps your supply chain to the source.", consultation: "Talk to a Sourcemap specialist about your supply chain and the rules that apply to it.", contact: "Ask the Sourcemap team a question." },
-    email: "Work email", next: "Continue", name: "Name", company: "Company", role: "Role (optional)", type: "Request",
+    email: "Work email", next: "Continue", interests: "Interests (select all that apply)", name: "Name", company: "Company", role: "Role (optional)", type: "Request",
     message: "What would you like to cover? (optional)", marketing: "Email me about Sourcemap products, services, and events. I can unsubscribe at any time.",
     send: "Send request", close: "Close",
     privacy: "Privacy notice",
@@ -208,7 +208,7 @@ const LEAD_TEXT = {
   fr: {
     demo: "Réserver une démo", consultation: "Demander un rendez-vous", contact: "Nous contacter",
     lede: { demo: "Découvrez comment Sourcemap cartographie votre chaîne d’approvisionnement jusqu’à la source.", consultation: "Échangez avec un spécialiste Sourcemap sur votre chaîne d’approvisionnement et les règles qui s’y appliquent.", contact: "Posez votre question à l’équipe Sourcemap." },
-    email: "E-mail professionnel", next: "Continuer", name: "Nom", company: "Entreprise", role: "Fonction (facultatif)", type: "Demande",
+    email: "E-mail professionnel", next: "Continuer", interests: "Centres d’intérêt (plusieurs choix possibles)", name: "Nom", company: "Entreprise", role: "Fonction (facultatif)", type: "Demande",
     message: "Que souhaitez-vous aborder ? (facultatif)", marketing: "Recevoir des e-mails sur les produits, services et événements Sourcemap. Je peux me désinscrire à tout moment.",
     send: "Envoyer la demande", close: "Fermer",
     privacy: "Avis de confidentialité",
@@ -220,6 +220,38 @@ const LEAD_TEXT = {
     ],
   },
 };
+
+// Interests, as on the old sourcemap.com request-a-demo form. Values stay in English for the leads sheet.
+const LEAD_INTERESTS = [
+  ["Operations", "Opérations", [
+    ["n-Tier Supply Chain Mapping", "Cartographie de la chaîne d’approvisionnement de rang n"],
+    ["Supplier Watchlist Monitoring", "Surveillance des fournisseurs sur listes restrictives"],
+    ["Chain of Custody Traceability", "Traçabilité de la chaîne de contrôle"],
+    ["Supply Chain Optimization", "Optimisation de la chaîne d’approvisionnement"],
+    ["Supply Chain Risk and Resilience Planning", "Risques et résilience de la chaîne d’approvisionnement"]]],
+  ["Tariffs", "Droits de douane", [["US Section 232 + Section 301", "Sections 232 et 301 (États-Unis)"]]],
+  ["US compliance", "Conformité États-Unis", [
+    ["US Forced Labor Ban", "Interdiction du travail forcé (États-Unis)"], ["CTPAT", "CTPAT"],
+    ["Conflict Minerals Reporting", "Déclaration des minerais de conflit"], ["Lacey Act", "Lacey Act"]]],
+  ["EU compliance", "Conformité UE", [
+    ["EU Deforestation Regulation", "Règlement européen sur la déforestation (RDUE)"], ["EU Forced Labor Regulation", "Règlement européen sur le travail forcé"],
+    ["EU Battery Regulation", "Règlement européen sur les batteries"], ["Digital Product Passport", "Passeport numérique des produits"],
+    ["CSDDD", "CSDDD"], ["CBAM", "MACF (CBAM)"], ["PPWR Packaging and Packaging Waste Regulation", "PPWR (emballages et déchets d’emballages)"]]],
+  ["UK compliance", "Conformité Royaume-Uni", [
+    ["Modern Slavery Act", "Modern Slavery Act"], ["NHS Procurement, Slavery and Human Trafficking", "Achats NHS, esclavage et traite des êtres humains"]]],
+  ["Sustainability", "Développement durable", [
+    ["Certified Raw Materials Traceability", "Traçabilité des matières premières certifiées"], ["Responsible Sourcing Platform", "Plateforme d’approvisionnement responsable"],
+    ["Scope 3 Carbon Footprint", "Empreinte carbone scope 3"], ["Sustainable Sourcing Program Management", "Gestion de programmes d’approvisionnement durable"]]],
+  ["IT", "Informatique", [["ERP Integration", "Intégration ERP"], ["Supply Chain Data Lake", "Lac de données de la chaîne d’approvisionnement"], ["Supply Chain Mapping API", "API de cartographie de la chaîne d’approvisionnement"]]],
+];
+function leadInterests(id, lang) {
+  const fr = lang === "fr";
+  let n = 0;
+  return LEAD_INTERESTS.map(([group, groupFr, items]) => `<fieldset class="lead-int-group"><legend>${esc(fr ? groupFr : group)}</legend>${items.map(([en, frl]) => {
+    const iid = `${id}-i${++n}`;
+    return `<span><input type="checkbox" id="${iid}" name="interest" value="${esc(group)}: ${esc(en)}"><label for="${iid}">${esc(fr ? frl : en)}</label></span>`;
+  }).join("")}</fieldset>`).join("");
+}
 const LEAD_KINDS = ["demo", "consultation", "contact"];
 let leadCount = 0;
 
@@ -242,6 +274,7 @@ function leadForm(kind, lang = "en", { heading = true, h = 2 } = {}) {
       <div><label for="${id}-co">${esc(T.company)}</label><input id="${id}-co" type="text" name="${ENTRY.company}" autocomplete="organization" required maxlength="160"></div>
       <div class="full"><label for="${id}-role">${esc(T.role)}</label><input id="${id}-role" type="text" name="${ENTRY.role}" autocomplete="organization-title" maxlength="120"></div>
       <fieldset class="full lead-type"><legend>${esc(T.type)}</legend>${radios}</fieldset>
+      <fieldset class="full lead-interests"><legend>${esc(T.interests)}</legend><div class="lead-int-cols">${leadInterests(id, lang)}</div></fieldset>
       <div class="full"><label for="${id}-msg">${esc(T.message)}</label><textarea id="${id}-msg" name="${ENTRY.message}" rows="3" maxlength="2000"></textarea></div>
     </div>
     <div class="lead-hp" aria-hidden="true"><label for="${id}-web">Website</label><input id="${id}-web" type="text" name="website" tabindex="-1" autocomplete="off"></div>
