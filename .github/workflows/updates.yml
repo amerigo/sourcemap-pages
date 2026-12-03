@@ -55,10 +55,18 @@ jobs:
           git commit -m "Rule updates $(date -u +%Y-%m-%d)" > /dev/null
           git push --force origin HEAD:updates-data
 
+      # The same build as the Netlify site, so both addresses show the same pages.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build the trackers
+        run: sh build/github-pages.sh
+
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _pages
 
   # Publishing runs as its own job. In one job, the publish step can start before
   # GitHub has listed the uploaded files, and the run fails.

@@ -26,31 +26,47 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Restore the previous update list
-        # Kept on its own branch so each entry remembers the day it first appeared.
+      - name: Restore the previous update lists
+        # Kept on their own branch so each entry remembers the day it first appeared.
         run: |
           git fetch origin updates-data --depth=1 || true
-          git show origin/updates-data:updates.json > site/us-trade-rules/updates.json 2>/dev/null || rm -f site/us-trade-rules/updates.json
+          git show origin/updates-data:us-trade-rules.json > site/us-trade-rules/updates.json 2>/dev/null \
+            || git show origin/updates-data:updates.json > site/us-trade-rules/updates.json 2>/dev/null \
+            || rm -f site/us-trade-rules/updates.json
+          git show origin/updates-data:eu-supply-chain-rules.json > site/eu-supply-chain-rules/updates.json 2>/dev/null \
+            || rm -f site/eu-supply-chain-rules/updates.json
 
       - name: Fetch Federal Register documents
         run: python scripts/fetch_updates.py site/us-trade-rules/updates.json
 
-      - name: Save the update list
+      - name: Fetch EUR-Lex documents
+        run: python scripts/fetch_eu_updates.py site/eu-supply-chain-rules/updates.json
+
+      - name: Save the update lists
         run: |
-          cp site/us-trade-rules/updates.json /tmp/updates.json
+          cp site/us-trade-rules/updates.json /tmp/us-trade-rules.json
+          cp site/eu-supply-chain-rules/updates.json /tmp/eu-supply-chain-rules.json
           git config user.name "sourcemap-pages"
           git config user.email "sourcemap-pages@users.noreply.github.com"
           git checkout --orphan updates-data-new
           git rm -rf --cached . > /dev/null
-          cp /tmp/updates.json updates.json
-          git add -f updates.json
+          cp /tmp/us-trade-rules.json /tmp/eu-supply-chain-rules.json .
+          git add -f us-trade-rules.json eu-supply-chain-rules.json
           git commit -m "Rule updates $(date -u +%Y-%m-%d)" > /dev/null
           git push --force origin HEAD:updates-data
+
+      # The same build as the Netlify site, so both addresses show the same pages.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build the trackers
+        run: sh build/github-pages.sh
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _pages
 
   # Publishing runs as its own job. In one job, the publish step can start before
   # GitHub has listed the uploaded files, and the run fails.
