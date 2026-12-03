@@ -82,6 +82,9 @@
 
 /posts/2023-10-23-fast-company-shipping-containers/  /posts/2023-05-02-fast-company-world-changing-ideas-2023/  301
 
+/demo  /contact/  301
+/contact-us  /contact/  301
+
 # The blog is now Articles. Imported posts first, then everything else to /articles/.
 /blog/the-most-important-supply-chain-mapping-news-this-week-%E2%80%94-july-6-2026  /posts/2026-07-06-the-most-important-supply-chain-mapping-news-this-week-july-6-2026/  301
 /blog/eudr-update-commission-publishes-review-of-eudr-updates-guidance-and-introduces-delegated-acts-changing-product-scope  /posts/2026-05-07-eudr-update-2026-confirmed-simplification-proposed-new-product-scope/  301
