@@ -195,6 +195,9 @@ const LEAD_TEXT = {
     demo: "Book a demo", consultation: "Request a consultation", contact: "Get in touch",
     lede: { demo: "See how Sourcemap maps your supply chain to the source.", consultation: "Talk to a Sourcemap specialist about your supply chain and the rules that apply to it.", contact: "Ask the Sourcemap team a question." },
     email: "Work email", next: "Continue", interests: "Interests (select all that apply)", name: "Name", company: "Company", role: "Role (optional)", type: "Request",
+    first: "First name", last: "Last name", title: "Job title", country: "Country", pick: "Select a country",
+    nl: { title: "Get the Sourcemap newsletter", lede: "Supply chain rules, enforcement news, and Sourcemap updates, once a month.", email: "Work email", send: "Subscribe",
+      note: "You can unsubscribe at any time. Read our <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\">privacy policy</a>.", close: "Close newsletter signup" },
     message: "What would you like to cover? (optional)", marketing: "Email me about Sourcemap products, services, and events. I can unsubscribe at any time.",
     send: "Send request", close: "Close",
     privacy: "Privacy notice",
@@ -209,6 +212,9 @@ const LEAD_TEXT = {
     demo: "Réserver une démo", consultation: "Demander un rendez-vous", contact: "Nous contacter",
     lede: { demo: "Découvrez comment Sourcemap cartographie votre chaîne d’approvisionnement jusqu’à la source.", consultation: "Échangez avec un spécialiste Sourcemap sur votre chaîne d’approvisionnement et les règles qui s’y appliquent.", contact: "Posez votre question à l’équipe Sourcemap." },
     email: "E-mail professionnel", next: "Continuer", interests: "Centres d’intérêt (plusieurs choix possibles)", name: "Nom", company: "Entreprise", role: "Fonction (facultatif)", type: "Demande",
+    first: "Prénom", last: "Nom", title: "Fonction", country: "Pays", pick: "Choisissez un pays",
+    nl: { title: "Recevoir la newsletter Sourcemap", lede: "Réglementations de la chaîne d’approvisionnement, contrôles et actualités Sourcemap, une fois par mois.", email: "E-mail professionnel", send: "S’abonner",
+      note: "Vous pouvez vous désabonner à tout moment. Lire notre <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\" hreflang=\"en\">politique de confidentialité</a> (en anglais).", close: "Fermer l’inscription à la newsletter" },
     message: "Que souhaitez-vous aborder ? (facultatif)", marketing: "Recevoir des e-mails sur les produits, services et événements Sourcemap. Je peux me désinscrire à tout moment.",
     send: "Envoyer la demande", close: "Fermer",
     privacy: "Avis de confidentialité",
@@ -255,37 +261,61 @@ function leadInterests(id, lang) {
 const LEAD_KINDS = ["demo", "consultation", "contact"];
 let leadCount = 0;
 
+// Countries for the lead form, named in the page language. Values stay in English for the leads sheet.
+const COUNTRY_CODES = `AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW`.split(/\s+/);
+function countryOptions(lang) {
+  const en = new Intl.DisplayNames(["en"], { type: "region" });
+  const local = new Intl.DisplayNames([lang], { type: "region" });
+  return COUNTRY_CODES.map((c) => [en.of(c), local.of(c)])
+    .sort((a, b) => a[1].localeCompare(b[1], lang))
+    .map(([e, l]) => `<option value="${esc(e)}">${esc(l)}</option>`).join("");
+}
+
 // The form itself. `kind` picks the heading and the request type selected at first.
+// Every field shows at once. The script checks for a work email when the form is sent.
 function leadForm(kind, lang = "en", { heading = true, h = 2 } = {}) {
   const T = LEAD_TEXT[lang] || LEAD_TEXT.en;
   const id = `lead-${++leadCount}`;
   const radios = LEAD_KINDS.map((k) => `<span><input type="radio" id="${id}-${k}" name="${ENTRY.request}" value="${esc(LEAD_TEXT.en[k])}"${k === kind ? " checked" : ""}><label for="${id}-${k}">${esc(T[k])}</label></span>`).join("");
-  return `<form class="lead-form" id="${id}" action="${LEAD_ENDPOINT}" method="post" data-kind="${kind}" data-lang="${lang}" data-privacy="${LEAD_PRIVACY_VERSION}" novalidate>
+  return `<form class="lead-form" id="${id}" action="${LEAD_ENDPOINT}" method="post" data-kind="${kind}" data-lang="${lang}" data-privacy="${LEAD_PRIVACY_VERSION}" novalidate${heading ? ` aria-labelledby="${id}-t"` : ""}>
   ${heading ? `<h${h} class="lead-title" id="${id}-t">${esc(T[kind])}</h${h}>
   <p class="lead-lede">${esc(T.lede[kind])}</p>` : ""}
-  <div class="lead-step1">
-    <label for="${id}-email">${esc(T.email)}</label>
-    <div class="lead-row"><input id="${id}-email" type="email" name="${ENTRY.email}" autocomplete="email" required maxlength="160" aria-describedby="${id}-emsg"><button type="button" class="btn lead-next" hidden>${esc(T.next)}</button></div>
-    <p class="lead-msg" id="${id}-emsg" role="status"></p>
+  <div class="lead-grid">
+    <div><label for="${id}-first">${esc(T.first)}</label><input id="${id}-first" type="text" name="${ENTRY.name}" autocomplete="given-name" required maxlength="80"></div>
+    <div><label for="${id}-last">${esc(T.last)}</label><input id="${id}-last" type="text" name="last" autocomplete="family-name" required maxlength="80"></div>
+    <div><label for="${id}-email">${esc(T.email)}</label><input id="${id}-email" type="email" name="${ENTRY.email}" autocomplete="email" required maxlength="160" aria-describedby="${id}-emsg"></div>
+    <div><label for="${id}-co">${esc(T.company)}</label><input id="${id}-co" type="text" name="${ENTRY.company}" autocomplete="organization" required maxlength="160"></div>
+    <p class="full lead-msg" id="${id}-emsg" role="status"></p>
+    <div><label for="${id}-role">${esc(T.title)}</label><input id="${id}-role" type="text" name="${ENTRY.role}" autocomplete="organization-title" required maxlength="120"></div>
+    <div><label for="${id}-country">${esc(T.country)}</label><select id="${id}-country" name="country" autocomplete="country-name" required><option value="">${esc(T.pick)}</option>${countryOptions(lang)}</select></div>
+    <fieldset class="full lead-type"><legend>${esc(T.type)}</legend>${radios}</fieldset>
+    <fieldset class="full lead-interests"><legend>${esc(T.interests)}</legend><div class="lead-int-cols">${leadInterests(id, lang)}</div></fieldset>
+    <div class="full"><label for="${id}-msg">${esc(T.message)}</label><textarea id="${id}-msg" name="${ENTRY.message}" rows="3" maxlength="2000"></textarea></div>
   </div>
-  <div class="lead-step2">
-    <div class="lead-grid">
-      <div><label for="${id}-name">${esc(T.name)}</label><input id="${id}-name" type="text" name="${ENTRY.name}" autocomplete="name" required maxlength="120"></div>
-      <div><label for="${id}-co">${esc(T.company)}</label><input id="${id}-co" type="text" name="${ENTRY.company}" autocomplete="organization" required maxlength="160"></div>
-      <div class="full"><label for="${id}-role">${esc(T.role)}</label><input id="${id}-role" type="text" name="${ENTRY.role}" autocomplete="organization-title" maxlength="120"></div>
-      <fieldset class="full lead-type"><legend>${esc(T.type)}</legend>${radios}</fieldset>
-      <fieldset class="full lead-interests"><legend>${esc(T.interests)}</legend><div class="lead-int-cols">${leadInterests(id, lang)}</div></fieldset>
-      <div class="full"><label for="${id}-msg">${esc(T.message)}</label><textarea id="${id}-msg" name="${ENTRY.message}" rows="3" maxlength="2000"></textarea></div>
-    </div>
-    <div class="lead-hp" aria-hidden="true"><label for="${id}-web">Website</label><input id="${id}-web" type="text" name="website" tabindex="-1" autocomplete="off"></div>
-    <div class="lead-consent"><input type="checkbox" id="${id}-mkt" name="marketing" value="yes"><label for="${id}-mkt">${esc(T.marketing)}</label></div>
-    <input type="hidden" name="${ENTRY.page}" value="">
-    <input type="hidden" name="${ENTRY.check}" value="">
-    <input type="hidden" name="${ENTRY.referrer}" value="">
-    <details class="lead-privacy"><summary>${esc(T.privacy)}</summary>${T.notice.map((n) => `<p>${n}</p>`).join("")}</details>
-    <div class="lead-actions"><button class="btn" type="submit">${esc(T.send)}</button></div>
-    <p class="lead-msg lead-status" role="status"></p>
-  </div>
+  <div class="lead-hp" aria-hidden="true"><label for="${id}-web">Website</label><input id="${id}-web" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="lead-consent"><input type="checkbox" id="${id}-mkt" name="marketing" value="yes"><label for="${id}-mkt">${esc(T.marketing)}</label></div>
+  <input type="hidden" name="${ENTRY.page}" value="">
+  <input type="hidden" name="${ENTRY.check}" value="">
+  <input type="hidden" name="${ENTRY.referrer}" value="">
+  <details class="lead-privacy"><summary>${esc(T.privacy)}</summary>${T.notice.map((n) => `<p>${n}</p>`).join("")}</details>
+  <div class="lead-actions"><button class="btn" type="submit">${esc(T.send)}</button></div>
+  <p class="lead-msg lead-status" role="status"></p>
+</form>`;
+}
+
+// Newsletter signup: one email field. It posts to the same Google Form, marked as a newsletter lead.
+function newsletterForm(lang = "en", { h = 2, place = "inline" } = {}) {
+  const T = (LEAD_TEXT[lang] || LEAD_TEXT.en).nl;
+  const id = `nl-${++leadCount}`;
+  return `<form class="nl-form nl-${place}" id="${id}" action="${LEAD_ENDPOINT}" method="post" data-lang="${lang}" data-privacy="${LEAD_PRIVACY_VERSION}" novalidate aria-labelledby="${id}-t">
+  <h${h} class="nl-title" id="${id}-t">${esc(T.title)}</h${h}>
+  <p class="nl-lede">${esc(T.lede)}</p>
+  <div class="nl-row"><label class="nl-label" for="${id}-email">${esc(T.email)}</label><input id="${id}-email" type="email" name="${ENTRY.email}" autocomplete="email" required maxlength="160" placeholder="name@company.com"><button class="btn" type="submit">${esc(T.send)}</button></div>
+  <div class="lead-hp" aria-hidden="true"><label for="${id}-web">Website</label><input id="${id}-web" type="text" name="website" tabindex="-1" autocomplete="off"></div>
+  <input type="hidden" name="${ENTRY.page}" value="">
+  <input type="hidden" name="${ENTRY.referrer}" value="">
+  <p class="nl-note">${T.note}</p>
+  <p class="lead-msg nl-status" role="status"></p>
 </form>`;
 }
 
@@ -480,6 +510,9 @@ function render({ url, title, description, body, type = "page", date, image }) {
     demo: lang === "fr" ? "/fr/contact/" : "/contact/",
     js_lead: LEAD_V,
     leadpanel: leadForm("demo", lang, { h: 2 }),
+    // Articles end with their own signup, so the footer does not repeat it there.
+    newsletter_footer: type === "post" ? "" : `<div class="foot-nl">${newsletterForm(lang, { h: 2, place: "footer" })}</div>`,
+    newsletter_popup: type === "post" ? `<dialog class="nl-dialog" id="nl-dialog" aria-labelledby="nl-popup-t">${newsletterForm(lang, { h: 2, place: "popup" }).replace(/id="(nl-\d+)-t"/, 'id="nl-popup-t"').replace(/aria-labelledby="nl-\d+-t"/, 'aria-labelledby="nl-popup-t"')}<button type="button" class="lead-close" aria-label="${esc((LEAD_TEXT[lang] || LEAD_TEXT.en).nl.close)}"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button></dialog>` : "",
     year: TODAY.slice(0, 4),
     css_v: CSS_V,
     js_v: JS_V,
@@ -560,7 +593,8 @@ for (const p of posts) {
   <h1>${esc(p.meta.title)}</h1>
   ${p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
   ${expandMarkers(p.body)}
-</article>`;
+</article>
+<section class="block nl-end">${newsletterForm(langOf(p.url), { h: 2, place: "article" })}</section>`;
   render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date, image: p.meta.image });
   sitemap.push(p.url);
 }

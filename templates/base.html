@@ -43,18 +43,18 @@
     </div>
     <a class="btn" href="{{demo}}" data-drawer="lead-drawer">{{t_demo}}</a>
   </div>
-  <div class="lead-drawer" id="lead-drawer" hidden>
-    <div class="lead-drawer-in">
-      {{leadpanel}}
-      <button type="button" class="lead-close" aria-label="{{t_close}}"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button>
-    </div>
-  </div>
 </header>
+<dialog class="lead-dialog" id="lead-drawer">
+  {{leadpanel}}
+  <button type="button" class="lead-close" aria-label="{{t_close}}"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 18 18"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="2"/></svg></button>
+</dialog>
+{{newsletter_popup}}
 <div class="wrap">
   <main id="main" tabindex="-1">
 {{content}}
   </main>
   <footer class="site">
+    {{newsletter_footer}}
     <div class="foot">
       <div>
         <img class="foot-logo on-light" src="/assets/logo.png" alt="Sourcemap" width="140" height="27" loading="lazy"><img class="foot-logo on-dark" src="/assets/logo-white.png" alt="Sourcemap" width="140" height="27" loading="lazy">
