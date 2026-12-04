@@ -189,7 +189,7 @@ for (const q of quotes) {
 const LEAD_ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLSdaaMzG6w41Gdw0E1lulXqEZCd7qa4PC3qNEICF9CCx7b4FXQ/formResponse";
 const ENTRY = { name: "entry.1908064722", email: "entry.514159524", company: "entry.1492191937", role: "entry.435172543",
   request: "entry.599431733", message: "entry.772619566", check: "entry.789080800", page: "entry.2097769473", referrer: "entry.992871004" };
-const LEAD_PRIVACY_VERSION = "2026-12-02";
+const LEAD_PRIVACY_VERSION = "2026-12-04";
 const LEAD_TEXT = {
   en: {
     demo: "Book a demo", consultation: "Request a consultation", contact: "Get in touch",
@@ -203,7 +203,7 @@ const LEAD_TEXT = {
     privacy: "Privacy notice",
     notice: [
       "Sourcemap, Inc. is the controller of the details you send. We use them to reply to your request, as a step toward a possible contract with you. We send marketing emails only if you tick the box above, on the basis of your consent, and you can withdraw it at any time.",
-      "Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. Netlify hosts this site and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.",
+      "Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. If you ask for marketing emails, Twilio SendGrid sends them. Netlify hosts this site and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.",
       "We keep your details while we consider you a prospective customer, and for 10 days after you opt out of marketing emails. To access, correct, or delete your details, email <a href=\"mailto:info@sourcemap.com\">info@sourcemap.com</a>. Read the full <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\">privacy policy</a>.",
       "This site sets no cookies and stores nothing in your browser except your theme choice.",
     ],
@@ -220,7 +220,7 @@ const LEAD_TEXT = {
     privacy: "Avis de confidentialité",
     notice: [
       "Sourcemap, Inc. est responsable du traitement des données que vous envoyez. Nous les utilisons pour répondre à votre demande, en vue d’un éventuel contrat avec vous. Nous n’envoyons d’e-mails marketing que si vous cochez la case ci-dessus, sur la base de votre consentement, que vous pouvez retirer à tout moment.",
-      "Google (Forms et Sheets) reçoit et conserve le formulaire, et Slack prévient notre équipe. Netlify héberge ce site et enregistre les adresses IP des visiteurs pour des raisons de sécurité. Ces prestataires peuvent traiter les données aux États-Unis. Sourcemap adhère au Data Privacy Framework UE–États-Unis.",
+      "Google (Forms et Sheets) reçoit et conserve le formulaire, et Slack prévient notre équipe. Si vous demandez à recevoir nos e-mails marketing, Twilio SendGrid les envoie. Netlify héberge ce site et enregistre les adresses IP des visiteurs pour des raisons de sécurité. Ces prestataires peuvent traiter les données aux États-Unis. Sourcemap adhère au Data Privacy Framework UE–États-Unis.",
       "Nous conservons vos données tant que nous vous considérons comme un client potentiel, et 10 jours après votre désinscription des e-mails marketing. Pour accéder à vos données, les corriger ou les supprimer, écrivez à <a href=\"mailto:info@sourcemap.com\">info@sourcemap.com</a>. Lire la <a href=\"https://www.sourcemap.com/privacy-policy\" rel=\"noopener\" hreflang=\"en\">politique de confidentialité</a> complète (en anglais).",
       "Ce site ne dépose aucun cookie et ne conserve rien dans votre navigateur, sauf votre choix de thème.",
     ],
@@ -666,7 +666,7 @@ for (const f of walk(path.join(ROOT, "site"))) {
   // Visitors can now save a theme choice in the browser, so the privacy notice says so.
   if (html.includes("This page sets no cookies and stores nothing in your browser.")) {
     html = html.replace("This page sets no cookies and stores nothing in your browser.", "This page sets no cookies. If you pick a light or dark theme, your browser remembers that choice.")
-      .replace(/const PRIVACY_NOTICE_VERSION = "[^"]*";/, 'const PRIVACY_NOTICE_VERSION = "2026-12-01";');
+      .replace(/const PRIVACY_NOTICE_VERSION = "[^"]*";/, 'const PRIVACY_NOTICE_VERSION = "2026-12-04";');
   }
   const alt = alternates(url);
   html = html.replace("</head>", (alt ? alt + "\n" : "") + head)

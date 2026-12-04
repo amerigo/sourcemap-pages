@@ -306,11 +306,11 @@ footer.site { margin-top: 40px; }
         </fieldset>
         <div class="full"><label>What do you need help with? (optional)<textarea name="message" rows="3" maxlength="2000"></textarea></label></div>
         <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="full consent"><label><input type="checkbox" name="marketing" value="yes"> Email me about Sourcemap products, services, and events. I can unsubscribe at any time.</label></div>
+        <div class="full consent"><label><input type="checkbox" name="marketing" value="yes"> Email me when these rules change, and about Sourcemap products, services, and events. I can unsubscribe at any time.</label></div>
         <details class="full privacy">
           <summary>Privacy notice</summary>
           <p>Sourcemap, Inc. is the controller of the details you send. We use them to reply to your request, as a step toward a possible contract with you. We send marketing emails only if you tick the box above, on the basis of your consent, and you can withdraw it at any time.</p>
-          <p>Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. GitHub hosts this page and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.</p>
+          <p>Google (Forms and Sheets) receives and stores the form, and Slack notifies our team. If you tick the box above, Twilio SendGrid sends the emails. GitHub hosts this page and logs visitor IP addresses for security. These providers may process data in the United States. Sourcemap participates in the EU-U.S. Data Privacy Framework.</p>
           <p>We keep your details while we consider you a prospective customer, and for 10 days after you opt out of marketing emails. To access, correct, or delete your details, email <a href="mailto:info@sourcemap.com">info@sourcemap.com</a>. Read the full <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">privacy policy</a>.</p>
           <p>This page sets no cookies and stores nothing in your browser.</p>
         </details>
@@ -537,7 +537,7 @@ const daysTo = s => Math.round((utc(s) - today) / DAY);
 // The page stores nothing in the browser. An entry is marked New for 14 days after publication.
 const NEW_DAYS = 14;
 // Change this date whenever the privacy notice under the form changes.
-const PRIVACY_NOTICE_VERSION = "2026-11-30";
+const PRIVACY_NOTICE_VERSION = "2026-12-04";
 
 let filter = "all";
 const answers = {};

@@ -307,11 +307,11 @@ footer.site { margin-top: 40px; }
         </fieldset>
         <div class="full"><label>Sur quoi avez-vous besoin d'aide ? (facultatif)<textarea name="message" rows="3" maxlength="2000"></textarea></label></div>
         <div class="hp" aria-hidden="true"><label>Site web<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="full consent"><label><input type="checkbox" name="marketing" value="yes"> Je souhaite recevoir des e-mails sur les produits, services et événements de Sourcemap. Je peux me désabonner à tout moment.</label></div>
+        <div class="full consent"><label><input type="checkbox" name="marketing" value="yes"> Je souhaite être averti par e-mail lorsque ces règles changent, et recevoir des e-mails sur les produits, services et événements de Sourcemap. Je peux me désabonner à tout moment.</label></div>
         <details class="full privacy">
           <summary>Avis de confidentialité</summary>
           <p>Sourcemap, Inc. est responsable du traitement des informations que vous envoyez. Nous les utilisons pour répondre à votre demande, en vue d'un éventuel contrat avec vous. Nous n'envoyons d'e-mails marketing que si vous cochez la case ci-dessus, sur la base de votre consentement, que vous pouvez retirer à tout moment.</p>
-          <p>Google (Forms et Sheets) reçoit et conserve le formulaire, et Slack prévient notre équipe. GitHub héberge cette page et enregistre les adresses IP des visiteurs à des fins de sécurité. Ces prestataires peuvent traiter des données aux États-Unis. Sourcemap adhère au cadre de protection des données UE-États-Unis (Data Privacy Framework).</p>
+          <p>Google (Forms et Sheets) reçoit et conserve le formulaire, et Slack prévient notre équipe. Si vous cochez la case ci-dessus, Twilio SendGrid envoie les e-mails. GitHub héberge cette page et enregistre les adresses IP des visiteurs à des fins de sécurité. Ces prestataires peuvent traiter des données aux États-Unis. Sourcemap adhère au cadre de protection des données UE-États-Unis (Data Privacy Framework).</p>
           <p>Nous conservons vos informations tant que nous vous considérons comme un client potentiel, et pendant 10 jours après votre désabonnement des e-mails marketing. Pour consulter, corriger ou supprimer vos informations, écrivez à <a href="mailto:info@sourcemap.com">info@sourcemap.com</a>. Consultez la <a href="https://www.sourcemap.com/privacy-policy" rel="noopener" hreflang="en">politique de confidentialité</a> complète (en anglais).</p>
           <p>Cette page ne dépose aucun cookie. Si vous choisissez un thème clair ou sombre, votre navigateur mémorise ce choix.</p>
         </details>
@@ -539,7 +539,7 @@ const daysTo = s => Math.round((utc(s) - today) / DAY);
 // The page stores nothing in the browser. An entry is marked New for 14 days after publication.
 const NEW_DAYS = 14;
 // Change this date whenever the privacy notice under the form changes.
-const PRIVACY_NOTICE_VERSION = "2026-12-01";
+const PRIVACY_NOTICE_VERSION = "2026-12-04";
 
 let filter = "all";
 const answers = {};
