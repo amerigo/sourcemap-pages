@@ -700,3 +700,11 @@ figure.shot.shot-sm img { width: 100%; height: auto; }
   .key-points li, .key-points li:nth-child(odd), .key-points li:nth-child(even) { padding: 10px 0; border-right: 0; }
 }
 .hero-map.sol .key-points + .actions { margin-top: 0; }
+
+/* Process arrows: shaft and head share one center line, level with the step label */
+.flow > li + li::before { top: 24px; height: 2px; left: -26px; width: 18px; }
+.flow > li + li::after { top: 19px; left: -10px; border-width: 6px 0 6px 8px; border-style: solid; border-color: transparent transparent transparent var(--accent); }
+@media (max-width: 860px) {
+  .flow > li + li::before { top: -24px; left: 5px; width: 2px; height: 14px; }
+  .flow > li + li::after { top: -10px; left: 0; border-width: 8px 6px 0 6px; border-color: var(--accent) transparent transparent transparent; }
+}
