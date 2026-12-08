@@ -17,7 +17,9 @@
 /solutions/supply-due-diligence                  /solutions/due-diligence/                        301
 /solutions/upstream-quality-assurance            /solutions/upstream-quality/                     301
 /solutions/corporate-responsibility              /solutions/responsible-sourcing/                 301
-/solutions/supply-chain-resilience               /solutions/resilience/                           301
+/solutions/supply-chain-resilience               /solutions/risk-resilience/                      301
+/solutions/resilience                            /solutions/risk-resilience/                      301
+/solutions/n-tier-risk-mapping                   /solutions/risk-resilience/                      301
 
 # Industries (on the old site under /solutions/)
 /solutions/food-agriculture                      /industries/food-agriculture/                    301
