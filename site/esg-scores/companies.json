@@ -1,0 +1,661 @@
+{
+ "updated": "2026-12-10",
+ "min_dims": 6,
+ "min_peers": 8,
+ "dims": [
+  "Scope 1 and 2 targets",
+  "Scope 3",
+  "Renewable electricity",
+  "Human rights",
+  "Supplier assessments",
+  "Water and waste",
+  "Disclosure and assurance"
+ ],
+ "verticals": {
+  "Automotive": "Minerals due diligence"
+ },
+ "scale": [
+  "0: nothing found in the pages read.",
+  "1: a policy or commitment only.",
+  "2: data or a described process, without a quantified target or verification.",
+  "3: a quantified target, or third-party verification, with progress figures.",
+  "4: a target validated by the Science Based Targets initiative, or assured disclosure with targets and progress."
+ ],
+ "list": "Forbes Global 2000, 2026",
+ "scored": [
+  {
+   "n": "BMW Group",
+   "vertical": "Automotive",
+   "rank": null,
+   "reviewed": "2026-12-10",
+   "sc": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    2
+   ],
+   "notes": [
+    "Target to cut Scope 1 and 2 emissions 46.2% by 2030 against 2019 (pp. 122, 128). 811,420 tons of CO2e in 2025, down 3.1% from 2024 (p. 127). The Science Based Targets initiative validated the earlier relative targets in 2020 and has not yet validated the absolute targets (p. 122).",
+    "Scope 3 total of 127.5 million tons of CO2e in 2025 (p. 128). Target of 108.0 million tons by 2030, a 27.5% cut against 2019, covering more than 93% of Scope 3 emissions (pp. 122, 123).",
+    "All external electricity for production at the plants has come from renewable sources since 2020 (p. 135). Renewables were 49.4% of total energy consumption in 2025 (p. 136).",
+    "Supply chain due diligence process with a yearly effectiveness review (pp. 184, 185). 27 notifications of potential violations in 2025. 10 were resolved and none was found justified (pp. 186, 187).",
+    "7,891 supplier sites assessed online and 102 inspected on site in 2025. 36 closure assessments, of which 32 confirmed that all priority findings were remedied (pp. 185, 186).",
+    "Targets to cut potable water withdrawal and waste for disposal per vehicle 25% by 2030 against 2016. 1.62 cubic meters of water and 1.85 kilograms of waste per vehicle in 2025 (pp. 141, 155).",
+    "Sustainability statement under the European Sustainability Reporting Standards. PricewaterhouseCoopers gave limited assurance on the statement and reasonable assurance on selected disclosures, including the emission targets (pp. 372 to 375).",
+    "Conflict minerals traced to the smelter with Responsible Minerals Initiative tools. Member of the Initiative for Responsible Mining Assurance. Projects on cobalt, lithium, mica, natural rubber and nickel (pp. 186, 187). No smelter count or audit figures found."
+   ],
+   "src": [
+    [
+     "BMW Group Report 2025",
+     "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf",
+     "2026-03-12"
+    ]
+   ]
+  },
+  {
+   "n": "Hyundai Motor",
+   "vertical": "Automotive",
+   "rank": 75,
+   "reviewed": "2026-12-10",
+   "sc": [
+    4,
+    4,
+    3,
+    3,
+    3,
+    2,
+    4,
+    3
+   ],
+   "notes": [
+    "Target to cut Scope 1 and 2 emissions 42% by 2030 against 2024 (p. 20). The report lists approval by the Science Based Targets initiative as a 2025 result (p. 20).",
+    "Scope 3 total of 199.7 million tons of CO2e in 2025, reported by category (pp. 136, 161). Target to cut emissions from the use of sold products 63% by 2035 against 2024 (p. 20).",
+    "35% renewable electricity across global sites in 2025 and 88% at sites outside Korea. Target of 100% outside Korea by 2027 and worldwide by 2045 (p. 20).",
+    "An independent third party audited suppliers with alleged forced labor risks on site, and the risks were not substantiated (pp. 75, 77). 19 supply chain grievances received and resolved (p. 75).",
+    "All Tier 1 suppliers assessed since 2022. 127 suppliers audited on site in 2025, and all 25 with potential violations completed corrective action plans (pp. 68, 77).",
+    "91.1% of waste diverted from disposal in 2025 (pp. 46, 47). Water withdrawal of 20.6 million tons (p. 138). No group reduction target found for water or waste.",
+    "GRI, TCFD and SASB indexes. DNV gave limited assurance on the report. Domestic Scope 1 and 2 verified at a reasonable level, and overseas Scope 1 and 2 and Scope 3 at a limited level (pp. 155 to 162).",
+    "22 minerals managed under the OECD guidance, with smelters checked against the Responsible Minerals Assurance Process. A cobalt and copper operation in the Democratic Republic of the Congo was audited on site (pp. 70, 78, 79). No smelter count found."
+   ],
+   "src": [
+    [
+     "2026 Sustainability Report",
+     "https://www.hyundai.news/newsroom/dam/eu/brand/20260630_sustainability_report/hmc-2026-sustainability-report-en.pdf",
+     "2026-06-30"
+    ]
+   ]
+  },
+  {
+   "n": "Toyota Motor",
+   "vertical": "Automotive",
+   "rank": 17,
+   "reviewed": "2026-12-10",
+   "sc": [
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2
+   ],
+   "notes": [
+    "Target to cut emissions from corporate activities 47% by 2030 against fiscal 2020 (p. 73). Targets for Scopes 1, 2 and 3 approved by the Science Based Targets initiative (p. 75).",
+    "Scope 3 total of 509.5 million tons of CO2e, with 368.3 million from the use of sold products (p. 74). Target to cut average new vehicle emissions 33.3% against 2019 for passenger and light commercial vehicles (p. 73).",
+    "Target of an 80% renewable electricity introduction rate (p. 73). No progress figure found in the pages read.",
+    "Human Rights Policy revised in September 2026 and aligned with the UN Guiding Principles. Four-stage due diligence process described (pp. 84, 85). No assessment, finding or grievance figures found.",
+    "814 of 980 major suppliers answered the self-assessment questionnaire. Third-party audits at 21 suppliers in 2025, with 30 or more planned for 2026 (p. 123).",
+    "Targets to keep water withdrawal and waste per vehicle below fiscal 2020 levels (p. 73). Water withdrawal of 36 million cubic meters and 260,000 tons of waste, both assured (p. 74).",
+    "GRI, SASB and TCFD indexes (p. 1). PricewaterhouseCoopers gave limited assurance on emissions, energy, water and waste (p. 74). CDP A list for climate and A- for water (p. 18).",
+    "Mineral sourcing policy based on the OECD guidance. Yearly conflict minerals reporting template requests to suppliers, and battery material requests that identified smelters and mines (pp. 126, 127). No smelter count found."
+   ],
+   "src": [
+    [
+     "Sustainability Data Book, September 2026 update",
+     "https://global.toyota/pages/global_toyota/sustainability/report/sdb/sdb26_en.pdf",
+     "2026-09-30"
+    ]
+   ]
+  },
+  {
+   "n": "Volkswagen Group",
+   "vertical": "Automotive",
+   "rank": 86,
+   "reviewed": "2026-12-10",
+   "sc": [
+    4,
+    4,
+    3,
+    3,
+    3,
+    2,
+    null,
+    2
+   ],
+   "notes": [
+    "Target to cut Scope 1 and 2 emissions from production 50.4% by 2030 against 2018, validated by the Science Based Targets initiative on a 1.5 degree pathway. 60% achieved by the end of 2025.",
+    "All 15 Scope 3 categories reported, 883.7 million tons of CO2e in 2025. Target to cut use-phase emissions per kilometer 30% by 2030 against 2018, validated by the Science Based Targets initiative.",
+    "74.5% of electricity from renewable sources in 2025. Target of 100% renewable purchased electricity by 2030 for most sites.",
+    "Risk-based due diligence for all direct suppliers. 180 reports to the supply chain grievance mechanism in 2025. Forced labor working group formed in 2024, with first results expected in 2026.",
+    "16,218 direct suppliers had a sustainability rating in 2025, and 87% of purchasing volume had a positive rating. 144 audits.",
+    "2.55 million tons of waste in 2025, of which 2.34 million went to recovery. No numeric waste target found. The water chapter was not read.",
+    "The European Sustainability Reporting Standards were applied in full. The auditor's report was not read, so this dimension is not assessed.",
+    "18 priority raw materials, including cobalt, lithium and the conflict minerals, managed under a system based on the OECD guidance. No smelter, audit or mine figures found in the pages read."
+   ],
+   "src": [
+    [
+     "Annual Report 2025, climate change",
+     "https://annualreport2025.volkswagen-group.com/sustainability-report/environmental-information/climate-change.html",
+     "2026"
+    ],
+    [
+     "Annual Report 2025, sustainability in the supply chain",
+     "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/sustainability-in-the-supplychain.html",
+     "2026"
+    ],
+    [
+     "Annual Report 2025, resource use and circular economy",
+     "https://annualreport2025.volkswagen-group.com/sustainability-report/environmental-information/resource-use-and-circular-economy.html",
+     "2026"
+    ],
+    [
+     "Annual Report 2025, about the sustainability report",
+     "https://annualreport2025.volkswagen-group.com/sustainability-report/general-information/about-this-sustainability-report.html",
+     "2026"
+    ]
+   ]
+  }
+ ],
+ "queued": [
+  {
+   "n": "JPMorgan Chase",
+   "vertical": "Banking",
+   "rank": 1
+  },
+  {
+   "n": "Amazon",
+   "vertical": "Retail and Wholesale",
+   "rank": 2
+  },
+  {
+   "n": "Berkshire Hathaway",
+   "vertical": "Insurance",
+   "rank": 3
+  },
+  {
+   "n": "Alphabet",
+   "vertical": "IT Software & Services",
+   "rank": 4
+  },
+  {
+   "n": "Saudi Aramco",
+   "vertical": "Oil & Gas Operations",
+   "rank": 5
+  },
+  {
+   "n": "ICBC",
+   "vertical": "Banking",
+   "rank": 6
+  },
+  {
+   "n": "Bank of America",
+   "vertical": "Banking",
+   "rank": 7
+  },
+  {
+   "n": "Microsoft",
+   "vertical": "IT Software & Services",
+   "rank": 7
+  },
+  {
+   "n": "China Construction Bank",
+   "vertical": "Banking",
+   "rank": 9
+  },
+  {
+   "n": "Agricultural Bank of China",
+   "vertical": "Banking",
+   "rank": 10
+  },
+  {
+   "n": "Apple",
+   "vertical": "Technology Hardware & Equipment",
+   "rank": 11
+  },
+  {
+   "n": "Bank of China",
+   "vertical": "Banking",
+   "rank": 12
+  },
+  {
+   "n": "HSBC Holdings",
+   "vertical": "Banking",
+   "rank": 13
+  },
+  {
+   "n": "ExxonMobil",
+   "vertical": "Oil & Gas Operations",
+   "rank": 14
+  },
+  {
+   "n": "Samsung Electronics",
+   "vertical": "Technology Hardware & Equipment",
+   "rank": 15
+  },
+  {
+   "n": "Meta Platforms",
+   "vertical": "IT Software & Services",
+   "rank": 16
+  },
+  {
+   "n": "Citigroup",
+   "vertical": "Banking",
+   "rank": 18
+  },
+  {
+   "n": "Goldman Sachs Group",
+   "vertical": "Diversified Financials",
+   "rank": 19
+  },
+  {
+   "n": "Wells Fargo",
+   "vertical": "Banking",
+   "rank": 20
+  },
+  {
+   "n": "Morgan Stanley",
+   "vertical": "Diversified Financials",
+   "rank": 21
+  },
+  {
+   "n": "PetroChina",
+   "vertical": "Oil & Gas Operations",
+   "rank": 22
+  },
+  {
+   "n": "Walmart",
+   "vertical": "Retailing",
+   "rank": 23
+  },
+  {
+   "n": "Royal Bank of Canada",
+   "vertical": "Banking",
+   "rank": 24
+  },
+  {
+   "n": "Santander",
+   "vertical": "Banking",
+   "rank": 25
+  },
+  {
+   "n": "Ping An Insurance Group",
+   "vertical": "Insurance",
+   "rank": 26
+  },
+  {
+   "n": "NVIDIA",
+   "vertical": "Semiconductors",
+   "rank": 27
+  },
+  {
+   "n": "Shell",
+   "vertical": "Oil & Gas Operations",
+   "rank": 28
+  },
+  {
+   "n": "UnitedHealth Group",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 29
+  },
+  {
+   "n": "Mitsubishi UFJ Financial",
+   "vertical": "Banking",
+   "rank": 30
+  },
+  {
+   "n": "Taiwan Semiconductor",
+   "vertical": "Semiconductors",
+   "rank": 31
+  },
+  {
+   "n": "Allianz",
+   "vertical": "Insurance",
+   "rank": 32
+  },
+  {
+   "n": "Tencent Holdings",
+   "vertical": "IT Software & Services",
+   "rank": 33
+  },
+  {
+   "n": "TD Bank Group",
+   "vertical": "Banking",
+   "rank": 34
+  },
+  {
+   "n": "Chevron",
+   "vertical": "Oil & Gas Operations",
+   "rank": 35
+  },
+  {
+   "n": "China Mobile",
+   "vertical": "Telecommunications Services",
+   "rank": 36
+  },
+  {
+   "n": "BNP Paribas",
+   "vertical": "Banking",
+   "rank": 37
+  },
+  {
+   "n": "Verizon Communications",
+   "vertical": "Telecommunications Services",
+   "rank": 38
+  },
+  {
+   "n": "AT&T",
+   "vertical": "Telecommunications Services",
+   "rank": 39
+  },
+  {
+   "n": "TotalEnergies",
+   "vertical": "Oil & Gas Operations",
+   "rank": 40
+  },
+  {
+   "n": "Alibaba Group",
+   "vertical": "Retailing",
+   "rank": 41
+  },
+  {
+   "n": "China Merchants Bank",
+   "vertical": "Banking",
+   "rank": 42
+  },
+  {
+   "n": "Johnson & Johnson",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 43
+  },
+  {
+   "n": "BBVA",
+   "vertical": "Banking",
+   "rank": 44
+  },
+  {
+   "n": "Deutsche Telekom",
+   "vertical": "Telecommunications Services",
+   "rank": 45
+  },
+  {
+   "n": "UBS",
+   "vertical": "Diversified Financials",
+   "rank": 46
+  },
+  {
+   "n": "China Life Insurance",
+   "vertical": "Insurance",
+   "rank": 47
+  },
+  {
+   "n": "SK Hynix",
+   "vertical": "Semiconductors",
+   "rank": 48
+  },
+  {
+   "n": "Sumitomo Mitsui Financial",
+   "vertical": "Banking",
+   "rank": 49
+  },
+  {
+   "n": "American Express",
+   "vertical": "Business Services & Supplies",
+   "rank": 50
+  },
+  {
+   "n": "AXA Group",
+   "vertical": "Insurance",
+   "rank": 51
+  },
+  {
+   "n": "Oracle",
+   "vertical": "IT Software & Services",
+   "rank": 52
+  },
+  {
+   "n": "Broadcom",
+   "vertical": "Semiconductors",
+   "rank": 53
+  },
+  {
+   "n": "SoftBank",
+   "vertical": "Telecommunications Services",
+   "rank": 54
+  },
+  {
+   "n": "Reliance Industries",
+   "vertical": "Oil & Gas Operations",
+   "rank": 55
+  },
+  {
+   "n": "Walt Disney",
+   "vertical": "Media",
+   "rank": 56
+  },
+  {
+   "n": "LVMH",
+   "vertical": "Household & Personal Products",
+   "rank": 57
+  },
+  {
+   "n": "Bank of Communications",
+   "vertical": "Banking",
+   "rank": 58
+  },
+  {
+   "n": "Nestlé",
+   "vertical": "Food, Drink & Tobacco",
+   "rank": 59
+  },
+  {
+   "n": "Postal Savings Bank of China",
+   "vertical": "Banking",
+   "rank": 60
+  },
+  {
+   "n": "Siemens",
+   "vertical": "Capital Goods",
+   "rank": 61
+  },
+  {
+   "n": "State Bank of India",
+   "vertical": "Banking",
+   "rank": 62
+  },
+  {
+   "n": "Petrobras",
+   "vertical": "Oil & Gas Operations",
+   "rank": 63
+  },
+  {
+   "n": "Comcast",
+   "vertical": "Media",
+   "rank": 64
+  },
+  {
+   "n": "Intesa Sanpaolo",
+   "vertical": "Insurance",
+   "rank": 64
+  },
+  {
+   "n": "Procter & Gamble",
+   "vertical": "Household & Personal Products",
+   "rank": 66
+  },
+  {
+   "n": "Mizuho Financial",
+   "vertical": "Banking",
+   "rank": 67
+  },
+  {
+   "n": "RTX",
+   "vertical": "Aerospace & Defense",
+   "rank": 68
+  },
+  {
+   "n": "Home Depot",
+   "vertical": "Retailing",
+   "rank": 69
+  },
+  {
+   "n": "HDFC Bank",
+   "vertical": "Banking",
+   "rank": 70
+  },
+  {
+   "n": "Contemporary Amperex Technology",
+   "vertical": "Capital Goods",
+   "rank": 71
+  },
+  {
+   "n": "Eli Lilly",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 71
+  },
+  {
+   "n": "Zurich Insurance Group",
+   "vertical": "Insurance",
+   "rank": 73
+  },
+  {
+   "n": "Commonwealth Bank",
+   "vertical": "Banking",
+   "rank": 74
+  },
+  {
+   "n": "Itaú Unibanco Holding",
+   "vertical": "Banking",
+   "rank": 75
+  },
+  {
+   "n": "Roche Holding",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 75
+  },
+  {
+   "n": "IBM",
+   "vertical": "IT Software & Services",
+   "rank": 78
+  },
+  {
+   "n": "Chubb",
+   "vertical": "Insurance",
+   "rank": 79
+  },
+  {
+   "n": "BMO",
+   "vertical": "Banking",
+   "rank": 80
+  },
+  {
+   "n": "Credit Agricole",
+   "vertical": "Banking",
+   "rank": 81
+  },
+  {
+   "n": "Hon Hai Precision",
+   "vertical": "Technology Hardware & Equipment",
+   "rank": 82
+  },
+  {
+   "n": "Cisco Systems",
+   "vertical": "IT Software & Services",
+   "rank": 83
+  },
+  {
+   "n": "Sinopec",
+   "vertical": "Oil & Gas Operations",
+   "rank": 84
+  },
+  {
+   "n": "CNOOC",
+   "vertical": "Oil & Gas Operations",
+   "rank": 85
+  },
+  {
+   "n": "Costco Wholesale",
+   "vertical": "Retailing",
+   "rank": 87
+  },
+  {
+   "n": "Merck & Co.",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 88
+  },
+  {
+   "n": "Micron Technology",
+   "vertical": "Semiconductors",
+   "rank": 88
+  },
+  {
+   "n": "PepsiCo",
+   "vertical": "Food, Drink & Tobacco",
+   "rank": 90
+  },
+  {
+   "n": "Pfizer",
+   "vertical": "Drugs & Biotechnology",
+   "rank": 91
+  },
+  {
+   "n": "Bank of Nova Scotia",
+   "vertical": "Banking",
+   "rank": 92
+  },
+  {
+   "n": "Anheuser-Busch InBev",
+   "vertical": "Food, Drink & Tobacco",
+   "rank": 93
+  },
+  {
+   "n": "CITIC",
+   "vertical": "Business Services & Supplies",
+   "rank": 94
+  },
+  {
+   "n": "NTT",
+   "vertical": "Telecommunications Services",
+   "rank": 95
+  },
+  {
+   "n": "Tesla",
+   "vertical": "Automotive",
+   "rank": 96
+  },
+  {
+   "n": "Airbus",
+   "vertical": "Aerospace & Defense",
+   "rank": 97
+  },
+  {
+   "n": "UniCredit",
+   "vertical": "Banking",
+   "rank": 97
+  },
+  {
+   "n": "Canadian Imperial Bank",
+   "vertical": "Banking",
+   "rank": 99
+  },
+  {
+   "n": "Mitsubishi Corporation",
+   "vertical": "Trading Companies",
+   "rank": 100
+  }
+ ]
+}
