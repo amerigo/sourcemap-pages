@@ -92,7 +92,7 @@ BODY = r"""
       </div>
       <p class="count" id="count" role="status"></p>
       <div class="detail" id="detail" hidden tabindex="-1"></div>
-      <noscript><p>Scored so far: Hyundai Motor, Toyota Motor and Volkswagen Group, in the Automotive vertical. The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
+      <noscript><p>Scored so far: BMW Group, Hyundai Motor, Toyota Motor and Volkswagen Group, in the Automotive vertical. The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
     </section>
 
     <section class="block method" aria-labelledby="h-method">
@@ -269,7 +269,7 @@ function openDetail(name) {
     ? (c.rated ? `Quartile and grade pending: ${c.peers} of ${D.min_peers} ${esc(c.vertical)} companies scored` : "Not enough public information for a grade")
     : `${gradeCell(c)} ${ORD[c.q]} quartile of ${c.peers} ${esc(c.vertical)} companies`;
   $("detail").innerHTML = `<h3>${esc(c.n)}</h3>
-    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span>Average ${c.avg.toFixed(1)} of 4</span>`}<span>${esc(D.list)} rank ${c.rank}</span><span>Reviewed ${esc(fmt(c.reviewed))}</span></p>`
+    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span>Average ${c.avg.toFixed(1)} of 4</span>`}${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>`
     + c.sc.map((v, j) => `<div class="drow"><b class="s" style="${v == null ? "" : `background:${SHADE[v]};color:${v >= 3 ? "#FFFFFF" : "#12213F"}`}">${v == null ? "n/a" : v}</b><b>${esc(dims[j])}</b><span class="note">${esc(c.notes[j])}</span></div>`).join("")
     + `<p class="docs">Documents: ` + c.src.map((s) => `<a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a> (${esc(fmt(s[2]))})`).join(" · ") + `</p>
     <div class="actions"><button type="button" class="mini" data-track="${esc(c.n)}">Track ${esc(c.n)}</button><button type="button" class="mini" data-fix="${esc(c.n)}">Request a correction</button></div>`;

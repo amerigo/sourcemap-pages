@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-10",
  "min_dims": 6,
- "min_peers": 4,
+ "min_peers": 8,
  "dims": [
   "Scope 1 and 2 targets",
   "Scope 3",
@@ -24,8 +24,40 @@
  "list": "Forbes Global 2000, 2026",
  "scored": [
   {
+   "n": "BMW Group",
+   "vertical": "Automotive",
+   "rank": null,
+   "reviewed": "2026-12-10",
+   "sc": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    2
+   ],
+   "notes": [
+    "Target to cut Scope 1 and 2 emissions 46.2% by 2030 against 2019 (pp. 122, 128). 811,420 tons of CO2e in 2025, down 3.1% from 2024 (p. 127). The Science Based Targets initiative validated the earlier relative targets in 2020 and has not yet validated the absolute targets (p. 122).",
+    "Scope 3 total of 127.5 million tons of CO2e in 2025 (p. 128). Target of 108.0 million tons by 2030, a 27.5% cut against 2019, covering more than 93% of Scope 3 emissions (pp. 122, 123).",
+    "All external electricity for production at the plants has come from renewable sources since 2020 (p. 135). Renewables were 49.4% of total energy consumption in 2025 (p. 136).",
+    "Supply chain due diligence process with a yearly effectiveness review (pp. 184, 185). 27 notifications of potential violations in 2025. 10 were resolved and none was found justified (pp. 186, 187).",
+    "7,891 supplier sites assessed online and 102 inspected on site in 2025. 36 closure assessments, of which 32 confirmed that all priority findings were remedied (pp. 185, 186).",
+    "Targets to cut potable water withdrawal and waste for disposal per vehicle 25% by 2030 against 2016. 1.62 cubic meters of water and 1.85 kilograms of waste per vehicle in 2025 (pp. 141, 155).",
+    "Sustainability statement under the European Sustainability Reporting Standards. PricewaterhouseCoopers gave limited assurance on the statement and reasonable assurance on selected disclosures, including the emission targets (pp. 372 to 375).",
+    "Conflict minerals traced to the smelter with Responsible Minerals Initiative tools. Member of the Initiative for Responsible Mining Assurance. Projects on cobalt, lithium, mica, natural rubber and nickel (pp. 186, 187). No smelter count or audit figures found."
+   ],
+   "src": [
+    [
+     "BMW Group Report 2025",
+     "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf",
+     "2026-03-12"
+    ]
+   ]
+  },
+  {
    "n": "Hyundai Motor",
-   "country": "South Korea",
    "vertical": "Automotive",
    "rank": 75,
    "reviewed": "2026-12-10",
@@ -59,7 +91,6 @@
   },
   {
    "n": "Toyota Motor",
-   "country": "Japan",
    "vertical": "Automotive",
    "rank": 17,
    "reviewed": "2026-12-10",
@@ -93,7 +124,6 @@
   },
   {
    "n": "Volkswagen Group",
-   "country": "Germany",
    "vertical": "Automotive",
    "rank": 86,
    "reviewed": "2026-12-10",
@@ -103,8 +133,8 @@
     3,
     3,
     3,
-    1,
     2,
+    null,
     2
    ],
    "notes": [
@@ -113,8 +143,8 @@
     "74.5% of electricity from renewable sources in 2025. Target of 100% renewable purchased electricity by 2030 for most sites.",
     "Risk-based due diligence for all direct suppliers. 180 reports to the supply chain grievance mechanism in 2025. Forced labor working group formed in 2024, with first results expected in 2026.",
     "16,218 direct suppliers had a sustainability rating in 2025, and 87% of purchasing volume had a positive rating. 144 audits.",
-    "Waste per vehicle is tracked with no numeric target found. The water chapter was not read, so this score may be low.",
-    "The European Sustainability Reporting Standards were applied in full. The auditor's report was not read, so this score may be low.",
+    "2.55 million tons of waste in 2025, of which 2.34 million went to recovery. No numeric waste target found. The water chapter was not read.",
+    "The European Sustainability Reporting Standards were applied in full. The auditor's report was not read, so this dimension is not assessed.",
     "18 priority raw materials, including cobalt, lithium and the conflict minerals, managed under a system based on the OECD guidance. No smelter, audit or mine figures found in the pages read."
    ],
    "src": [
@@ -144,583 +174,486 @@
  "queued": [
   {
    "n": "JPMorgan Chase",
-   "country": "United States",
    "vertical": "Banking",
    "rank": 1
   },
   {
    "n": "Amazon",
-   "country": "United States",
    "vertical": "Retail and Wholesale",
    "rank": 2
   },
   {
    "n": "Berkshire Hathaway",
-   "country": "United States",
    "vertical": "Insurance",
    "rank": 3
   },
   {
    "n": "Alphabet",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 4
   },
   {
    "n": "Saudi Aramco",
-   "country": "Saudi Arabia",
    "vertical": "Oil & Gas Operations",
    "rank": 5
   },
   {
    "n": "ICBC",
-   "country": "China",
    "vertical": "Banking",
    "rank": 6
   },
   {
    "n": "Bank of America",
-   "country": "United States",
    "vertical": "Banking",
    "rank": 7
   },
   {
    "n": "Microsoft",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 7
   },
   {
    "n": "China Construction Bank",
-   "country": "China",
    "vertical": "Banking",
    "rank": 9
   },
   {
    "n": "Agricultural Bank of China",
-   "country": "China",
    "vertical": "Banking",
    "rank": 10
   },
   {
    "n": "Apple",
-   "country": "United States",
    "vertical": "Technology Hardware & Equipment",
    "rank": 11
   },
   {
    "n": "Bank of China",
-   "country": "China",
    "vertical": "Banking",
    "rank": 12
   },
   {
    "n": "HSBC Holdings",
-   "country": "United Kingdom",
    "vertical": "Banking",
    "rank": 13
   },
   {
    "n": "ExxonMobil",
-   "country": "United States",
    "vertical": "Oil & Gas Operations",
    "rank": 14
   },
   {
    "n": "Samsung Electronics",
-   "country": "South Korea",
    "vertical": "Technology Hardware & Equipment",
    "rank": 15
   },
   {
    "n": "Meta Platforms",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 16
   },
   {
    "n": "Citigroup",
-   "country": "United States",
    "vertical": "Banking",
    "rank": 18
   },
   {
    "n": "Goldman Sachs Group",
-   "country": "United States",
    "vertical": "Diversified Financials",
    "rank": 19
   },
   {
    "n": "Wells Fargo",
-   "country": "United States",
    "vertical": "Banking",
    "rank": 20
   },
   {
    "n": "Morgan Stanley",
-   "country": "United States",
    "vertical": "Diversified Financials",
    "rank": 21
   },
   {
    "n": "PetroChina",
-   "country": "China",
    "vertical": "Oil & Gas Operations",
    "rank": 22
   },
   {
    "n": "Walmart",
-   "country": "United States",
    "vertical": "Retailing",
    "rank": 23
   },
   {
    "n": "Royal Bank of Canada",
-   "country": "Canada",
    "vertical": "Banking",
    "rank": 24
   },
   {
    "n": "Santander",
-   "country": "Spain",
    "vertical": "Banking",
    "rank": 25
   },
   {
    "n": "Ping An Insurance Group",
-   "country": "China",
    "vertical": "Insurance",
    "rank": 26
   },
   {
    "n": "NVIDIA",
-   "country": "United States",
    "vertical": "Semiconductors",
    "rank": 27
   },
   {
    "n": "Shell",
-   "country": "United Kingdom",
    "vertical": "Oil & Gas Operations",
    "rank": 28
   },
   {
    "n": "UnitedHealth Group",
-   "country": "United States",
    "vertical": "Drugs & Biotechnology",
    "rank": 29
   },
   {
    "n": "Mitsubishi UFJ Financial",
-   "country": "Japan",
    "vertical": "Banking",
    "rank": 30
   },
   {
    "n": "Taiwan Semiconductor",
-   "country": "Taiwan",
    "vertical": "Semiconductors",
    "rank": 31
   },
   {
    "n": "Allianz",
-   "country": "Germany",
    "vertical": "Insurance",
    "rank": 32
   },
   {
    "n": "Tencent Holdings",
-   "country": "China",
    "vertical": "IT Software & Services",
    "rank": 33
   },
   {
    "n": "TD Bank Group",
-   "country": "Canada",
    "vertical": "Banking",
    "rank": 34
   },
   {
    "n": "Chevron",
-   "country": "United States",
    "vertical": "Oil & Gas Operations",
    "rank": 35
   },
   {
    "n": "China Mobile",
-   "country": "Hong Kong",
    "vertical": "Telecommunications Services",
    "rank": 36
   },
   {
    "n": "BNP Paribas",
-   "country": "France",
    "vertical": "Banking",
    "rank": 37
   },
   {
    "n": "Verizon Communications",
-   "country": "United States",
    "vertical": "Telecommunications Services",
    "rank": 38
   },
   {
    "n": "AT&T",
-   "country": "United States",
    "vertical": "Telecommunications Services",
    "rank": 39
   },
   {
    "n": "TotalEnergies",
-   "country": "France",
    "vertical": "Oil & Gas Operations",
    "rank": 40
   },
   {
    "n": "Alibaba Group",
-   "country": "China",
    "vertical": "Retailing",
    "rank": 41
   },
   {
    "n": "China Merchants Bank",
-   "country": "China",
    "vertical": "Banking",
    "rank": 42
   },
   {
    "n": "Johnson & Johnson",
-   "country": "United States",
    "vertical": "Drugs & Biotechnology",
    "rank": 43
   },
   {
    "n": "BBVA",
-   "country": "Spain",
    "vertical": "Banking",
    "rank": 44
   },
   {
    "n": "Deutsche Telekom",
-   "country": "Germany",
    "vertical": "Telecommunications Services",
    "rank": 45
   },
   {
    "n": "UBS",
-   "country": "Switzerland",
    "vertical": "Diversified Financials",
    "rank": 46
   },
   {
    "n": "China Life Insurance",
-   "country": "China",
    "vertical": "Insurance",
    "rank": 47
   },
   {
    "n": "SK Hynix",
-   "country": "South Korea",
    "vertical": "Semiconductors",
    "rank": 48
   },
   {
    "n": "Sumitomo Mitsui Financial",
-   "country": "Japan",
    "vertical": "Banking",
    "rank": 49
   },
   {
    "n": "American Express",
-   "country": "United States",
    "vertical": "Business Services & Supplies",
    "rank": 50
   },
   {
    "n": "AXA Group",
-   "country": "France",
    "vertical": "Insurance",
    "rank": 51
   },
   {
    "n": "Oracle",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 52
   },
   {
    "n": "Broadcom",
-   "country": "United States",
    "vertical": "Semiconductors",
    "rank": 53
   },
   {
    "n": "SoftBank",
-   "country": "Japan",
    "vertical": "Telecommunications Services",
    "rank": 54
   },
   {
    "n": "Reliance Industries",
-   "country": "India",
    "vertical": "Oil & Gas Operations",
    "rank": 55
   },
   {
    "n": "Walt Disney",
-   "country": "United States",
    "vertical": "Media",
    "rank": 56
   },
   {
    "n": "LVMH",
-   "country": "France",
    "vertical": "Household & Personal Products",
    "rank": 57
   },
   {
    "n": "Bank of Communications",
-   "country": "China",
    "vertical": "Banking",
    "rank": 58
   },
   {
    "n": "Nestlé",
-   "country": "Switzerland",
    "vertical": "Food, Drink & Tobacco",
    "rank": 59
   },
   {
    "n": "Postal Savings Bank of China",
-   "country": "China",
    "vertical": "Banking",
    "rank": 60
   },
   {
    "n": "Siemens",
-   "country": "Germany",
    "vertical": "Capital Goods",
    "rank": 61
   },
   {
    "n": "State Bank of India",
-   "country": "India",
    "vertical": "Banking",
    "rank": 62
   },
   {
    "n": "Petrobras",
-   "country": "Brazil",
    "vertical": "Oil & Gas Operations",
    "rank": 63
   },
   {
    "n": "Comcast",
-   "country": "United States",
    "vertical": "Media",
    "rank": 64
   },
   {
    "n": "Intesa Sanpaolo",
-   "country": "Italy",
    "vertical": "Insurance",
    "rank": 64
   },
   {
    "n": "Procter & Gamble",
-   "country": "United States",
    "vertical": "Household & Personal Products",
    "rank": 66
   },
   {
    "n": "Mizuho Financial",
-   "country": "Japan",
    "vertical": "Banking",
    "rank": 67
   },
   {
    "n": "RTX",
-   "country": "United States",
    "vertical": "Aerospace & Defense",
    "rank": 68
   },
   {
    "n": "Home Depot",
-   "country": "United States",
    "vertical": "Retailing",
    "rank": 69
   },
   {
    "n": "HDFC Bank",
-   "country": "India",
    "vertical": "Banking",
    "rank": 70
   },
   {
    "n": "Contemporary Amperex Technology",
-   "country": "China",
    "vertical": "Capital Goods",
    "rank": 71
   },
   {
    "n": "Eli Lilly",
-   "country": "United States",
    "vertical": "Drugs & Biotechnology",
    "rank": 71
   },
   {
    "n": "Zurich Insurance Group",
-   "country": "Switzerland",
    "vertical": "Insurance",
    "rank": 73
   },
   {
    "n": "Commonwealth Bank",
-   "country": "Australia",
    "vertical": "Banking",
    "rank": 74
   },
   {
    "n": "Itaú Unibanco Holding",
-   "country": "Brazil",
    "vertical": "Banking",
    "rank": 75
   },
   {
    "n": "Roche Holding",
-   "country": "Switzerland",
    "vertical": "Drugs & Biotechnology",
    "rank": 75
   },
   {
    "n": "IBM",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 78
   },
   {
    "n": "Chubb",
-   "country": "Switzerland",
    "vertical": "Insurance",
    "rank": 79
   },
   {
    "n": "BMO",
-   "country": "Canada",
    "vertical": "Banking",
    "rank": 80
   },
   {
    "n": "Credit Agricole",
-   "country": "France",
    "vertical": "Banking",
    "rank": 81
   },
   {
    "n": "Hon Hai Precision",
-   "country": "Taiwan",
    "vertical": "Technology Hardware & Equipment",
    "rank": 82
   },
   {
    "n": "Cisco Systems",
-   "country": "United States",
    "vertical": "IT Software & Services",
    "rank": 83
   },
   {
    "n": "Sinopec",
-   "country": "China",
    "vertical": "Oil & Gas Operations",
    "rank": 84
   },
   {
    "n": "CNOOC",
-   "country": "Hong Kong",
    "vertical": "Oil & Gas Operations",
    "rank": 85
   },
   {
    "n": "Costco Wholesale",
-   "country": "United States",
    "vertical": "Retailing",
    "rank": 87
   },
   {
    "n": "Merck & Co.",
-   "country": "United States",
    "vertical": "Drugs & Biotechnology",
    "rank": 88
   },
   {
    "n": "Micron Technology",
-   "country": "United States",
    "vertical": "Semiconductors",
    "rank": 88
   },
   {
    "n": "PepsiCo",
-   "country": "United States",
    "vertical": "Food, Drink & Tobacco",
    "rank": 90
   },
   {
    "n": "Pfizer",
-   "country": "United States",
    "vertical": "Drugs & Biotechnology",
    "rank": 91
   },
   {
    "n": "Bank of Nova Scotia",
-   "country": "Canada",
    "vertical": "Banking",
    "rank": 92
   },
   {
    "n": "Anheuser-Busch InBev",
-   "country": "Belgium",
    "vertical": "Food, Drink & Tobacco",
    "rank": 93
   },
   {
    "n": "CITIC",
-   "country": "China",
    "vertical": "Business Services & Supplies",
    "rank": 94
   },
   {
    "n": "NTT",
-   "country": "Japan",
    "vertical": "Telecommunications Services",
    "rank": 95
   },
   {
    "n": "Tesla",
-   "country": "United States",
    "vertical": "Automotive",
    "rank": 96
   },
   {
    "n": "Airbus",
-   "country": "Netherlands",
    "vertical": "Aerospace & Defense",
    "rank": 97
   },
   {
    "n": "UniCredit",
-   "country": "Italy",
    "vertical": "Banking",
    "rank": 97
   },
   {
    "n": "Canadian Imperial Bank",
-   "country": "Canada",
    "vertical": "Banking",
    "rank": 99
   },
   {
    "n": "Mitsubishi Corporation",
-   "country": "Japan",
    "vertical": "Trading Companies",
    "rank": 100
   }

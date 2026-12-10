@@ -14,7 +14,8 @@ import json
 import pathlib
 
 MIN_DIMS = 6          # scored dimensions a company needs before it is rated
-MIN_PEERS = 4         # rated companies a vertical needs before quartiles and grades are shown
+MIN_PEERS = 8         # rated companies a vertical needs before quartiles and grades are shown.
+                      # With 4 peers a tie or a 0.1 difference decided an F, so the bar is 8.
 
 COMMON_DIMS = ["Scope 1 and 2 targets", "Scope 3", "Renewable electricity", "Human rights",
                "Supplier assessments", "Water and waste", "Disclosure and assurance"]
@@ -33,6 +34,21 @@ SCALE = [
 ]
 
 SCORED = [
+    dict(
+        n="BMW Group", country="Germany", vertical="Automotive", rank=None, reviewed="2026-12-10",
+        sc=[3, 3, 3, 3, 3, 3, 4, 2],
+        notes=[
+            "Target to cut Scope 1 and 2 emissions 46.2% by 2030 against 2019 (pp. 122, 128). 811,420 tons of CO2e in 2025, down 3.1% from 2024 (p. 127). The Science Based Targets initiative validated the earlier relative targets in 2020 and has not yet validated the absolute targets (p. 122).",
+            "Scope 3 total of 127.5 million tons of CO2e in 2025 (p. 128). Target of 108.0 million tons by 2030, a 27.5% cut against 2019, covering more than 93% of Scope 3 emissions (pp. 122, 123).",
+            "All external electricity for production at the plants has come from renewable sources since 2020 (p. 135). Renewables were 49.4% of total energy consumption in 2025 (p. 136).",
+            "Supply chain due diligence process with a yearly effectiveness review (pp. 184, 185). 27 notifications of potential violations in 2025. 10 were resolved and none was found justified (pp. 186, 187).",
+            "7,891 supplier sites assessed online and 102 inspected on site in 2025. 36 closure assessments, of which 32 confirmed that all priority findings were remedied (pp. 185, 186).",
+            "Targets to cut potable water withdrawal and waste for disposal per vehicle 25% by 2030 against 2016. 1.62 cubic meters of water and 1.85 kilograms of waste per vehicle in 2025 (pp. 141, 155).",
+            "Sustainability statement under the European Sustainability Reporting Standards. PricewaterhouseCoopers gave limited assurance on the statement and reasonable assurance on selected disclosures, including the emission targets (pp. 372 to 375).",
+            "Conflict minerals traced to the smelter with Responsible Minerals Initiative tools. Member of the Initiative for Responsible Mining Assurance. Projects on cobalt, lithium, mica, natural rubber and nickel (pp. 186, 187). No smelter count or audit figures found.",
+        ],
+        src=[["BMW Group Report 2025", "https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf", "2026-03-12"]],
+    ),
     dict(
         n="Hyundai Motor", country="South Korea", vertical="Automotive", rank=75, reviewed="2026-12-10",
         sc=[4, 4, 3, 3, 3, 2, 4, 3],
@@ -65,15 +81,15 @@ SCORED = [
     ),
     dict(
         n="Volkswagen Group", country="Germany", vertical="Automotive", rank=86, reviewed="2026-12-10",
-        sc=[4, 4, 3, 3, 3, 1, 2, 2],
+        sc=[4, 4, 3, 3, 3, 2, None, 2],
         notes=[
             "Target to cut Scope 1 and 2 emissions from production 50.4% by 2030 against 2018, validated by the Science Based Targets initiative on a 1.5 degree pathway. 60% achieved by the end of 2025.",
             "All 15 Scope 3 categories reported, 883.7 million tons of CO2e in 2025. Target to cut use-phase emissions per kilometer 30% by 2030 against 2018, validated by the Science Based Targets initiative.",
             "74.5% of electricity from renewable sources in 2025. Target of 100% renewable purchased electricity by 2030 for most sites.",
             "Risk-based due diligence for all direct suppliers. 180 reports to the supply chain grievance mechanism in 2025. Forced labor working group formed in 2024, with first results expected in 2026.",
             "16,218 direct suppliers had a sustainability rating in 2025, and 87% of purchasing volume had a positive rating. 144 audits.",
-            "Waste per vehicle is tracked with no numeric target found. The water chapter was not read, so this score may be low.",
-            "The European Sustainability Reporting Standards were applied in full. The auditor's report was not read, so this score may be low.",
+            "2.55 million tons of waste in 2025, of which 2.34 million went to recovery. No numeric waste target found. The water chapter was not read.",
+            "The European Sustainability Reporting Standards were applied in full. The auditor's report was not read, so this dimension is not assessed.",
             "18 priority raw materials, including cobalt, lithium and the conflict minerals, managed under a system based on the OECD guidance. No smelter, audit or mine figures found in the pages read.",
         ],
         src=[
@@ -194,6 +210,7 @@ VERTICAL_OF = {f: v for v, d in VERTICALS.items() for f in d["forbes"]}
 
 def main():
     scored = {c["n"] for c in SCORED}
+    ranked = {c["n"] for c in SCORED if c["rank"]}
     for c in SCORED:
         assert len(c["sc"]) == 8 and len(c["notes"]) == 8, c["n"]
         assert all(s is None or 0 <= s <= 4 for s in c["sc"]), c["n"]
@@ -202,13 +219,14 @@ def main():
     for line in TOP100.splitlines():
         rank, name, country, industry = line.split("|")
         if name not in scored:
-            queued.append(dict(n=name, country=country, vertical=VERTICAL_OF.get(industry, industry), rank=int(rank)))
-    missing = scored - {l.split("|")[1] for l in TOP100.splitlines()}
+            queued.append(dict(n=name, vertical=VERTICAL_OF.get(industry, industry), rank=int(rank)))
+    missing = ranked - {l.split("|")[1] for l in TOP100.splitlines()}
     assert not missing, f"Scored companies missing from the list: {missing}"
     out = dict(
         updated=max(c["reviewed"] for c in SCORED), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=COMMON_DIMS, verticals={v: d["dim"] for v, d in VERTICALS.items()}, scale=SCALE,
-        list="Forbes Global 2000, 2026", scored=SCORED, queued=queued,
+        list="Forbes Global 2000, 2026",
+        scored=[{k: v for k, v in c.items() if k != "country"} for c in SCORED], queued=queued,
     )
     path = pathlib.Path(__file__).resolve().parent.parent / "site/esg-scores/companies.json"
     path.parent.mkdir(parents=True, exist_ok=True)
