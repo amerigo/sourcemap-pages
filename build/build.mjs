@@ -706,4 +706,8 @@ if (company.length) llms += `## Company\n\n${company.map(llmLine).join("\n")}\n\
 if (posts.length) llms += `## Posts\n\n${posts.slice(0, 30).map(llmLine).join("\n")}\n`;
 write("/llms.txt", llms);
 
+// Reminder: the Free ESG Scorecard is closed to search engines while its scores are under review.
+if (/name="robots" content="noindex/.test(fs.readFileSync(path.join(ROOT, "site/esg-scores/index.html"), "utf8"))) {
+  console.warn(`${site.launched ? "WARNING: the site is launched, but " : "Note: "}/esg-scores/ is set to noindex. Before go-live, replace the robots tag in scripts/esg_page_template.py and remove the X-Robots-Tag rule in netlify.toml.`);
+}
 console.log(`Built ${pages.length} pages and ${posts.length} posts into _site/ for ${BASE} (launched: ${site.launched}). Accessibility checks passed.`);
