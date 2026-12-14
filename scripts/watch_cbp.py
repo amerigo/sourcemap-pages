@@ -48,7 +48,8 @@ def read_feed(xml_text, today, curated_titles):
             day = email.utils.parsedate_to_datetime(item.findtext("pubDate") or "").date()
         except (TypeError, ValueError):
             continue
-        if (today - day).days > DAYS or title.lower() in curated_titles:
+        # A curated title can drop the "CSMS # 12345 - " prefix, so match it anywhere in the feed title.
+        if (today - day).days > DAYS or any(t and t in title.lower() for t in curated_titles):
             continue
         hits = matches(title + " " + desc)
         if hits:
