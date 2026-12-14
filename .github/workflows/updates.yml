@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -41,6 +42,13 @@ jobs:
 
       - name: Fetch EUR-Lex documents
         run: python scripts/fetch_eu_updates.py site/eu-supply-chain-rules/updates.json
+
+      - name: Check CBP CSMS messages
+        # CSMS guidance is not in the Federal Register. New relevant messages open a GitHub issue to review.
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/watch_cbp.py
 
       - name: Save the update lists
         run: |
