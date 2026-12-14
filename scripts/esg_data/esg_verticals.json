@@ -13,10 +13,12 @@
   ]
  },
  "Banking": {
-  "forbes": []
+  "forbes": [],
+  "traceability": false
  },
  "Business Services & Supplies": {
-  "forbes": []
+  "forbes": [],
+  "traceability": false
  },
  "Capital Goods": {
   "forbes": []
@@ -33,7 +35,8 @@
   "forbes": []
  },
  "Diversified Financials": {
-  "forbes": []
+  "forbes": [],
+  "traceability": false
  },
  "Drugs & Biotechnology": {
   "forbes": []
@@ -58,12 +61,14 @@
   "forbes": []
  },
  "IT Software & Services": {
-  "forbes": []
+  "forbes": [],
+  "traceability": false
  },
  "Insurance": {
   "forbes": [
    "Banking and Financial Services"
-  ]
+  ],
+  "traceability": false
  },
  "Materials": {
   "forbes": []
