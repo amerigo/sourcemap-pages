@@ -1,0 +1,84 @@
+---
+title: Report a concern
+description: Report a human rights or environmental concern about Sourcemap's operations or supply chain. You do not have to give your name.
+---
+<style>
+.concern .lang{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.concern .lang button{font:inherit;padding:6px 12px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.concern .lang button[aria-pressed=true]{background:#12213F;color:#fff;border-color:#12213F}
+.concern form{max-width:720px}
+.concern label{display:block;font-weight:700;margin:18px 0 6px}
+.concern input[type=text],.concern select,.concern textarea{width:100%;box-sizing:border-box;font:inherit;padding:10px;border:1px solid #55617A;background:#fff;color:#12213F}
+.concern textarea{min-height:160px}
+.concern .check{font-weight:400;display:flex;gap:10px;align-items:flex-start}
+.concern .check input{margin-top:5px}
+.concern button[type=submit]{font:inherit;font-weight:700;margin-top:22px;padding:12px 22px;border:0;background:#12213F;color:#fff;cursor:pointer}
+.concern .hp{position:absolute;left:-9999px}
+</style>
+<section class="hero">
+  <h1 data-t="h1">Report a concern</h1>
+</section>
+
+<section class="block concern">
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en" aria-pressed="true">English</button>
+    <button type="button" data-l="de" aria-pressed="false" lang="de">Deutsch</button>
+    <button type="button" data-l="fr" aria-pressed="false" lang="fr">Français</button>
+    <button type="button" data-l="es" aria-pressed="false" lang="es">Español</button>
+  </div>
+  <p data-t="intro">Use this form to report a human rights or environmental concern in the operations or supply chain of Sourcemap. Anyone can use it: workers, community members and others.</p>
+  <p data-t="p1">You do not have to give your name.</p>
+
+  <form name="complaint" method="POST" data-netlify="true" netlify-honeypot="website" action="/report-a-concern/#sent">
+    <input type="hidden" name="form-name" value="complaint">
+    <input type="hidden" name="language" id="concern-language" value="en">
+    <p class="hp"><label for="concern-website">Leave this field empty</label><input type="text" id="concern-website" name="website" tabindex="-1" autocomplete="off"></p>
+
+    <label for="concern-what" data-t="what">What happened?</label>
+    <textarea id="concern-what" name="what_happened" required maxlength="6000"></textarea>
+
+    <label for="concern-where" data-t="where">Where did it happen? Name the company, site, town and country if you can.</label>
+    <input type="text" id="concern-where" name="where" maxlength="300">
+
+    <label for="concern-when" data-t="when">When did it happen, or is it still happening?</label>
+    <input type="text" id="concern-when" name="when" maxlength="200">
+
+    <label for="concern-who" data-t="who">How are you connected to this?</label>
+    <select id="concern-who" name="relationship">
+      <option value="worker" data-t="o1">I work there</option>
+      <option value="community" data-t="o2">I live nearby</option>
+      <option value="organization" data-t="o3">I represent an organization or union</option>
+      <option value="other" data-t="o4">Other</option>
+    </select>
+
+    <label for="concern-contact" data-t="contact">How can we reach you? Optional. Leave empty to stay anonymous.</label>
+    <input type="text" id="concern-contact" name="contact" maxlength="200" autocomplete="off">
+
+    <label class="check" for="concern-consent"><input type="checkbox" id="concern-consent" name="consent" value="yes" required> <span data-t="consent">I agree that Sourcemap may use this report to look into the concern.</span></label>
+
+    <button type="submit" data-t="send">Send report</button>
+    <p class="small" data-t="note">If someone is in immediate danger, contact the local emergency services first.</p>
+    <p class="small">Sourcemap, Inc. is the controller of the information in your report. Netlify stores the report for Sourcemap. See the <a href="https://www.sourcemap.com/privacy-policy" rel="noopener">privacy policy</a>.</p>
+  </form>
+  <p id="sent" data-t="sent" role="status" hidden>Thank you. Your report has been received.</p>
+</section>
+<script>
+var T = {
+ de: {h1:"Ein Anliegen melden", intro:"Mit diesem Formular können Sie ein menschenrechtliches oder umweltbezogenes Anliegen im Geschäftsbereich oder in der Lieferkette von Sourcemap melden. Jede Person kann es nutzen: Beschäftigte, Anwohnerinnen und Anwohner und andere.", p1:"Sie müssen Ihren Namen nicht angeben.", what:"Was ist geschehen?", where:"Wo ist es geschehen? Nennen Sie wenn möglich Unternehmen, Standort, Ort und Land.", when:"Wann ist es geschehen, oder dauert es an?", who:"In welcher Beziehung stehen Sie dazu?", o1:"Ich arbeite dort", o2:"Ich wohne in der Nähe", o3:"Ich vertrete eine Organisation oder Gewerkschaft", o4:"Sonstiges", contact:"Wie können wir Sie erreichen? Freiwillig. Lassen Sie das Feld leer, um anonym zu bleiben.", consent:"Ich bin einverstanden, dass Sourcemap diese Meldung zur Prüfung des Anliegens verwendet.", send:"Meldung senden", note:"Wenn jemand in unmittelbarer Gefahr ist, wenden Sie sich zuerst an den örtlichen Notruf.", sent:"Vielen Dank. Ihre Meldung ist eingegangen."},
+ fr: {h1:"Signaler un problème", intro:"Ce formulaire permet de signaler un problème lié aux droits humains ou à l'environnement dans les activités ou la chaîne d'approvisionnement de Sourcemap. Toute personne peut l'utiliser : salariés, riverains et autres.", p1:"Vous n'êtes pas obligé de donner votre nom.", what:"Que s'est-il passé ?", where:"Où cela s'est-il passé ? Indiquez si possible l'entreprise, le site, la ville et le pays.", when:"Quand cela s'est-il passé, ou cela continue-t-il ?", who:"Quel est votre lien avec cette situation ?", o1:"J'y travaille", o2:"J'habite à proximité", o3:"Je représente une organisation ou un syndicat", o4:"Autre", contact:"Comment vous joindre ? Facultatif. Laissez vide pour rester anonyme.", consent:"J'accepte que Sourcemap utilise ce signalement pour examiner le problème.", send:"Envoyer le signalement", note:"Si une personne est en danger immédiat, contactez d'abord les services d'urgence locaux.", sent:"Merci. Votre signalement a bien été reçu."},
+ es: {h1:"Informar de un problema", intro:"Use este formulario para informar de un problema de derechos humanos o ambiental en las operaciones o la cadena de suministro de Sourcemap. Cualquier persona puede usarlo: trabajadores, vecinos y otros.", p1:"No tiene que dar su nombre.", what:"¿Qué ocurrió?", where:"¿Dónde ocurrió? Indique la empresa, el centro, la localidad y el país si puede.", when:"¿Cuándo ocurrió, o sigue ocurriendo?", who:"¿Cuál es su relación con el caso?", o1:"Trabajo allí", o2:"Vivo cerca", o3:"Represento a una organización o sindicato", o4:"Otra", contact:"¿Cómo podemos contactarle? Opcional. Déjelo vacío para mantener el anonimato.", consent:"Acepto que Sourcemap use este informe para examinar el problema.", send:"Enviar informe", note:"Si alguien está en peligro inmediato, contacte primero con los servicios de emergencia locales.", sent:"Gracias. Hemos recibido su informe."}
+};
+var EN = {};
+document.querySelectorAll("[data-t]").forEach(function (el) { EN[el.dataset.t] = el.textContent; });
+T.en = EN;
+document.querySelectorAll(".lang button").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var l = b.dataset.l;
+    document.documentElement.lang = l;
+    document.getElementById("concern-language").value = l;
+    document.querySelectorAll(".lang button").forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+    document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = T[l][el.dataset.t] || EN[el.dataset.t]; });
+  });
+});
+if (location.hash === "#sent") { document.querySelector(".concern form").hidden = true; document.getElementById("sent").hidden = false; }
+</script>
