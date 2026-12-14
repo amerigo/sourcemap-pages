@@ -11,7 +11,7 @@ logo = re.search(r'<header class="site">[\s\S]*?(<img [^>]*>)', T).group(1)
 services = re.search(r'<section class="block" aria-labelledby="h-svc">[\s\S]*?</section>', T).group(0)
 privacy = re.findall(r"<p>(Sourcemap, Inc\. is the controller[\s\S]*?)</p>\s*<p>(Google \(Forms[\s\S]*?)</p>\s*<p>(We keep your details[\s\S]*?)</p>", T)[0]
 
-TITLE = "Sourcemap | ESG scores for the world's largest companies"
+TITLE = "Sourcemap | Free ESG Scorecard"
 DESC = ("Sourcemap scores large public companies on eight ESG dimensions from their own public documents of the past 12 months, "
         "and compares each company with its peers in the same vertical.")
 URL = "https://amerigo.github.io/sourcemap-pages/esg-scores/"
@@ -73,7 +73,7 @@ BODY = r"""
   <main>
     <div class="hero">
       <p class="title">ESG scores</p>
-      <h1>ESG scores for the world's largest companies</h1>
+      <h1>Free ESG Scorecard</h1>
       <p class="lede">Each company is scored on eight dimensions from its own public documents of the past 12 months, then compared with its peers in the same vertical.</p>
       <p class="meta" id="meta">Loading the scores.</p>
     </div>
@@ -497,11 +497,13 @@ html = f"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{TITLE}</title>
 <meta name="description" content="{DESC}">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<!-- BEFORE GO-LIVE: replace this tag with "index, follow, max-image-preview:large", remove the X-Robots-Tag
+     rule for /esg-scores/* in netlify.toml, and add /esg-scores/ to the sitemap and llms.txt. -->
+<meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sourcemap">
-<meta property="og:title" content="ESG scores for the world's largest companies, by Sourcemap">
+<meta property="og:title" content="Free ESG Scorecard, by Sourcemap">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}og.png">
@@ -509,7 +511,7 @@ html = f"""<!doctype html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Sourcemap page that scores large companies on eight ESG dimensions.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ESG scores for the world's largest companies, by Sourcemap">
+<meta name="twitter:title" content="Free ESG Scorecard, by Sourcemap">
 <meta name="twitter:description" content="{DESC}">
 <meta name="twitter:image" content="{URL}og.png">
 <script type="application/ld+json">{ld}</script>

@@ -11,6 +11,13 @@
 [functions]
   directory = "netlify/functions"
 
+# BEFORE GO-LIVE: remove this rule. It keeps the Free ESG Scorecard and its data file out of
+# search engines and AI crawlers while the scores are under review.
+[[headers]]
+  for = "/esg-scores/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
+
 [[headers]]
   for = "/*"
   [headers.values]
