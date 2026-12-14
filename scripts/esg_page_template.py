@@ -11,7 +11,7 @@ logo = re.search(r'<header class="site">[\s\S]*?(<img [^>]*>)', T).group(1)
 services = re.search(r'<section class="block" aria-labelledby="h-svc">[\s\S]*?</section>', T).group(0)
 privacy = re.findall(r"<p>(Sourcemap, Inc\. is the controller[\s\S]*?)</p>\s*<p>(Google \(Forms[\s\S]*?)</p>\s*<p>(We keep your details[\s\S]*?)</p>", T)[0]
 
-TITLE = "Sourcemap | Free ESG Scorecard"
+TITLE = "Sourcemap | Free Company ESG Scorecards"
 DESC = ("Sourcemap scores large public companies on eight ESG dimensions from their own public documents of the past 12 months, "
         "and compares each company with its peers in the same vertical.")
 URL = "https://amerigo.github.io/sourcemap-pages/esg-scores/"
@@ -73,8 +73,8 @@ BODY = r"""
   <main>
     <div class="hero">
       <p class="title">ESG scores</p>
-      <h1>Free ESG Scorecard</h1>
-      <p class="lede">Each company is scored on eight dimensions from its own public documents of the past 12 months, then compared with its peers in the same vertical.</p>
+      <h1>Free Company ESG Scorecards</h1>
+      <p class="lede">Enter any company name in the search field to see its ESG scores as compared to peers in the same vertical. Each company was scored on eight dimensions from its own public documents of the past 12 months.</p>
       <p class="meta" id="meta">Loading the scores.</p>
     </div>
 
@@ -104,11 +104,11 @@ BODY = r"""
         <li>Scores use only documents the company published in the 12 months before the review date: sustainability and annual reports, data books, and policy pages.</li>
         <li>Every score has a note with the figure behind it and a link to the document.</li>
         <li>"Not assessed" means the pages on that dimension were not read. It does not count toward the average. A score of 0 means the documents were read and show nothing on that dimension.</li>
-        <li>A company with fewer than <span id="min-dims">6</span> scored dimensions is shown as "Not enough public information" and has no grade.</li>
+        <li>A company with fewer than <span id="min-dims">6</span> scored dimensions is shown as "Not enough public information" and has no grade. Where supply chain traceability does not apply, one fewer is needed.</li>
       </ul>
       <h3>Verticals, quartiles, and grades</h3>
       <ul>
-        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company in every vertical.</li>
+        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
         <li>The quartile is the company's position among the scored companies in its vertical, by average score. Companies with the same average share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
@@ -197,7 +197,8 @@ function prepare(data) {
   D = data;
   const scored = data.scored.map((c) => {
     const vals = c.sc.filter((v) => v != null);
-    const rated = vals.length >= data.min_dims;
+    // Verticals without supply chain traceability have seven dimensions, so they need one fewer score.
+    const rated = vals.length >= data.min_dims - ((data.no_traceability || []).includes(c.vertical) ? 1 : 0);
     return { ...c, scoredFlag: true, rated, avg: rated ? vals.reduce((a, b) => a + b, 0) / vals.length : null };
   });
   // Quartile and grade within the vertical, once enough peers are scored.
@@ -503,15 +504,15 @@ html = f"""<!doctype html>
 <link rel="canonical" href="{URL}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sourcemap">
-<meta property="og:title" content="Free ESG Scorecard, by Sourcemap">
+<meta property="og:title" content="Free Company ESG Scorecards, by Sourcemap">
 <meta property="og:description" content="{DESC}">
 <meta property="og:url" content="{URL}">
 <meta property="og:image" content="{URL}og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sourcemap page that scores large companies on eight ESG dimensions.">
+<meta property="og:image:alt" content="Free Company ESG Scorecards, by Sourcemap. Eight dimensions, scored from public documents and compared by vertical.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free ESG Scorecard, by Sourcemap">
+<meta name="twitter:title" content="Free Company ESG Scorecards, by Sourcemap">
 <meta name="twitter:description" content="{DESC}">
 <meta name="twitter:image" content="{URL}og.png">
 <script type="application/ld+json">{ld}</script>

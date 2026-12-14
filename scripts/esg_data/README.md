@@ -25,7 +25,7 @@ The page computes averages, quartiles and grades. Do not store them.
 
 ## esg_verticals.json
 
-One entry per vertical: `{"Automotive": {"forbes": ["Consumer Durables"]}}`. `forbes` lists the Forbes industry names that map to the vertical when they differ from its name.
+One entry per vertical: `{"Automotive": {"forbes": ["Consumer Durables"]}}`. `forbes` lists the Forbes industry names that map to the vertical when they differ from its name. `"traceability": false` marks a vertical without physical supply chains: the build shows Supply chain traceability as not applicable for its companies and leaves it out of their averages.
 
 ## esg_not_scored.json
 

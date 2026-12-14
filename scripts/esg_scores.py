@@ -15,7 +15,8 @@ Rules for every entry
   "Not assessed" and is left out of the average. A 0 means the documents were read and show nothing.
 - A company needs MIN_DIMS scored dimensions to be rated.
 - Every note states a fact from a source in `src`, with the page number where the document has one.
-- The eight dimensions are the same for every company in every vertical.
+- The eight dimensions are the same for every company. Supply chain traceability is scored only in verticals
+  with physical supply chains: a vertical with "traceability": false in esg_verticals.json gets None there.
 """
 import json
 import pathlib
@@ -31,6 +32,8 @@ DIMS = ["Scope 1 and 2 targets", "Scope 3", "Renewable electricity", "Human righ
 # A company whose only source link points to one of these sites is held back as "Not scored yet"
 # until the link is replaced with the company's own. The page links to every source.
 THIRD_PARTY_HOSTS = ("companiesmarketcap.com", "finance.sina.com.cn")
+
+NOT_APPLICABLE = "Not applicable. Supply chain traceability is scored only in verticals with physical supply chains."
 
 SCALE = [
     "0: nothing found in the pages read.",
@@ -136,6 +139,10 @@ def main():
     held, kept = [], []
     for c in scored:
         check(c)
+        if verticals.get(c["vertical"], {}).get("traceability") is False:
+            # Any score given earlier stays in the data file; the page does not use it.
+            c["sc"] = c["sc"][:7] + [None]
+            c["notes"] = c["notes"][:7] + [NOT_APPLICABLE]
         assert c["vertical"] in verticals, f"{c['n']}: vertical {c['vertical']} is not in esg_verticals.json"
         (held if third_party(c) else kept).append(c)
     not_scored = load("esg_not_scored.json")
@@ -145,6 +152,7 @@ def main():
     out = dict(
         updated=max(c["reviewed"] for c in kept), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=DIMS, scale=SCALE, list="Forbes Global 2000, 2026",
+        no_traceability=sorted(v for v, d in verticals.items() if d.get("traceability") is False),
         scored=[{k: v for k, v in c.items() if k != "country"} for c in kept], queued=queued,
     )
     path = pathlib.Path(__file__).resolve().parent.parent / "site/esg-scores/companies.json"
