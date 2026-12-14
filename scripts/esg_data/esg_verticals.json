@@ -1,0 +1,102 @@
+{
+ "Aerospace & Defense": {
+  "forbes": []
+ },
+ "Auto Parts": {
+  "forbes": [
+   "Consumer Durables"
+  ]
+ },
+ "Automotive": {
+  "forbes": [
+   "Consumer Durables"
+  ]
+ },
+ "Banking": {
+  "forbes": []
+ },
+ "Business Services & Supplies": {
+  "forbes": []
+ },
+ "Capital Goods": {
+  "forbes": []
+ },
+ "Chemicals": {
+  "forbes": []
+ },
+ "Construction": {
+  "forbes": [
+   "Construction, Chemicals, Raw Materials"
+  ]
+ },
+ "Consumer Durables": {
+  "forbes": []
+ },
+ "Diversified Financials": {
+  "forbes": []
+ },
+ "Drugs & Biotechnology": {
+  "forbes": []
+ },
+ "Food Markets": {
+  "forbes": []
+ },
+ "Food, Drink & Tobacco": {
+  "forbes": []
+ },
+ "Health Care Equipment & Services": {
+  "forbes": [
+   "Medical Equipment & Services"
+  ]
+ },
+ "Hotels, Restaurants & Leisure": {
+  "forbes": [
+   "Restaurants"
+  ]
+ },
+ "Household & Personal Products": {
+  "forbes": []
+ },
+ "IT Software & Services": {
+  "forbes": []
+ },
+ "Insurance": {
+  "forbes": [
+   "Banking and Financial Services"
+  ]
+ },
+ "Materials": {
+  "forbes": []
+ },
+ "Media": {
+  "forbes": []
+ },
+ "Oil & Gas Operations": {
+  "forbes": []
+ },
+ "Retailing": {
+  "forbes": [
+   "Retail and Wholesale"
+  ]
+ },
+ "Semiconductors": {
+  "forbes": [
+   "Semiconductor"
+  ]
+ },
+ "Technology Hardware & Equipment": {
+  "forbes": []
+ },
+ "Telecommunications Services": {
+  "forbes": []
+ },
+ "Trading Companies": {
+  "forbes": []
+ },
+ "Transportation": {
+  "forbes": []
+ },
+ "Utilities": {
+  "forbes": []
+ }
+}

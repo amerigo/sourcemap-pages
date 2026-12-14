@@ -92,7 +92,7 @@ BODY = r"""
       </div>
       <p class="count" id="count" role="status"></p>
       <div class="detail" id="detail" hidden tabindex="-1"></div>
-      <noscript><p>Scored so far: BMW Group, Hyundai Motor, Toyota Motor and Volkswagen Group, in the Automotive vertical. The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
+      <noscript><p>The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
     </section>
 
     <section class="block method" aria-labelledby="h-method">
@@ -103,13 +103,13 @@ BODY = r"""
       <ul>
         <li>Scores use only documents the company published in the 12 months before the review date: sustainability and annual reports, data books, and policy pages.</li>
         <li>Every score has a note with the figure behind it and a link to the document.</li>
-        <li>"Not assessed" means the pages on that dimension were not read. It does not count toward the average.</li>
+        <li>"Not assessed" means the pages on that dimension were not read. It does not count toward the average. A score of 0 means the documents were read and show nothing on that dimension.</li>
         <li>A company with fewer than <span id="min-dims">6</span> scored dimensions is shown as "Not enough public information" and has no grade.</li>
       </ul>
       <h3>Verticals, quartiles, and grades</h3>
       <ul>
-        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. Seven dimensions are the same for every company. The eighth is the topic that matters most in the vertical, such as minerals due diligence for Automotive.</li>
-        <li>The quartile is the company's position among the scored companies in its vertical, by average score.</li>
+        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company in every vertical.</li>
+        <li>The quartile is the company's position among the scored companies in its vertical, by average score. Companies with the same average share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
       </ul>
@@ -206,7 +206,8 @@ function prepare(data) {
     for (const c of peers) {
       c.peers = peers.length;
       if (peers.length < data.min_peers) continue;
-      const pct = 100 * peers.filter((p) => p.avg < c.avg).length / peers.length;
+      // Companies with the same average share the higher quartile.
+      const pct = 100 * (peers.filter((p) => p.avg <= c.avg).length - 1) / peers.length;
       c.q = pct >= 75 ? 0 : pct >= 50 ? 1 : pct >= 25 ? 2 : 3;
     }
   }
@@ -215,7 +216,7 @@ function prepare(data) {
   ALL = scored.concat(data.queued.map((c) => ({ ...c, scoredFlag: false })).sort((a, b) => a.rank - b.rank));
 }
 
-const dimsFor = (v) => D.dims.concat(D.verticals[v] || "Vertical topic");
+const dimsFor = () => D.dims;
 
 function gradeCell(c) {
   if (!c.scoredFlag) return `<span class="muted">Not scored yet</span>`;
@@ -233,6 +234,10 @@ function render() {
   let rows = ALL.filter((c) => (!vertical || c.vertical === vertical) && (!q || fold(c.n).includes(q)));
   const hiddenQueue = !q ? rows.filter((c) => !c.scoredFlag).length : 0;
   if (!q) rows = rows.filter((c) => c.scoredFlag);
+  // Nothing is listed until the visitor searches or picks a vertical.
+  const idle = !q && !vertical;
+  if (idle) rows = [];
+  $("tbl").hidden = idle;
 
   const verts = new Set(rows.filter((c) => c.scoredFlag).map((c) => c.vertical));
   const heads = dimsFor(verts.size === 1 ? [...verts][0] : "");
@@ -255,7 +260,9 @@ function render() {
   if (q && !rows.length) {
     note = `No company in the list matches "${esc(name)}". <button type="button" class="mini" data-track="${esc(name)}">Request a score for ${esc(name)}</button>`;
   } else if (hiddenQueue) {
-    note = `${hiddenQueue} more companies from the top 100 of the ${esc(D.list)} are in the scoring queue. Search for one to request its score.`;
+    note = idle
+      ? `Search for a company or choose a vertical to see its scores. ${ALL.length - hiddenQueue} companies are scored, and ${hiddenQueue} more from the ${esc(D.list)} are in the scoring queue.`
+      : `${hiddenQueue} more ${esc(vertical)} companies from the ${esc(D.list)} are in the scoring queue. Search for one to request its score.`;
   }
   $("count").innerHTML = note;
 }
