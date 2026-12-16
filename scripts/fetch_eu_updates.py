@@ -146,27 +146,45 @@ def text(fragment):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
 
 
+SKIP_TEXT = re.compile(r"^(disclaimer|subscribe|unsubscribe|visit our sites|read more|close|"
+                       r"print as pdf|translate this page|accept and continue|eu environment|"
+                       r"dear subscribers?|newsletter|view online)\b", re.I)
+DATE_TEXT = re.compile(r"^\d{1,2}[/.]\d{1,2}[/.]\d{4}$")
+
+
+def candidates(fragment):
+    """Short text pieces that could be an item headline, in document order."""
+    out = []
+    for piece in re.split(r"(?i)<(?:br|/?p|/?div|/?li|/?td|/?tr|/?h\d|/?span|/?a)\b[^>]*>", fragment):
+        t = text(piece)
+        if (8 < len(t) <= 160 and not GENERIC.match(t) and not SKIP_TEXT.match(t)
+                and not DATE_TEXT.match(t) and not t.endswith(":") and "©" not in t
+                and not t.lower().startswith("eu deforestation regulation updates")):
+            out.append(t)
+    return out
+
+
 def issue_details(issue_id):
-    """Headline and first sentence of the first real item in one issue."""
+    """Headline (the first bold line that is not boilerplate) and first sentence."""
     page = get(NEWS_ISSUE + issue_id)
-    page = re.sub(r"(?is)<(script|style|head|nav|footer)\b.*?</\1>", " ", page)
-    heads = [text(h) for h in re.findall(r"(?is)<h[1-4][^>]*>(.*?)</h[1-4]>", page)]
-    heads = [h for h in heads if h and not GENERIC.match(h) and len(h) > 8
-             and not h.lower().startswith(("dear", "read the online", "eu environment"))]
-    title, summary = (heads[0] if heads else ""), ""
-    # The summary is the first real paragraph after the headline.
+    page = re.sub(r"(?is)<(script|style|head|nav|footer|header)\b.*?</\1>", " ", page)
+    bold = [text(b) for b in re.findall(r"(?is)<(?:strong|b|h[1-4])\b[^>]*>(.*?)</(?:strong|b|h[1-4])>", page)]
+    bold = [t for t in bold if t in candidates(t)]
+    title = bold[0] if bold else ""
     rest = page
-    for m in re.finditer(r"(?is)<h[1-4][^>]*>(.*?)</h[1-4]>", page):
-        if text(m.group(1)) == title:
-            rest = page[m.end():]
-            break
-    paras = [text(p) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", rest)]
-    paras = [p for p in paras if len(p) > 40 and not p.lower().startswith(
-        ("dear subscriber", "we are pleased", "you are receiving", "read the online", "©"))]
+    if title:
+        # Paragraphs after the headline.
+        idx = [mm.end() for mm in re.finditer(r"(?is)<(?:strong|b|h[1-4])\b[^>]*>(.*?)</(?:strong|b|h[1-4])>", page)
+               if text(mm.group(1)) == title]
+        rest = page[idx[0]:] if idx else page
+    summary = ""
+    paras = [text(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", rest)]
+    paras = [p for p in paras if len(p) > 40 and not SKIP_TEXT.match(p)
+             and "following development" not in p.lower() and p != title]
     if paras:
         first = re.split(r"(?<=[.!?])\s", paras[0])[0]
         summary = first if len(first) <= 220 else first[:217].rsplit(" ", 1)[0] + "..."
-    return title, summary, text(page)
+    return title, summary
 
 
 def commission_news(previous):
@@ -174,40 +192,39 @@ def commission_news(previous):
     known = {e["doc"]: e for e in previous if e.get("doc", "").startswith("eudr-news-")}
     page = get(NEWS_ARCHIVE)
     ids = list(dict.fromkeys(re.findall(r"newsletter-archives/(\d{4,})", page)))
-    entries = dict(known)
     dates = [(m.start(), f"{m.group(3)}-{m.group(2)}-{m.group(1)}")
              for m in re.finditer(r"\b(\d{2})[/.](\d{2})[/.](\d{4})\b", page)]
     if not ids or not dates:
         print("Commission archive: no issues found. Page start:", text(page)[:500], file=sys.stderr)
+    firsts = [page.find("newsletter-archives/" + i) for i in ids]
+    # Issues still on the archive's first page are read again each run; older ones are kept.
+    entries = {d: e for d, e in known.items() if d[len("eudr-news-"):] not in ids}
     for i, issue_id in enumerate(ids):
         doc = "eudr-news-" + issue_id
-        if doc in known:
-            continue
-        # Each issue takes the listed date nearest to its first link.
-        start = page.find("newsletter-archives/" + issue_id)
-        end = page.find("newsletter-archives/" + ids[i + 1]) if i + 1 < len(ids) else len(page)
-        chunk = page[max(0, start - 1500):end]
+        start = firsts[i]
         near = sorted(dates, key=lambda d: abs(d[0] - start))
         if not near or abs(near[0][0] - start) > 3000:
             continue
         date = near[0][1]
         if date < SINCE:
             continue
-        label = next((t for t in (text(a) for a in re.findall(
-            r"(?is)<a[^>]+newsletter-archives/%s[^>]*>(.*?)</a>" % issue_id, chunk)) if t), "")
+        # The archive's own headline: the text from this item's link up to the next item's link.
+        lo = page.rfind("<", 0, start)
+        hi = page.rfind("<", 0, firsts[i + 1]) if i + 1 < len(ids) else min(len(page), start + 3000)
+        listed = candidates(page[lo:hi])
         try:
-            title, summary, body = issue_details(issue_id)
+            title, summary = issue_details(issue_id)
         except Exception as err:
             print(f"Commission issue {issue_id} failed: {err}", file=sys.stderr)
-            title, summary, body = "", "", ""
-        title = title or label or "EU Deforestation Regulation update"
-        is_it = bool(IT_WORDS.search(title + " " + body[:4000]))
+            title, summary = "", ""
+        title = title or (listed[0] if listed else "") or "EU Deforestation Regulation update"
+        is_it = bool(IT_WORDS.search(title + " " + summary))
         entries[doc] = {
             "date": date, "rule": "eudr",
             "type": "Information System" if is_it else "Commission update",
             "title": title, "summary": summary,
             "url": NEWS_ISSUE + issue_id, "doc": doc, "auto": True}
-        print(f"Commission EUDR update {date}: {title} [{entries[doc]['type']}]")
+        print(f"Commission EUDR update {date}: {title} | {summary} [{entries[doc]['type']}]")
     return entries
 
 
