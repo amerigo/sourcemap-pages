@@ -143,7 +143,8 @@ def get(url):
 
 
 def text(fragment):
-    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+    t = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+    return re.sub(r"\s+([.,;:)])", r"\1", t)
 
 
 SKIP_TEXT = re.compile(r"^(disclaimer|subscribe|unsubscribe|visit our sites|read more|close|"
@@ -195,7 +196,8 @@ def issue_details(issue_id):
     paras = [text(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", rest)]
     paras = [p for p in paras if len(p) > 40 and not SKIP_TEXT.match(p)
              and p != title and not re.search(r"following development|machine translation|"
-                                              r"do not hesitate|disseminate|unsubscribe", p, re.I)]
+                                              r"do not hesitate|disseminate|unsubscribe|select language|further detailed information|"
+                                              r"can be found on the commission website", p, re.I)]
     if paras:
         first = re.split(r"(?<=[.!?])\s", paras[0])[0]
         summary = first if len(first) <= 220 else first[:217].rsplit(" ", 1)[0] + "..."
