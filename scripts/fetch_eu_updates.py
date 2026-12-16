@@ -152,13 +152,26 @@ SKIP_TEXT = re.compile(r"^(disclaimer|subscribe|unsubscribe|visit our sites|read
 DATE_TEXT = re.compile(r"^\d{1,2}[/.]\d{1,2}[/.]\d{4}$")
 
 
+MONTH_ONLY = re.compile(r"^(january|february|march|april|may|june|july|august|september|"
+                        r"october|november|december) \d{4}$", re.I)
+
+
+def clean_title(t):
+    """Drop the generic newsletter prefix, keep what follows it."""
+    m = GENERIC.match(t)
+    if m:
+        t = re.sub(r"^[\s\-\u2013:]+", "", t[m.end():])
+    return t
+
+
 def candidates(fragment):
     """Short text pieces that could be an item headline, in document order."""
     out = []
     for piece in re.split(r"(?i)<(?:br|/?p|/?div|/?li|/?td|/?tr|/?h\d|/?span|/?a)\b[^>]*>", fragment):
-        t = text(piece)
-        if (8 < len(t) <= 160 and not GENERIC.match(t) and not SKIP_TEXT.match(t)
-                and not DATE_TEXT.match(t) and not t.endswith(":") and "©" not in t
+        t = clean_title(text(piece))
+        if (8 < len(t) <= 160 and t[0].isupper() and not SKIP_TEXT.match(t)
+                and not MONTH_ONLY.match(t) and not DATE_TEXT.match(t)
+                and not t.endswith(":") and "©" not in t
                 and not t.lower().startswith("eu deforestation regulation updates")):
             out.append(t)
     return out
@@ -169,7 +182,7 @@ def issue_details(issue_id):
     page = get(NEWS_ISSUE + issue_id)
     page = re.sub(r"(?is)<(script|style|head|nav|footer|header)\b.*?</\1>", " ", page)
     bold = [text(b) for b in re.findall(r"(?is)<(?:strong|b|h[1-4])\b[^>]*>(.*?)</(?:strong|b|h[1-4])>", page)]
-    bold = [t for t in bold if t in candidates(t)]
+    bold = [clean_title(t) for t in bold if clean_title(t) in candidates(t)]
     title = bold[0] if bold else ""
     rest = page
     if title:
@@ -217,7 +230,10 @@ def commission_news(previous):
         except Exception as err:
             print(f"Commission issue {issue_id} failed: {err}", file=sys.stderr)
             title, summary = "", ""
-        title = title or (listed[0] if listed else "") or "EU Deforestation Regulation update"
+        # A bold line that is a whole sentence reads badly as a title; the archive headline is better.
+        if listed and (not title or title.endswith(".")):
+            title = listed[0]
+        title = title or "EU Deforestation Regulation update"
         is_it = bool(IT_WORDS.search(title + " " + summary))
         entries[doc] = {
             "date": date, "rule": "eudr",
