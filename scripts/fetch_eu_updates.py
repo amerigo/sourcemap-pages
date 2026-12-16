@@ -158,6 +158,7 @@ MONTH_ONLY = re.compile(r"^(january|february|march|april|may|june|july|august|se
 
 def clean_title(t):
     """Drop the generic newsletter prefix, keep what follows it."""
+    t = re.sub(r"\s*\(\d{1,2}[/.]\d{1,2}[/.]\d{4}\)\s*$", "", t)
     m = GENERIC.match(t)
     if m:
         t = re.sub(r"^[\s\-\u2013:]+", "", t[m.end():])
@@ -193,7 +194,8 @@ def issue_details(issue_id):
     summary = ""
     paras = [text(p) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", rest)]
     paras = [p for p in paras if len(p) > 40 and not SKIP_TEXT.match(p)
-             and "following development" not in p.lower() and p != title]
+             and p != title and not re.search(r"following development|machine translation|"
+                                              r"do not hesitate|disseminate|unsubscribe", p, re.I)]
     if paras:
         first = re.split(r"(?<=[.!?])\s", paras[0])[0]
         summary = first if len(first) <= 220 else first[:217].rsplit(" ", 1)[0] + "..."
@@ -231,7 +233,8 @@ def commission_news(previous):
             print(f"Commission issue {issue_id} failed: {err}", file=sys.stderr)
             title, summary = "", ""
         # A bold line that is a whole sentence reads badly as a title; the archive headline is better.
-        if listed and (not title or title.endswith(".")):
+        # The archive headline wins when it says something specific.
+        if listed and (not title or title.endswith(".") or len(listed[0]) >= 25):
             title = listed[0]
         title = title or "EU Deforestation Regulation update"
         is_it = bool(IT_WORDS.search(title + " " + summary))
