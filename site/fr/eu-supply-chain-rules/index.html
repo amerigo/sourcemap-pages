@@ -528,7 +528,7 @@ const utc = s => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y
 // French dates: "1er janvier 2026".
 const fmt = s => new Date(utc(s)).toLocaleDateString("fr-FR", { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" }).replace(/^1 /, "1er ");
 // Feed entries: French titles from EUR-Lex where available, French EUR-Lex links, French act types.
-const TYPE_FR = { "Delegated act": "Acte délégué", "Implementing act": "Acte d'exécution", "Implementing decision": "Décision d'exécution", "Guidance": "Lignes directrices", "Notice": "Communication", "Commission report": "Rapport de la Commission", "Regulation": "Règlement", "Directive": "Directive", "Decision": "Décision", "Recommendation": "Recommandation", "Act": "Acte", "Call for tenders": "Appel d'offres", "Candidate List update": "Mise à jour de la liste des candidates" };
+const TYPE_FR = { "Information System": "Système d'information", "Commission update": "Communication de la Commission", "Delegated act": "Acte délégué", "Implementing act": "Acte d'exécution", "Implementing decision": "Décision d'exécution", "Guidance": "Lignes directrices", "Notice": "Communication", "Commission report": "Rapport de la Commission", "Regulation": "Règlement", "Directive": "Directive", "Decision": "Décision", "Recommendation": "Recommandation", "Act": "Acte", "Call for tenders": "Appel d'offres", "Candidate List update": "Mise à jour de la liste des candidates" };
 const frUrl = u => String(u || "").replace("/legal-content/EN/", "/legal-content/FR/").replace(/(eur-lex\.europa\.eu\/eli\/.*\/oj)$/, "$1/fra");
 // Lowercase the first letter after a comma, unless it starts an acronym.
 const lc = t => /^\p{Lu}\p{Ll}/u.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t;

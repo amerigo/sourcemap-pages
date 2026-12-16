@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 11 * * *"   # Daily at 11:17 UTC. GitHub may start scheduled runs late.
+    - cron: "17 * * * *"   # Hourly, so Commission EUDR notices appear soon after they go out. GitHub may start scheduled runs late.
   workflow_dispatch:
 
 permissions:
@@ -40,7 +40,7 @@ jobs:
       - name: Fetch Federal Register documents
         run: python scripts/fetch_updates.py site/us-trade-rules/updates.json
 
-      - name: Fetch EUR-Lex documents
+      - name: Fetch EUR-Lex documents and Commission EUDR notices
         run: python scripts/fetch_eu_updates.py site/eu-supply-chain-rules/updates.json
 
       - name: Check CBP CSMS messages

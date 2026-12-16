@@ -10,7 +10,9 @@ does not link back to the base act. A hand-written entry replaces the automatic
 entry with the same CELEX number. Standard library only.
 """
 import datetime
+import html
 import json
+import re
 import os
 import sys
 import urllib.parse
@@ -123,6 +125,92 @@ def to_entries(rows):
     return entries
 
 
+# The Commission's EUDR announcements ("EU Deforestation Regulation updates", newsroom
+# service 7236). These cover what EUR-Lex does not: Information System (TRACES) releases
+# for developers, guidance, FAQ and repository notices. The archive's first page lists
+# the latest ten issues; older ones stay in updates.json from earlier runs.
+NEWS_ARCHIVE = "https://ec.europa.eu/newsroom/env/newsletter-archives/view/service/7236"
+NEWS_ISSUE = "https://ec.europa.eu/newsroom/env/newsletter-archives/"
+GENERIC = re.compile(r"^(eu )?deforestation regulation update[s]?\b", re.I)
+IT_WORDS = re.compile(r"information system|traces|\bapi\b|release|acceptance|"
+                      r"production server|web service|repositor|gui\b", re.I)
+
+
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "sourcemap-pages"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def text(fragment):
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", fragment)).split())
+
+
+def issue_details(issue_id):
+    """Headline and first sentence of the first real item in one issue."""
+    page = get(NEWS_ISSUE + issue_id)
+    page = re.sub(r"(?is)<(script|style|head|nav|footer)\b.*?</\1>", " ", page)
+    heads = [text(h) for h in re.findall(r"(?is)<h[1-4][^>]*>(.*?)</h[1-4]>", page)]
+    heads = [h for h in heads if h and not GENERIC.match(h) and len(h) > 8
+             and not h.lower().startswith(("dear", "read the online", "eu environment"))]
+    title, summary = (heads[0] if heads else ""), ""
+    # The summary is the first real paragraph after the headline.
+    rest = page
+    for m in re.finditer(r"(?is)<h[1-4][^>]*>(.*?)</h[1-4]>", page):
+        if text(m.group(1)) == title:
+            rest = page[m.end():]
+            break
+    paras = [text(p) for p in re.findall(r"(?is)<p[^>]*>(.*?)</p>", rest)]
+    paras = [p for p in paras if len(p) > 40 and not p.lower().startswith(
+        ("dear subscriber", "we are pleased", "you are receiving", "read the online", "©"))]
+    if paras:
+        first = re.split(r"(?<=[.!?])\s", paras[0])[0]
+        summary = first if len(first) <= 220 else first[:217].rsplit(" ", 1)[0] + "..."
+    return title, summary, text(page)
+
+
+def commission_news(previous):
+    """EUDR announcements from the Commission archive, newest first."""
+    known = {e["doc"]: e for e in previous if e.get("doc", "").startswith("eudr-news-")}
+    page = get(NEWS_ARCHIVE)
+    ids = list(dict.fromkeys(re.findall(r"newsletter-archives/(\d{4,})", page)))
+    entries = dict(known)
+    dates = [(m.start(), f"{m.group(3)}-{m.group(2)}-{m.group(1)}")
+             for m in re.finditer(r"\b(\d{2})[/.](\d{2})[/.](\d{4})\b", page)]
+    if not ids or not dates:
+        print("Commission archive: no issues found. Page start:", text(page)[:500], file=sys.stderr)
+    for i, issue_id in enumerate(ids):
+        doc = "eudr-news-" + issue_id
+        if doc in known:
+            continue
+        # Each issue takes the listed date nearest to its first link.
+        start = page.find("newsletter-archives/" + issue_id)
+        end = page.find("newsletter-archives/" + ids[i + 1]) if i + 1 < len(ids) else len(page)
+        chunk = page[max(0, start - 1500):end]
+        near = sorted(dates, key=lambda d: abs(d[0] - start))
+        if not near or abs(near[0][0] - start) > 3000:
+            continue
+        date = near[0][1]
+        if date < SINCE:
+            continue
+        label = next((t for t in (text(a) for a in re.findall(
+            r"(?is)<a[^>]+newsletter-archives/%s[^>]*>(.*?)</a>" % issue_id, chunk)) if t), "")
+        try:
+            title, summary, body = issue_details(issue_id)
+        except Exception as err:
+            print(f"Commission issue {issue_id} failed: {err}", file=sys.stderr)
+            title, summary, body = "", "", ""
+        title = title or label or "EU Deforestation Regulation update"
+        is_it = bool(IT_WORDS.search(title + " " + body[:4000]))
+        entries[doc] = {
+            "date": date, "rule": "eudr",
+            "type": "Information System" if is_it else "Commission update",
+            "title": title, "summary": summary,
+            "url": NEWS_ISSUE + issue_id, "doc": doc, "auto": True}
+        print(f"Commission EUDR update {date}: {title} [{entries[doc]['type']}]")
+    return entries
+
+
 def main(out_path):
     here = os.path.dirname(os.path.abspath(__file__))
     with open(os.path.join(here, "curated_eu.json")) as f:
@@ -144,6 +232,11 @@ def main(out_path):
         entries = {e["doc"]: e for e in previous if e.get("auto")}
     for e in entries.values():
         e["auto"] = True
+    try:
+        entries.update(commission_news(previous))
+    except Exception as err:  # Keep what earlier runs found.
+        print(f"Commission EUDR updates failed: {err}", file=sys.stderr)
+        entries.update({e["doc"]: e for e in previous if e.get("doc", "").startswith("eudr-news-")})
     for e in curated:
         entries[e["doc"]] = dict(e)
     for doc, e in entries.items():
