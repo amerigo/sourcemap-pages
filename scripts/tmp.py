@@ -17,3 +17,13 @@ try:
     for x in d["_embedded"]["initiativeResultDtoes"]: print(x.get("shortTitle"),x.get("id"),x.get("currentStatuses"))
 except Exception as e: print(e, list(d))
 b=rs.get(eu.NEWS_ARCHIVE); print("ARCH",rs.plain(b)[:3500])
+
+from concurrent.futures import ThreadPoolExecutor
+def f(u):
+    try:
+        b=rs.get(u,25,tries=1); it=re.findall(r"(?is)<(?:item|entry)\b.*?</(?:item|entry)>",b)
+        t=[rs.plain((re.search(r"(?is)<title[^>]*>(.*?)</title>",i) or [0,""])[1])[:110]+" | "+rs.plain((re.search(r"(?is)<(?:pubDate|updated)[^>]*>(.*?)</",i) or [0,""])[1])[:16] for i in it[:8]]
+        return f"X OK {len(b)} items={len(it)} {u}\n     {t if it else sorted(set(re.findall(r'(?:href)=.([^ >]*(?:rss|feed|eudr)[^ >]*)',b,re.I)))[:14]}"
+    except Exception as e: return f"X FAIL {u} {e}"
+U="https://efi.int/rss.xml https://efi.int/feed https://efi.int/news https://efi.int/eudr https://eudr.efi.int https://eudr-cop.efi.int https://euflegt.efi.int/rss https://euflegt.efi.int/news https://zerodeforestationhub.eu https://zerodeforestationhub.eu/feed/ https://www.efi.int/articles https://forest-observatory.ec.europa.eu https://www.fao.org/news/rss-feed/en/ https://joint-research-centre.ec.europa.eu/node/2/rss_en https://joint-research-centre.ec.europa.eu/jrc-news-and-updates_en https://www.wri.org/blog/rss.xml https://www.wri.org/rss.xml https://www.echa.europa.eu/web/guest/rss https://chem.echa.europa.eu https://transition-pathways.europa.eu/rss.xml https://www.oecd.org/en/rss.xml https://www.preferredbynature.org/rss.xml".split()
+with ThreadPoolExecutor(8) as p: print("\n".join(p.map(f,U)))
