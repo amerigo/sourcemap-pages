@@ -29,7 +29,7 @@ jobs:
           python scripts/review_queue.py /tmp/sources.json --dry-run
           python -c "import json;[print(e['date'],e['rule'],e['doc'],'|',e['title'],'|',e['summary']) for e in json.load(open('site/us-trade-rules/updates.json'))['entries']]"
           cat /tmp/sources.json
-          python -c "import sys;sys.path.insert(0,'scripts');import rule_sources as r,re;t=r.get('https://content.govdelivery.com/accounts/USDHSCBP/widgets/USDHSCBP_WIDGET_2.rss');i=[x for x in re.findall(r'(?is)<item.*?</item>',t) if '70652318' in x or '70729636' in x];[print('CSMS',r.plain(x)[:4500]) for x in i]"  # TEMP
+          pip install -q pypdf; python scripts/tmp.py  # TEMP
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
