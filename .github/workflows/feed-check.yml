@@ -1,0 +1,39 @@
+name: Test the rules feed
+
+# Reads every live source and builds the pages without publishing or emailing anything.
+on:
+  push:
+    branches: ["claude/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/test_feeds.py
+      - name: Read the live sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -f site/us-trade-rules/updates.json
+          python scripts/fetch_updates.py site/us-trade-rules/updates.json
+          python scripts/review_queue.py /tmp/sources.json --dry-run
+          python -c "import json;[print(e['date'],e['rule'],e['doc'],'|',e['title'],'|',e['summary']) for e in json.load(open('site/us-trade-rules/updates.json'))['entries']]"
+          cat /tmp/sources.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: sh build/github-pages.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: _pages/us-trade-rules
