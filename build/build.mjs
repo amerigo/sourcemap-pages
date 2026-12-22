@@ -650,13 +650,13 @@ for (const rel of trackerFiles) {
   }
 }
 
-// Search engines and AI crawlers that do not run scripts read the static text in the US rules page.
+// Search engines and AI crawlers that do not run scripts read the static text in the rules pages.
 // This runs the page's own code against updates.json, so that text is never older than the page.
-function prerenderRules(html, updatesFile) {
+function prerenderRules(html, updatesFile, url) {
   if (!fs.existsSync(updatesFile)) return html;
   const data = JSON.parse(fs.readFileSync(updatesFile, "utf8"));
   const script = html.match(/<script>\n(\/\/ Settings\.[\s\S]*?)<\/script>/);
-  if (!script) throw new Error("US rules page: the page script was not found, so its static text cannot be updated.");
+  if (!script) throw new Error(url + ": the page script was not found, so its static text cannot be updated.");
   const els = {};
   const el = () => ({ innerHTML: "", textContent: "", addEventListener() {}, style: {}, classList: { add() {}, remove() {} } });
   const ctx = vm.createContext({
@@ -668,7 +668,7 @@ function prerenderRules(html, updatesFile) {
     .replace(/<button class="chip more"[\s\S]*?<\/button>/g, "").replace(/\s*\n\s*/g, " ");
   for (const id of ["dates", "log", "rules"]) {
     const re = new RegExp(`<!--static:${id}-->[\\s\\S]*?<!--/static:${id}-->`);
-    if (!re.test(html) || !els[id].innerHTML) throw new Error(`US rules page: no static block for ${id}.`);
+    if (!re.test(html) || !els[id].innerHTML) throw new Error(`${url}: no static block for ${id}.`);
     html = html.replace(re, () => `<!--static:${id}-->${clean(els[id].innerHTML)}<!--/static:${id}-->`);
   }
   const seed = JSON.stringify({ generated: data.generated, entries: data.entries }).replace(/</g, "\\u003c");
@@ -683,7 +683,9 @@ for (const f of walk(path.join(ROOT, "site"))) {
   const url = "/" + rel.replace(/index\.html$/, "");
   let html = fs.readFileSync(f, "utf8");
   if (!html.includes('<nav class="hnav">')) continue;
-  if (url === "/us-trade-rules/") html = prerenderRules(html, path.join(path.dirname(f), "updates.json"));
+  // The French tracker reads the same update list as the English one.
+  const tracker = rel.replace(/^fr\//, "").replace(/index\.html$/, "");
+  if (/^(us-trade-rules|eu-supply-chain-rules)\/$/.test(tracker)) html = prerenderRules(html, path.join(ROOT, "site", tracker, "updates.json"), url);
   const lang = langOf(url);
   const L = strings(lang);
   const head = `<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>

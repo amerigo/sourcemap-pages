@@ -93,3 +93,28 @@ assert rq.health(state, "x", TODAY, "2026-12-22T01:00:00", error="timeout")
 assert rq.health(state, "x", TODAY, "2026-12-22T02:00:00", dates=["2026-12-21"], quiet=7) is None and "failing_since" not in state["x"]
 assert rq.health(state, "x", TODAY, "2026-12-22T02:00:00", dates=["2026-12-01"], quiet=7)
 print("Feed tests passed.")
+
+# ---------- EU page ----------
+import eu_sources as es
+
+for text, rule in [
+    ("Simplification: Council greenlights law to cut red tape for small packaging producers", "ppwr"),
+    ("Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism", "cbam"),
+    ("Commission adopts Circular Economy Act proposal", "espr"),
+    ("Commission seeks input to build more circular textile sector", "espr"),
+    ("EUDR in Practice: technical knowledge and tools in one place", "eudr"),
+    ("EU bans battery black mass exports to non-OECD countries", "battery"),
+    ("New rules reach the plenary", None),
+]:
+    assert es.rule_for(text) == rule, (text, es.rule_for(text))
+council = '<rss><item><link>https://x/a</link><title>Council adopts packaging rules</title><description>D</description><a10:updated>2026-12-17T10:00:00+01:00</a10:updated></item></rss>'
+dates, found = es.items(es.FEEDS[5], council, es.SINCE)
+assert dates == ["2026-12-17"] and found[0]["publish"], found
+forest = rss(("EUDR in Practice: technical knowledge and tools in one place", "https://mailchi.mp/efi/eudr-practice", "x"))
+assert es.items(es.FEEDS[10], forest, es.SINCE)[1][0]["type"] == es.RESOURCE and not es.items(es.FEEDS[10], forest, es.SINCE)[1][0]["publish"]
+a = {"rule": "eudr", "date": "2026-12-11", "title": "Opening of new EUDR Repositories as trade facilitation tools"}
+assert es.same_story(a, {**a, "title": "Commission opens new EUDR repositories to help firms prepare"})
+assert not es.same_story({**a, "title": "CBAM: A conversation on the carbon price deduction"}, {**a, "title": "CBAM Operator's Emissions Report template is now available"})
+both = [{"body": rs.pack({"doc": d, "page": p, "rule": "eudr", "url": "https://x"})} for d, p in (("1", "eu"), ("2", "us"))]
+assert list(rs.approved(both, "eu")) == ["1"] and list(rs.approved(both, "us")) == ["2"], "A decision applies to one page only"
+print("EU feed tests passed.")

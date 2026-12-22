@@ -238,6 +238,131 @@ footer.site { margin-top: 40px; }
 .hnav { display: flex; align-items: center; gap: 20px; }
 .xlink { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: none; }
 .xlink:hover { color: var(--blue-deep); }
+
+/* Compact layout, December 22, 2026. Follows the sourcemap.com design: white page, square corners,
+   navy buttons, underlined filter tabs, and thin rules in place of boxes. */
+*, *::before, *::after { border-radius: 0 !important; }
+.dot, .mark, .icon-btn { border-radius: 50% !important; }
+:root { --btn: #12213F; --btn-text: #FFFFFF; --strong: #12213F; }
+:root[data-theme="dark"] { --btn: #FFFFFF; --btn-text: #12213F; --strong: #B0C4D8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --btn: #FFFFFF; --btn-text: #12213F; --strong: #B0C4D8; } }
+html { scroll-padding-top: 108px; }
+body { font-size: 14px; line-height: 1.45; }
+.wrap { --edge: clamp(16px, 4vw, 48px); max-width: 1200px; padding: 0 var(--edge) 32px; }
+header.site { margin: 0 calc(-1 * var(--edge)); padding: 10px var(--edge); backdrop-filter: none; background: var(--bg) !important; }
+header.site img { width: 150px; }
+.btn { background: var(--btn) !important; border-color: var(--btn) !important; color: var(--btn-text) !important; font-size: 13.5px; padding: 8px 16px; }
+.btn:hover { background: var(--blue-deep) !important; border-color: var(--blue-deep) !important; color: var(--bg) !important; }
+.btn.quiet { background: transparent !important; color: var(--ink) !important; border-color: var(--ink) !important; }
+.jump { position: sticky; top: 57px; z-index: 4; display: flex; gap: 0 22px; overflow-x: auto; margin: 0 calc(-1 * var(--edge)); padding: 0 var(--edge); background: var(--bg); border-bottom: 1px solid var(--rule); scrollbar-width: none; }
+.jump a { flex: none; padding: 9px 0; color: var(--ink); font-size: 13px; font-weight: 700; text-decoration: none; }
+.jump a:hover { color: var(--blue-deep); }
+.hero { display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: center; justify-content: space-between; padding: 16px 0 0; }
+.hero h1 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.2; margin: 0; max-width: none; }
+.hero .meta { font-size: 13px; }
+.hero .actions { margin: 0; }
+section.block { margin-top: 26px; padding: 12px 0 0; background: none; border: 0; border-top: 2px solid var(--strong) !important; }
+section.block h2 { font-size: 1.25rem; margin: 0 0 8px; }
+.filters { gap: 0 20px; margin: 10px 0 0; border-bottom: 1px solid var(--rule); }
+.chip { font-size: 12.5px; padding: 4px 10px; }
+.chip[aria-pressed="true"] { background: var(--btn) !important; border-color: var(--btn) !important; color: var(--btn-text) !important; }
+.filters .chip { padding: 7px 0; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: transparent !important; color: var(--ink-soft) !important; }
+.filters .chip[aria-pressed="true"] { border-bottom-color: var(--strong) !important; color: var(--ink) !important; }
+.pair { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
+.pair section.block { margin-top: 16px; }
+.axisline { height: 24px; margin: 0; }
+.axis { font-size: 11.5px; margin-bottom: 2px; }
+.new { font-size: 10.5px; padding: 0 5px; margin-left: 6px; }
+.more { margin-top: 8px; }
+#rules { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; align-items: start; }
+details.rule, details.rule:last-of-type { padding: 8px 0; border-bottom: 0; }
+details.rule[open] { grid-column: 1 / -1; }
+details.rule summary { font-size: 13.5px; line-height: 1.35; gap: 10px; }
+details.rule .sub { font-size: 12.5px; }
+details.rule .body { font-size: 13.5px; max-width: none; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 36px; }
+details.rule .body h4 { margin-top: 0; }
+#check { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+.q { padding: 6px 0; gap: 4px 16px; font-size: 13.5px; }
+.grid4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 24px; }
+.grid4 > div { background: none !important; border: 0; border-top: 1px solid var(--rule); padding: 8px 0 0; margin: 0; }
+.grid4 h3 { font-size: 13.5px; }
+.grid4 p { font-size: 12.5px; }
+.stats { padding: 10px 0 0; gap: 4px 32px; }
+.stats div { display: flex; align-items: baseline; gap: 8px; }
+.stats b { font-size: 1.25rem; }
+form.lead { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 20px; }
+form.lead label, form.lead legend { font-size: 12.5px; }
+form.lead input[type="text"], form.lead input[type="email"], form.lead textarea { padding: 7px 10px; }
+form.lead .checks label, form.lead .consent label { font-size: 13px; }
+footer.site { margin-top: 24px; font-size: 12px; max-width: none; border-top: 1px solid var(--rule); padding-top: 10px; }
+footer.site p { margin: 0 0 4px; }
+@media (max-width: 900px) {
+  .pair, #check { grid-template-columns: minmax(0, 1fr); }
+  #rules, .grid4, form.lead { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  header.site { padding: 10px var(--edge); }
+  #rules, .grid4, form.lead, details.rule .body { grid-template-columns: minmax(0, 1fr); }
+  .jump { position: static; }
+  .jump a { padding: 12px 0; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .filters .chip { flex: none; padding: 11px 0; }
+  .yn .chip { padding: 9px 14px; }
+  .grid4 > div { padding-bottom: 8px; }
+}
+
+/* Panels: each section is a bordered container with its own title bar. On wide screens Deadlines and
+   Recent changes are the same height, scroll inside, and show a selected item in place of the list. */
+section.block, .pair section.block { margin-top: 20px; padding: 0 16px 14px; border: 1px solid var(--edge-line) !important; background: var(--bg) !important; }
+:root { --edge-line: #A9B4C6; --bar: #12213F; --bar-text: #FFFFFF; }
+:root[data-theme="dark"] { --edge-line: #4B6C9C; --bar: #1F447A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --edge-line: #4B6C9C; --bar: #1F447A; } }
+section.block > h2, .bar { display: flex; align-items: center; gap: 10px; min-height: 38px; margin: 0 -16px 8px !important; padding: 6px 16px; background: var(--bar); color: var(--bar-text); font-size: 15px !important; letter-spacing: 0 !important; }
+.bar h2 { margin: 0 !important; font-size: 15px !important; letter-spacing: 0 !important; color: inherit; }
+.bar .count { margin-left: auto; font-size: 12.5px; }
+.pair { gap: 0 24px; }
+.panel .list, .panel .detail { margin: 0 -16px; padding: 0 16px; }
+.panel .axisline { margin-top: 6px; }
+.kinds { display: flex; gap: 0 18px; }
+.kinds .chip { padding: 9px 0 6px; border: 0; border-bottom: 3px solid transparent; background: transparent !important; color: var(--ink-soft) !important; }
+.kinds .chip[aria-pressed="true"] { border-bottom-color: var(--strong) !important; color: var(--ink) !important; }
+.pick { display: grid; grid-template-columns: 86px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; width: calc(100% + 32px); margin: 0 -16px; padding: 7px 16px; border: 0; border-top: 1px solid var(--rule); background: none; color: var(--ink); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.pick:first-child { border-top: 0; }
+.pick:hover { background: var(--panel); }
+.pick:hover .dt { color: var(--blue-deep); }
+.pick:focus-visible { outline-offset: -2px; }
+.pick .when { color: var(--ink-soft); font-size: 12.5px; white-space: nowrap; }
+.pick .dt { font-weight: 700; font-size: 13.5px; }
+.pick .lmeta { display: block; color: var(--ink-soft); font-size: 12.5px; }
+.pick .state { font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+.pick .state .dot, .detail .state .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
+.pick .ltitle { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+#past .pick { padding-left: 26px; }
+.detail .nav { display: flex; gap: 8px; align-items: center; margin: 0 -16px 12px; padding: 7px 16px; position: sticky; top: 0; background: var(--panel); border-bottom: 1px solid var(--rule); }
+.detail .nav .chip { background: var(--bg); }
+.detail .nav .chip:disabled { opacity: 0.45; cursor: default; }
+.detail .nav .at { margin-left: auto; font-size: 12.5px; color: var(--ink-soft); }
+.detail h3 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 6px; }
+.detail .facts { margin: 0 0 10px; font-size: 13px; color: var(--ink-soft); }
+.detail .state { font-weight: 700; }
+.detail p { margin: 0 0 10px; font-size: 14px; }
+.detail h4 { margin: 14px 0 4px; font-size: 13px; }
+.detail ul { margin: 0 0 10px; padding-left: 18px; font-size: 13.5px; }
+.detail .btn { margin: 2px 0 4px; }
+.detail p a:not(.btn) { color: var(--blue-deep); }
+[hidden] { display: none !important; }
+@media (min-width: 901px) {
+  .panel { display: flex; flex-direction: column; height: 500px; padding-bottom: 0 !important; }
+  .panel .list, .panel .detail { flex: 1; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; scrollbar-color: var(--edge-line) var(--panel); }
+  .panel .list { border-top: 1px solid var(--rule); }
+  .panel .bar { margin-bottom: 0 !important; }
+}
+@media (max-width: 560px) {
+  .pick { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 16px; }
+  .pick .when { grid-column: 1 / -1; }
+  .detail .nav .chip { padding: 9px 12px; }
+}
+@media print { .panel { height: auto !important; } .panel .list { overflow: visible !important; } }
 </style>
 </head>
 <body>
@@ -249,6 +374,9 @@ footer.site { margin-top: 40px; }
     <nav class="hnav"><a class="xlink" href="../../us-trade-rules/" hreflang="en">Règles américaines</a><a class="btn quiet" href="#contact">Contacter Sourcemap</a></nav>
   </header>
 
+  <nav class="jump" aria-label="Sections">
+    <a href="#h-dates">Échéances</a><a href="#h-log">Évolutions récentes</a><a href="#h-rules">Résumés des règles</a><a href="#h-check">Test d'applicabilité</a><a href="#h-svc">Services</a><a href="#contact">Contact</a>
+  </nav>
   <main>
     <div class="hero" id="hero" aria-live="polite">
       <p class="title">Sourcemap | Règles européennes sur la chaîne d'approvisionnement</p>
@@ -256,26 +384,31 @@ footer.site { margin-top: 40px; }
       <p class="lede">Le règlement sur la déforestation, le règlement sur le travail forcé, la CSDDD, le règlement sur les batteries, l'écoconception et les passeports numériques des produits, le MACF, le règlement sur les emballages, REACH et le règlement sur les minerais de conflit. Mis à jour par Sourcemap.</p>
     </div>
 
-    <section class="block" aria-labelledby="h-dates">
-      <h2 id="h-dates">Échéances</h2>
-      <div class="filters" id="filters" role="group" aria-label="Filtrer par règle"></div>
-      <div class="axisline" id="axisline" role="img" aria-label="Échéances sur une frise chronologique."></div>
-      <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
-      <div id="dates"><!--static:dates--><article class="row"> <div><h3>Le devoir de diligence européen sur les minerais de conflit s'applique</h3><p class="desc">S'applique aux importateurs de l'UE au-delà des seuils de volume de l'annexe I.</p></div> <div class="state t-live"><span class="dot s-live" aria-hidden="true"></span>En vigueur</div> <div class="figures"><span>1er janvier 2021</span><span class="tag">Minerais de conflit</span><span><a href="https://eur-lex.europa.eu/eli/reg/2017/821/oj/fra" rel="noopener">Règlement (UE) 2017/821</a></span></div> </article><article class="row"> <div><h3>Période définitive du MACF</h3><p class="desc">Seuls les déclarants MACF autorisés peuvent importer plus de 50 tonnes par an de marchandises couvertes.</p></div> <div class="state t-live"><span class="dot s-live" aria-hidden="true"></span>En vigueur</div> <div class="figures"><span>1er janvier 2026</span><span class="tag">MACF</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/2083/oj/fra" rel="noopener">Règlement (UE) 2025/2083</a></span></div> </article><article class="row"> <div><h3>Liste des candidates portée à 253 entrées</h3><p class="desc">Deux substances ajoutées. La notification à l'Agence européenne des produits chimiques était due dans les six mois.</p></div> <div class="state t-live"><span class="dot s-live" aria-hidden="true"></span>En vigueur</div> <div class="figures"><span>4 février 2026</span><span class="tag">REACH</span><span><a href="https://echa.europa.eu/fr/candidate-list-table" rel="noopener">Agence européenne des produits chimiques</a></span></div> </article><article class="row"> <div><h3>Les grandes entreprises ne peuvent plus détruire les vêtements et chaussures invendus</h3><p class="desc">Couvre les vêtements, les accessoires vestimentaires et les chaussures. Les entreprises moyennes suivent le 19 juillet 2030.</p></div> <div class="state t-live"><span class="dot s-live" aria-hidden="true"></span>En vigueur</div> <div class="figures"><span>19 juillet 2026</span><span class="tag">Écoconception et DPP</span><span><a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj/fra" rel="noopener">Règlement (UE) 2024/1781, article 25</a></span></div> </article><article class="row"> <div><h3>Le règlement sur les emballages s'applique</h3><p class="desc">Déclarations de conformité, documentation technique, limites de substances et enregistrement des producteurs.</p></div> <div class="state t-live"><span class="dot s-live" aria-hidden="true"></span>En vigueur</div> <div class="figures"><span>12 août 2026</span><span class="tag">Emballages</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/fra" rel="noopener">Règlement (UE) 2025/40</a></span></div> </article><article class="row"> <div><h3>Les États membres notifient leurs sanctions pour travail forcé</h3><p class="desc">Chaque État membre informe la Commission des sanctions qu'il appliquera au titre du règlement.</p></div> <div class="state t-soon"><span class="dot s-soon" aria-hidden="true"></span>13 jours restants</div> <div class="figures"><span>14 décembre 2026</span><span class="tag">Travail forcé</span><span><a href="https://eur-lex.europa.eu/eli/reg/2024/3015/oj/fra" rel="noopener">Règlement (UE) 2024/3015</a></span></div> </article><article class="row"> <div><h3>Le RDUE s'applique aux grands et moyens opérateurs</h3><p class="desc">S'applique aux grands et moyens opérateurs et aux commerçants. Chaque produit nécessite une déclaration de diligence raisonnée et la géolocalisation de ses parcelles.</p></div> <div class="state t-soon"><span class="dot s-soon" aria-hidden="true"></span>29 jours restants</div> <div class="figures"><span>30 décembre 2026</span><span class="tag">RDUE</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/2650/oj/fra" rel="noopener">Règlement (UE) 2025/2650</a></span></div> </article><article class="row"> <div><h3>Début de la vente des certificats MACF</h3><p class="desc">Les déclarants autorisés achètent les certificats sur la plateforme centrale commune, y compris ceux des importations de 2026.</p></div> <div class="state t-near"><span class="dot s-near" aria-hidden="true"></span>62 jours restants</div> <div class="figures"><span>1er février 2027</span><span class="tag">MACF</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/2083/oj/fra" rel="noopener">Règlement (UE) 2025/2083</a></span></div> </article><article class="row"> <div><h3>Passeport des batteries obligatoire</h3><p class="desc">Les batteries de véhicules électriques, les batteries de moyens de transport légers et les batteries industrielles de plus de 2&nbsp;kWh doivent disposer d'un passeport numérique.</p></div> <div class="state t-near"><span class="dot s-near" aria-hidden="true"></span>79 jours restants</div> <div class="figures"><span>18 février 2027</span><span class="tag">Batteries</span><span><a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj/fra" rel="noopener">Règlement (UE) 2023/1542, article 77</a></span></div> </article><article class="row"> <div><h3>Le RDUE s'applique aux micro et petits opérateurs</h3><p class="desc">S'applique aux micro et petits opérateurs.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>211 jours restants</div> <div class="figures"><span>30 juin 2027</span><span class="tag">RDUE</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/2650/oj/fra" rel="noopener">Règlement (UE) 2025/2650</a></span></div> </article><article class="row"> <div><h3>Le devoir de diligence sur les batteries s'applique</h3><p class="desc">Couvre le cobalt, le lithium, le nickel et le graphite naturel. Un organisme notifié vérifie la politique de diligence.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>260 jours restants</div> <div class="figures"><span>18 août 2027</span><span class="tag">Batteries</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/1561/oj/fra" rel="noopener">Règlement (UE) 2025/1561</a></span></div> </article><article class="row"> <div><h3>Première déclaration annuelle MACF à déposer</h3><p class="desc">Couvre les importations de 2026. Les certificats correspondant aux mêmes émissions sont restitués à la même date.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>303 jours restants</div> <div class="figures"><span>30 septembre 2027</span><span class="tag">MACF</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/2083/oj/fra" rel="noopener">Règlement (UE) 2025/2083</a></span></div> </article><article class="row"> <div><h3>L'interdiction du travail forcé s'applique</h3><p class="desc">Les produits fabriqués avec du travail forcé ne peuvent être ni mis sur le marché de l'UE ni exportés.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>378 jours restants</div> <div class="figures"><span>14 décembre 2027</span><span class="tag">Travail forcé</span><span><a href="https://eur-lex.europa.eu/eli/reg/2024/3015/oj/fra" rel="noopener">Règlement (UE) 2024/3015</a></span></div> </article><article class="row"> <div><h3>Le RDUE s'applique aux produits ajoutés à l'annexe I</h3><p class="desc">Couvre les produits ajoutés à l'annexe I, comme le café soluble, certains dérivés de l'huile de palme et les langues de bovins congelées.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>394 jours restants</div> <div class="figures"><span>30 décembre 2027</span><span class="tag">RDUE</span><span><a href="https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj/fra" rel="noopener">Règlement délégué (UE) 2026/2102</a></span></div> </article><article class="row"> <div><h3>Date limite de transposition de la CSDDD</h3><p class="desc">Les États membres doivent adopter les lois nationales qui appliquent la directive.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>603 jours restants</div> <div class="figures"><span>26 juillet 2028</span><span class="tag">CSDDD</span><span><a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj/fra" rel="noopener">Directive (UE) 2026/470</a></span></div> </article><article class="row"> <div><h3>Étiquetage harmonisé des emballages, date la plus précoce</h3><p class="desc">S'applique 24 mois après l'acte d'exécution de la Commission, et pas avant cette date.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>620 jours restants</div> <div class="figures"><span>12 août 2028</span><span class="tag">Emballages</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/fra" rel="noopener">Règlement (UE) 2025/40, article 12</a></span></div> </article><article class="row"> <div><h3>La CSDDD s'applique aux entreprises concernées</h3><p class="desc">S'applique aux entreprises de plus de 5&nbsp;000 salariés réalisant plus de 1,5 milliard d'euros de chiffre d'affaires.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>968 jours restants</div> <div class="figures"><span>26 juillet 2029</span><span class="tag">CSDDD</span><span><a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj/fra" rel="noopener">Directive (UE) 2026/470</a></span></div> </article><article class="row"> <div><h3>Début des règles de recyclabilité et de contenu recyclé</h3><p class="desc">Les emballages doivent respecter des critères de recyclabilité, et les emballages en plastique un taux minimal de contenu recyclé.</p></div> <div class="state t-later"><span class="dot s-later" aria-hidden="true"></span>1127 jours restants</div> <div class="figures"><span>1er janvier 2030</span><span class="tag">Emballages</span><span><a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/fra" rel="noopener">Règlement (UE) 2025/40</a></span></div> </article><!--/static:dates--></div>
-    </section>
-
-    <section class="block" aria-labelledby="h-log">
-      <h2 id="h-log">Évolutions récentes</h2>
-      <div id="log"><!--static:log--><article class="lrow"> <span class="ldate">17 septembre 2026</span> <span><a href="https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj/fra" rel="noopener">Règlement délégué (UE) 2026/2102 de la Commission modifiant la liste des produits de base et des produits en cause figurant à l'annexe I</a> <span class="lmeta">Acte délégué. Adopté le 13 juillet 2026. Les produits ajoutés sont couverts à partir du 30 décembre 2027.</span></span> <span class="tag">RDUE</span> </article><article class="lrow"> <span class="ldate">3 septembre 2026</span> <span><a href="https://eur-lex.europa.eu/eli/C/2026/4637/oj/fra" rel="noopener">Lignes directrices relatives à l'application du règlement (UE) 2024/3015 interdisant les produits issus du travail forcé sur le marché de l'Union</a> <span class="lmeta">Lignes directrices. Publiées au Journal officiel. Adoptées le 26 juin 2026.</span></span> <span class="tag">Travail forcé</span> </article><article class="lrow"> <span class="ldate">20 juillet 2026</span> <span><a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en" rel="noopener">Ouverture du registre européen des passeports numériques des produits</a> <span class="lmeta">Communication. Le passeport des batteries devient obligatoire le 18 février 2027.</span></span> <span class="tag">Écoconception et DPP</span> </article><article class="lrow"> <span class="ldate">16 juin 2026</span> <span><a href="https://policy.trade.ec.europa.eu/development-and-sustainability/conflict-minerals-regulation_en" rel="noopener">Réexamen du règlement sur les minerais de conflit</a> <span class="lmeta">Appel d'offres. Appuie le réexamen du règlement (UE) 2017/821 par la Commission.</span></span> <span class="tag">Minerais de conflit</span> </article><article class="lrow"> <span class="ldate">26 février 2026</span> <span><a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj/fra" rel="noopener">Directive (UE) 2026/470, Omnibus I</a> <span class="lmeta">Directive. Relève les seuils de la CSDDD. En vigueur depuis le 18 mars 2026.</span></span> <span class="tag">CSDDD</span> </article><!--/static:log--></div>
-    </section>
-
+    <div class="filters" id="filters" role="group" aria-label="Filtrer par règle"></div>
+    <div class="pair">
+      <section class="block panel" id="p-dates" aria-labelledby="h-dates">
+        <div class="bar"><h2 id="h-dates">Échéances</h2><span class="count" id="dates-count"></span></div>
+        <div id="dates-axis">
+          <div class="axisline" id="axisline" role="img" aria-label="Échéances sur une frise chronologique."></div>
+          <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
+        </div>
+        <div class="list" id="dates"><!--static:dates--><!--/static:dates--></div>
+        <div class="detail" id="dates-detail" hidden></div>
+      </section>
+      <section class="block panel" id="p-log" aria-labelledby="h-log">
+        <div class="bar"><h2 id="h-log">Évolutions récentes</h2><span class="count" id="log-count"></span></div>
+        <div class="kinds" id="log-kinds" role="group" aria-label="Filtrer par type" hidden></div>
+        <div class="list" id="log"><!--static:log--><!--/static:log--></div>
+        <div class="detail" id="log-detail" hidden></div>
+      </section>
+    </div>
     <section class="block" aria-labelledby="h-rules">
       <h2 id="h-rules">Résumés des règles</h2>
-      <div id="rules"><!--static:rules--><details class="rule" id="rule-eudr"> <summary><span>Règlement européen sur la déforestation (RDUE), règlement (UE) 2023/1115<span class="sub">S'applique à partir du 30 décembre 2026 aux grands et moyens opérateurs et aux commerçants. Couvre les bovins, le cacao, le café, le palmier à huile, le caoutchouc, le soja et le bois.</span></span></summary> <div class="body"><p>Les produits issus de ces sept matières premières ne peuvent être mis sur le marché de l'UE ou exportés que s'ils ont été produits légalement, sur des terres qui n'ont pas été déboisées après le 31 décembre 2020. L'opérateur qui met le produit sur le marché en premier, ou qui l'exporte, dépose une déclaration de diligence raisonnée.</p><p>Le règlement (UE) 2025/2650 a reporté la date d'application au 30 décembre 2026 pour les grands et moyens opérateurs et pour les commerçants, et au 30 juin 2027 pour les micro et petits opérateurs. Les produits ajoutés à l'annexe I par le règlement délégué (UE) 2026/2102, publié le 17 septembre 2026, suivent le 30 décembre 2027.</p> <h4>Documents à préparer</h4><ul><li>La géolocalisation de chaque parcelle où la matière première a été produite</li><li>Les dates de production, les quantités et les fournisseurs qui relient chaque expédition à ses parcelles</li><li>La preuve que la production a respecté la législation du pays de production</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2023/1115/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-euflr"> <summary><span>Règlement européen sur le travail forcé, règlement (UE) 2024/3015<span class="sub">S'applique à partir du 14 décembre 2027. Couvre tous les produits vendus dans l'UE ou exportés depuis l'UE.</span></span></summary> <div class="body"><p>Le règlement interdit sur le marché de l'UE, et à l'exportation, les produits fabriqués en tout ou partie avec du travail forcé, à n'importe quelle étape de la production. La Commission enquête sur les soupçons de travail forcé hors de l'UE, et les autorités nationales sur ceux à l'intérieur de l'UE. Les produits en infraction doivent être retirés et éliminés.</p><p>La Commission a adopté des lignes directrices le 26 juin 2026 et les a publiées au Journal officiel le 3 septembre 2026. Les États membres doivent notifier leurs régimes de sanctions au plus tard le 14 décembre 2026.</p> <h4>Documents à préparer</h4><ul><li>Une cartographie de la chaîne d'approvisionnement, de chaque produit jusqu'à ses matières premières</li><li>Des preuves des conditions de travail à chaque rang, comme les registres de recrutement, de salaires et d'heures de travail</li><li>Les noms des fournisseurs, vérifiés au regard des indicateurs de travail forcé et des décisions d'exécution publiées</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2024/3015/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-csddd"> <summary><span>Directive sur le devoir de vigilance des entreprises en matière de durabilité (CSDDD), directive (UE) 2024/1760<span class="sub">Telle que modifiée par la directive (UE) 2026/470. S'applique à partir du 26 juillet 2029 aux entreprises de plus de 5&nbsp;000 salariés réalisant plus de 1,5 milliard d'euros de chiffre d'affaires.</span></span></summary> <div class="body"><p>Les entreprises concernées doivent identifier, prévenir et traiter les atteintes aux droits humains et à l'environnement dans leurs propres activités, dans celles de leurs filiales et dans celles de leurs partenaires commerciaux.</p><p>La modification Omnibus I, directive (UE) 2026/470, a relevé les seuils et décalé les dates. Les États membres doivent transposer la directive au plus tard le 26 juillet 2028, et les entreprises l'appliquent à partir du 26 juillet 2029.</p> <h4>Documents à préparer</h4><ul><li>Une cartographie des partenaires commerciaux directs et indirects, par pays et par secteur</li><li>Une évaluation des risques qui classe ces partenaires selon la gravité et la probabilité des atteintes</li><li>Les traces des échanges avec les fournisseurs, des réclamations et des plans de mesures correctives</li></ul> <p><a href="https://eur-lex.europa.eu/eli/dir/2024/1760/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-battery"> <summary><span>Règlement européen sur les batteries, règlement (UE) 2023/1542<span class="sub">Passeport des batteries à partir du 18 février 2027. Devoir de diligence à partir du 18 août 2027.</span></span></summary> <div class="body"><p>À partir du 18 février 2027, les batteries de véhicules électriques, les batteries de moyens de transport légers et les batteries industrielles de plus de 2&nbsp;kWh mises sur le marché de l'UE doivent disposer d'un passeport numérique, accessible par un QR code apposé sur la batterie.</p><p>Le devoir de diligence sur le cobalt, le lithium, le nickel et le graphite naturel s'applique à partir du 18 août 2027, après le report de deux ans prévu par le règlement (UE) 2025/1561. Un organisme notifié vérifie la politique de diligence de chaque entreprise.</p> <h4>Documents à préparer</h4><ul><li>Les mines, fonderies et raffineries d'où proviennent le cobalt, le lithium, le nickel et le graphite naturel de chaque batterie</li><li>L'empreinte carbone de chaque modèle de batterie</li><li>Les données du passeport et un QR code pour chaque batterie</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2023/1542/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-espr"> <summary><span>Règlement sur l'écoconception des produits durables (ESPR), règlement (UE) 2024/1781<span class="sub">Fixe les exigences de passeport numérique des produits, groupe de produits par groupe de produits. Le fer et l'acier viennent en premier, puis les textiles.</span></span></summary> <div class="body"><p>La Commission fixe par actes délégués, un groupe de produits à la fois, les exigences d'écoconception et d'information, dont un passeport numérique des produits. Le premier plan de travail cite le fer et l'acier, les textiles, les meubles, les pneus, les matelas et l'aluminium.</p><p>Depuis le 19 juillet 2026, les grandes entreprises ne peuvent plus détruire les vêtements, accessoires vestimentaires et chaussures invendus. Les entreprises moyennes suivent le 19 juillet 2030. Le registre européen des passeports numériques des produits a ouvert en juillet 2026.</p> <h4>Documents à préparer</h4><ul><li>La composition matérielle de chaque produit</li><li>Les identifiants des fournisseurs et des sites pour chaque étape de production</li><li>Le nombre de produits de consommation invendus mis au rebut, avec le motif de chacun</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-cbam"> <summary><span>Mécanisme d'ajustement carbone aux frontières (MACF ou CBAM), règlement (UE) 2023/956<span class="sub">Période définitive depuis le 1er janvier 2026. Couvre le fer et l'acier, l'aluminium, le ciment, les engrais, l'électricité et l'hydrogène.</span></span></summary> <div class="body"><p>Les importateurs de marchandises couvertes paient les émissions de gaz à effet de serre qu'elles contiennent, en achetant puis en restituant des certificats MACF. Depuis le 1er janvier 2026, seul un déclarant MACF autorisé peut importer plus de 50 tonnes par an de marchandises couvertes.</p><p>La vente des certificats commence le 1er février 2027. La première déclaration annuelle, qui porte sur les importations de 2026, et la première restitution de certificats sont dues au plus tard le 30 septembre 2027, selon les dates fixées par le règlement (UE) 2025/2083.</p> <h4>Documents à préparer</h4><ul><li>Les données d'émissions par installation de chaque producteur de marchandises couvertes</li><li>Les codes NC, les quantités et les pays d'origine de chaque importation</li><li>La preuve de tout prix du carbone payé dans le pays de production</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2023/956/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-ppwr"> <summary><span>Règlement relatif aux emballages et aux déchets d'emballages (PPWR), règlement (UE) 2025/40<span class="sub">S'applique depuis le 12 août 2026. Couvre tous les emballages mis sur le marché de l'UE.</span></span></summary> <div class="body"><p>Chaque type d'emballage exige une évaluation de la conformité, une documentation technique et une déclaration UE de conformité. Des limites s'appliquent aux métaux lourds et aux PFAS dans les emballages en contact avec les denrées alimentaires, de même que l'enregistrement des producteurs.</p><p>L'étiquetage harmonisé de la composition matérielle s'applique au plus tôt le 12 août 2028, ou 24 mois après l'acte d'exécution de la Commission si celui-ci arrive plus tard. Les exigences de recyclabilité et de contenu recyclé commencent en 2030.</p> <h4>Documents à préparer</h4><ul><li>La composition matérielle de chaque type d'emballage, par composant</li><li>Les déclarations des fournisseurs sur les substances soumises à restrictions, dont les PFAS</li><li>Les preuves de contenu recyclé fournies par les fournisseurs d'emballages</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2025/40/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-reach"> <summary><span>REACH, règlement (CE) n° 1907/2006<span class="sub">Liste des substances candidates extrêmement préoccupantes&nbsp;: 253 entrées après la mise à jour du 4 février 2026.</span></span></summary> <div class="body"><p>Le fournisseur d'un article qui contient plus de 0,1&nbsp;% en poids d'une substance de la liste des candidates doit en informer ses clients, et informer dans les 45 jours les consommateurs qui le demandent. Les producteurs et importateurs de plus d'une tonne par an de la substance doivent la notifier à l'Agence européenne des produits chimiques dans les six mois suivant son inscription.</p><p>L'Agence européenne des produits chimiques ajoute généralement des substances à la liste deux fois par an. Chaque mise à jour ouvre de nouveaux délais de notification.</p> <h4>Documents à préparer</h4><ul><li>Des déclarations complètes de composition matérielle de la part des fournisseurs, pour chaque article</li><li>Une vérification de ces déclarations au regard de la liste des candidates après chaque mise à jour</li><li>Les notifications à la base de données SCIP pour les articles qui contiennent des substances inscrites</li></ul> <p><a href="https://echa.europa.eu/fr/candidate-list-table" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><details class="rule" id="rule-cmr"> <summary><span>Règlement européen sur les minerais de conflit, règlement (UE) 2017/821<span class="sub">S'applique depuis le 1er janvier 2021 aux importateurs de l'UE d'étain, de tantale, de tungstène et d'or au-delà des seuils de volume de l'annexe I.</span></span></summary> <div class="body"><p>Les importateurs concernés doivent exercer un devoir de diligence sur leur chaîne d'approvisionnement conformément au guide de l'OCDE, le faire auditer par un tiers et en rendre compte publiquement chaque année.</p><p>La Commission a reconnu le Responsible Minerals Assurance Process comme système de diligence équivalent le 16 octobre 2025. Elle a lancé un appel d'offres le 16 juin 2026 pour appuyer son réexamen du règlement.</p> <h4>Documents à préparer</h4><ul><li>Les fonderies et raffineries d'où provient chaque importation</li><li>Le pays d'origine des minerais, et s'il s'agit d'une zone de conflit ou à haut risque</li><li>Les rapports d'audit tiers de l'importateur, de ses fonderies et de ses raffineries</li></ul> <p><a href="https://eur-lex.europa.eu/eli/reg/2017/821/oj/fra" rel="noopener" style="color:inherit">Lire le texte source</a></p></div> </details><!--/static:rules--></div>
+      <div id="rules"><!--static:rules--><!--/static:rules--></div>
     </section>
 
     <section class="block" aria-labelledby="h-check">
-      <h2 id="h-check">Quelles règles vous concernent ?</h2>
+      <h2 id="h-check">Test d'applicabilité</h2>
       <div id="check"></div>
       <div id="result" aria-live="polite"></div>
     </section>
@@ -394,6 +527,7 @@ const RULES = [
     body: [
       "À partir du 18 février 2027, les batteries de véhicules électriques, les batteries de moyens de transport légers et les batteries industrielles de plus de 2 kWh mises sur le marché de l'UE doivent disposer d'un passeport numérique, accessible par un QR code apposé sur la batterie.",
       "Le devoir de diligence sur le cobalt, le lithium, le nickel et le graphite naturel s'applique à partir du 18 août 2027, après le report de deux ans prévu par le règlement (UE) 2025/1561. Un organisme notifié vérifie la politique de diligence de chaque entreprise.",
+      "Le Conseil a adopté une nouvelle modification le 11 décembre 2026. Les entreprises dont le chiffre d'affaires net est inférieur à 200 millions d'euros seraient exemptées, et le rapport de diligence serait dû au plus tard le 18 août 2028, puis au moins tous les cinq ans. Le texte prend effet 20 jours après sa publication au Journal officiel.",
     ],
     ready: [
       "Les mines, fonderies et raffineries d'où proviennent le cobalt, le lithium, le nickel et le graphite naturel de chaque batterie",
@@ -408,6 +542,7 @@ const RULES = [
     body: [
       "La Commission fixe par actes délégués, un groupe de produits à la fois, les exigences d'écoconception et d'information, dont un passeport numérique des produits. Le premier plan de travail cite le fer et l'acier, les textiles, les meubles, les pneus, les matelas et l'aluminium.",
       "Depuis le 19 juillet 2026, les grandes entreprises ne peuvent plus détruire les vêtements, accessoires vestimentaires et chaussures invendus. Les entreprises moyennes suivent le 19 juillet 2030. Le registre européen des passeports numériques des produits a ouvert en juillet 2026.",
+      "En décembre 2026, la Commission a proposé un acte sur l'économie circulaire et un acte européen sur les produits, et a ouvert une consultation sur les exigences d'écoconception des textiles.",
     ],
     ready: [
       "La composition matérielle de chaque produit",
@@ -422,6 +557,7 @@ const RULES = [
     body: [
       "Les importateurs de marchandises couvertes paient les émissions de gaz à effet de serre qu'elles contiennent, en achetant puis en restituant des certificats MACF. Depuis le 1er janvier 2026, seul un déclarant MACF autorisé peut importer plus de 50 tonnes par an de marchandises couvertes.",
       "La vente des certificats commence le 1er février 2027. La première déclaration annuelle, qui porte sur les importations de 2026, et la première restitution de certificats sont dues au plus tard le 30 septembre 2027, selon les dates fixées par le règlement (UE) 2025/2083.",
+      "Le 1er décembre 2026, le Conseil et le Parlement ont convenu à titre provisoire d'ajouter 417 produits en aval en acier et en aluminium à partir du 1er janvier 2028. Tous deux doivent encore adopter le texte.",
     ],
     ready: [
       "Les données d'émissions par installation de chaque producteur de marchandises couvertes",
@@ -436,6 +572,7 @@ const RULES = [
     body: [
       "Chaque type d'emballage exige une évaluation de la conformité, une documentation technique et une déclaration UE de conformité. Des limites s'appliquent aux métaux lourds et aux PFAS dans les emballages en contact avec les denrées alimentaires, de même que l'enregistrement des producteurs.",
       "L'étiquetage harmonisé de la composition matérielle s'applique au plus tôt le 12 août 2028, ou 24 mois après l'acte d'exécution de la Commission si celui-ci arrive plus tard. Les exigences de recyclabilité et de contenu recyclé commencent en 2030.",
+      "Le 17 décembre 2026, le Conseil a adopté un règlement qui suspend, jusqu'au 1er janvier 2032, l'obligation de désigner un mandataire dans chaque État membre. Il couvre les producteurs de l'UE qui mettent moins de 1 tonne d'emballages par an sur le marché de cet État membre.",
     ],
     ready: [
       "La composition matérielle de chaque type d'emballage, par composant",
@@ -475,8 +612,13 @@ const RULES = [
 
 // Deadlines. kind: "live" is in effect, "due" is a fixed date. lead: false keeps a date out of the headline.
 const DATES = [
+  { d: "2027-01-01", rule: "cbam", kind: "due", lead: false, short: "le MACF en Norvège et en Islande", text: "Le MACF s'applique en Norvège et en Islande", note: "Les marchandises importées en Norvège et en Islande relèvent du MACF. Le seuil de 50 tonnes additionne les importations dans l'UE, en Norvège et en Islande.", src: "Commission européenne", url: "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en" },
+  { d: "2027-01-04", rule: "cbam", kind: "due", lead: false, short: "la fermeture du portail transitoire MACF", text: "Fermeture du portail transitoire des déclarants MACF", note: "Les déclarants doivent télécharger et conserver leurs rapports trimestriels MACF avant le 3 janvier 2027.", src: "Commission européenne", url: "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en" },
+  { d: "2028-01-01", rule: "cbam", kind: "expected", basis: "accord provisoire", short: "l'extension du MACF en aval", text: "Le MACF s'étend à 417 produits en aval en acier et en aluminium", note: "Le Conseil et le Parlement sont parvenus à un accord provisoire le 1er décembre 2026. Tous deux doivent encore l'adopter.", src: "Commission européenne", url: "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634" },
+  { d: "2027-01-14", rule: "ppwr", kind: "due", lead: false, short: "la date limite de contribution sur les emballages à usage unique", text: "Fin de l'appel à contributions sur les emballages à usage unique (2030)", note: "La Commission prépare des lignes directrices sur les formats d'emballages restreints à partir de 2030.", src: "Commission européenne", url: "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en" },
+  { d: "2027-03-09", rule: "espr", kind: "due", lead: false, short: "la fin de la consultation sur l'écoconception des textiles", text: "Fin de la consultation sur l'écoconception des textiles", note: "Porte sur les exigences d'écoconception des textiles, surtout l'habillement. La Commission adopte les exigences après cette étape.", src: "Commission européenne", url: "https://environment.ec.europa.eu/news/commission-seeks-input-build-more-circular-textile-sector-2026-12-15_en" },
   { d: "2026-12-30", rule: "eudr", kind: "due", short: "l'échéance du RDUE pour les grands et moyens opérateurs", text: "Le RDUE s'applique aux grands et moyens opérateurs", note: "S'applique aux grands et moyens opérateurs et aux commerçants. Chaque produit nécessite une déclaration de diligence raisonnée et la géolocalisation de ses parcelles.", src: "Règlement (UE) 2025/2650", url: "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/fra" },
-  { d: "2027-06-30", rule: "eudr", kind: "due", short: "l'échéance du RDUE pour les micro et petits opérateurs", text: "Le RDUE s'applique aux micro et petits opérateurs", note: "S'applique aux micro et petits opérateurs.", src: "Règlement (UE) 2025/2650", url: "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/fra" },
+  { d: "2027-06-30", rule: "eudr", kind: "due", short: "l'échéance du RDUE pour les micro et petits opérateurs", text: "Le RDUE s'applique aux micro et petits opérateurs", note: "S'applique aux micro et petits opérateurs. Les produits du bois déjà soumis au règlement bois de l'UE suivent la date du 30 décembre 2026.", src: "Règlement (UE) 2025/2650", url: "https://eur-lex.europa.eu/eli/reg/2025/2650/oj/fra" },
   { d: "2027-12-30", rule: "eudr", kind: "due", short: "la date du RDUE pour les produits ajoutés à l'annexe I", text: "Le RDUE s'applique aux produits ajoutés à l'annexe I", note: "Couvre les produits ajoutés à l'annexe I, comme le café soluble, certains dérivés de l'huile de palme et les langues de bovins congelées.", src: "Règlement délégué (UE) 2026/2102", url: "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj/fra" },
   { d: "2026-12-14", rule: "euflr", kind: "due", lead: false, short: "la date de notification des sanctions pour travail forcé", text: "Les États membres notifient leurs sanctions pour travail forcé", note: "Chaque État membre informe la Commission des sanctions qu'il appliquera au titre du règlement.", src: "Règlement (UE) 2024/3015", url: RULES[1].url },
   { d: "2027-12-14", rule: "euflr", kind: "due", short: "l'interdiction européenne du travail forcé", text: "L'interdiction du travail forcé s'applique", note: "Les produits fabriqués avec du travail forcé ne peuvent être ni mis sur le marché de l'UE ni exportés.", src: "Règlement (UE) 2024/3015", url: RULES[1].url },
@@ -496,19 +638,7 @@ const DATES = [
 ];
 
 // Used when updates.json cannot be loaded, for example when the file is opened from a desktop.
-const SEED = { generated: "2026-12-01", entries: [
-  {"date": "2026-09-17", "rule": "eudr", "type": "Delegated act", "title": "Commission Delegated Regulation (EU) 2026/2102 amending the list of relevant commodities and relevant products in Annex I", "summary": "Adopted July 13, 2026. Added products are covered from December 30, 2027.", "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2102/oj", "doc": "32026R2102", "title_fr": "Règlement délégué (UE) 2026/2102 de la Commission modifiant la liste des produits de base et des produits en cause figurant à l'annexe I", "summary_fr": "Adopté le 13 juillet 2026. Les produits ajoutés sont couverts à partir du 30 décembre 2027."},
-  {"date": "2026-09-03", "rule": "euflr", "type": "Guidance", "title": "Guidelines on the application of Regulation (EU) 2024/3015 on prohibiting products made with forced labour on the Union market", "summary": "Published in the Official Journal. Adopted June 26, 2026.", "url": "https://eur-lex.europa.eu/eli/C/2026/4637/oj", "doc": "52026XC04637", "title_fr": "Lignes directrices relatives à l'application du règlement (UE) 2024/3015 interdisant les produits issus du travail forcé sur le marché de l'Union", "summary_fr": "Publiées au Journal officiel. Adoptées le 26 juin 2026."},
-  {"date": "2026-07-20", "rule": "espr", "type": "Notice", "title": "EU digital product passport registry opens", "summary": "Battery passports become mandatory on February 18, 2027.", "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en", "doc": "dpp-registry-2026-07-20", "title_fr": "Ouverture du registre européen des passeports numériques des produits", "summary_fr": "Le passeport des batteries devient obligatoire le 18 février 2027."},
-  {"date": "2026-06-16", "rule": "cmr", "type": "Call for tenders", "title": "Review of the Conflict Minerals Regulation", "summary": "Supports the Commission's review of Regulation (EU) 2017/821.", "url": "https://policy.trade.ec.europa.eu/development-and-sustainability/conflict-minerals-regulation_en", "doc": "EC-TRADE/2026/OP/0007", "title_fr": "Réexamen du règlement sur les minerais de conflit", "summary_fr": "Appuie le réexamen du règlement (UE) 2017/821 par la Commission."},
-  {"date": "2026-02-26", "rule": "csddd", "type": "Directive", "title": "Directive (EU) 2026/470, Omnibus I", "summary": "Raises the CSDDD thresholds. In force March 18, 2026.", "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj", "doc": "32026L0470", "title_fr": "Directive (UE) 2026/470, Omnibus I", "summary_fr": "Relève les seuils de la CSDDD. En vigueur depuis le 18 mars 2026."},
-  {"date": "2026-02-04", "rule": "reach", "type": "Candidate List update", "title": "Two substances added to the REACH Candidate List", "summary": "The list has 253 entries.", "url": "https://echa.europa.eu/candidate-list-table", "doc": "echa-candidate-2026-02-04", "title_fr": "Deux substances ajoutées à la liste des candidates REACH", "summary_fr": "La liste compte 253 entrées."},
-  {"date": "2025-12-23", "rule": "eudr", "type": "Regulation", "title": "Regulation (EU) 2025/2650 amending Regulation (EU) 2023/1115 as regards certain obligations of operators and traders", "summary": "Moves the application dates to December 30, 2026 and June 30, 2027.", "url": "https://eur-lex.europa.eu/eli/reg/2025/2650/oj", "doc": "32025R2650", "title_fr": "Règlement (UE) 2025/2650 modifiant le règlement (UE) 2023/1115 en ce qui concerne certaines obligations des opérateurs et des commerçants", "summary_fr": "Reporte les dates d'application au 30 décembre 2026 et au 30 juin 2027."},
-  {"date": "2025-10-16", "rule": "cmr", "type": "Implementing decision", "title": "Implementing Decision (EU) 2025/2071 recognizing the Responsible Minerals Assurance Process", "summary": "The first due diligence scheme recognized as equivalent under the regulation.", "url": "https://eur-lex.europa.eu/eli/dec_impl/2025/2071/oj", "doc": "32025D2071", "title_fr": "Décision d'exécution (UE) 2025/2071 reconnaissant le Responsible Minerals Assurance Process", "summary_fr": "Premier système de diligence reconnu comme équivalent au titre du règlement."},
-  {"date": "2025-10-08", "rule": "cbam", "type": "Regulation", "title": "Regulation (EU) 2025/2083 simplifying and strengthening CBAM", "summary": "Sets the 50-metric-ton threshold and the 2027 dates for certificates and declarations.", "url": "https://eur-lex.europa.eu/eli/reg/2025/2083/oj", "doc": "32025R2083", "title_fr": "Règlement (UE) 2025/2083 simplifiant et renforçant le MACF", "summary_fr": "Fixe le seuil de 50 tonnes et les dates de 2027 pour les certificats et les déclarations."},
-  {"date": "2025-07-30", "rule": "battery", "type": "Regulation", "title": "Regulation (EU) 2025/1561 postponing battery due diligence obligations", "summary": "Due diligence applies from August 18, 2027.", "url": "https://eur-lex.europa.eu/eli/reg/2025/1561/oj", "doc": "32025R1561", "title_fr": "Règlement (UE) 2025/1561 reportant les obligations de diligence relatives aux batteries", "summary_fr": "Le devoir de diligence s'applique à partir du 18 août 2027."},
-  {"date": "2025-01-22", "rule": "ppwr", "type": "Regulation", "title": "Regulation (EU) 2025/40 on packaging and packaging waste", "summary": "Applies since August 12, 2026.", "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj", "doc": "32025R0040", "title_fr": "Règlement (UE) 2025/40 relatif aux emballages et aux déchets d'emballages", "summary_fr": "S'applique depuis le 12 août 2026."},
-] };
+const SEED = { generated: "2026-12-22", entries: [] };
 
 const QUESTIONS = [
   { id: "commodities", text: "Vos produits contiennent-ils des bovins, du cacao, du café, de l'huile de palme, du caoutchouc, du soja ou du bois ?", rules: ["eudr"] },
@@ -528,7 +658,7 @@ const utc = s => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y
 // French dates: "1er janvier 2026".
 const fmt = s => new Date(utc(s)).toLocaleDateString("fr-FR", { timeZone: "UTC", month: "long", day: "numeric", year: "numeric" }).replace(/^1 /, "1er ");
 // Feed entries: French titles from EUR-Lex where available, French EUR-Lex links, French act types.
-const TYPE_FR = { "Information System": "Système d'information", "Commission update": "Communication de la Commission", "Delegated act": "Acte délégué", "Implementing act": "Acte d'exécution", "Implementing decision": "Décision d'exécution", "Guidance": "Lignes directrices", "Notice": "Communication", "Commission report": "Rapport de la Commission", "Regulation": "Règlement", "Directive": "Directive", "Decision": "Décision", "Recommendation": "Recommandation", "Act": "Acte", "Call for tenders": "Appel d'offres", "Candidate List update": "Mise à jour de la liste des candidates" };
+const TYPE_FR = { "Commission news": "Actualité de la Commission", "Council news": "Actualité du Conseil", "Parliament news": "Actualité du Parlement", "Guidance and tools": "Guides et outils", "Consultation": "Consultation", "Proposal": "Proposition", "Court ruling": "Décision de justice", "Commission document": "Document de la Commission", "EU act": "Acte de l'UE", "Analysis": "Analyse", "Information System": "Système d'information", "Commission update": "Communication de la Commission", "Delegated act": "Acte délégué", "Implementing act": "Acte d'exécution", "Implementing decision": "Décision d'exécution", "Guidance": "Lignes directrices", "Notice": "Communication", "Commission report": "Rapport de la Commission", "Regulation": "Règlement", "Directive": "Directive", "Decision": "Décision", "Recommendation": "Recommandation", "Act": "Acte", "Call for tenders": "Appel d'offres", "Candidate List update": "Mise à jour de la liste des candidates" };
 const frUrl = u => String(u || "").replace("/legal-content/EN/", "/legal-content/FR/").replace(/(eur-lex\.europa\.eu\/eli\/.*\/oj)$/, "$1/fra");
 // Lowercase the first letter after a comma, unless it starts an acronym.
 const lc = t => /^\p{Lu}\p{Ll}/u.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t;
@@ -570,11 +700,9 @@ function renderHero(generated, fresh) {
     ? (n === 0 ? `Aujourd'hui : ${next.short}` : `${n} ${n === 1 ? "jour" : "jours"} avant ${next.short}`)
     : "Échéances et évolutions pour les entreprises qui vendent dans l'UE";
   const visit = fresh ? `${fresh} ${fresh === 1 ? "nouveau document" : "nouveaux documents"} au cours des ${NEW_DAYS} derniers jours.` : "";
-  $("hero").innerHTML = `<p class="title">Sourcemap | Règles européennes sur la chaîne d'approvisionnement</p>
-    <h1>${next ? `<span class="mark s-${urgency(next)}" aria-hidden="true"></span>` : ""}${esc(head)}</h1>
-    <p class="lede">Le règlement sur la déforestation, le règlement sur le travail forcé, la CSDDD, le règlement sur les batteries, l'écoconception et les passeports numériques des produits, le MACF, le règlement sur les emballages, REACH et le règlement sur les minerais de conflit. Mis à jour par Sourcemap.</p>
-    <p class="meta">Mis à jour le ${esc(fmt(generated))}. ${esc(visit)}</p>
-    <div class="actions"><a class="btn" href="#h-check">Voir les règles qui vous concernent</a><a class="btn quiet" href="#contact">Contacter Sourcemap</a></div>`;
+  $("hero").innerHTML = `<div><h1>${next ? `<span class="mark s-${urgency(next)}" aria-hidden="true"></span>` : ""}${esc(head)}</h1>
+    <p class="meta">Règles européennes sur la chaîne d'approvisionnement. Mis à jour le ${esc(fmt(generated))}. ${esc(visit)}</p></div>
+    <div class="actions"><a class="btn quiet" href="#h-check">Voir les règles qui vous concernent</a></div>`;
 }
 
 function renderFilters() {
@@ -592,49 +720,113 @@ $("axis-start").textContent = monthLabel(AXIS_START);
 $("axis-end").textContent = monthLabel(AXIS_END);
 const pos = t => Math.max(0, Math.min(100, 100 * (t - AXIS_START) / (AXIS_END - AXIS_START)));
 
+const typeOf = e => TYPE_FR[e.type] || e.type;
+const titleOf = e => e.title_fr || e.title;
+// An entry with a French title but no French summary shows no summary, so one item never mixes languages.
+const summaryOf = e => e.summary_fr || (e.title_fr ? "" : e.summary);
+const en = e => e.title_fr ? "" : ' lang="en"';
+const shortDate = s => new Date(utc(s)).toLocaleDateString("fr-FR", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
+// The build runs this script without a browser to write the text that search engines read. That
+// version lists every item in full, with its link. Visitors get rows that open inside the panel.
+const LIVE = Boolean(window.matchMedia);
+// Wide screens scroll inside the panels, so they list everything. Phones list a few, then "Show all".
+const wide = LIVE ? window.matchMedia("(min-width: 901px)") : { matches: true };
+const SHORT = { dates: 10, log: 5 };
+const open = { dates: false, log: false, past: false };
+const items = { dates: [], log: [] };
+
+const stateHtml = x => { const u = urgency(x); return `<span class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</span>`; };
+const basis = x => x.kind === "expected" ? ` (${x.basis || "estimée"})` : "";
+const ruleShort = id => RULE[id] ? RULE[id].short : "";
+const moreButton = (panel, total) => !wide.matches && total > SHORT[panel]
+  ? `<button class="chip more" type="button" data-more="${panel}" aria-expanded="${open[panel]}">${open[panel] ? "Afficher moins" : `Afficher les ${total}`}</button>` : "";
+
 function renderDates() {
   const list = DATES.filter(visible);
   $("axisline").innerHTML = `<span class="today" style="left:${pos(today)}%" title="Aujourd'hui"></span>` +
     list.map(x => `<button type="button" class="pin s-${urgency(x)}" style="left:${pos(utc(x.d))}%;height:${urgency(x) === "soon" ? 100 : urgency(x) === "near" ? 75 : 50}%" data-i="${DATES.indexOf(x)}" aria-label="${esc(fmt(x.d))}: ${esc(x.text)}"></button>`).join("");
-  const rows = [...list].sort((a, b) => RANK[urgency(a)] - RANK[urgency(b)] || utc(a.d) - utc(b.d));
-  $("dates").innerHTML = rows.map(x => {
-    const u = urgency(x);
-    return `<article class="row">
-      <div><h3>${esc(x.text)}</h3><p class="desc">${esc(x.note)}</p></div>
-      <div class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</div>
-      <div class="figures"><span>${esc(fmt(x.d))}${x.kind === "expected" ? " (estimée)" : ""}</span><span class="tag">${esc(RULE[x.rule].short)}</span><span><a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></span></div>
-    </article>`;
-  }).join("") || `<p class="notice">Aucune date pour cette règle pour l'instant.</p>`;
+  // Dates already reached come first, folded into one row. Upcoming dates follow, soonest first.
+  const rows = items.dates = [...list].sort((a, b) => RANK[urgency(a)] - RANK[urgency(b)] || utc(a.d) - utc(b.d));
+  if (!LIVE) {
+    $("dates").innerHTML = rows.map(x => `<article><h3>${esc(x.text)}</h3><p>${esc(fmt(x.d))}${basis(x)}. ${esc(ruleShort(x.rule))}. ${esc(x.note)} <a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></p></article>`).join("");
+    return;
+  }
+  const row = x => `<button type="button" class="pick" data-n="${rows.indexOf(x)}"><span class="when">${esc(shortDate(x.d))}</span><span class="dt">${esc(x.text)}</span>${stateHtml(x)}</button>`;
+  const live = rows.filter(x => urgency(x) === "live"), next = rows.filter(x => urgency(x) !== "live");
+  const pastOpen = open.past || !next.length;
+  const past = live.length ? `<button type="button" class="pick" id="past-toggle" aria-expanded="${pastOpen}" aria-controls="past"><span class="when">Passées</span><span class="dt">${live.length} déjà en vigueur ou passées</span><span class="state t-live">${pastOpen ? "Masquer" : "Afficher"}</span></button>
+    <div id="past"${pastOpen ? "" : " hidden"}>${live.map(row).join("")}</div>` : "";
+  const shown = wide.matches || open.dates ? next : next.slice(0, SHORT.dates);
+  $("dates").innerHTML = past + shown.map(row).join("") + moreButton("dates", next.length) || `<p class="notice">Aucune date pour cette règle pour l'instant.</p>`;
+  $("dates-count").textContent = [live.length && `${live.length} passées`, `${next.length} à venir`].filter(Boolean).join(", ");
 }
 
 let LOG = SEED;
 function isFresh(e) { const age = (today - utc(String(e.date).slice(0, 10))) / DAY; return age >= 0 && age < NEW_DAYS; }
-let logOpen = false;
-const LOG_SHORT = 5;
+// Guidance, tools and system notices help companies comply but change no obligation, so they have their own tab.
+const isGuide = e => ["Guidance and tools", "Guidance", "Information System"].includes(e.type);
+const KINDS = { all: "Tout", rules: "Règles et actualités", guide: "Guides et outils" };
+let kind = "all";
+const newTag = e => isFresh(e) ? `<span class="new" title="Publié au cours des ${NEW_DAYS} derniers jours">Nouveau</span>` : "";
 function renderLog() {
-  const all = LOG.entries.filter(visible).sort((a, b) => b.date.localeCompare(a.date));
-  const list = logOpen ? all : all.slice(0, LOG_SHORT);
-  const rows = list.map(e => {
-    const fr = Boolean(e.title_fr);
-    const summary = e.summary_fr || (fr ? "" : e.summary);
-    const meta = [TYPE_FR[e.type] || e.type, summary].filter(Boolean).join(". ").replace(/\.\.$/, ".");
-    return `<article class="lrow">
-      <span class="ldate">${esc(fmt(e.date))}</span>
-      <span><a href="${esc(frUrl(e.url))}" rel="noopener"${fr ? "" : ' lang="en"'}>${esc(e.title_fr || e.title)}</a>${isFresh(e) ? `<span class="new" title="Publié au cours des ${NEW_DAYS} derniers jours">Nouveau</span>` : ""} <span class="lmeta">${esc(meta)}</span></span>
-      <span class="tag">${esc(RULE[e.rule] ? RULE[e.rule].short : "")}</span>
-    </article>`;
-  }).join("");
-  const more = all.length > LOG_SHORT
-    ? `<button class="chip more" type="button" id="log-more" aria-expanded="${logOpen}">${logOpen ? "Afficher moins" : `Afficher les ${all.length}`}</button>` : "";
-  $("log").innerHTML = rows ? rows + more : `<p class="notice">Aucun document pour cette règle pour l'instant.</p>`;
+  const inRule = LOG.entries.filter(visible), guides = inRule.some(isGuide);
+  if (!guides) kind = "all";
+  const all = items.log = inRule.filter(e => kind === "all" || isGuide(e) === (kind === "guide")).sort((a, b) => b.date.localeCompare(a.date));
+  if (!LIVE) {
+    $("log").innerHTML = all.map(e => `<article><p>${esc(fmt(e.date))}. <a href="${esc(frUrl(e.url))}" rel="noopener"${en(e)}>${esc(titleOf(e))}</a>. ${esc([ruleShort(e.rule), typeOf(e)].filter(Boolean).join(". "))}. ${esc(summaryOf(e))}</p></article>`).join("");
+    return;
+  }
+  $("log-kinds").hidden = !guides;
+  $("log-kinds").innerHTML = Object.entries(KINDS).map(([k, name]) => `<button type="button" class="chip" data-kind="${k}" aria-pressed="${kind === k}">${name}</button>`).join("");
+  const shown = wide.matches || open.log ? all : all.slice(0, SHORT.log);
+  $("log").innerHTML = shown.map((e, n) => `<button type="button" class="pick" data-n="${n}"><span class="when">${esc(shortDate(e.date))}</span><span><span class="ltitle"><span class="dt"${en(e)}>${esc(titleOf(e))}</span></span><span class="lmeta">${esc([ruleShort(e.rule), typeOf(e)].filter(Boolean).join(". "))}${newTag(e)}</span></span></button>`).join("")
+    + moreButton("log", all.length) || `<p class="notice">Aucun document pour cette règle pour l'instant.</p>`;
+  $("log-count").textContent = `${all.length} ${all.length === 1 ? "document" : "documents"}`;
+}
+
+// A selected item fills its panel. Back returns to the same place in the list.
+const NOUN = { dates: "échéance", log: "évolution" };
+function showItem(panel, n) {
+  const x = items[panel][n], rule = RULE[x.rule], total = items[panel].length, box = $(panel + "-detail");
+  const facts = panel === "dates"
+    ? `${stateHtml(x)}. ${esc(fmt(x.d))}${basis(x)}. ${esc(ruleShort(x.rule))}.`
+    : `${esc(fmt(x.date))}. ${esc([ruleShort(x.rule), typeOf(x)].filter(Boolean).join(". "))}.${newTag(x)}`;
+  const text = panel === "dates" ? x.note : summaryOf(x);
+  const dates = panel === "log" ? DATES.filter(d => d.rule === x.rule && urgency(d) !== "live").sort((a, b) => utc(a.d) - utc(b.d)).slice(0, 4) : [];
+  box.innerHTML = `<div class="nav"><button type="button" class="chip" data-back="${panel}">Retour à la liste</button>
+      <button type="button" class="chip" data-go="${n - 1}" aria-label="${NOUN[panel]} précédente"${n ? "" : " disabled"}>Précédent</button>
+      <button type="button" class="chip" data-go="${n + 1}" aria-label="${NOUN[panel]} suivante"${n < total - 1 ? "" : " disabled"}>Suivant</button><span class="at">${n + 1} sur ${total}</span></div>
+    <h3 tabindex="-1"${panel === "log" ? en(x) : ""}>${esc(panel === "dates" ? x.text : titleOf(x))}</h3><p class="facts">${facts}</p>
+    ${text ? `<p${panel === "log" && !x.summary_fr ? en(x) : ""}>${esc(text)}</p>` : ""}
+    <p><a class="btn" href="${esc(panel === "log" ? frUrl(x.url) : x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Lire la source : ${esc(x.src)}` : "Lire le texte source"}</a></p>
+    ${dates.length ? `<h4>Échéances à venir : ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))} : ${esc(d.text)}</li>`).join("")}</ul>` : ""}
+    ${rule && panel === "dates" ? `<h4>Documents à préparer</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+    ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">Résumé : ${esc(rule.short)}</a></p>` : ""}`;
+  $(panel).hidden = true; $(panel === "dates" ? "dates-axis" : "log-kinds").hidden = true;
+  box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
+  box.querySelector("h3").focus({ preventScroll: true });
+  // On a phone the list above can be long, so bring the panel back into view.
+  if (!wide.matches) $("p-" + panel).scrollIntoView({ block: "start" });
+}
+const kept = { dates: 0, log: 0 };
+function closeItem(panel, focus) {
+  const box = $(panel + "-detail");
+  if (box.hidden) return;
+  box.hidden = true; $(panel).hidden = false;
+  if (panel === "dates") $("dates-axis").hidden = false; else $("log-kinds").hidden = !LOG.entries.filter(visible).some(isGuide);
+  $(panel).scrollTop = kept[panel];
+  if (!focus) return;
+  let row = $(panel).querySelector(`[data-n="${box.dataset.n}"]`);
+  if (!row || !row.offsetParent) row = $(panel).querySelector(".pick");
+  if (row) { row.focus({ preventScroll: true }); row.scrollIntoView({ block: "nearest" }); }
 }
 
 function renderRules() {
   $("rules").innerHTML = RULES.map(r => `<details class="rule" id="rule-${r.id}">
       <summary><span>${esc(r.name)}<span class="sub">${esc(r.sub)}</span></span></summary>
-      <div class="body">${r.body.map(p => `<p>${esc(p)}</p>`).join("")}
-        <h4>Documents à préparer</h4><ul>${r.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-        <p><a href="${esc(r.url)}" rel="noopener" style="color:inherit">Lire le texte source</a></p></div>
+      <div class="body"><div>${r.body.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+        <div><h4>Documents à préparer</h4><ul>${r.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+        <p><a href="${esc(r.url)}" rel="noopener" style="color:inherit">Lire le texte source</a></p></div></div>
     </details>`).join("");
 }
 
@@ -707,12 +899,35 @@ window.addEventListener("scroll", hideTip, { passive: true });
 $("filters").addEventListener("click", e => {
   const b = e.target.closest("[data-f]");
   if (!b) return;
-  filter = b.dataset.f; renderFilters(); renderDates(); renderLog();
+  filter = b.dataset.f; closeItem("dates"); closeItem("log"); kept.dates = kept.log = 0;
+  renderFilters(); renderDates(); renderLog(); $("dates").scrollTop = $("log").scrollTop = 0;
 });
-$("log").addEventListener("click", e => {
-  if (!e.target.closest("#log-more")) return;
-  logOpen = !logOpen; renderLog();
+for (const panel of ["dates", "log"]) {
+  $(panel).addEventListener("click", e => {
+    if (e.target.closest("#past-toggle")) { open.past = !open.past; renderDates(); $("past-toggle").focus({ preventScroll: true }); return; }
+    if (e.target.closest("[data-more]")) { open[panel] = !open[panel]; panel === "dates" ? renderDates() : renderLog(); return; }
+    const row = e.target.closest("[data-n]");
+    if (row) { kept[panel] = $(panel).scrollTop; showItem(panel, Number(row.dataset.n)); }
+  });
+  $(panel + "-detail").addEventListener("click", e => {
+    if (e.target.closest("[data-back]")) return closeItem(panel, true);
+    const go = e.target.closest("[data-go]"), rule = e.target.closest("[data-rule]");
+    if (go) showItem(panel, Number(go.dataset.go));
+    if (rule) $("rule-" + rule.dataset.rule).open = true;
+  });
+  $("p-" + panel).addEventListener("keydown", e => { if (e.key === "Escape") closeItem(panel, true); });
+}
+$("log-kinds").addEventListener("click", e => {
+  const b = e.target.closest("[data-kind]");
+  if (!b) return;
+  kind = b.dataset.kind; renderLog(); $("log").scrollTop = kept.log = 0;
+  document.querySelector(`#log-kinds [data-kind="${kind}"]`).focus({ preventScroll: true });
 });
+$("axisline").addEventListener("click", e => {
+  const pin = e.target.closest(".pin");
+  if (pin) { hideTip(); kept.dates = $("dates").scrollTop; showItem("dates", items.dates.indexOf(DATES[pin.dataset.i])); }
+});
+if (LIVE) wide.addEventListener("change", () => { renderDates(); renderLog(); });
 $("check").addEventListener("click", e => {
   const b = e.target.closest("[data-q]");
   if (!b) return;

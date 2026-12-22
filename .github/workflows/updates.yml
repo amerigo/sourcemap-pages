@@ -49,7 +49,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_updates.py site/us-trade-rules/updates.json
 
-      - name: Fetch EUR-Lex documents and Commission EUDR notices
+      - name: Fetch EU rule updates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_eu_updates.py site/eu-supply-chain-rules/updates.json
 
       - name: Email items for review and check the sources
