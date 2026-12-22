@@ -481,7 +481,7 @@ function structuredData({ url, title, description, type, date }) {
     email: "info@sourcemap.com",
     telephone: "+1-212-401-4067",
     address: [
-      { "@type": "PostalAddress", streetAddress: "250 Broadway, 24th Floor", addressLocality: "New York", addressRegion: "NY", postalCode: "10007", addressCountry: "US" },
+      { "@type": "PostalAddress", streetAddress: "250 Broadway", addressLocality: "New York", addressRegion: "NY", postalCode: "10007", addressCountry: "US" },
       { "@type": "PostalAddress", streetAddress: "3838 N Ravenswood Ave, Suite 263", addressLocality: "Chicago", addressRegion: "IL", postalCode: "60613", addressCountry: "US" },
       { "@type": "PostalAddress", streetAddress: "34 Boulevard des Italiens", addressLocality: "Paris", postalCode: "75009", addressCountry: "FR" },
     ],
