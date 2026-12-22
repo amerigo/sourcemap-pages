@@ -1,32 +1,35 @@
 import urllib.request, urllib.parse, re, json, html
 UA="Mozilla/5.0 (compatible; sourcemap-pages/1.0; +https://sourcemap.com; info@sourcemap.com)"
-def g(u):
-    return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":UA,"Accept":"*/*"}),timeout=40).read().decode("utf-8","replace")
+def g(u): return urllib.request.urlopen(urllib.request.Request(u,headers={"User-Agent":UA,"Accept":"*/*"}),timeout=40).read().decode("utf-8","replace")
 def tx(b): return re.sub(r"\s+"," ",html.unescape(re.sub(r"<[^>]+>"," ",re.sub(r"(?is)<(script|style).*?</\1>"," ",b))))
-def items(u,n=60):
+def sents(t,n=14):
+    out=[]
+    for m in re.findall(r"\([0-9a-z]+\) [^;]{40,900}?(?:12:01 a\.m\.|percent)[^;.]*",t): 
+        if m[:120] not in [o[:120] for o in out]: out.append(m)
+    for o in out[:n]: print("   ..",o[:700])
+for n in ["2026-22049","2026-14990","2026-14334","2026-22385","2026-16979","2026-16400"]:
     try:
-        b=g(u); print("\n==",u)
-        for i in re.findall(r"(?is)<item\b.*?</item>",b)[:n]:
-            f=lambda t:(re.search(rf"(?is)<{t}[^>]*>(.*?)</{t}>",i) or [0,""])[1]
-            print("  ",f("pubDate")[:22],"|",tx(f("title").replace("<![CDATA[","").replace("]]>",""))[:150],"|",f("link").strip()[:140])
+        x=json.loads(g(f"https://www.federalregister.gov/api/v1/documents/{n}.json")); print("\n@@",n,x["citation"],x.get("proclamation_number"),x.get("signing_date"),x["title"],x["html_url"]); t=tx(g(x["body_html_url"])); sents(t[t.find("hereby proclaim"):] if "hereby proclaim" in t else t)
+    except Exception as e: print("FAIL",n,e)
+try:
+    t=tx(g("https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/")); print("\n@@ANTHRACITE",len(t)); i=t.find("ADJUSTING IMPORTS"); print(t[i:i+800]); sents(t[t.find("hereby proclaim"):])
+except Exception as e: print("FAIL",e)
+for q in ["docket_id:75500721"]:
+    try:
+        b=g("https://www.courtlistener.com/feed/search/?type=r&order_by=entry_date_filed+desc&q="+urllib.parse.quote(q)); print("\n@@CL",len(b)); print(b[:600]); [print("--",tx(html.unescape(e))[:900]) for e in re.findall(r"(?is)<entry>.*?</entry>",b)[:12]]
+    except Exception as e: print("FAIL",e)
+for u in ["https://www.courtlistener.com/docket/75500721/national-customs-brokers-and-forwarders-association-of-america-inc-v/"]:
+    try: t=tx(g(u)); print("\n@@DK",t[1500:5000])
     except Exception as e: print("FAIL",u,e)
-for u in ["https://www.cbp.gov/rss/trade/forced-labor","https://www.cbp.gov/rss/trade","https://www.cbp.gov/rss/newsroom/media-releases","https://www.whitehouse.gov/presidential-actions/feed/","https://ustr.gov/rss.xml","https://www.internationaltradeinsights.com/feed/","https://www.thompsonhinesmartrade.com/feed/","https://www.cmtradelaw.com/feed/","https://www.dol.gov/rss/releases.xml"]: items(u,30)
-b=g("https://content.govdelivery.com/accounts/USDHSCBP/widgets/USDHSCBP_WIDGET_2.rss")
-its=re.findall(r"(?is)<item\b.*?</item>",b); print("CSMS items",len(its))
-for i in its:
-    t=tx(re.search(r"(?is)<title>(.*?)</title>",i)[1]); d=re.search(r"(?is)<pubDate>(.*?)</pubDate>",i)[1][:16]
-    if re.search(r"(?i)import|forced|withhold|232|301|steel|alumin|polysil|robot|batter|mineral|uflpa|duties|proclam|ctpat|14411",t): print("  ",d,t[:170])
-for u in ["https://www.cbp.gov/newsroom/national-media-release/cbp-modifies-withhold-release-order-giant-manufacturing-co-ltd","https://www.dhs.gov/uflpa-entity-list","https://www.cit.uscourts.gov/slip-opinions","https://www.cbp.gov/trade/strengthening-customs-enforcement","https://www.courtlistener.com/feed/search/?type=r&q=%22foreign+importers+of+record%22&court=cit&order_by=dateFiled+desc"]:
-    try: t=tx(g(u)); k=max(0,t.find("Entity List",3000)-0) if "uflpa" in u else 1500; print("\n##",u,len(t),t[k:k+2600])
-    except Exception as e: print("FAIL",u,e)
-d=json.loads(g("https://www.federalregister.gov/api/v1/public-inspection-documents/current.json")); r=d.get("results",[]); print("PI",d.get("count"),json.dumps(r[0])[:1500] if r else d.keys())
-for x in r:
-    if re.search(r"(?i)import|301|232|forced|customs|covered",x.get("title") or ""): print("  PI",x.get("publication_date"),x["document_number"],x["title"][:160])
-p=[("conditions[term]",'"section 232"'),("conditions[publication_date][gte]","2026-06-01"),("per_page","100")]+[("fields[]",f) for f in("title","document_number","publication_date","type","effective_on","abstract","html_url","executive_order_number","proclamation_number","citation")]
-for x in json.loads(g("https://www.federalregister.gov/api/v1/documents.json?"+urllib.parse.urlencode(p)))["results"]:
-    if "Foreign-Trade Zone" in x["title"]: continue
-    print("232",x["publication_date"],x["document_number"],x["type"],x["citation"],x["effective_on"],x["proclamation_number"],x["title"][:150],"|",(x["abstract"] or "")[:420])
-for n in ["2026-24367","2026-25558","2026-25552","2026-24712","2026-22385","2026-24863","2026-25491","2026-24549"]:
-    x=json.loads(g(f"https://www.federalregister.gov/api/v1/documents/{n}.json")); print("\n@@",n,x["citation"],x["html_url"],x["dates"],"|",x["abstract"])
-    if n in("2026-22385","2026-25552","2026-24712"):
-        t=tx(g(x["body_html_url"])); print(t[:200]); [print("   ..",m) for m in re.findall(r"[^.]*(?:12:01 a\.m\.|percent|comments must|no later than)[^.]*\.",t)[:22]]
+A="https://www.federalregister.gov/api/v1/documents.json?"
+def q(term,ag=None,typ=None,since="2026-06-01"):
+    p=[("conditions[term]",term),("conditions[publication_date][gte]",since),("per_page","60"),("order","newest")]
+    if ag:p.append(("conditions[agencies][]",ag))
+    for t in typ or []:p.append(("conditions[type][]",t))
+    p+=[("fields[]",f) for f in("title","document_number","publication_date","type","effective_on","comments_close_on")]
+    try:
+        d=json.loads(g(A+urllib.parse.urlencode(p))); print("\n##",term,ag,typ,d.get("count"))
+        for x in d.get("results",[]):print("  ",x["publication_date"],x["document_number"],x["type"],x["effective_on"],x["comments_close_on"],x["title"][:170])
+    except Exception as e:print("FAIL",term,ag,e)
+q('"Uyghur Forced Labor Prevention Act"',"homeland-security-department"); q("imports duties",None,["PRESDOCU"]); q("","u-s-customs-and-border-protection",["RULE","PRORULE"]); q('"covered materials" OR magnet OR tungsten OR "supply chain"',"defense-acquisition-regulations-system")
+q('"information and communications technology and services"',"industry-and-security-bureau"); q('"section 301"',"trade-representative-office-of-united-states"); q('"14415"'); q('"14411"'); q('"conflict minerals"'); q('"goods produced" "forced labor" list',"labor-department"); q('"Covered List"',"federal-communications-commission")
