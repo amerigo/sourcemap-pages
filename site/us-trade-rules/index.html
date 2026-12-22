@@ -237,6 +237,102 @@ footer.site { margin-top: 40px; }
 .hnav { display: flex; align-items: center; gap: 20px; }
 .xlink { color: var(--ink); font-weight: 700; font-size: 0.92rem; text-decoration: none; }
 .xlink:hover { color: var(--blue-deep); }
+
+/* Compact layout, December 22, 2026. Follows the sourcemap.com design: white page, square corners,
+   navy buttons, underlined filter tabs, and thin rules in place of boxes. */
+*, *::before, *::after { border-radius: 0 !important; }
+.dot, .mark, .icon-btn { border-radius: 50% !important; }
+:root { --btn: #12213F; --btn-text: #FFFFFF; --strong: #12213F; }
+:root[data-theme="dark"] { --btn: #FFFFFF; --btn-text: #12213F; --strong: #B0C4D8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --btn: #FFFFFF; --btn-text: #12213F; --strong: #B0C4D8; } }
+html { scroll-padding-top: 108px; }
+body { font-size: 14px; line-height: 1.45; }
+.wrap { --edge: clamp(16px, 4vw, 48px); max-width: 1200px; padding: 0 var(--edge) 32px; }
+header.site { margin: 0 calc(-1 * var(--edge)); padding: 10px var(--edge); backdrop-filter: none; background: var(--bg) !important; }
+header.site img { width: 150px; }
+.btn { background: var(--btn) !important; border-color: var(--btn) !important; color: var(--btn-text) !important; font-size: 13.5px; padding: 8px 16px; }
+.btn:hover { background: var(--blue-deep) !important; border-color: var(--blue-deep) !important; color: var(--bg) !important; }
+.btn.quiet { background: transparent !important; color: var(--ink) !important; border-color: var(--ink) !important; }
+.jump { position: sticky; top: 57px; z-index: 4; display: flex; gap: 0 22px; overflow-x: auto; margin: 0 calc(-1 * var(--edge)); padding: 0 var(--edge); background: var(--bg); border-bottom: 1px solid var(--rule); scrollbar-width: none; }
+.jump a { flex: none; padding: 9px 0; color: var(--ink); font-size: 13px; font-weight: 700; text-decoration: none; }
+.jump a:hover { color: var(--blue-deep); }
+.hero { display: flex; flex-wrap: wrap; gap: 6px 32px; align-items: center; justify-content: space-between; padding: 16px 0 0; }
+.hero h1 { font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.2; margin: 0; max-width: none; }
+.hero .meta { font-size: 13px; }
+.hero .actions { margin: 0; }
+section.block { margin-top: 26px; padding: 12px 0 0; background: none; border: 0; border-top: 2px solid var(--strong) !important; }
+section.block h2 { font-size: 1.25rem; margin: 0 0 8px; }
+.filters { gap: 0 20px; margin: 10px 0 0; border-bottom: 1px solid var(--rule); }
+.chip { font-size: 12.5px; padding: 4px 10px; }
+.chip[aria-pressed="true"] { background: var(--btn) !important; border-color: var(--btn) !important; color: var(--btn-text) !important; }
+.filters .chip { padding: 7px 0; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; background: transparent !important; color: var(--ink-soft) !important; }
+.filters .chip[aria-pressed="true"] { border-bottom-color: var(--strong) !important; color: var(--ink) !important; }
+.pair { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
+.pair section.block { margin-top: 16px; }
+.axisline { height: 24px; margin: 0; }
+.axis { font-size: 11.5px; margin-bottom: 2px; }
+details.d { border-top: 1px solid var(--rule); }
+details.d:last-of-type { border-bottom: 1px solid var(--rule); }
+details.d > summary { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 6px 0; cursor: pointer; list-style: none; }
+details.d > summary::-webkit-details-marker { display: none; }
+details.d > summary:hover .dt { color: var(--blue-deep); }
+details.d .when { color: var(--ink-soft); font-size: 12.5px; white-space: nowrap; }
+details.d .dt { font-weight: 700; font-size: 13.5px; }
+details.d .state { font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+details.d .state .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
+details.d .more-text { padding: 0 0 9px 104px; font-size: 13px; color: var(--ink-soft); }
+details.d .more-text p { margin: 0 0 3px; }
+details.d .more-text a { color: var(--ink); }
+details.d.group > .inner { padding-left: 12px; border-left: 2px solid var(--up); margin: 0 0 8px; }
+.lrow { grid-template-columns: 92px minmax(0, 1fr); gap: 0 12px; padding: 6px 0; font-size: 13px; }
+.lrow .ldate { font-size: 12.5px; }
+.lrow a { text-decoration: none; }
+.lrow a:hover { text-decoration: underline; }
+.lrow .lmeta { font-size: 12.5px; }
+.lrow .ltitle, .lrow .lmeta { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.new { font-size: 10.5px; padding: 0 5px; margin-left: 6px; }
+.more { margin-top: 8px; }
+#rules { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; align-items: start; }
+details.rule, details.rule:last-of-type { padding: 8px 0; border-bottom: 0; }
+details.rule[open] { grid-column: 1 / -1; }
+details.rule summary { font-size: 13.5px; line-height: 1.35; gap: 10px; }
+details.rule .sub { font-size: 12.5px; }
+details.rule .body { font-size: 13.5px; max-width: none; display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 36px; }
+details.rule .body h4 { margin-top: 0; }
+#check { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; }
+.q { padding: 6px 0; gap: 4px 16px; font-size: 13.5px; }
+.grid4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 24px; }
+.grid4 > div { background: none !important; border: 0; border-top: 1px solid var(--rule); padding: 8px 0 0; margin: 0; }
+.grid4 h3 { font-size: 13.5px; }
+.grid4 p { font-size: 12.5px; }
+.stats { padding: 10px 0 0; gap: 4px 32px; }
+.stats div { display: flex; align-items: baseline; gap: 8px; }
+.stats b { font-size: 1.25rem; }
+form.lead { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 20px; }
+form.lead label, form.lead legend { font-size: 12.5px; }
+form.lead input[type="text"], form.lead input[type="email"], form.lead textarea { padding: 7px 10px; }
+form.lead .checks label, form.lead .consent label { font-size: 13px; }
+footer.site { margin-top: 24px; font-size: 12px; max-width: none; border-top: 1px solid var(--rule); padding-top: 10px; }
+footer.site p { margin: 0 0 4px; }
+@media (max-width: 900px) {
+  .pair, #check { grid-template-columns: minmax(0, 1fr); }
+  #rules, .grid4, form.lead { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  header.site { padding: 10px var(--edge); }
+  section.block { padding: 12px 0 0; }
+  #rules, .grid4, form.lead, details.rule .body { grid-template-columns: minmax(0, 1fr); }
+  .jump { position: static; }
+  .jump a { padding: 12px 0; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .filters .chip { flex: none; padding: 11px 0; }
+  .yn .chip { padding: 9px 14px; }
+  .grid4 > div { padding-bottom: 8px; }
+  details.d > summary { grid-template-columns: minmax(0, 1fr) auto; padding: 9px 0; }
+  details.d .when { grid-column: 1 / -1; }
+  details.d .more-text { padding-left: 0; }
+  .lrow { grid-template-columns: minmax(0, 1fr); padding: 9px 0; }
+}
 </style>
 </head>
 <body>
@@ -248,6 +344,9 @@ footer.site { margin-top: 40px; }
     <nav class="hnav"><a class="xlink" href="../eu-supply-chain-rules/">EU rules</a><a class="btn quiet" href="#contact">Talk to Sourcemap</a></nav>
   </header>
 
+  <nav class="jump" aria-label="Sections">
+    <a href="#h-dates">Deadlines</a><a href="#h-log">Recent changes</a><a href="#h-rules">Rule summaries</a><a href="#h-check">Applicability check</a><a href="#h-svc">Services</a><a href="#contact">Contact</a>
+  </nav>
   <main>
     <div class="hero" id="hero" aria-live="polite">
       <p class="title">Sourcemap | US supply chain rules</p>
@@ -255,26 +354,26 @@ footer.site { margin-top: 40px; }
       <p class="lede">Executive Orders 14411 and 14415, the CBP importer rulemakings, the FCC component rule, Section 232 duties, the Section 232 critical minerals action, Section 301 duties, CBP forced labor enforcement, and the SEC conflict minerals rule. Kept up to date by Sourcemap.</p>
     </div>
 
-    <section class="block" aria-labelledby="h-dates">
-      <h2 id="h-dates">Deadlines</h2>
-      <div class="filters" id="filters" role="group" aria-label="Filter by rule"></div>
-      <div class="axisline" id="axisline" role="img" aria-label="Deadlines on a timeline."></div>
-      <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
-      <div id="dates"><!--static:dates--><article class="row"> <div><h3>Section 232 critical minerals proclamation signed</h3><p class="desc">No tariff. Commerce and USTR negotiate supply agreements, and tariffs or other measures may follow.</p></div> <div class="figures"><span>January 14, 2026</span><span class="tag">Critical minerals</span><span><a href="https://www.govinfo.gov/content/pkg/FR-2026-01-20/pdf/2026-01045.pdf" rel="noopener">Proclamation 11001</a></span></div> </article><article class="row"> <div><h3>Section 232 duties apply to full customs value</h3><p class="desc">Duties cover the full value of steel, aluminum, and copper articles and derivatives. Derivatives must report where the steel was melted and poured and where the aluminum was smelted and cast.</p></div> <div class="figures"><span>April 6, 2026</span><span class="tag">Section 232</span><span><a href="https://www.federalregister.gov/d/2026-06960" rel="noopener">91 FR 18201</a></span></div> </article><article class="row"> <div><h3>U.S. metal content threshold lowered to 85%</h3><p class="desc">A derivative whose steel, aluminum, or copper content is at least 85% U.S.-origin by weight qualifies for the 10% rate. The threshold was 95%.</p></div> <div class="figures"><span>June 8, 2026</span><span class="tag">Section 232</span><span><a href="https://www.govinfo.gov/content/pkg/DCPD-202600375/html/DCPD-202600375.htm" rel="noopener">Proclamation 11032</a></span></div> </article><article class="row"> <div><h3>CBP forced labor guidance for importers</h3><p class="desc">One guide to detentions, exclusions, and seizures under CBP&#39;s three forced labor authorities, with the records CBP expects importers to keep. It replaces the June 2022 guidance.</p></div> <div class="figures"><span>June 9, 2026</span><span class="tag">Forced labor</span><span><a href="https://www.cbp.gov/document/guides/cbp-forced-labor-enforcement-operational-guidance-importers" rel="noopener">CBP Publication 5560-0526</a></span></div> </article><article class="row"> <div><h3>Section 301 forced labor duties in effect</h3><p class="desc">An additional 10% or 12.5% duty applies to products of 60 economies, set by country of origin. A challenge at the Court of International Trade is pending.</p></div> <div class="figures"><span>July 24, 2026</span><span class="tag">Section 301</span><span><a href="https://www.federalregister.gov/d/2026-15181" rel="noopener">91 FR 47318</a></span></div> </article><article class="row"> <div><h3>FCC component rule in effect</h3><p class="desc">New equipment authorization applications are refused if the device contains a covered logic-bearing component.</p></div> <div class="figures"><span>October 13, 2026</span><span class="tag">FCC rule</span><span><a href="https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the" rel="noopener">91 FR 57798</a></span></div> </article><article class="row"> <div><h3>EO 14411 180-day mark</h3><p class="desc">The order gives DHS 180 days to revise importer of record eligibility, define good standing, update the importer registry, and set up enhanced vetting.</p></div> <div class="figures"><span>November 30, 2026 (derived from the order)</span><span class="tag">EO 14411</span><span><a href="https://www.federalregister.gov/documents/2026/06/10/2026-11595/strengthening-customs-enforcement" rel="noopener">EO 14411, section 2</a></span></div> </article><article class="row"> <div><h3>Section 232 polysilicon duties in effect</h3><p class="desc">Minimum import prices and added duties apply to polysilicon, wafers, solar cells, and solar modules.</p></div> <div class="figures"><span>December 4, 2026</span><span class="tag">Section 232</span><span><a href="https://www.federalregister.gov/d/2026-16400" rel="noopener">Proclamation 11052</a></span></div> </article><article class="row"> <div><h3>Covered material waivers limited</h3><p class="desc">The Department of War stops issuing waivers under 10 U.S.C. 4872(c)(1) unless the contractor files a mitigation plan. The same day, DFARS 252.225-7052 extends the magnet restriction to every stage from mining to finished magnet.</p></div> <div class="figures"><span>January 1, 2027</span><span class="tag">EO 14415</span><span><a href="https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic" rel="noopener">EO 14415, section 2</a></span></div> </article><article class="row"> <div><h3>Foreign importer of record rule applies</h3><p class="desc">Each entry declares a U.S. or foreign importer of record. Foreign importers of record need CTPAT validation or a CTPAT-validated broker. Comments on the interim final rule close the same day. Docket USCBP-2026-1387. CBP plans a temporary final rule that would let importers use any broker until May 5, 2027. An entry with no declaration would still be rejected.</p></div> <div class="figures"><span>January 5, 2027</span><span class="tag">CBP rulemakings</span><span><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm" rel="noopener">91 FR 69977</a></span></div> </article><article class="row"> <div><h3>Comments close on proposed Section 301 excess capacity duties</h3><p class="desc">USTR proposed added duties on products of 14 economies. Requests to appear at the hearings are due the same day.</p></div> <div class="figures"><span>January 5, 2027</span><span class="tag">Section 301</span><span><a href="https://www.federalregister.gov/d/2026-24559" rel="noopener">91 FR 79132</a></span></div> </article><article class="row"> <div><h3>Comments close on the Section 232 battery investigation</h3><p class="desc">Covers batteries, their parts, and battery energy storage systems.</p></div> <div class="figures"><span>January 6, 2027</span><span class="tag">Section 232</span><span><a href="https://www.federalregister.gov/d/2026-25552" rel="noopener">91 FR 82999</a></span></div> </article><article class="row"> <div><h3>Section 232 anthracite coal duty applies</h3><p class="desc">The duty is 100%. Lower rates apply to some trading partners.</p></div> <div class="figures"><span>January 11, 2027</span><span class="tag">Section 232</span><span><a href="https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/" rel="noopener">White House proclamation</a></span></div> </article><article class="row"> <div><h3>Comments close on CBP&#39;s supply chain disclosure notice</h3><p class="desc">Advance notice of proposed rulemaking, Heightened Import Disclosures for Supply Chain Visibility. Docket USCBP-2026-1058. CBP extended the deadline from December 1, 2026.</p></div> <div class="figures"><span>January 15, 2027</span><span class="tag">CBP rulemakings</span><span><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24149.htm" rel="noopener">FR Doc. 2026-24149</a></span></div> </article><article class="row"> <div><h3>Supply chain mapping guidance due</h3><p class="desc">The Department of War has 180 days from the order to issue policy and guidance that requires contractors at every tier to map critical supply chains.</p></div> <div class="figures"><span>January 16, 2027</span><span class="tag">EO 14415</span><span><a href="https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic" rel="noopener">EO 14415, section 3</a></span></div> </article><article class="row"> <div><h3>Section 301 excess capacity hearings begin</h3><p class="desc">USTR hears testimony on the proposed duties for 14 economies.</p></div> <div class="figures"><span>January 25, 2027</span><span class="tag">Section 301</span><span><a href="https://www.federalregister.gov/d/2026-24559" rel="noopener">91 FR 79132</a></span></div> </article><article class="row"> <div><h3>Brokers apply to CTPAT</h3><p class="desc">Under the planned temporary final rule, a broker that is not CTPAT-validated must apply by this date to file for foreign importers of record after May 5, 2027.</p></div> <div class="figures"><span>January 31, 2027 (planned by CBP)</span><span class="tag">CBP rulemakings</span><span><a href="https://storage.courtlistener.com/recap/gov.uscourts.cit.23929/gov.uscourts.cit.23929.24.0.pdf" rel="noopener">No. 26-05841, filing 24</a></span></div> </article><article class="row"> <div><h3>Section 232 duty extends to more drone components</h3><p class="desc">A 25% duty applies to the unmanned aircraft system components listed in Annex III. Duties on complete systems and critical components began on September 3, 2026.</p></div> <div class="figures"><span>February 9, 2027</span><span class="tag">Section 232</span><span><a href="https://www.federalregister.gov/d/2026-16979" rel="noopener">Proclamation 11055</a></span></div> </article><article class="row"> <div><h3>FCC ID display, first group of marketplaces</h3><p class="desc">Applies to marketplaces that take title to or have physical possession of the device.</p></div> <div class="figures"><span>March 1, 2027</span><span class="tag">FCC rule</span><span><a href="https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the" rel="noopener">FCC 26-50</a></span></div> </article><article class="row"> <div><h3>Supply chain mapping regulations expected</h3><p class="desc">The order calls for implementing regulations within 90 days of the guidance. The date assumes the guidance is issued on January 16.</p></div> <div class="figures"><span>April 16, 2027 (derived from the order)</span><span class="tag">EO 14415</span><span><a href="https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic" rel="noopener">EO 14415, section 3</a></span></div> </article><article class="row"> <div><h3>Foreign importer of record warning period ends</h3><p class="desc">Until this date, ACE sends warning messages for invalid declarations. After it, ACE rejects those entries.</p></div> <div class="figures"><span>May 5, 2027</span><span class="tag">CBP rulemakings</span><span><a href="https://www.cbp.gov/trade/strengthening-customs-enforcement" rel="noopener">CSMS #70652318</a></span></div> </article><article class="row"> <div><h3>FCC ID display, remaining marketplaces</h3><p class="desc">Applies to marketplaces that rely on seller certification.</p></div> <div class="figures"><span>June 1, 2027</span><span class="tag">FCC rule</span><span><a href="https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the" rel="noopener">FCC 26-50</a></span></div> </article><article class="row"> <div><h3>Form SD due for calendar year 2026</h3><p class="desc">Conflict minerals disclosures for 2026. The usual May 31 deadline falls on Memorial Day.</p></div> <div class="figures"><span>June 1, 2027</span><span class="tag">Conflict minerals</span><span><a href="https://www.ecfr.gov/current/title-17/section-240.13p-1" rel="noopener">Rule 13p-1</a></span></div> </article><article class="row"> <div><h3>Temporary Section 232 rates end</h3><p class="desc">Reduced rates for certain machinery and equipment apply through December 31, 2027. Products return to the standard rates on January 1, 2028.</p></div> <div class="figures"><span>December 31, 2027</span><span class="tag">Section 232</span><span><a href="https://www.govinfo.gov/content/pkg/DCPD-202600375/html/DCPD-202600375.htm" rel="noopener">Proclamation 11032</a></span></div> </article><article class="row"> <div><h3>Only CTPAT-validated brokers file for foreign importers</h3><p class="desc">The date depends on a temporary final rule that CBP plans to issue by January 5, 2027.</p></div> <div class="figures"><span>July 5, 2028 (planned by CBP)</span><span class="tag">CBP rulemakings</span><span><a href="https://storage.courtlistener.com/recap/gov.uscourts.cit.23929/gov.uscourts.cit.23929.24.0.pdf" rel="noopener">No. 26-05841, filing 24</a></span></div> </article><!--/static:dates--></div>
-    </section>
-
-    <section class="block" aria-labelledby="h-log">
-      <h2 id="h-log">Recent changes</h2>
-      <div id="log"><!--static:log--><article class="lrow"> <span class="ldate">December 21, 2026</span> <span><a href="https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/" rel="noopener">Adjusting Imports of Anthracite Coal Into the United States</a> <span class="lmeta">Presidential document. A 100% duty applies from January 11, 2027. Lower rates apply to some trading partners.</span></span> <span class="tag">Section 232</span> </article><article class="lrow"> <span class="ldate">December 21, 2026</span> <span><a href="https://storage.courtlistener.com/recap/gov.uscourts.cit.23929/gov.uscourts.cit.23929.24.0.pdf" rel="noopener">CBP plans a temporary final rule to delay part of the foreign importer of record requirements</a> <span class="lmeta">Court filing. Foreign importers of record could use any broker until May 5, 2027. CTPAT-certified brokers that apply by January 31, 2027 could file for them until July 5, 2028. CBP plans to issue the rule by January 5, 2027. Court of International Trade, No. 26-05841.</span></span> <span class="tag">CBP rulemakings</span> </article><article class="lrow"> <span class="ldate">December 16, 2026</span> <span><a href="https://www.cbp.gov/newsroom/national-media-release/cbp-modifies-withhold-release-order-giant-manufacturing-co-ltd" rel="noopener">CBP modifies Withhold Release Order on Giant Manufacturing Co. Ltd.</a> <span class="lmeta">Withhold Release Order. Bicycles, parts, and accessories made by the company in Taiwan may enter the United States again from December 16, 2026.</span></span> <span class="tag">Forced labor</span> </article><article class="lrow"> <span class="ldate">December 16, 2026</span> <span><a href="https://www.federalregister.gov/d/2026-25552" rel="noopener">Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives</a> <span class="lmeta">Notice. Covers batteries, parts, and battery energy storage systems. Comments close January 6, 2027.</span></span> <span class="tag">Section 232</span> </article><article class="lrow"> <span class="ldate">December 16, 2026</span> <span><a href="https://www.federalregister.gov/d/2026-25558" rel="noopener">Section 301 determination on structural excess capacity in Mexico</a> <span class="lmeta">Notice. USTR found Mexico&#39;s practices actionable on December 11, 2026.</span></span> <span class="tag">Section 301</span> </article><!--/static:log--></div>
-    </section>
-
+    <div class="filters" id="filters" role="group" aria-label="Filter by rule"></div>
+    <div class="pair">
+      <section class="block" aria-labelledby="h-dates">
+        <h2 id="h-dates">Deadlines</h2>
+        <div class="axisline" id="axisline" role="img" aria-label="Deadlines on a timeline."></div>
+        <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
+        <div id="dates"><!--static:dates--><!--/static:dates--></div>
+      </section>
+      <section class="block" aria-labelledby="h-log">
+        <h2 id="h-log">Recent changes</h2>
+        <div id="log"><!--static:log--><!--/static:log--></div>
+      </section>
+    </div>
     <section class="block" aria-labelledby="h-rules">
       <h2 id="h-rules">Rule summaries</h2>
-      <div id="rules"><!--static:rules--><details class="rule" id="rule-eo14411"> <summary><span>Executive Order 14411, Strengthening Customs Enforcement<span class="sub">Signed June 3, 2026. Applies to every US importer of record.</span></span></summary> <div class="body"><p>The order tells the Department of Homeland Security to tighten who can act as an importer of record and to require more disclosure with each import. It also sets a floor on penalties and removes mitigation for repeat offenders.</p> <h4>Records to have ready</h4><ul><li>Ownership, beneficial ownership, and affiliations of each importer of record</li><li>Supply chain and production details for imported goods, down to model number, composition, and grade</li><li>The export documents your foreign suppliers file with their own customs authorities</li></ul> <p><a href="https://www.federalregister.gov/documents/2026/06/10/2026-11595/strengthening-customs-enforcement" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-cbp"> <summary><span>CBP interim final rule and advance notice<span class="sub">The first regulations issued under EO 14411.</span></span></summary> <div class="body"><p>The interim final rule, Heightened Requirements for Foreign Importers of Record, applies from January 5, 2027. From that date, each entry declares whether its importer of record is a U.S. or a foreign importer. A foreign importer of record needs CTPAT validation or a CTPAT-validated customs broker to make entry. On December 2, 2026, the National Foreign Trade Council asked CBP to move the date to July 31, 2027.</p><p>On December 11, 2026, CBP announced a phased start. Until May 5, 2027, ACE sends warning messages instead of rejecting entries. For now, a foreign importer of record may also use a CTPAT-certified broker. CBP said it would set a cut-off date for brokers to apply to CTPAT.</p><p>Customs brokers sued on December 11, 2026 to block the rule. CBP then told the court that it will issue a temporary final rule by January 5, 2027, and the brokers no longer ask for an injunction before that date. Under the planned terms, foreign importers of record may use any broker until May 5, 2027, but an entry with no declaration of importer status is rejected from January 5. CTPAT-certified brokers that apply to CTPAT by January 31, 2027 may file for foreign importers of record until July 5, 2028. The temporary rule had not been published as of December 22, 2026.</p><p>The advance notice, Heightened Import Disclosures for Supply Chain Visibility, asks 64 questions about foreign export documents, identifying the parties in a supply chain, and traceability technology. CBP has not proposed regulatory text yet.</p> <h4>Records to have ready</h4><ul><li>A decision on who your importer of record is for each entry</li><li>CTPAT status for foreign importers and for the brokers they use</li><li>Names and identifiers for the manufacturers, producers, shippers, and exporters behind each import</li></ul> <p><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-eo14415"> <summary><span>Executive Order 14415, Securing America&#39;s Defense Supply Chains<span class="sub">Signed July 20, 2026. Applies to Department of War contractors and subcontractors at any tier.</span></span></summary> <div class="body"><p>The order limits waivers for covered materials under 10 U.S.C. 4872 from January 1, 2027. A waiver then needs a mitigation plan that names the source and sets a timeline to remove it.</p><p>It also directs the Department of War to require contractors to map critical supply chains from raw material to end product, vet suppliers, and stop using covered material from an unreliable foreign supplier as the order defines that term.</p> <h4>Records to have ready</h4><ul><li>An indentured bill of materials for each affected program</li><li>A supply chain map from raw material to the delivered product</li><li>Supplier vetting for financial risk, foreign ownership, control, or influence, and manufacturing and supply risk</li><li>The source of every covered material, with documents</li></ul> <p><a href="https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-fcc"> <summary><span>FCC component rule for equipment authorization<span class="sub">In effect since October 13, 2026. Applies to new FCC equipment authorization applications.</span></span></summary> <div class="body"><p>The FCC no longer authorizes a device that contains a logic-bearing hardware component, such as a chip or module, produced by an entity on its Covered List. Equipment authorized before the rule took effect is unaffected.</p><p>Online marketplaces must display a valid FCC ID at the point of sale, on dates phased through 2027.</p> <h4>Records to have ready</h4><ul><li>The producer of every chip, module, and other logic-bearing component in each device</li><li>A check of those producers against the FCC Covered List before each new application</li><li>A record of component changes, since a changed part can make a pending application a new one</li></ul> <p><a href="https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-s232"> <summary><span>Section 232 duties by product<span class="sub">Applies to importers of the products each proclamation names, including metals, polysilicon, robotics, wind turbines, aircraft, and drones.</span></span></summary> <div class="body"><p>Steel, aluminum, and copper: since April 6, 2026, the duty applies to the full customs value of covered articles and of derivatives with more than 15% metal content by weight. The rate depends on the product and on where its metal was produced.</p><p>A derivative whose metal content is at least 85% U.S.-origin by weight pays a 10% rate. Commerce proposed adding 14 more derivative articles in August 2026, and comments closed on August 27, 2026.</p><p>Other products: proclamations since July 2026 cover commercial aircraft and jet engines (11040), unmanned aircraft systems (11055), polysilicon and solar products (11052), wind turbines (11074), robotics and industrial machinery (11077), and anthracite coal. Polysilicon and its derivatives have had minimum import prices and added duties since December 4, 2026. A 100% duty on anthracite coal applies from January 11, 2027.</p><p>Commerce opened an investigation of batteries and battery energy storage systems on November 3, 2026. Comments close on January 6, 2027.</p> <h4>Records to have ready</h4><ul><li>The tariff classification of each product, checked against the annexes of each proclamation</li><li>The steel, aluminum, and copper content of each product by weight</li><li>The country where the steel was melted and poured, and where the aluminum or copper was smelted and cast</li><li>Mill certificates or supplier declarations behind any U.S.-origin metal claim</li></ul> <p><a href="https://www.federalregister.gov/d/2026-06960" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-critical"> <summary><span>Section 232 action on processed critical minerals<span class="sub">Proclamation 11001, signed January 14, 2026. Covers processed critical minerals and their derivative products.</span></span></summary> <div class="body"><p>Commerce found that imports of processed critical minerals and their derivative products threaten national security. The proclamation imposed no tariff. It directed Commerce and USTR to negotiate agreements with trading partners, and allows tariffs or other measures if agreements are not reached or do not work.</p><p>In February 2026, USTR asked for comments on a plurilateral agreement on trade in critical minerals that would include minimum prices or other price mechanisms, backed by border measures. It has since agreed action plans with Mexico and Japan.</p> <h4>Records to have ready</h4><ul><li>The critical minerals in each product, using the US Geological Survey list</li><li>Where each mineral was mined, processed, and refined</li><li>Alternative suppliers for each mineral, in case duties or minimum import prices apply</li></ul> <p><a href="https://www.govinfo.gov/content/pkg/FR-2026-01-20/pdf/2026-01045.pdf" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-s301"> <summary><span>Section 301 duties<span class="sub">Forced labor duties in effect since July 24, 2026 for 60 economies. Further duties are proposed for 14 economies.</span></span></summary> <div class="body"><p>Forced labor: USTR found that 60 economies fail to ban, or to effectively enforce a ban on, imports made with forced labor. Their products pay an additional 10% duty where the economy has a ban or has committed to one, and 12.5% where it has none. Some products are exempt.</p><p>The duties are challenged at the Court of International Trade, which heard argument on September 30, 2026. They apply while the case is pending.</p><p>Excess capacity: on December 3, 2026, USTR published determinations on structural excess capacity in 14 economies and proposed added duties on their products. Comments close on January 5, 2027, and hearings begin on January 25, 2027. USTR made the same finding for Mexico on December 11, 2026.</p> <h4>Records to have ready</h4><ul><li>The country of origin of each product under customs rules</li><li>Production records that support origin where goods are processed in more than one country</li><li>Supplier locations, to see how a change of sourcing would change the duty</li></ul> <p><a href="https://www.federalregister.gov/d/2026-15181" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-forcedlabor"> <summary><span>CBP forced labor enforcement<span class="sub">19 U.S.C. 1307 and related authorities. Applies to every US importer.</span></span></summary> <div class="body"><p>CBP detains goods under a Withhold Release Order when it has reasonable suspicion of forced labor, and seizes them under a Finding. To get detained goods released, the importer must show they were not made with forced labor.</p><p>In fiscal year 2026, CBP issued 8 Withhold Release Orders and stopped 4,079 shipments for forced labor enforcement. Its June 2026 guidance sets out the records CBP expects importers to keep.</p> <h4>Records to have ready</h4><ul><li>A supply chain map from each product to its raw materials</li><li>Evidence of labor conditions at each tier, such as recruitment, wage, and hour records</li><li>Supplier names checked against restricted entity lists and active Withhold Release Orders</li></ul> <p><a href="https://www.cbp.gov/document/guides/cbp-forced-labor-enforcement-operational-guidance-importers" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><details class="rule" id="rule-conflict"> <summary><span>SEC conflict minerals rule, Rule 13p-1 and Form SD<span class="sub">Dodd-Frank Section 1502. Applies to SEC-reporting companies whose products contain tin, tantalum, tungsten, or gold.</span></span></summary> <div class="body"><p>A company that files reports with the SEC, and whose products need tin, tantalum, tungsten, or gold to function or to be produced, must make a reasonable country of origin inquiry each year and file Form SD by May 31. The filing for calendar year 2026 is due June 1, 2027, because May 31 is Memorial Day.</p><p>Since April 2017, SEC staff has said it will not recommend enforcement over the due diligence and audit requirements in Item 1.01(c) of Form SD. In June 2026, the House Financial Services Committee asked the President to end, revise, or waive the requirements. The rule remains in force.</p> <h4>Records to have ready</h4><ul><li>The products that contain tin, tantalum, tungsten, or gold</li><li>The smelters and refiners behind each of those metals, from supplier Conflict Minerals Reporting Templates</li><li>The country of origin of the ore each smelter or refiner processed</li></ul> <p><a href="https://www.ecfr.gov/current/title-17/section-240.13p-1" rel="noopener" style="color:inherit">Read the source document</a></p></div> </details><!--/static:rules--></div>
+      <div id="rules"><!--static:rules--><!--/static:rules--></div>
     </section>
 
     <section class="block" aria-labelledby="h-check">
-      <h2 id="h-check">Which rules apply to you?</h2>
+      <h2 id="h-check">Applicability check</h2>
       <div id="check"></div>
       <div id="result" aria-live="polite"></div>
     </section>
@@ -567,11 +666,9 @@ function renderHero(generated, fresh) {
     ? (n === 0 ? `Today: ${next.short}` : `${n} ${n === 1 ? "day" : "days"} until ${next.short}`)
     : "Deadlines and changes for importers and federal suppliers";
   const visit = fresh ? `${fresh} new ${fresh === 1 ? "document" : "documents"} in the last ${NEW_DAYS} days.` : "";
-  $("hero").innerHTML = `<p class="title">Sourcemap | US supply chain rules</p>
-    <h1>${next ? `<span class="mark s-${urgency(next)}" aria-hidden="true"></span>` : ""}${esc(head)}</h1>
-    <p class="lede">Executive Orders 14411 and 14415, the CBP importer rulemakings, the FCC component rule, Section 232 duties, the Section 232 critical minerals action, Section 301 duties, CBP forced labor enforcement, and the SEC conflict minerals rule. Kept up to date by Sourcemap.</p>
-    <p class="meta">Updated ${esc(fmt(generated))}. ${esc(visit)}</p>
-    <div class="actions"><a class="btn" href="#h-check">See which rules apply to you</a><a class="btn quiet" href="#contact">Talk to Sourcemap</a></div>`;
+  $("hero").innerHTML = `<div><h1>${next ? `<span class="mark s-${urgency(next)}" aria-hidden="true"></span>` : ""}${esc(head)}</h1>
+    <p class="meta">US supply chain rules. Updated ${esc(fmt(generated))}. ${esc(visit)}</p></div>
+    <div class="actions"><a class="btn quiet" href="#h-check">See which rules apply to you</a></div>`;
 }
 
 function renderFilters() {
@@ -589,19 +686,32 @@ $("axis-start").textContent = monthLabel(AXIS_START);
 $("axis-end").textContent = monthLabel(AXIS_END);
 const pos = t => Math.max(0, Math.min(100, 100 * (t - AXIS_START) / (AXIS_END - AXIS_START)));
 
+let datesOpen = false;
+const DATES_SHORT = 10;
+const shortDate = s => new Date(utc(s)).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
+
 function renderDates() {
   const list = DATES.filter(visible);
   $("axisline").innerHTML = `<span class="today" style="left:${pos(today)}%" title="Today"></span>` +
     list.map(x => `<button type="button" class="pin s-${urgency(x)}" style="left:${pos(utc(x.d))}%;height:${urgency(x) === "soon" ? 100 : urgency(x) === "near" ? 75 : 50}%" data-i="${DATES.indexOf(x)}" aria-label="${esc(fmt(x.d))}: ${esc(x.text)}"></button>`).join("");
   const rows = [...list].sort((a, b) => RANK[urgency(a)] - RANK[urgency(b)] || utc(a.d) - utc(b.d));
-  $("dates").innerHTML = rows.map(x => {
+  const row = x => {
     const u = urgency(x);
-    return `<article class="row">
-      <div><h3>${esc(x.text)}</h3><p class="desc">${esc(x.note)}</p></div>
-      <div class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</div>
-      <div class="figures"><span>${esc(fmt(x.d))}${x.kind === "expected" ? ` (${x.basis || "derived from the order"})` : ""}</span><span class="tag">${esc(RULE[x.rule].short)}</span><span><a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></span></div>
-    </article>`;
-  }).join("") || `<p class="notice">No dates for this rule yet.</p>`;
+    return `<details class="d">
+      <summary><span class="when">${esc(shortDate(x.d))}</span><span class="dt">${esc(x.text)}</span><span class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</span></summary>
+      <div class="more-text"><p>${esc(x.note)}</p><p>${esc(fmt(x.d))}${x.kind === "expected" ? ` (${x.basis || "derived from the order"})` : ""}. ${esc(RULE[x.rule].short)}. <a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></p></div>
+    </details>`;
+  };
+  // Dates already reached come first, folded into one row. Upcoming dates follow, soonest first.
+  const live = rows.filter(x => urgency(x) === "live"), next = rows.filter(x => urgency(x) !== "live");
+  const shown = datesOpen ? next : next.slice(0, DATES_SHORT);
+  const group = live.length ? `<details class="d group"${next.length ? "" : " open"}>
+      <summary><span class="when">Past dates</span><span class="dt">${live.length} ${live.length === 1 ? "date" : "dates"} already in effect or passed</span><span class="state t-live"><span class="dot s-live" aria-hidden="true"></span>In effect</span></summary>
+      <div class="inner">${live.map(row).join("")}</div>
+    </details>` : "";
+  const more = next.length > DATES_SHORT
+    ? `<button class="chip more" type="button" id="dates-more" aria-expanded="${datesOpen}">${datesOpen ? "Show fewer" : `Show all ${next.length} upcoming`}</button>` : "";
+  $("dates").innerHTML = group + shown.map(row).join("") + more || `<p class="notice">No dates for this rule yet.</p>`;
 }
 
 let LOG = SEED;
@@ -614,9 +724,8 @@ function renderLog() {
   const rows = list.map(e => {
     const meta = [e.type, e.summary].filter(Boolean).join(". ").replace(/\.\.$/, ".");
     return `<article class="lrow">
-      <span class="ldate">${esc(fmt(e.date))}</span>
-      <span><a href="${esc(e.url)}" rel="noopener">${esc(e.title)}</a>${isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : ""} <span class="lmeta">${esc(meta)}</span></span>
-      <span class="tag">${esc(RULE[e.rule] ? RULE[e.rule].short : "")}</span>
+      <span class="ldate">${esc(shortDate(e.date))}</span>
+      <span><span class="ltitle"><a href="${esc(e.url)}" rel="noopener" title="${esc(e.title)}">${esc(e.title)}</a>${isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : ""}</span> <span class="lmeta">${esc(RULE[e.rule] ? RULE[e.rule].short + ". " : "")}${esc(meta)}</span></span>
     </article>`;
   }).join("");
   const more = all.length > LOG_SHORT
@@ -627,9 +736,9 @@ function renderLog() {
 function renderRules() {
   $("rules").innerHTML = RULES.map(r => `<details class="rule" id="rule-${r.id}">
       <summary><span>${esc(r.name)}<span class="sub">${esc(r.sub)}</span></span></summary>
-      <div class="body">${r.body.map(p => `<p>${esc(p)}</p>`).join("")}
-        <h4>Records to have ready</h4><ul>${r.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-        <p><a href="${esc(r.url)}" rel="noopener" style="color:inherit">Read the source document</a></p></div>
+      <div class="body"><div>${r.body.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+        <div><h4>Records to have ready</h4><ul>${r.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+        <p><a href="${esc(r.url)}" rel="noopener" style="color:inherit">Read the source document</a></p></div></div>
     </details>`).join("");
 }
 
@@ -703,6 +812,10 @@ $("filters").addEventListener("click", e => {
   const b = e.target.closest("[data-f]");
   if (!b) return;
   filter = b.dataset.f; renderFilters(); renderDates(); renderLog();
+});
+$("dates").addEventListener("click", e => {
+  if (!e.target.closest("#dates-more")) return;
+  datesOpen = !datesOpen; renderDates();
 });
 $("log").addEventListener("click", e => {
   if (!e.target.closest("#log-more")) return;
