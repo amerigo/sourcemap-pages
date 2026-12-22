@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 * * * *"   # Hourly, so Commission EUDR notices appear soon after they go out. GitHub may start scheduled runs late.
+    # GitHub starts scheduled runs late and drops some. Two an hour gives several real runs a day.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,6 +21,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      review: ${{ steps.review.outcome }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,19 +39,28 @@ jobs:
             || rm -f site/us-trade-rules/updates.json
           git show origin/updates-data:eu-supply-chain-rules.json > site/eu-supply-chain-rules/updates.json 2>/dev/null \
             || rm -f site/eu-supply-chain-rules/updates.json
+          git show origin/updates-data:sources.json > /tmp/sources.json 2>/dev/null || rm -f /tmp/sources.json
 
-      - name: Fetch Federal Register documents
+      - name: Test the feed rules
+        run: python scripts/test_feeds.py
+
+      - name: Fetch US rule updates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/fetch_updates.py site/us-trade-rules/updates.json
 
       - name: Fetch EUR-Lex documents and Commission EUDR notices
         run: python scripts/fetch_eu_updates.py site/eu-supply-chain-rules/updates.json
 
-      - name: Check CBP CSMS messages
-        # CSMS guidance is not in the Federal Register. New relevant messages open a GitHub issue to review.
-        if: github.event_name != 'push'
+      - name: Email items for review and check the sources
+        # Each item opens an issue assigned to the owner, and GitHub emails it. See scripts/review_queue.py.
+        # A failure here must not stop the page from publishing, so the last job below raises it instead.
+        id: review
+        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/watch_cbp.py
+        run: python scripts/review_queue.py /tmp/sources.json
+
 
       - name: Save the update lists
         run: |
@@ -59,7 +71,8 @@ jobs:
           git checkout --orphan updates-data-new
           git rm -rf --cached . > /dev/null
           cp /tmp/us-trade-rules.json /tmp/eu-supply-chain-rules.json .
-          git add -f us-trade-rules.json eu-supply-chain-rules.json
+          [ -f /tmp/sources.json ] && cp /tmp/sources.json . || echo '{}' > sources.json
+          git add -f us-trade-rules.json eu-supply-chain-rules.json sources.json
           git commit -m "Rule updates $(date -u +%Y-%m-%d)" > /dev/null
           git push --force origin HEAD:updates-data
 
@@ -87,3 +100,13 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # A failed run makes GitHub email the owner. The page has already published by this point.
+  review-check:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - if: needs.build.outputs.review == 'failure'
+        run: |
+          echo "The review step failed, so new items may not have been emailed. See the build job."
+          exit 1

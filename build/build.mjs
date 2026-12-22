@@ -37,6 +37,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
+import vm from "node:vm";
 import crypto from "node:crypto";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
@@ -649,6 +650,32 @@ for (const rel of trackerFiles) {
   }
 }
 
+// Search engines and AI crawlers that do not run scripts read the static text in the US rules page.
+// This runs the page's own code against updates.json, so that text is never older than the page.
+function prerenderRules(html, updatesFile) {
+  if (!fs.existsSync(updatesFile)) return html;
+  const data = JSON.parse(fs.readFileSync(updatesFile, "utf8"));
+  const script = html.match(/<script>\n(\/\/ Settings\.[\s\S]*?)<\/script>/);
+  if (!script) throw new Error("US rules page: the page script was not found, so its static text cannot be updated.");
+  const els = {};
+  const el = () => ({ innerHTML: "", textContent: "", addEventListener() {}, style: {}, classList: { add() {}, remove() {} } });
+  const ctx = vm.createContext({
+    document: { getElementById: (id) => (els[id] ||= el()), querySelectorAll: () => [], addEventListener() {}, referrer: "" },
+    window: { addEventListener() {} }, fetch: () => new Promise(() => {}), console, URLSearchParams, FormData: class {}, DATA: data,
+  });
+  vm.runInContext(script[1] + "\nstart(DATA);", ctx);
+  const clean = (s) => s.replace(/<div class="state[\s\S]*?<\/div>/g, "").replace(/<span class="new"[^>]*>New<\/span>/g, "")
+    .replace(/<button class="chip more"[\s\S]*?<\/button>/g, "").replace(/\s*\n\s*/g, " ");
+  for (const id of ["dates", "log", "rules"]) {
+    const re = new RegExp(`<!--static:${id}-->[\\s\\S]*?<!--/static:${id}-->`);
+    if (!re.test(html) || !els[id].innerHTML) throw new Error(`US rules page: no static block for ${id}.`);
+    html = html.replace(re, () => `<!--static:${id}-->${clean(els[id].innerHTML)}<!--/static:${id}-->`);
+  }
+  const seed = JSON.stringify({ generated: data.generated, entries: data.entries }).replace(/</g, "\\u003c");
+  return html.replace(/const SEED = \{.*\};/, () => `const SEED = ${seed};`)
+    .replace(/"dateModified": "[\d-]+"/, `"dateModified": "${data.generated}"`);
+}
+
 const THEME_BTN = TEMPLATE.match(/<button type="button" class="icon-btn theme-btn"[\s\S]*?<\/button>/)[0];
 for (const f of walk(path.join(ROOT, "site"))) {
   const rel = path.relative(path.join(ROOT, "site"), f).replace(/\\/g, "/");
@@ -656,6 +683,7 @@ for (const f of walk(path.join(ROOT, "site"))) {
   const url = "/" + rel.replace(/index\.html$/, "");
   let html = fs.readFileSync(f, "utf8");
   if (!html.includes('<nav class="hnav">')) continue;
+  if (url === "/us-trade-rules/") html = prerenderRules(html, path.join(path.dirname(f), "updates.json"));
   const lang = langOf(url);
   const L = strings(lang);
   const head = `<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
