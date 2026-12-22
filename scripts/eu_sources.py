@@ -31,6 +31,7 @@ RULE_PATTERNS = [
 SOFT = re.compile(r"interview|webinar|highlights from|save the date|social reuse|inspire|how a |experience$|breakout|"
                   r"state aid|podcast|days 20|on tour|award ceremony", re.I)
 RESOURCE = "Guidance and tools"
+GUIDE = re.compile(r"\btemplate\b|\bguidance\b|user guide|\btraining\b|a conversation on|information session|technical documentation|repositor", re.I)
 
 
 def rule_for(text):
@@ -57,7 +58,7 @@ FEEDS = [
     {"name": "World Resources Institute", "url": "https://www.wri.org/blog/rss.xml", "type": RESOURCE, "quiet": 21},
     {"name": "Preferred by Nature", "url": "https://www.preferredbynature.org/rss.xml", "type": RESOURCE, "quiet": 60},
     {"name": "Latham environment blog", "url": "https://www.globalelr.com/feed/", "type": "Analysis", "kind": "analysis", "quiet": 30},
-    {"name": "Enviliance chemical and product rules", "url": "https://enviliance.com/feed", "type": "Analysis", "kind": "analysis", "quiet": 30},
+    {"name": "Enviliance chemical and product rules", "url": "https://enviliance.com/feed", "type": "Analysis", "kind": "analysis", "quiet": 30, "only": "/regions/europe/"},
 ]
 
 
@@ -75,17 +76,20 @@ def items(feed, xml_text, since):
         except (TypeError, ValueError):
             continue
         dates.append(date)
-        title = re.sub(r"^Press release - ", "", field("title"))
+        # Newsletter subjects can start with an emoji.
+        title = re.sub(r"^\W+", "", re.sub(r"^Press release - ", "", field("title")))
         text = field("description")
         rule = rule_for(title) or (rule_for(text) if feed.get("body") else None)
         if date < since or not rule or SOFT.search(title) or re.match(r"daily news|entry into force or application", title, re.I):
             continue
         link = re.sub(r"^http://", "https://", field("link"))
         link = re.sub(r"[?&]utm_[^&]*", "", link)
+        if feed.get("only") and feed["only"] not in link:
+            continue
         # The first sentence of an official notice makes a usable summary.
         first = re.split(r"(?<=[.!?])\s", re.sub(r"^European Commission Press release Brussels, \d+ \w+ \d{4} ", "", text))[0]
         summary = first if feed.get("auto") and 30 < len(first) <= 260 else ""
-        out.append({"date": date, "rule": rule, "type": feed["type"], "title": title, "summary": summary, "url": link,
+        out.append({"date": date, "rule": rule, "type": RESOURCE if GUIDE.search(title) else feed["type"], "title": title, "summary": summary, "url": link,
                     "doc": link, "source": feed["name"], "kind": feed.get("kind", "official"), "official": [],
                     "excerpt": "" if feed.get("auto") else text[:500], "publish": bool(feed.get("auto"))})
     return dates, out

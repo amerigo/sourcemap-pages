@@ -295,7 +295,7 @@ def add_sources(entries, curated, covers, previous, review, failed, today):
         failed.append("Approved items")
     # News feeds list only recent items, so keep what earlier runs published.
     for e in previous:
-        if e.get("auto") and e["type"].endswith(" news"):
+        if e.get("auto") and (e["type"].endswith(" news") or e["type"] == es.RESOURCE) and e["doc"] not in covers:
             entries.setdefault(e["doc"], e)
         elif e.get("auto") and failed:
             entries.setdefault(e["doc"], e)

@@ -322,6 +322,9 @@ section.block > h2, .bar { display: flex; align-items: center; gap: 10px; min-he
 .pair { gap: 0 24px; }
 .panel .list, .panel .detail { margin: 0 -16px; padding: 0 16px; }
 .panel .axisline { margin-top: 6px; }
+.kinds { display: flex; gap: 0 18px; }
+.kinds .chip { padding: 9px 0 6px; border: 0; border-bottom: 3px solid transparent; background: transparent !important; color: var(--ink-soft) !important; }
+.kinds .chip[aria-pressed="true"] { border-bottom-color: var(--strong) !important; color: var(--ink) !important; }
 .pick { display: grid; grid-template-columns: 86px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; width: calc(100% + 32px); margin: 0 -16px; padding: 7px 16px; border: 0; border-top: 1px solid var(--rule); background: none; color: var(--ink); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
 .pick:first-child { border-top: 0; }
 .pick:hover { background: var(--panel); }
@@ -393,6 +396,7 @@ section.block > h2, .bar { display: flex; align-items: center; gap: 10px; min-he
       </section>
       <section class="block panel" id="p-log" aria-labelledby="h-log">
         <div class="bar"><h2 id="h-log">Recent changes</h2><span class="count" id="log-count"></span></div>
+        <div class="kinds" id="log-kinds" role="group" aria-label="Filter by type" hidden></div>
         <div class="list" id="log"><!--static:log--><!--/static:log--></div>
         <div class="detail" id="log-detail" hidden></div>
       </section>
@@ -754,13 +758,21 @@ function renderDates() {
 
 let LOG = SEED;
 function isFresh(e) { const age = (today - utc(String(e.date).slice(0, 10))) / DAY; return age >= 0 && age < NEW_DAYS; }
+// Guidance, tools and system notices help companies comply but change no obligation, so they have their own tab.
+const isGuide = e => ["Guidance and tools", "Guidance", "Information System"].includes(e.type);
+const KINDS = { all: "All", rules: "Rules and news", guide: "Guidance and tools" };
+let kind = "all";
 const newTag = e => isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : "";
 function renderLog() {
-  const all = items.log = LOG.entries.filter(visible).sort((a, b) => b.date.localeCompare(a.date));
+  const inRule = LOG.entries.filter(visible), guides = inRule.some(isGuide);
+  if (!guides) kind = "all";
+  const all = items.log = inRule.filter(e => kind === "all" || isGuide(e) === (kind === "guide")).sort((a, b) => b.date.localeCompare(a.date));
   if (!LIVE) {
     $("log").innerHTML = all.map(e => `<article><p>${esc(fmt(e.date))}. <a href="${esc(e.url)}" rel="noopener">${esc(e.title)}</a>. ${esc([ruleShort(e.rule), e.type].filter(Boolean).join(". "))}. ${esc(e.summary)}</p></article>`).join("");
     return;
   }
+  $("log-kinds").hidden = !guides;
+  $("log-kinds").innerHTML = Object.entries(KINDS).map(([k, name]) => `<button type="button" class="chip" data-kind="${k}" aria-pressed="${kind === k}">${name}</button>`).join("");
   const shown = wide.matches || open.log ? all : all.slice(0, SHORT.log);
   $("log").innerHTML = shown.map((e, n) => `<button type="button" class="pick" data-n="${n}"><span class="when">${esc(shortDate(e.date))}</span><span><span class="ltitle"><span class="dt">${esc(e.title)}</span></span><span class="lmeta">${esc([ruleShort(e.rule), e.type].filter(Boolean).join(". "))}${newTag(e)}</span></span></button>`).join("")
     + moreButton("log", all.length) || `<p class="notice">No documents for this rule yet.</p>`;
@@ -785,7 +797,7 @@ function showItem(panel, n) {
     ${dates.length ? `<h4>Upcoming dates for ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))}: ${esc(d.text)}</li>`).join("")}</ul>` : ""}
     ${rule && panel === "dates" ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">${esc(rule.short)} summary</a></p>` : ""}`;
-  $(panel).hidden = true; if (panel === "dates") $("dates-axis").hidden = true;
+  $(panel).hidden = true; $(panel === "dates" ? "dates-axis" : "log-kinds").hidden = true;
   box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
   box.querySelector("h3").focus({ preventScroll: true });
   // On a phone the list above can be long, so bring the panel back into view.
@@ -795,7 +807,8 @@ const kept = { dates: 0, log: 0 };
 function closeItem(panel, focus) {
   const box = $(panel + "-detail");
   if (box.hidden) return;
-  box.hidden = true; $(panel).hidden = false; if (panel === "dates") $("dates-axis").hidden = false;
+  box.hidden = true; $(panel).hidden = false;
+  if (panel === "dates") $("dates-axis").hidden = false; else $("log-kinds").hidden = !LOG.entries.filter(visible).some(isGuide);
   $(panel).scrollTop = kept[panel];
   if (!focus) return;
   let row = $(panel).querySelector(`[data-n="${box.dataset.n}"]`);
@@ -899,6 +912,12 @@ for (const panel of ["dates", "log"]) {
   });
   $("p-" + panel).addEventListener("keydown", e => { if (e.key === "Escape") closeItem(panel, true); });
 }
+$("log-kinds").addEventListener("click", e => {
+  const b = e.target.closest("[data-kind]");
+  if (!b) return;
+  kind = b.dataset.kind; renderLog(); $("log").scrollTop = kept.log = 0;
+  document.querySelector(`#log-kinds [data-kind="${kind}"]`).focus({ preventScroll: true });
+});
 $("axisline").addEventListener("click", e => {
   const pin = e.target.closest(".pin");
   if (pin) { hideTip(); kept.dates = $("dates").scrollTop; showItem("dates", items.dates.indexOf(DATES[pin.dataset.i])); }
