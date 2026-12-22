@@ -1,4 +1,4 @@
-"""Email Leonardo every item that may belong on the US rules page and did not publish by itself.
+"""Email Leonardo every item that may belong on the US or EU rules page and did not publish by itself.
 
 Usage: python3 scripts/review_queue.py state.json [--dry-run]
 
@@ -7,7 +7,7 @@ Each item opens one GitHub issue assigned to OWNER, and GitHub emails it. Replyi
 Unanswered items get a reminder after 3 and 7 days.
 
 The script also watches the sources. A source that fails for a day, returns nothing it can read,
-or goes quiet for longer than usual opens its own issue. Run after fetch_updates.py.
+or goes quiet for longer than usual opens its own issue. Run after fetch_updates.py and fetch_eu_updates.py.
 Standard library only.
 """
 import datetime
@@ -18,9 +18,13 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
+import eu_sources as es
 import rule_sources as rs
 
+long_date = rs.long_date
+
 OWNER = "amerigo"
+PAGE_NAMES = {"us": "US", "eu": "EU"}
 START = "2026-12-14"   # Everything before this date was reviewed by hand on December 22, 2026.
 LOOKBACK = 30          # Days. Long enough that an outage loses nothing.
 MAX_NEW = 15           # Emails per run. The rest wait for the next run.
@@ -137,11 +141,6 @@ def entity_list_items(page, since):
                     "doc": "entity-list-" + latest, "source": "DHS entity list", "kind": "official", "official": []}]
 
 
-def long_date(iso):
-    d = datetime.date.fromisoformat(iso)
-    return f"{d:%B} {d.day}, {d.year}"
-
-
 def new_hosts(items):
     """Official sites that law firm posts cite and that nothing here reads yet."""
     seen = {}
@@ -161,10 +160,11 @@ def new_hosts(items):
 def issue_text(e):
     if e["kind"] == "source":
         return (f"Rules page source to review: {e['title'][12:]}",
-                f"@{OWNER} A post on {e['source']} cites an official site that the US rules page does not read yet.\n\n"
+                f"@{OWNER} A post on {e['source']} cites an official site that the rules pages do not read yet.\n\n"
                 f"Example page: {e['url']}\nCited in: {e['official'][0]}\n\n"
                 "**Reply `include` to have it added at the next weekly check, or `skip` to ignore it.**\n\n" + rs.pack(e))
-    lines = [f"@{OWNER} This may belong on the US supply chain rules page. It is not published yet.", "",
+    place = PAGE_NAMES[e.get("page", "us")]
+    lines = [f"@{OWNER} This may belong on the {place} supply chain rules page. It is not published yet.", "",
              f"**{e['title']}**", f"{long_date(e['date'])}. {e['type']}. Source: {e['source']}.", e["url"], ""]
     if e.get("why"):
         lines += [e["why"], ""]
@@ -180,7 +180,7 @@ def issue_text(e):
               "- `include: your one-line summary` publishes it with that summary.",
               "- `title: your title` publishes it under a different title.",
               "- `skip` leaves it off the page.", "", "It would appear under this rule: " + e["rule"] + ".", ""]
-    return "Rules page item to review: " + e["title"][:180], "\n".join(lines) + rs.pack(e)
+    return f"{place} rules page item to review: " + e["title"][:180], "\n".join(lines) + rs.pack(e)
 
 
 def health(state, name, today, now, dates=None, error=None, quiet=None):
@@ -260,9 +260,25 @@ def main(state_path, dry):
             taken |= {e["doc"], t}
             fresh.append(e)
 
+    # The EU script already matched and compared its items, so only the source checks are left.
+    try:
+        with open(os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "near_misses_eu.json")) as f:
+            eu = json.load(f)
+    except (OSError, ValueError):
+        eu = None
+        problems["EU feed"] = health(state, "EU feed", today, now, error="The EU script did not finish.")
+    if eu:
+        problems["EU feed"] = health(state, "EU feed", today, now)
+        quiet = {f["name"]: f["quiet"] for f in es.FEEDS}
+        for name in ["EUR-Lex search", "Commission EUDR newsletter", "EUR-Lex citations", "Have your say consultations", *quiet]:
+            dates = eu["dates"].get(name)
+            problems["EU " + name] = health(state, "EU " + name, today, now, dates=dates, quiet=quiet.get(name),
+                                            error="The last read failed." if name in eu["failed"] else None)
+        fresh += [{**e, "page": "eu"} for e in eu["misses"] if e["date"] >= START]
+
     if dry:
         for e in fresh:
-            print("WOULD EMAIL", e["date"], e["rule"], e["source"], "|", e["title"], "|", e["url"])
+            print("WOULD EMAIL", e.get("page", "us").upper(), e["date"], e["rule"], e["source"], "|", e["title"], "|", e["url"])
         for name, p in problems.items():
             if p:
                 print("SOURCE PROBLEM", name, "|", p)

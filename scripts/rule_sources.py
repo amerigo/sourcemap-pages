@@ -3,6 +3,7 @@
 Used by fetch_updates.py (what publishes automatically) and review_queue.py (what is
 emailed for a decision). Standard library only.
 """
+import datetime
 import html
 import json
 import os
@@ -36,6 +37,22 @@ HOLD = re.compile(r"\bchina|\bchinese|xinjiang|xuar|xpcc|uyghur|uflpa", re.I)
 # Routine notices that match a search but never belong on the page.
 IGNORE = re.compile(r"foreign-trade zone|information collection|sunshine act|archaeological|"
                     r"user fee airport|commercial gauger|cruising licenses|quota bulletin", re.I)
+
+
+def long_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+def approved(found, page):
+    """Entries Leonardo approved by email for one page. The issue itself is the record."""
+    out = {}
+    for issue in found:
+        e = unpack(issue.get("body"))
+        if (e and e.get("kind") != "source" and e.get("page", "us") == page and e.get("rule")
+                and str(e.get("url", "")).startswith("https://")):
+            out[e["doc"]] = {**{k: e.get(k, "") for k in ("date", "rule", "type", "title", "summary", "url", "doc")}, "auto": True}
+    return out
 
 
 def rule_for(text):

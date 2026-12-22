@@ -7,7 +7,9 @@ EUR-Lex) for acts adopted since SINCE that amend, implement, or are based on
 each regulation in WATCHES. It adds the hand-written entries in
 scripts/curated_eu.json, which cover guidance, notices, and anything EUR-Lex
 does not link back to the base act. A hand-written entry replaces the automatic
-entry with the same CELEX number. Standard library only.
+entry with the same CELEX number. Official news that names a rule in its headline is added from the
+sources in eu_sources.py, and items approved by email are added too. Anything that needs a decision is
+written to near_misses_eu.json for review_queue.py. Standard library only.
 """
 import datetime
 import html
@@ -17,6 +19,9 @@ import os
 import sys
 import urllib.parse
 import urllib.request
+
+import eu_sources as es
+import rule_sources as rs
 
 ENDPOINT = "https://publications.europa.eu/webapi/rdf/sparql"
 SINCE = "2026-06-01"
@@ -249,6 +254,53 @@ def commission_news(previous):
     return entries
 
 
+SOURCE_DATES = {}  # The dates each source returned, so review_queue.py can tell when one goes quiet.
+
+
+def add_sources(entries, curated, covers, previous, review, failed, today):
+    """Official news, other acts that cite a tracked regulation, consultations, and approved items."""
+    found = []
+    for feed in es.FEEDS:
+        try:
+            dates, got = es.items(feed, rs.get(feed["url"]), es.SINCE)
+            SOURCE_DATES[feed["name"]] = [min(dates), max(dates)] if dates else []
+            found += got
+            print(f"{feed['name']}: {len(got)} matching of {len(dates)}")
+        except Exception as err:
+            print(f"{feed['name']} failed: {err}", file=sys.stderr)
+            failed.append(feed["name"])
+    for name, step in [("EUR-Lex citations", lambda: es.citing(WATCHES, ENDPOINT, es.SINCE)),
+                       ("Have your say consultations", lambda: es.consultations(today))]:
+        try:
+            got = step()
+            found += [e for d, e in got.items() if d not in entries]
+            print(f"{name}: {len(got)} matching")
+        except Exception as err:
+            print(f"{name} failed: {err}", file=sys.stderr)
+            failed.append(name)
+    kept = list(entries.values()) + curated
+    # Official items first, so a blog post never displaces the notice it describes.
+    for e in sorted(found, key=lambda e: (not e["publish"], e["kind"] == "analysis", e["date"])):
+        if e["doc"] in covers or any(e["doc"] == k["doc"] or e["url"] == k["url"] or es.same_story(e, k) for k in kept):
+            continue
+        kept.append(e)
+        if e["publish"] and not rs.HOLD.search(e["title"] + " " + e["summary"]):
+            entries[e["doc"]] = {**{k: e[k] for k in ("date", "rule", "type", "title", "summary", "url", "doc")}, "auto": True}
+        else:
+            review.append(e)
+    try:
+        entries.update(rs.approved(rs.issues(rs.INCLUDE_LABEL), "eu"))
+    except Exception as err:
+        print(f"Approved items failed: {err}", file=sys.stderr)
+        failed.append("Approved items")
+    # News feeds list only recent items, so keep what earlier runs published.
+    for e in previous:
+        if e.get("auto") and e["type"].endswith(" news"):
+            entries.setdefault(e["doc"], e)
+        elif e.get("auto") and failed:
+            entries.setdefault(e["doc"], e)
+
+
 def main(out_path):
     here = os.path.dirname(os.path.abspath(__file__))
     with open(os.path.join(here, "curated_eu.json")) as f:
@@ -262,10 +314,12 @@ def main(out_path):
             previous = []
     first_seen = {e["doc"]: e.get("added") for e in previous if e.get("doc")}
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    failed, review = [], []
     try:
         entries = to_entries(query())
     except Exception as err:  # A failed query must not empty the page.
         print(f"EUR-Lex query failed: {err}", file=sys.stderr)
+        failed.append("EUR-Lex search")
         # Keep the automatic entries from the last good run.
         entries = {e["doc"]: e for e in previous if e.get("auto")}
     for e in entries.values():
@@ -274,15 +328,23 @@ def main(out_path):
         entries.update(commission_news(previous))
     except Exception as err:  # Keep what earlier runs found.
         print(f"Commission EUDR updates failed: {err}", file=sys.stderr)
+        failed.append("Commission EUDR newsletter")
         entries.update({e["doc"]: e for e in previous if e.get("doc", "").startswith("eudr-news-")})
+    covers = {d for e in curated for d in e.get("covers", [])}
+    add_sources(entries, curated, covers, previous, review, failed, today)
+    for doc in covers:
+        entries.pop(doc, None)
     for e in curated:
-        entries[e["doc"]] = dict(e)
+        entries[e["doc"]] = {k: v for k, v in e.items() if k != "covers"}
     for doc, e in entries.items():
         e["added"] = first_seen.get(doc) or today
     out = sorted(entries.values(), key=lambda e: e["date"], reverse=True)
     with open(out_path, "w") as f:
         json.dump({"generated": today, "entries": out}, f, indent=1, ensure_ascii=False)
-    print(f"Wrote {len(out)} entries to {out_path}")
+    review = [e for e in review if e["doc"] not in entries and e["doc"] not in covers]
+    with open(os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "near_misses_eu.json"), "w") as f:
+        json.dump({"misses": review, "failed": failed, "entries": out, "dates": SOURCE_DATES}, f)
+    print(f"Wrote {len(out)} entries to {out_path}; {len(review)} for review; failed: {failed or 'none'}")
 
 
 if __name__ == "__main__":

@@ -165,17 +165,6 @@ def cbp_releases(xml_text):
     return out
 
 
-def approved_entries(found):
-    """Entries Leonardo approved by email. The issue itself is the record."""
-    out = {}
-    for issue in found:
-        e = rs.unpack(issue.get("body"))
-        if e and e.get("kind") != "source" and e.get("rule") and str(e.get("url", "")).startswith("https://"):
-            out[e["doc"]] = {**{k: e.get(k, "") for k in ("date", "rule", "type", "title", "summary", "url", "doc")},
-                             "auto": True}
-    return out
-
-
 def build(results, extra, curated, previous, today, failed):
     """Merge everything. results is a list of (watch, docs)."""
     first_seen = {e["doc"]: e.get("added") for e in previous if e.get("doc")}
@@ -236,7 +225,7 @@ def main(out_path):
         ("Federal Register public inspection",
          lambda: inspection_entries(json.loads(rs.get(INSPECTION)).get("results") or [], today)),
         ("CBP forced labor releases", lambda: cbp_releases(rs.get(CBP_FORCED_LABOR))),
-        ("Approved items", lambda: approved_entries(rs.issues(rs.INCLUDE_LABEL))),
+        ("Approved items", lambda: rs.approved(rs.issues(rs.INCLUDE_LABEL), "us")),
     ]:
         try:
             got = step()
