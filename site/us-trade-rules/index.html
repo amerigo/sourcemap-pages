@@ -271,25 +271,6 @@ section.block h2 { font-size: 1.25rem; margin: 0 0 8px; }
 .pair section.block { margin-top: 16px; }
 .axisline { height: 24px; margin: 0; }
 .axis { font-size: 11.5px; margin-bottom: 2px; }
-details.d { border-top: 1px solid var(--rule); }
-details.d:last-of-type { border-bottom: 1px solid var(--rule); }
-details.d > summary { display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 6px 0; cursor: pointer; list-style: none; }
-details.d > summary::-webkit-details-marker { display: none; }
-details.d > summary:hover .dt { color: var(--blue-deep); }
-details.d .when { color: var(--ink-soft); font-size: 12.5px; white-space: nowrap; }
-details.d .dt { font-weight: 700; font-size: 13.5px; }
-details.d .state { font-weight: 700; font-size: 12.5px; white-space: nowrap; }
-details.d .state .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
-details.d .more-text { padding: 0 0 9px 104px; font-size: 13px; color: var(--ink-soft); }
-details.d .more-text p { margin: 0 0 3px; }
-details.d .more-text a { color: var(--ink); }
-details.d.group > .inner { padding-left: 12px; border-left: 2px solid var(--up); margin: 0 0 8px; }
-.lrow { grid-template-columns: 92px minmax(0, 1fr); gap: 0 12px; padding: 6px 0; font-size: 13px; }
-.lrow .ldate { font-size: 12.5px; }
-.lrow a { text-decoration: none; }
-.lrow a:hover { text-decoration: underline; }
-.lrow .lmeta { font-size: 12.5px; }
-.lrow .ltitle, .lrow .lmeta { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .new { font-size: 10.5px; padding: 0 5px; margin-left: 6px; }
 .more { margin-top: 8px; }
 #rules { display: grid; grid-auto-flow: dense; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 28px; align-items: start; }
@@ -320,7 +301,6 @@ footer.site p { margin: 0 0 4px; }
 }
 @media (max-width: 560px) {
   header.site { padding: 10px var(--edge); }
-  section.block { padding: 12px 0 0; }
   #rules, .grid4, form.lead, details.rule .body { grid-template-columns: minmax(0, 1fr); }
   .jump { position: static; }
   .jump a { padding: 12px 0; }
@@ -328,11 +308,57 @@ footer.site p { margin: 0 0 4px; }
   .filters .chip { flex: none; padding: 11px 0; }
   .yn .chip { padding: 9px 14px; }
   .grid4 > div { padding-bottom: 8px; }
-  details.d > summary { grid-template-columns: minmax(0, 1fr) auto; padding: 9px 0; }
-  details.d .when { grid-column: 1 / -1; }
-  details.d .more-text { padding-left: 0; }
-  .lrow { grid-template-columns: minmax(0, 1fr); padding: 9px 0; }
 }
+
+/* Panels: each section is a bordered container with its own title bar. On wide screens Deadlines and
+   Recent changes are the same height, scroll inside, and show a selected item in place of the list. */
+section.block, .pair section.block { margin-top: 20px; padding: 0 16px 14px; border: 1px solid var(--edge-line) !important; background: var(--bg) !important; }
+:root { --edge-line: #A9B4C6; --bar: #12213F; --bar-text: #FFFFFF; }
+:root[data-theme="dark"] { --edge-line: #4B6C9C; --bar: #1F447A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --edge-line: #4B6C9C; --bar: #1F447A; } }
+section.block > h2, .bar { display: flex; align-items: center; gap: 10px; min-height: 38px; margin: 0 -16px 8px !important; padding: 6px 16px; background: var(--bar); color: var(--bar-text); font-size: 15px !important; letter-spacing: 0 !important; }
+.bar h2 { margin: 0 !important; font-size: 15px !important; letter-spacing: 0 !important; color: inherit; }
+.bar .count { margin-left: auto; font-size: 12.5px; }
+.pair { gap: 0 24px; }
+.panel .list, .panel .detail { margin: 0 -16px; padding: 0 16px; }
+.panel .axisline { margin-top: 6px; }
+.pick { display: grid; grid-template-columns: 86px minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; width: calc(100% + 32px); margin: 0 -16px; padding: 7px 16px; border: 0; border-top: 1px solid var(--rule); background: none; color: var(--ink); font: inherit; font-size: 13px; text-align: left; cursor: pointer; }
+.pick:first-child { border-top: 0; }
+.pick:hover { background: var(--panel); }
+.pick:hover .dt { color: var(--blue-deep); }
+.pick:focus-visible { outline-offset: -2px; }
+.pick .when { color: var(--ink-soft); font-size: 12.5px; white-space: nowrap; }
+.pick .dt { font-weight: 700; font-size: 13.5px; }
+.pick .lmeta { display: block; color: var(--ink-soft); font-size: 12.5px; }
+.pick .state { font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+.pick .state .dot, .detail .state .dot { display: inline-block; width: 8px; height: 8px; margin-right: 6px; }
+.pick .ltitle { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+#past .pick { padding-left: 26px; }
+.detail .nav { display: flex; gap: 8px; align-items: center; margin: 0 -16px 12px; padding: 7px 16px; position: sticky; top: 0; background: var(--panel); border-bottom: 1px solid var(--rule); }
+.detail .nav .chip { background: var(--bg); }
+.detail .nav .chip:disabled { opacity: 0.45; cursor: default; }
+.detail .nav .at { margin-left: auto; font-size: 12.5px; color: var(--ink-soft); }
+.detail h3 { font-size: 1.15rem; line-height: 1.3; margin: 0 0 6px; }
+.detail .facts { margin: 0 0 10px; font-size: 13px; color: var(--ink-soft); }
+.detail .state { font-weight: 700; }
+.detail p { margin: 0 0 10px; font-size: 14px; }
+.detail h4 { margin: 14px 0 4px; font-size: 13px; }
+.detail ul { margin: 0 0 10px; padding-left: 18px; font-size: 13.5px; }
+.detail .btn { margin: 2px 0 4px; }
+.detail p a:not(.btn) { color: var(--blue-deep); }
+[hidden] { display: none !important; }
+@media (min-width: 901px) {
+  .panel { display: flex; flex-direction: column; height: 500px; padding-bottom: 0 !important; }
+  .panel .list, .panel .detail { flex: 1; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; scrollbar-color: var(--edge-line) var(--panel); }
+  .panel .list { border-top: 1px solid var(--rule); }
+  .panel .bar { margin-bottom: 0 !important; }
+}
+@media (max-width: 560px) {
+  .pick { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 16px; }
+  .pick .when { grid-column: 1 / -1; }
+  .detail .nav .chip { padding: 9px 12px; }
+}
+@media print { .panel { height: auto !important; } .panel .list { overflow: visible !important; } }
 </style>
 </head>
 <body>
@@ -356,15 +382,19 @@ footer.site p { margin: 0 0 4px; }
 
     <div class="filters" id="filters" role="group" aria-label="Filter by rule"></div>
     <div class="pair">
-      <section class="block" aria-labelledby="h-dates">
-        <h2 id="h-dates">Deadlines</h2>
-        <div class="axisline" id="axisline" role="img" aria-label="Deadlines on a timeline."></div>
-        <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
-        <div id="dates"><!--static:dates--><!--/static:dates--></div>
+      <section class="block panel" id="p-dates" aria-labelledby="h-dates">
+        <div class="bar"><h2 id="h-dates">Deadlines</h2><span class="count" id="dates-count"></span></div>
+        <div id="dates-axis">
+          <div class="axisline" id="axisline" role="img" aria-label="Deadlines on a timeline."></div>
+          <div class="axis" aria-hidden="true"><span id="axis-start"></span><span id="axis-end"></span></div>
+        </div>
+        <div class="list" id="dates"><!--static:dates--><!--/static:dates--></div>
+        <div class="detail" id="dates-detail" hidden></div>
       </section>
-      <section class="block" aria-labelledby="h-log">
-        <h2 id="h-log">Recent changes</h2>
-        <div id="log"><!--static:log--><!--/static:log--></div>
+      <section class="block panel" id="p-log" aria-labelledby="h-log">
+        <div class="bar"><h2 id="h-log">Recent changes</h2><span class="count" id="log-count"></span></div>
+        <div class="list" id="log"><!--static:log--><!--/static:log--></div>
+        <div class="detail" id="log-detail" hidden></div>
       </section>
     </div>
     <section class="block" aria-labelledby="h-rules">
@@ -686,51 +716,91 @@ $("axis-start").textContent = monthLabel(AXIS_START);
 $("axis-end").textContent = monthLabel(AXIS_END);
 const pos = t => Math.max(0, Math.min(100, 100 * (t - AXIS_START) / (AXIS_END - AXIS_START)));
 
-let datesOpen = false;
-const DATES_SHORT = 10;
 const shortDate = s => new Date(utc(s)).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" });
+// The build runs this script without a browser to write the text that search engines read. That
+// version lists every item in full, with its link. Visitors get rows that open inside the panel.
+const LIVE = Boolean(window.matchMedia);
+// Wide screens scroll inside the panels, so they list everything. Phones list a few, then "Show all".
+const wide = LIVE ? window.matchMedia("(min-width: 901px)") : { matches: true };
+const SHORT = { dates: 10, log: 5 };
+const open = { dates: false, log: false, past: false };
+const items = { dates: [], log: [] };
+
+const stateHtml = x => { const u = urgency(x); return `<span class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</span>`; };
+const basis = x => x.kind === "expected" ? ` (${x.basis || "derived from the order"})` : "";
+const ruleShort = id => RULE[id] ? RULE[id].short : "";
+const moreButton = (panel, total) => !wide.matches && total > SHORT[panel]
+  ? `<button class="chip more" type="button" data-more="${panel}" aria-expanded="${open[panel]}">${open[panel] ? "Show fewer" : `Show all ${total}`}</button>` : "";
 
 function renderDates() {
   const list = DATES.filter(visible);
   $("axisline").innerHTML = `<span class="today" style="left:${pos(today)}%" title="Today"></span>` +
     list.map(x => `<button type="button" class="pin s-${urgency(x)}" style="left:${pos(utc(x.d))}%;height:${urgency(x) === "soon" ? 100 : urgency(x) === "near" ? 75 : 50}%" data-i="${DATES.indexOf(x)}" aria-label="${esc(fmt(x.d))}: ${esc(x.text)}"></button>`).join("");
-  const rows = [...list].sort((a, b) => RANK[urgency(a)] - RANK[urgency(b)] || utc(a.d) - utc(b.d));
-  const row = x => {
-    const u = urgency(x);
-    return `<details class="d">
-      <summary><span class="when">${esc(shortDate(x.d))}</span><span class="dt">${esc(x.text)}</span><span class="state t-${u}"><span class="dot s-${u}" aria-hidden="true"></span>${esc(label(x))}</span></summary>
-      <div class="more-text"><p>${esc(x.note)}</p><p>${esc(fmt(x.d))}${x.kind === "expected" ? ` (${x.basis || "derived from the order"})` : ""}. ${esc(RULE[x.rule].short)}. <a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></p></div>
-    </details>`;
-  };
   // Dates already reached come first, folded into one row. Upcoming dates follow, soonest first.
+  const rows = items.dates = [...list].sort((a, b) => RANK[urgency(a)] - RANK[urgency(b)] || utc(a.d) - utc(b.d));
+  if (!LIVE) {
+    $("dates").innerHTML = rows.map(x => `<article><h3>${esc(x.text)}</h3><p>${esc(fmt(x.d))}${basis(x)}. ${esc(ruleShort(x.rule))}. ${esc(x.note)} <a href="${esc(x.url)}" rel="noopener">${esc(x.src)}</a></p></article>`).join("");
+    return;
+  }
+  const row = x => `<button type="button" class="pick" data-n="${rows.indexOf(x)}"><span class="when">${esc(shortDate(x.d))}</span><span class="dt">${esc(x.text)}</span>${stateHtml(x)}</button>`;
   const live = rows.filter(x => urgency(x) === "live"), next = rows.filter(x => urgency(x) !== "live");
-  const shown = datesOpen ? next : next.slice(0, DATES_SHORT);
-  const group = live.length ? `<details class="d group"${next.length ? "" : " open"}>
-      <summary><span class="when">Past dates</span><span class="dt">${live.length} ${live.length === 1 ? "date" : "dates"} already in effect or passed</span><span class="state t-live"><span class="dot s-live" aria-hidden="true"></span>In effect</span></summary>
-      <div class="inner">${live.map(row).join("")}</div>
-    </details>` : "";
-  const more = next.length > DATES_SHORT
-    ? `<button class="chip more" type="button" id="dates-more" aria-expanded="${datesOpen}">${datesOpen ? "Show fewer" : `Show all ${next.length} upcoming`}</button>` : "";
-  $("dates").innerHTML = group + shown.map(row).join("") + more || `<p class="notice">No dates for this rule yet.</p>`;
+  const pastOpen = open.past || !next.length;
+  const past = live.length ? `<button type="button" class="pick" id="past-toggle" aria-expanded="${pastOpen}" aria-controls="past"><span class="when">Past dates</span><span class="dt">${live.length} already in effect or passed</span><span class="state t-live">${pastOpen ? "Hide" : "Show"}</span></button>
+    <div id="past"${pastOpen ? "" : " hidden"}>${live.map(row).join("")}</div>` : "";
+  const shown = wide.matches || open.dates ? next : next.slice(0, SHORT.dates);
+  $("dates").innerHTML = past + shown.map(row).join("") + moreButton("dates", next.length) || `<p class="notice">No dates for this rule yet.</p>`;
+  $("dates-count").textContent = [live.length && `${live.length} past`, `${next.length} upcoming`].filter(Boolean).join(", ");
 }
 
 let LOG = SEED;
 function isFresh(e) { const age = (today - utc(String(e.date).slice(0, 10))) / DAY; return age >= 0 && age < NEW_DAYS; }
-let logOpen = false;
-const LOG_SHORT = 5;
+const newTag = e => isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : "";
 function renderLog() {
-  const all = LOG.entries.filter(visible).sort((a, b) => b.date.localeCompare(a.date));
-  const list = logOpen ? all : all.slice(0, LOG_SHORT);
-  const rows = list.map(e => {
-    const meta = [e.type, e.summary].filter(Boolean).join(". ").replace(/\.\.$/, ".");
-    return `<article class="lrow">
-      <span class="ldate">${esc(shortDate(e.date))}</span>
-      <span><span class="ltitle"><a href="${esc(e.url)}" rel="noopener" title="${esc(e.title)}">${esc(e.title)}</a>${isFresh(e) ? `<span class="new" title="Published in the last ${NEW_DAYS} days">New</span>` : ""}</span> <span class="lmeta">${esc(RULE[e.rule] ? RULE[e.rule].short + ". " : "")}${esc(meta)}</span></span>
-    </article>`;
-  }).join("");
-  const more = all.length > LOG_SHORT
-    ? `<button class="chip more" type="button" id="log-more" aria-expanded="${logOpen}">${logOpen ? "Show fewer" : `Show all ${all.length}`}</button>` : "";
-  $("log").innerHTML = rows ? rows + more : `<p class="notice">No documents for this rule yet.</p>`;
+  const all = items.log = LOG.entries.filter(visible).sort((a, b) => b.date.localeCompare(a.date));
+  if (!LIVE) {
+    $("log").innerHTML = all.map(e => `<article><p>${esc(fmt(e.date))}. <a href="${esc(e.url)}" rel="noopener">${esc(e.title)}</a>. ${esc([ruleShort(e.rule), e.type].filter(Boolean).join(". "))}. ${esc(e.summary)}</p></article>`).join("");
+    return;
+  }
+  const shown = wide.matches || open.log ? all : all.slice(0, SHORT.log);
+  $("log").innerHTML = shown.map((e, n) => `<button type="button" class="pick" data-n="${n}"><span class="when">${esc(shortDate(e.date))}</span><span><span class="ltitle"><span class="dt">${esc(e.title)}</span></span><span class="lmeta">${esc([ruleShort(e.rule), e.type].filter(Boolean).join(". "))}${newTag(e)}</span></span></button>`).join("")
+    + moreButton("log", all.length) || `<p class="notice">No documents for this rule yet.</p>`;
+  $("log-count").textContent = `${all.length} ${all.length === 1 ? "document" : "documents"}`;
+}
+
+// A selected item fills its panel. Back returns to the same place in the list.
+const NOUN = { dates: "deadline", log: "change" };
+function showItem(panel, n) {
+  const x = items[panel][n], rule = RULE[x.rule], total = items[panel].length, box = $(panel + "-detail");
+  const facts = panel === "dates"
+    ? `${stateHtml(x)}. ${esc(fmt(x.d))}${basis(x)}. ${esc(ruleShort(x.rule))}.`
+    : `${esc(fmt(x.date))}. ${esc([ruleShort(x.rule), x.type].filter(Boolean).join(". "))}.${newTag(x)}`;
+  const text = panel === "dates" ? x.note : x.summary;
+  const dates = panel === "log" ? DATES.filter(d => d.rule === x.rule && urgency(d) !== "live").sort((a, b) => utc(a.d) - utc(b.d)).slice(0, 4) : [];
+  box.innerHTML = `<div class="nav"><button type="button" class="chip" data-back="${panel}">Back to list</button>
+      <button type="button" class="chip" data-go="${n - 1}" aria-label="Previous ${NOUN[panel]}"${n ? "" : " disabled"}>Previous</button>
+      <button type="button" class="chip" data-go="${n + 1}" aria-label="Next ${NOUN[panel]}"${n < total - 1 ? "" : " disabled"}>Next</button><span class="at">${n + 1} of ${total}</span></div>
+    <h3 tabindex="-1">${esc(panel === "dates" ? x.text : x.title)}</h3><p class="facts">${facts}</p>
+    ${text ? `<p>${esc(text)}</p>` : ""}
+    <p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Read the source: ${esc(x.src)}` : "Read the source document"}</a></p>
+    ${dates.length ? `<h4>Upcoming dates for ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))}: ${esc(d.text)}</li>`).join("")}</ul>` : ""}
+    ${rule && panel === "dates" ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+    ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">${esc(rule.short)} summary</a></p>` : ""}`;
+  $(panel).hidden = true; if (panel === "dates") $("dates-axis").hidden = true;
+  box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
+  box.querySelector("h3").focus({ preventScroll: true });
+  // On a phone the list above can be long, so bring the panel back into view.
+  if (!wide.matches) $("p-" + panel).scrollIntoView({ block: "start" });
+}
+const kept = { dates: 0, log: 0 };
+function closeItem(panel, focus) {
+  const box = $(panel + "-detail");
+  if (box.hidden) return;
+  box.hidden = true; $(panel).hidden = false; if (panel === "dates") $("dates-axis").hidden = false;
+  $(panel).scrollTop = kept[panel];
+  if (!focus) return;
+  let row = $(panel).querySelector(`[data-n="${box.dataset.n}"]`);
+  if (!row || !row.offsetParent) row = $(panel).querySelector(".pick");
+  if (row) { row.focus({ preventScroll: true }); row.scrollIntoView({ block: "nearest" }); }
 }
 
 function renderRules() {
@@ -811,16 +881,29 @@ window.addEventListener("scroll", hideTip, { passive: true });
 $("filters").addEventListener("click", e => {
   const b = e.target.closest("[data-f]");
   if (!b) return;
-  filter = b.dataset.f; renderFilters(); renderDates(); renderLog();
+  filter = b.dataset.f; closeItem("dates"); closeItem("log"); kept.dates = kept.log = 0;
+  renderFilters(); renderDates(); renderLog(); $("dates").scrollTop = $("log").scrollTop = 0;
 });
-$("dates").addEventListener("click", e => {
-  if (!e.target.closest("#dates-more")) return;
-  datesOpen = !datesOpen; renderDates();
+for (const panel of ["dates", "log"]) {
+  $(panel).addEventListener("click", e => {
+    if (e.target.closest("#past-toggle")) { open.past = !open.past; renderDates(); $("past-toggle").focus({ preventScroll: true }); return; }
+    if (e.target.closest("[data-more]")) { open[panel] = !open[panel]; panel === "dates" ? renderDates() : renderLog(); return; }
+    const row = e.target.closest("[data-n]");
+    if (row) { kept[panel] = $(panel).scrollTop; showItem(panel, Number(row.dataset.n)); }
+  });
+  $(panel + "-detail").addEventListener("click", e => {
+    if (e.target.closest("[data-back]")) return closeItem(panel, true);
+    const go = e.target.closest("[data-go]"), rule = e.target.closest("[data-rule]");
+    if (go) showItem(panel, Number(go.dataset.go));
+    if (rule) $("rule-" + rule.dataset.rule).open = true;
+  });
+  $("p-" + panel).addEventListener("keydown", e => { if (e.key === "Escape") closeItem(panel, true); });
+}
+$("axisline").addEventListener("click", e => {
+  const pin = e.target.closest(".pin");
+  if (pin) { hideTip(); kept.dates = $("dates").scrollTop; showItem("dates", items.dates.indexOf(DATES[pin.dataset.i])); }
 });
-$("log").addEventListener("click", e => {
-  if (!e.target.closest("#log-more")) return;
-  logOpen = !logOpen; renderLog();
-});
+if (LIVE) wide.addEventListener("change", () => { renderDates(); renderLog(); });
 $("check").addEventListener("click", e => {
   const b = e.target.closest("[data-q]");
   if (!b) return;

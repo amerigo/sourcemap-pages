@@ -663,8 +663,8 @@ function prerenderRules(html, updatesFile) {
     document: { getElementById: (id) => (els[id] ||= el()), querySelectorAll: () => [], addEventListener() {}, referrer: "" },
     window: { addEventListener() {} }, fetch: () => new Promise(() => {}), console, URLSearchParams, FormData: class {}, DATA: data,
   });
-  vm.runInContext(script[1] + "\ndatesOpen = true; renderDates(); start(DATA);", ctx);
-  const clean = (s) => s.replace(/<span class="state[^>]*><span class="dot[^>]*><\/span>[^<]*<\/span>/g, "").replace(/<span class="new"[^>]*>New<\/span>/g, "")
+  vm.runInContext(script[1] + "\nstart(DATA);", ctx);
+  const clean = (s) => s.replace(/<span class="new"[^>]*>New<\/span>/g, "")
     .replace(/<button class="chip more"[\s\S]*?<\/button>/g, "").replace(/\s*\n\s*/g, " ");
   for (const id of ["dates", "log", "rules"]) {
     const re = new RegExp(`<!--static:${id}-->[\\s\\S]*?<!--/static:${id}-->`);
