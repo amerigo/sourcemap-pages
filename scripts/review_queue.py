@@ -52,11 +52,13 @@ FEEDS = [
 # Court cases that can change a deadline on the page: CourtListener docket ID, rule, short name.
 CASES = [("75500721", "cbp", "NCBFAA v. United States, No. 26-05841 (foreign importer of record rule)")]
 DOCKET = "https://www.courtlistener.com/feed/search/?type=r&order_by=entry_date_filed+desc&q=docket_id%3A"
+ROUTINE_FILING = re.compile(r"order of assignment|notice of appearance|disclosure (of|statement)|certificate of service|"
+                            r"summons|admission pro hac", re.I)
 OPINIONS = "https://www.cit.uscourts.gov/slip-opinions"
 ENTITY_LIST = "https://www.dhs.gov/uflpa-entity-list"
 
 # Official sites already read, or not useful as a source.
-KNOWN_HOSTS = re.compile(r"(^|\.)(cbp|federalregister|govinfo|ustr|whitehouse|sec|dol|dhs|uscourts|fcc|congress|ecfr|"
+KNOWN_HOSTS = re.compile(r"(^|\.)govdelivery\.com$|(^|\.)(cbp|federalregister|govinfo|ustr|whitehouse|sec|dol|dhs|uscourts|fcc|congress|ecfr|"
                          r"regulations|house|senate|bis|commerce|justice|treasury|usitc|hts\.usitc|trade)\.gov$", re.I)
 
 
@@ -73,7 +75,7 @@ def feed_items(feed, xml_text, since):
         body = rs.plain(item.findtext("description"))
         rule = rs.rule_for(title) or (rs.rule_for(body) if feed["match"] == "all" else None)
         if not rule and feed.get("also") and re.search(feed["also"], title, re.I):
-            rule = "s232"
+            rule = "s301" if feed["type"].startswith("USTR") else "s232"
         if date < since or not rule or rs.IGNORE.search(title):
             continue
         link = re.sub(r"^http://", "https://", (item.findtext("link") or "").strip()).split("?")[0]
@@ -97,6 +99,8 @@ def docket_items(xml_text, case, since):
         parts = link[0].split("/docket/")[1].split("/")
         # Attachments have a second number. Only main filings are raised.
         if date < since or (len(parts) > 2 and parts[2].isdigit()):
+            continue
+        if ROUTINE_FILING.search(rs.plain(entry)):
             continue
         out.append({"date": date, "rule": rule, "type": "Court filing", "title": f"Filing {parts[1]} in {name}",
                     "summary": "", "url": link[0], "doc": link[0], "source": "Court of International Trade docket",

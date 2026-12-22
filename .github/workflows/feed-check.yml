@@ -29,7 +29,6 @@ jobs:
           python scripts/review_queue.py /tmp/sources.json --dry-run
           python -c "import json;[print(e['date'],e['rule'],e['doc'],'|',e['title'],'|',e['summary']) for e in json.load(open('site/us-trade-rules/updates.json'))['entries']]"
           cat /tmp/sources.json
-          pip install -q pypdf; python scripts/tmp.py  # TEMP
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

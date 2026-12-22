@@ -108,7 +108,8 @@ def to_entry(doc, rule, today):
     if doc.get("effective_on"):
         verb = "In effect since" if doc["effective_on"] <= today else "Applies"
         parts.append(f"{verb} {long_date(doc['effective_on'])}.")
-    if doc.get("comments_close_on"):
+    # The Federal Register sometimes gives the publication date here for notices that take applications.
+    if doc.get("comments_close_on") and doc["comments_close_on"] > doc["publication_date"]:
         verb = "Comments closed" if doc["comments_close_on"] < today else "Comments close"
         parts.append(f"{verb} {long_date(doc['comments_close_on'])}.")
     return {"date": doc["publication_date"], "rule": rule,
