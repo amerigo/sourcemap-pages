@@ -254,6 +254,50 @@ def commission_news(previous):
     return entries
 
 
+CELLAR = "https://publications.europa.eu/resource/celex/"
+APPLIES = re.compile(r"(?:It|This (?:Regulation|Decision|Directive)) shall apply (?:from|as from|as of) (\d{1,2} [A-Z][a-z]+ 20\d\d)")
+FORCE = re.compile(r"This (?:Regulation|Decision|Directive) shall enter into force on (the (?:day|\w+ day) following that of its publication|\d{1,2} [A-Z][a-z]+ 20\d\d)")
+FORCE_TEXT = {"the day following that of its publication": "Enters into force the day after publication in the Official Journal.",
+              "the third day following that of its publication": "Enters into force 3 days after publication in the Official Journal.",
+              "the twentieth day following that of its publication": "Enters into force 20 days after publication in the Official Journal."}
+
+
+def act_text(celex):
+    """The English text of an act from the Publications Office, as plain text."""
+    return rs.plain(rs.get(CELLAR + celex, headers={"Accept": "application/xhtml+xml", "Accept-Language": "eng"}))
+
+
+def act_dates(body):
+    """When an act applies, read from its final article. Nothing is stated when the text is not clear."""
+    applies, force = set(APPLIES.findall(body)), set(FORCE.findall(body))
+    # Any other date in the final article covers part of the act only.
+    partly = " Some provisions apply from other dates." if re.search(r"[Pp]oints?[^.]{0,120} shall apply from \d", body) else ""
+    day = lambda t: rs.long_date(datetime.datetime.strptime(t, "%d %B %Y").date().isoformat())
+    if len(applies) == 1:
+        return f"Applies from {day(applies.pop())}." + partly
+    if len(force) == 1 and not applies:
+        t = force.pop()
+        said = FORCE_TEXT.get(t) or (f"In force from {day(t)}." if t[0].isdigit() else "")
+        return said and said + partly
+    return ""
+
+
+def add_act_dates(entries, previous, details, today):
+    """Acts arrive from EUR-Lex with a title only. Add the application date, once per act."""
+    before = {e["doc"]: e for e in previous}
+    for doc, e in entries.items():
+        if e["summary"] or doc in details or not re.match(r"3\d{4}[RLD]\d+$", doc):
+            continue
+        old = before.get(doc, {})
+        if old.get("read"):
+            e["summary"], e["read"] = old["summary"], old["read"]
+            continue
+        try:
+            e["summary"], e["read"] = act_dates(act_text(doc)), today
+        except Exception as err:  # Tried again at the next run.
+            print(f"No text for {doc}: {err}", file=sys.stderr)
+
+
 SOURCE_DATES = {}  # The dates each source returned, so review_queue.py can tell when one goes quiet.
 
 
@@ -336,9 +380,13 @@ def main(out_path):
         entries.pop(doc, None)
     for e in curated:
         entries[e["doc"]] = {k: v for k, v in e.items() if k != "covers"}
+    details = rs.details()
+    add_act_dates(entries, previous, details, today)
     for doc, e in entries.items():
         e["added"] = first_seen.get(doc) or today
     out = sorted(entries.values(), key=lambda e: e["date"], reverse=True)
+    out, held = rs.finish(out, details)
+    review += [{**e, "kind": "official", "official": [], "source": "EU feed", "why": "Its site is not on the list of approved sources."} for e in held]
     with open(out_path, "w") as f:
         json.dump({"generated": today, "entries": out}, f, indent=1, ensure_ascii=False)
     review = [e for e in review if e["doc"] not in entries and e["doc"] not in covers]

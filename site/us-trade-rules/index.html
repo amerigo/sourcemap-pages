@@ -479,6 +479,7 @@ const CONFIG = {
 const RULES = [
   {
     id: "eo14411", short: "EO 14411", name: "Executive Order 14411, Strengthening Customs Enforcement",
+    who: "Every US importer of record.",
     sub: "Signed June 3, 2026. Applies to every US importer of record.",
     url: "https://www.federalregister.gov/documents/2026/06/10/2026-11595/strengthening-customs-enforcement",
     body: [
@@ -492,6 +493,7 @@ const RULES = [
   },
   {
     id: "cbp", short: "CBP rulemakings", name: "CBP interim final rule and advance notice",
+    who: "Every import entry, because each one must declare its importer of record. Foreign importers of record and the brokers they use face new requirements.",
     sub: "The first regulations issued under EO 14411.",
     url: "https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm",
     body: [
@@ -509,6 +511,7 @@ const RULES = [
   },
   {
     id: "eo14415", short: "EO 14415", name: "Executive Order 14415, Securing America's Defense Supply Chains",
+    who: "Department of War contractors and subcontractors at any tier.",
     sub: "Signed July 20, 2026. Applies to Department of War contractors and subcontractors at any tier.",
     url: "https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic",
     body: [
@@ -524,6 +527,7 @@ const RULES = [
   },
   {
     id: "fcc", short: "FCC rule", name: "FCC component rule for equipment authorization",
+    who: "Companies that apply for FCC equipment authorization, and online marketplaces that sell the devices.",
     sub: "In effect since October 13, 2026. Applies to new FCC equipment authorization applications.",
     url: "https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the",
     body: [
@@ -538,13 +542,14 @@ const RULES = [
   },
   {
     id: "s232", short: "Section 232", name: "Section 232 duties by product",
+    who: "Importers of the products each proclamation names, including metals, polysilicon, aircraft, drones, and anthracite coal.",
     sub: "Applies to importers of the products each proclamation names, including metals, polysilicon, robotics, wind turbines, aircraft, and drones.",
     url: "https://www.federalregister.gov/d/2026-06960",
     body: [
       "Steel, aluminum, and copper: since April 6, 2026, the duty applies to the full customs value of covered articles and of derivatives with more than 15% metal content by weight. The rate depends on the product and on where its metal was produced.",
       "A derivative whose metal content is at least 85% U.S.-origin by weight pays a 10% rate. Commerce proposed adding 14 more derivative articles in August 2026, and comments closed on August 27, 2026.",
-      "Other products: proclamations since July 2026 cover commercial aircraft and jet engines (11040), unmanned aircraft systems (11055), polysilicon and solar products (11052), wind turbines (11074), robotics and industrial machinery (11077), and anthracite coal. Polysilicon and its derivatives have had minimum import prices and added duties since December 4, 2026. A 100% duty on anthracite coal applies from January 11, 2027.",
-      "Commerce opened an investigation of batteries and battery energy storage systems on November 3, 2026. Comments close on January 6, 2027.",
+      "Other products: proclamations since July 2026 cover commercial aircraft and jet engines (11040), unmanned aircraft systems (11055), polysilicon and solar products (11052), wind turbines (11074), robotics and industrial machinery (11077), and anthracite coal. Polysilicon and its derivatives have had minimum import prices and added duties since December 4, 2026. A 100% duty on anthracite coal applies from January 11, 2027. The wind turbine and robotics proclamations set no new duty and direct negotiations with trading partners.",
+      "Commerce opened an investigation of batteries and battery energy storage systems on November 3, 2026. Comments were first due on January 6, 2027, and an extension is scheduled for publication on December 29, 2026.",
     ],
     ready: [
       "The tariff classification of each product, checked against the annexes of each proclamation",
@@ -555,6 +560,7 @@ const RULES = [
   },
   {
     id: "critical", short: "Critical minerals", name: "Section 232 action on processed critical minerals",
+    who: "Importers of processed critical minerals and their derivative products. No duty applies yet.",
     sub: "Proclamation 11001, signed January 14, 2026. Covers processed critical minerals and their derivative products.",
     url: "https://www.govinfo.gov/content/pkg/FR-2026-01-20/pdf/2026-01045.pdf",
     body: [
@@ -569,6 +575,7 @@ const RULES = [
   },
   {
     id: "s301", short: "Section 301", name: "Section 301 duties",
+    who: "Importers, by country of origin. The forced labor duties cover products of 60 economies. Further duties are proposed for 14.",
     sub: "Forced labor duties in effect since July 24, 2026 for 60 economies. Further duties are proposed for 14 economies.",
     url: "https://www.federalregister.gov/d/2026-15181",
     body: [
@@ -584,6 +591,7 @@ const RULES = [
   },
   {
     id: "forcedlabor", short: "Forced labor", name: "CBP forced labor enforcement",
+    who: "Every US importer.",
     sub: "19 U.S.C. 1307 and related authorities. Applies to every US importer.",
     url: "https://www.cbp.gov/document/guides/cbp-forced-labor-enforcement-operational-guidance-importers",
     body: [
@@ -598,6 +606,7 @@ const RULES = [
   },
   {
     id: "conflict", short: "Conflict minerals", name: "SEC conflict minerals rule, Rule 13p-1 and Form SD",
+    who: "SEC-reporting companies whose products contain tin, tantalum, tungsten, or gold.",
     sub: "Dodd-Frank Section 1502. Applies to SEC-reporting companies whose products contain tin, tantalum, tungsten, or gold.",
     url: "https://www.ecfr.gov/current/title-17/section-240.13p-1",
     body: [
@@ -633,11 +642,13 @@ const DATES = [
   { d: "2027-01-31", rule: "cbp", kind: "expected", basis: "planned by CBP", short: "the CTPAT application deadline", text: "CTPAT applications due from foreign importers and brokers", note: "Foreign importers of record and brokers must both apply by 11:59 p.m. on this date to qualify for the validation exemption period. The exemption starts once CTPAT certifies the applicant.", src: "CSMS #70736993", url: "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4375c61" },
   { d: "2028-07-05", rule: "cbp", kind: "expected", basis: "planned by CBP", short: "the end of the CTPAT validation exemption", text: "CTPAT validation exemption ends", note: "From July 6, 2028, a foreign importer of record that is not CTPAT-validated must use a CTPAT-validated broker. The date depends on a temporary final rule that CBP plans to issue by January 5, 2027.", src: "CSMS #70736993", url: "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4375c61" },
   { d: "2026-12-04", rule: "s232", kind: "live", short: "the Section 232 polysilicon duties", text: "Section 232 polysilicon duties in effect", note: "Minimum import prices and added duties apply to polysilicon, wafers, solar cells, and solar modules.", src: "Proclamation 11052", url: "https://www.federalregister.gov/d/2026-16400" },
-  { d: "2027-01-06", rule: "s232", kind: "due", short: "the Section 232 battery comment deadline", text: "Comments close on the Section 232 battery investigation", note: "Covers batteries, their parts, and battery energy storage systems.", src: "91 FR 82999", url: "https://www.federalregister.gov/d/2026-25552" },
+  { d: "2027-01-06", rule: "s232", kind: "due", short: "the Section 232 battery comment deadline", text: "Comments close on the Section 232 battery investigation", note: "Covers batteries, their parts, and battery energy storage systems. Commerce filed an extension of this deadline, scheduled for publication December 29, 2026.", src: "91 FR 82999", url: "https://www.federalregister.gov/d/2026-25552" },
   { d: "2027-01-11", rule: "s232", kind: "due", short: "the Section 232 anthracite coal duty", text: "Section 232 anthracite coal duty applies", note: "The duty is 100%. Lower rates apply to some trading partners.", src: "White House proclamation", url: "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/" },
   { d: "2027-02-09", rule: "s232", kind: "due", short: "the Section 232 drone component duty", text: "Section 232 duty extends to more drone components", note: "A 25% duty applies to the unmanned aircraft system components listed in Annex III. Duties on complete systems and critical components began on September 3, 2026.", src: "Proclamation 11055", url: "https://www.federalregister.gov/d/2026-16979" },
   { d: "2027-01-05", rule: "s301", kind: "due", short: "the Section 301 excess capacity comment deadline", text: "Comments close on proposed Section 301 excess capacity duties", note: "USTR proposed added duties on products of 14 economies. Requests to appear at the hearings are due the same day.", src: "91 FR 79132", url: "https://www.federalregister.gov/d/2026-24559" },
   { d: "2027-01-25", rule: "s301", kind: "due", short: "the Section 301 excess capacity hearings", text: "Section 301 excess capacity hearings begin", note: "USTR hears testimony on the proposed duties for 14 economies.", src: "91 FR 79132", url: "https://www.federalregister.gov/d/2026-24559" },
+  { d: "2027-01-09", rule: "s301", kind: "due", short: "the end of the Section 301 product exclusions", text: "Section 301 product exclusions end", note: "All 178 remaining exclusions from the technology transfer duties run through 11:59 p.m. Eastern on this date. Importers that rely on one pay the full duty afterward unless USTR extends it again.", src: "FR Doc. 2026-22925", url: "https://www.federalregister.gov/d/2026-22925" },
+  { d: "2027-01-09", rule: "s301", kind: "due", lead: false, short: "the end of the Section 301 maritime suspension", text: "Suspension of the Section 301 maritime action ends", note: "The action on the maritime, logistics, and shipbuilding sectors is suspended through 11:59 p.m. Eastern on this date.", src: "FR Doc. 2026-22867", url: "https://www.federalregister.gov/d/2026-22867" },
   { d: "2027-06-01", rule: "fcc", kind: "due", short: "the second FCC ID display date", text: "FCC ID display, remaining marketplaces", note: "Applies to marketplaces that rely on seller certification.", src: "FCC 26-50", url: RULES[3].url },
   { d: "2026-01-14", rule: "critical", kind: "live", short: "the Section 232 critical minerals proclamation", text: "Section 232 critical minerals proclamation signed", note: "No tariff. Commerce and USTR negotiate supply agreements, and tariffs or other measures may follow.", src: "Proclamation 11001", url: RULE_URL("critical") },
   { d: "2027-06-01", rule: "conflict", kind: "due", short: "the 2026 Form SD deadline", text: "Form SD due for calendar year 2026", note: "Conflict minerals disclosures for 2026. The usual May 31 deadline falls on Memorial Day.", src: "Rule 13p-1", url: RULE_URL("conflict") },
@@ -794,9 +805,10 @@ function showItem(panel, n) {
       <button type="button" class="chip" data-go="${n + 1}" aria-label="Next ${NOUN[panel]}"${n < total - 1 ? "" : " disabled"}>Next</button><span class="at">${n + 1} of ${total}</span></div>
     <h3 tabindex="-1">${esc(panel === "dates" ? x.text : x.title)}</h3><p class="facts">${facts}</p>
     ${text ? `<p>${esc(text)}</p>` : ""}
-    <p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Read the source: ${esc(x.src)}` : "Read the source document"}</a></p>
+    <p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Read the source: ${esc(x.src)}` : x.source ? `Read the source: ${esc(x.source)}` : "Read the source document"}</a></p>
+    ${rule && panel === "log" ? `<h4>Scope of ${esc(rule.short)}</h4><p>${esc(rule.who)}</p>` : ""}
     ${dates.length ? `<h4>Upcoming dates for ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))}: ${esc(d.text)}</li>`).join("")}</ul>` : ""}
-    ${rule && panel === "dates" ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+    ${rule ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">${esc(rule.short)} summary</a></p>` : ""}`;
   $(panel).hidden = true; $(panel === "dates" ? "dates-axis" : "log-kinds").hidden = true;
   box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
@@ -979,6 +991,16 @@ function start(data) {
   const fresh = LOG.entries.filter(isFresh).length;
   renderHero(String(LOG.generated).slice(0, 10), fresh);
   renderLog();
+  openLinked();
+}
+
+// Links in the update emails end in ?item=..., which opens that item in the changes panel.
+function openLinked() {
+  const id = LIVE ? new URLSearchParams(location.search).get("item") : null;
+  const n = id ? items.log.findIndex(e => e.id === id) : -1;
+  if (n < 0) return;
+  showItem("log", n);
+  $("p-log").scrollIntoView({ block: "start" });
 }
 
 $("year").textContent = new Date().getUTCFullYear();

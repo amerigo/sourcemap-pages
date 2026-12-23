@@ -30,6 +30,10 @@ jobs:
           python scripts/review_queue.py /tmp/sources.json --dry-run
           python -c "import json;[print(e['date'],e['rule'],e['doc'],'|',e['title'],'|',e['summary']) for e in json.load(open('site/eu-supply-chain-rules/updates.json'))['entries']]"
           cat /tmp/sources.json
+      - name: Entries that say too little, with their source text
+        run: |
+          python -c "import json;[print(e['date'],e['rule'],e['doc'],'|',e['title'],'|',e['summary']) for e in json.load(open('site/us-trade-rules/updates.json'))['entries']]"
+          python scripts/source_text.py site/us-trade-rules/updates.json site/eu-supply-chain-rules/updates.json
       - uses: actions/setup-node@v4
         with:
           node-version: "22"

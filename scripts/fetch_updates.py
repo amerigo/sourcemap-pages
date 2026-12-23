@@ -30,7 +30,7 @@ INSPECTION = "https://www.federalregister.gov/api/v1/public-inspection-documents
 CBP_FORCED_LABOR = "https://www.cbp.gov/rss/trade/forced-labor"
 SINCE = "2026-06-01"
 FIELDS = ["title", "type", "document_number", "html_url", "publication_date", "comments_close_on",
-          "effective_on", "proclamation_number", "executive_order_number", "signing_date"]
+          "effective_on", "proclamation_number", "executive_order_number", "signing_date", "abstract"]
 CBP, USTR, FCC, BIS = ("u-s-customs-and-border-protection", "trade-representative-office-of-united-states",
                        "federal-communications-commission", "industry-and-security-bureau")
 
@@ -98,6 +98,10 @@ def accepts(watch, title):
 
 def to_entry(doc, rule, today):
     parts = []
+    # The agency's own summary. One that names a jurisdiction is left out, because the page is public.
+    abstract = rs.shorten(rs.plain(doc.get("abstract")))
+    if abstract and not rs.HOLD.search(abstract):
+        parts.append(abstract)
     if doc.get("proclamation_number"):
         parts.append(f"Proclamation {doc['proclamation_number']}" +
                      (f", signed {long_date(doc['signing_date'])}." if doc.get("signing_date") else "."))
@@ -236,6 +240,8 @@ def main(out_path):
             print(f"{name} failed: {err}", file=sys.stderr)
             failed.append(name)
     entries, misses = build(results, extra, curated, previous, today, failed)
+    entries, held = rs.finish(entries, rs.details())
+    misses += held
     with open(out_path, "w") as f:
         json.dump({"generated": today, "entries": entries}, f, indent=1)
     with open(os.path.join(os.environ.get("RUNNER_TEMP", "/tmp"), "near_misses.json"), "w") as f:

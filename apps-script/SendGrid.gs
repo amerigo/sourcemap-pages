@@ -10,6 +10,8 @@
  * 2. sg_pullUnsubscribes (hourly, same run): copies unsubscribes from the two SendGrid groups into the Suppression tab.
  * 3. sg_checkRuleUpdates (daily): reads the update lists behind the US and EU rules pages. When a new document
  *    has appeared, it saves an email in SendGrid as a Single Send draft and emails you a link to review it.
+ *    Every item links to its entry on the page, and the page links to the source. Documents older than
+ *    MAX_AGE_DAYS are recorded without an email.
  *    Nothing is sent to subscribers by this script. You send the draft from SendGrid.
  *
  * Setup
@@ -42,6 +44,8 @@ const SG = {
   LOGO: "https://amerigo.github.io/sourcemap-pages/assets/logo-white.png",
   ADDRESS: "Sourcemap Inc., 250 Broadway 24th Floor, New York, NY 10007, USA",
   STATE_TAB: "Update emails",
+  MAX_AGE_DAYS: 14,     // Older documents that reach a page late are recorded, not emailed.
+  MAX_PER_PAGE: 10,     // The email names the newest ones and points to the page for the rest.
   TZ: "America/New_York",
 };
 
@@ -193,7 +197,8 @@ function sg_feed_(f) {
   if (res.getResponseCode() !== 200) throw new Error(f.name + " feed returned " + res.getResponseCode());
   return (JSON.parse(res.getContentText()).entries || []).map(function (e) {
     return { key: f.key + ":" + (e.doc || e.url), page: f.key, date: e.date || "", type: e.type || "",
-      title: e.title || "", summary: e.summary || "", url: e.url || "", added: e.added || "" };
+      title: e.title || "", summary: e.summary || "", url: e.url || "", source: e.source || "",
+      link: f.page + (e.id ? "?item=" + encodeURIComponent(e.id) : "") };
   });
 }
 
@@ -208,10 +213,27 @@ function sg_stateTab_() {
   return sh;
 }
 
-function sg_seen_() {
+// Every document already handled. Those in the draft being replaced are left out.
+function sg_seen_(except) {
   const out = {};
-  sg_stateTab_().getDataRange().getValues().slice(1).forEach(function (r) { out[String(r[0])] = true; });
+  sg_stateTab_().getDataRange().getValues().slice(1).forEach(function (r) {
+    if (!except || String(r[7]) !== except) out[String(r[0])] = true;
+  });
   return out;
+}
+
+// Points the replaced draft's rows at the new draft. Documents too old to email are marked as such.
+function sg_moveDraft_(old, link, fresh) {
+  const sh = sg_stateTab_();
+  const rows = sh.getDataRange().getValues();
+  const inNew = {}, listed = {};
+  fresh.forEach(function (e) { inNew[e.key] = true; });
+  const col = rows.map(function (r) {
+    listed[String(r[0])] = true;
+    return [String(r[7]) !== old ? r[7] : inNew[String(r[0])] ? link : "On the page, too old to email"];
+  });
+  sh.getRange(1, 8, col.length, 1).setValues(col);
+  sg_record_(fresh.filter(function (e) { return !listed[e.key]; }), link);
 }
 
 function sg_record_(items, draft) {
@@ -232,18 +254,34 @@ function sg_seedSeen_() {
   return fresh.length;
 }
 
-function sg_checkRuleUpdates() {
+// Replaces the newest draft with one built from the pages as they are now. Run it by hand after
+// changing the email or the pages, then delete the older draft in SendGrid.
+function sg_rebuildLastDraft() {
+  const sh = sg_stateTab_();
+  const rows = sh.getDataRange().getValues();
+  const drafts = rows.slice(1).map(function (r) { return String(r[7]); }).filter(function (v) { return /^https:/.test(v); });
+  if (!drafts.length) throw new Error("No draft is recorded in the " + SG.STATE_TAB + " tab.");
+  sg_checkRuleUpdates(drafts[drafts.length - 1]);
+}
+
+// The daily trigger passes an event object, so only a draft address counts as a rebuild.
+function sg_checkRuleUpdates(rebuild) {
   try {
-    const seen = sg_seen_();
+    const old = typeof rebuild === "string" ? rebuild : "";
+    const seen = sg_seen_(old);
+    const cutoff = sg_day_(new Date(Date.now() - SG.MAX_AGE_DAYS * 86400000));
     const sections = [];
-    let fresh = [];
+    let fresh = [], late = [];
     SG.FEEDS.forEach(function (f) {
-      const items = sg_feed_(f).filter(function (e) { return !seen[e.key]; })
+      const found = sg_feed_(f).filter(function (e) { return !seen[e.key]; })
         .sort(function (a, b) { return a.date < b.date ? 1 : -1; });
+      const items = found.filter(function (e) { return e.date >= cutoff; });
+      late = late.concat(found.filter(function (e) { return e.date < cutoff; }));
       if (items.length) sections.push({ feed: f, items: items });
       fresh = fresh.concat(items);
     });
-    if (!fresh.length) return;   // No change on either page: no email.
+    if (!old) sg_record_(late, "On the page, too old to email");
+    if (!fresh.length) return;   // Nothing recent on either page: no email.
 
     const today = Utilities.formatDate(new Date(), SG.TZ, "MMMM d, yyyy");
     const subject = fresh.length === 1
@@ -262,14 +300,17 @@ function sg_checkRuleUpdates() {
       },
     });
     const link = "https://mc.sendgrid.com/single-sends/" + draft.id + "/review";
-    sg_record_(fresh, link);
+    if (old) sg_moveDraft_(old, link, fresh);
+    else sg_record_(fresh, link);
+    const count = fresh.length + (fresh.length === 1 ? " document" : " documents");
     MailApp.sendEmail({
       to: Session.getEffectiveUser().getEmail(),
-      subject: "Rule update email ready for review: " + fresh.length + " new " + (fresh.length === 1 ? "document" : "documents"),
+      subject: "Rule update email ready for review: " + count,
       body: "A draft email to the Regulatory updates list is waiting in SendGrid.\n\n" +
-        fresh.map(function (e) { return "- " + e.title + " (" + e.page.toUpperCase() + ", " + e.date + ")"; }).join("\n") +
+        fresh.map(function (e) { return "- " + e.title + " (" + e.page.toUpperCase() + ", " + e.date + ")\n  " + e.link; }).join("\n") +
         "\n\nReview and send: " + link +
         "\nIf the link does not open, go to Marketing > Single Sends in SendGrid.\n\nNothing has been sent to subscribers.",
+      htmlBody: sg_reviewHtml_(sections, link, old),
     });
     sg_log_("SendGrid rule updates", fresh.length + " new documents. Draft saved: " + link);
   } catch (err) {
@@ -278,22 +319,54 @@ function sg_checkRuleUpdates() {
   }
 }
 
+// The email Leonardo reviews: every item with a link that opens it on the page.
+function sg_reviewHtml_(sections, link, old) {
+  const p = '<p style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#33445a;line-height:1.5;">';
+  return p + "A draft email to the Regulatory updates list is waiting in SendGrid. Nothing has been sent to subscribers.</p>" +
+    p + '<a href="' + sg_esc_(link) + '">Review and send the draft</a>. If the link does not open, go to Marketing, then Single Sends, in SendGrid.</p>' +
+    (old ? p + 'This draft replaces <a href="' + sg_esc_(old) + '">an earlier one</a>, which you can delete.</p>' : "") +
+    sections.map(function (s) {
+      return p + '<strong><a href="' + sg_esc_(s.feed.page) + '">' + sg_esc_(s.feed.name) + "</a></strong></p>" +
+        '<ul style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#33445a;line-height:1.5;">' + s.items.map(function (e) {
+          return '<li style="margin-bottom:8px;"><a href="' + sg_esc_(e.link) + '">' + sg_esc_(sg_short_(e.title, 140)) + "</a><br>" +
+            sg_esc_(sg_longDate_(e.date)) + (e.source ? ". Source on the page: " + sg_esc_(e.source) : "") +
+            (e.summary ? "" : ". <strong>No summary yet</strong>") + "</li>";
+        }).join("") + "</ul>";
+    }).join("");
+}
+
+// The first sentences only. The page has who the item affects, the dates, the records and the source.
+function sg_teaser_(text) {
+  let out = "";
+  String(text).trim().split(/(?<=[.!?])\s+(?=[A-Z])/).some(function (part) {
+    if (out && out.length + part.length > 180) return true;
+    out += (out ? " " : "") + part;
+    return false;
+  });
+  return sg_short_(out, 240);
+}
+
 function sg_html_(sections, today) {
   const font = "font-family:Montserrat,Arial,Helvetica,sans-serif;";
   const body = sections.map(function (s) {
-    const rows = s.items.map(function (e) {
+    const shown = s.items.slice(0, SG.MAX_PER_PAGE);
+    const more = s.items.length - shown.length;
+    const rows = shown.map(function (e) {
+      const text = sg_teaser_(e.summary);
       return '<tr><td style="padding:14px 0;border-top:1px solid #e3e8ef;' + font + '">' +
         '<div style="font-size:12px;color:#5b6b7f;text-transform:uppercase;letter-spacing:.04em;">' +
         sg_esc_(sg_longDate_(e.date)) + (e.type ? " &middot; " + sg_esc_(e.type) : "") + "</div>" +
         '<div style="font-size:16px;font-weight:700;line-height:1.35;margin-top:4px;">' +
-        '<a href="' + sg_esc_(e.url) + '" style="color:#0b1f3a;text-decoration:underline;">' + sg_esc_(e.title) + "</a></div>" +
-        (e.summary ? '<div style="font-size:14px;color:#33445a;line-height:1.5;margin-top:4px;">' + sg_esc_(e.summary) + "</div>" : "") +
+        '<a href="' + sg_esc_(e.link) + '" style="color:#0b1f3a;text-decoration:underline;">' + sg_esc_(sg_short_(e.title, 140)) + "</a></div>" +
+        (text ? '<div style="font-size:14px;color:#33445a;line-height:1.5;margin-top:4px;">' + sg_esc_(text) + "</div>" : "") +
+        '<div style="font-size:14px;margin-top:6px;"><a href="' + sg_esc_(e.link) + '" style="color:#0b6bcb;">Scope, dates, and source</a></div>' +
         "</td></tr>";
     }).join("");
     return '<tr><td style="padding:26px 0 8px;' + font + 'font-size:20px;font-weight:700;color:#0b1f3a;' +
       'border-left:4px solid #38b6ff;padding-left:12px;">' + sg_esc_(s.feed.name) + "</td></tr>" + rows +
-      '<tr><td style="padding:6px 0 4px;' + font + 'font-size:14px;"><a href="' + s.feed.page +
-      '" style="color:#0b6bcb;">Open the ' + sg_esc_(s.feed.name) + " tracker</a></td></tr>";
+      '<tr><td style="padding:12px 0 4px;' + font + 'font-size:14px;"><a href="' + s.feed.page +
+      '" style="display:inline-block;background:#0b6bcb;color:#ffffff;padding:11px 18px;text-decoration:none;font-weight:700;">' +
+      (more > 0 ? "See " + more + " more on the " : "Open the ") + sg_esc_(s.feed.name) + " page</a></td></tr>";
   }).join("");
   return '<!doctype html><html><body style="margin:0;background:#f3f5f8;">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f3f5f8;"><tr><td align="center" style="padding:24px 12px;">' +
@@ -301,7 +374,7 @@ function sg_html_(sections, today) {
     '<tr><td style="background:#0b1f3a;padding:22px 28px;"><img src="' + SG.LOGO + '" width="150" alt="Sourcemap" style="display:block;border:0;"></td></tr>' +
     '<tr><td style="padding:26px 28px 30px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">' +
     '<tr><td style="' + font + 'font-size:15px;color:#33445a;line-height:1.55;">New documents were published on the rules Sourcemap tracks. ' +
-    "Each title links to the official text.</td></tr>" + body + "</table></td></tr>" +
+    "Each title opens the full entry on our page.</td></tr>" + body + "</table></td></tr>" +
     '<tr><td style="background:#f3f5f8;padding:20px 28px;' + font + 'font-size:12px;color:#5b6b7f;line-height:1.6;">' +
     "You receive this email because you asked Sourcemap for rule updates. " + sg_esc_(today) + ".<br>" + SG.ADDRESS + "<br>" +
     '<a href="<%asm_group_unsubscribe_raw_url%>" style="color:#5b6b7f;">Unsubscribe from rule updates</a> &middot; ' +

@@ -480,6 +480,7 @@ const CONFIG = {
 const RULES = [
   {
     id: "eudr", short: "RDUE", en: "EUDR", name: "Règlement européen sur la déforestation (RDUE), règlement (UE) 2023/1115",
+    who: "Les entreprises qui mettent sur le marché de l'UE ou exportent des produits issus des bovins, du cacao, du café, du palmier à huile, du caoutchouc, du soja ou du bois.",
     sub: "S'applique à partir du 30 décembre 2026 aux grands et moyens opérateurs et aux commerçants. Couvre les bovins, le cacao, le café, le palmier à huile, le caoutchouc, le soja et le bois.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/1115/oj/fra",
     body: [
@@ -494,6 +495,7 @@ const RULES = [
   },
   {
     id: "euflr", short: "Travail forcé", en: "Forced labor", name: "Règlement européen sur le travail forcé, règlement (UE) 2024/3015",
+    who: "Toute entreprise qui vend des produits dans l'UE ou en exporte.",
     sub: "S'applique à partir du 14 décembre 2027. Couvre tous les produits vendus dans l'UE ou exportés depuis l'UE.",
     url: "https://eur-lex.europa.eu/eli/reg/2024/3015/oj/fra",
     body: [
@@ -508,6 +510,7 @@ const RULES = [
   },
   {
     id: "csddd", short: "CSDDD", en: "CSDDD", name: "Directive sur le devoir de vigilance des entreprises en matière de durabilité (CSDDD), directive (UE) 2024/1760",
+    who: "Les entreprises de plus de 5 000 salariés et de plus de 1,5 milliard d'euros de chiffre d'affaires.",
     sub: "Telle que modifiée par la directive (UE) 2026/470. S'applique à partir du 26 juillet 2029 aux entreprises de plus de 5 000 salariés réalisant plus de 1,5 milliard d'euros de chiffre d'affaires.",
     url: "https://eur-lex.europa.eu/eli/dir/2024/1760/oj/fra",
     body: [
@@ -522,6 +525,7 @@ const RULES = [
   },
   {
     id: "battery", short: "Batteries", en: "Batteries", name: "Règlement européen sur les batteries, règlement (UE) 2023/1542",
+    who: "Les entreprises qui mettent sur le marché de l'UE des batteries ou des produits qui en contiennent.",
     sub: "Passeport des batteries à partir du 18 février 2027. Devoir de diligence à partir du 18 août 2027.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/1542/oj/fra",
     body: [
@@ -537,6 +541,7 @@ const RULES = [
   },
   {
     id: "espr", short: "Écoconception et DPP", en: "Ecodesign and DPP", name: "Règlement sur l'écoconception des produits durables (ESPR), règlement (UE) 2024/1781",
+    who: "Les entreprises qui vendent les groupes de produits visés par les actes d'écoconception. Le fer et l'acier d'abord, puis les textiles.",
     sub: "Fixe les exigences de passeport numérique des produits, groupe de produits par groupe de produits. Le fer et l'acier viennent en premier, puis les textiles.",
     url: "https://eur-lex.europa.eu/eli/reg/2024/1781/oj/fra",
     body: [
@@ -552,6 +557,7 @@ const RULES = [
   },
   {
     id: "cbam", short: "MACF", en: "CBAM", name: "Mécanisme d'ajustement carbone aux frontières (MACF ou CBAM), règlement (UE) 2023/956",
+    who: "Les importateurs de fer et d'acier, d'aluminium, de ciment et d'engrais au-delà de 50 tonnes par an, et tous les importateurs d'électricité et d'hydrogène.",
     sub: "Période définitive depuis le 1er janvier 2026. Couvre le fer et l'acier, l'aluminium, le ciment, les engrais, l'électricité et l'hydrogène.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/956/oj/fra",
     body: [
@@ -567,6 +573,7 @@ const RULES = [
   },
   {
     id: "ppwr", short: "Emballages", en: "Packaging", name: "Règlement relatif aux emballages et aux déchets d'emballages (PPWR), règlement (UE) 2025/40",
+    who: "Les entreprises qui mettent des emballages ou des produits emballés sur le marché de l'UE.",
     sub: "S'applique depuis le 12 août 2026. Couvre tous les emballages mis sur le marché de l'UE.",
     url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj/fra",
     body: [
@@ -582,6 +589,7 @@ const RULES = [
   },
   {
     id: "reach", short: "REACH", en: "REACH", name: "REACH, règlement (CE) n° 1907/2006",
+    who: "Les entreprises qui produisent, importent ou fournissent des substances, mélanges ou articles dans l'UE.",
     sub: "Liste des substances candidates extrêmement préoccupantes : 253 entrées après la mise à jour du 4 février 2026.",
     url: "https://echa.europa.eu/fr/candidate-list-table",
     body: [
@@ -596,6 +604,7 @@ const RULES = [
   },
   {
     id: "cmr", short: "Minerais de conflit", en: "Conflict minerals", name: "Règlement européen sur les minerais de conflit, règlement (UE) 2017/821",
+    who: "Les importateurs européens d'étain, de tantale, de tungstène et d'or au-delà des seuils de l'annexe I.",
     sub: "S'applique depuis le 1er janvier 2021 aux importateurs de l'UE d'étain, de tantale, de tungstène et d'or au-delà des seuils de volume de l'annexe I.",
     url: "https://eur-lex.europa.eu/eli/reg/2017/821/oj/fra",
     body: [
@@ -798,9 +807,10 @@ function showItem(panel, n) {
       <button type="button" class="chip" data-go="${n + 1}" aria-label="${NOUN[panel]} suivante"${n < total - 1 ? "" : " disabled"}>Suivant</button><span class="at">${n + 1} sur ${total}</span></div>
     <h3 tabindex="-1"${panel === "log" ? en(x) : ""}>${esc(panel === "dates" ? x.text : titleOf(x))}</h3><p class="facts">${facts}</p>
     ${text ? `<p${panel === "log" && !x.summary_fr ? en(x) : ""}>${esc(text)}</p>` : ""}
-    <p><a class="btn" href="${esc(panel === "log" ? frUrl(x.url) : x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Lire la source : ${esc(x.src)}` : "Lire le texte source"}</a></p>
+    <p><a class="btn" href="${esc(panel === "log" ? frUrl(x.url) : x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Lire la source : ${esc(x.src)}` : x.source ? `Lire la source : ${esc(x.source)}` : "Lire le texte source"}</a></p>
+    ${rule && panel === "log" ? `<h4>Champ d'application : ${esc(rule.short)}</h4><p>${esc(rule.who)}</p>` : ""}
     ${dates.length ? `<h4>Échéances à venir : ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))} : ${esc(d.text)}</li>`).join("")}</ul>` : ""}
-    ${rule && panel === "dates" ? `<h4>Documents à préparer</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+    ${rule ? `<h4>Documents à préparer</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">Résumé : ${esc(rule.short)}</a></p>` : ""}`;
   $(panel).hidden = true; $(panel === "dates" ? "dates-axis" : "log-kinds").hidden = true;
   box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
@@ -983,6 +993,16 @@ function start(data) {
   const fresh = LOG.entries.filter(isFresh).length;
   renderHero(String(LOG.generated).slice(0, 10), fresh);
   renderLog();
+  openLinked();
+}
+
+// Links in the update emails end in ?item=..., which opens that item in the changes panel.
+function openLinked() {
+  const id = LIVE ? new URLSearchParams(location.search).get("item") : null;
+  const n = id ? items.log.findIndex(e => e.id === id) : -1;
+  if (n < 0) return;
+  showItem("log", n);
+  $("p-log").scrollIntoView({ block: "start" });
 }
 
 $("year").textContent = new Date().getUTCFullYear();

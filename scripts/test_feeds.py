@@ -118,3 +118,28 @@ assert not es.same_story({**a, "title": "CBAM: A conversation on the carbon pric
 both = [{"body": rs.pack({"doc": d, "page": p, "rule": "eudr", "url": "https://x"})} for d, p in (("1", "eu"), ("2", "us"))]
 assert list(rs.approved(both, "eu")) == ["1"] and list(rs.approved(both, "us")) == ["2"], "A decision applies to one page only"
 print("EU feed tests passed.")
+
+# ---------- Sources, links and text ----------
+fr_doc = {"document_number": "10", "title": "Notice", "publication_date": "2026-12-16", "type": "Notice", "html_url": "https://www.federalregister.gov/d/10"}
+import json
+import os
+
+import fetch_eu_updates as eu
+
+for url, name in [("https://www.federalregister.gov/d/2026-1", "Federal Register"), ("https://taxation-customs.ec.europa.eu/x", "European Commission"),
+                  ("https://eur-lex.europa.eu/x", "EUR-Lex"), ("https://mailchi.mp/efi/x", "European Forest Institute"), ("https://mailchi.mp/other/x", None),
+                  ("https://blog.some-vendor.com/eudr", None), ("https://cbp.gov.some-vendor.com/x", None), ("http://www.cbp.gov/x", None)]:
+    assert rs.source_name(url) == name, (url, rs.source_name(url))
+item = lambda url, **more: {"doc": url, "url": url, "date": "2026-12-22", "rule": "cbp", "title": "T", "summary": "", **more}
+ok, held = rs.finish([item("https://www.cbp.gov/a"), item("https://blog.some-vendor.com/b")], {})
+assert [e["id"] for e in ok] == ["www-cbp-gov-a"] and len(held) == 1, "An unlisted site waits for a decision"
+here = os.path.dirname(os.path.abspath(__file__))
+hand = [e for f in ("curated.json", "curated_eu.json") for e in json.load(open(os.path.join(here, f)))]
+assert all(rs.source_name(e["url"]) for e in hand), [e["url"] for e in hand if not rs.source_name(e["url"])]
+assert len({rs.item_id(e["doc"]) for e in hand}) == len(hand), "Two items share a link"
+for key, d in rs.details().items():
+    assert 40 < len(d["summary"]) < 420 and not rs.HOLD.search(d["summary"] + d.get("title", "")), key
+assert fu.to_entry({**fr_doc, "abstract": "Rules for goods from China."}, "s301", TODAY)["summary"] == "", "A named jurisdiction stays off the page"
+assert eu.act_dates("This Regulation shall enter into force on the twentieth day following that of its publication in the Official Journal. It shall apply from 16 December 2027.") == "Applies from December 16, 2027."
+assert eu.act_dates("Nothing here.") == ""
+print("Source and text tests passed.")
