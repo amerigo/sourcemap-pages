@@ -23,13 +23,12 @@ for path in sys.argv[1:]:
                 i = max(text.find("HAS ADOPTED THIS"), text.find("HAVE ADOPTED THIS"), 0)
                 print(text[:1500] if not i else text[text.find("Whereas"):][:900] + " [...] " + text[i:i + 900], "[...]", text[-900:])
                 continue
-            if re.match(r"(20\d\d-\d{5}|s301-group.*)$", e["doc"]) and "govinfo" not in e["url"]:
-                number = re.search(r"20\d\d-\d{5}", e["url"])[0]
+            if "federalregister.gov" in e["url"]:
+                # Full texts there are behind a human check, so only the API's own fields are read.
+                number = re.search(r"20\d\d-\d{5}", e["url"])
                 scope = "public-inspection-documents" if "public-inspection" in e["url"] else "documents"
-                data = json.loads(rs.get(f"https://www.federalregister.gov/api/v1/{scope}/{number}.json"))
-                text = rs.plain(rs.get(data["raw_text_url"]))
-                i = max(text.find("SUMMARY:"), 0) or min(len(text), 700)
-                print(text[i:i + 1500], "[...]", text[int(len(text) * .45):][:900] if data.get("type") == "Presidential Document" else text[text.find("SUPPLEMENTARY INFORMATION"):][:1300])
+                data = json.loads(rs.get(f"https://www.federalregister.gov/api/v1/{scope}/{number[0]}.json")) if number else {}
+                print({k: data.get(k) for k in ("action", "abstract", "dates", "effective_on", "comments_close_on", "docket_ids", "subject_1", "subject_2", "subject_3") if data.get(k)})
                 continue
             m = re.search(r"presscorner/detail/en/(\w+?)_(\d+)_(\d+)", e["url"])
             if m:

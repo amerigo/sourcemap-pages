@@ -270,12 +270,15 @@ def act_text(celex):
 def act_dates(body):
     """When an act applies, read from its final article. Nothing is stated when the text is not clear."""
     applies, force = set(APPLIES.findall(body)), set(FORCE.findall(body))
+    # Any other date in the final article covers part of the act only.
+    partly = " Some provisions apply from other dates." if re.search(r"[Pp]oints?[^.]{0,120} shall apply from \d", body) else ""
     day = lambda t: rs.long_date(datetime.datetime.strptime(t, "%d %B %Y").date().isoformat())
     if len(applies) == 1:
-        return f"Applies from {day(applies.pop())}."
+        return f"Applies from {day(applies.pop())}." + partly
     if len(force) == 1 and not applies:
         t = force.pop()
-        return FORCE_TEXT.get(t) or (f"In force from {day(t)}." if t[0].isdigit() else "")
+        said = FORCE_TEXT.get(t) or (f"In force from {day(t)}." if t[0].isdigit() else "")
+        return said and said + partly
     return ""
 
 
