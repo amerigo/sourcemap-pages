@@ -592,11 +592,11 @@ for (const p of posts) {
   const body = `<article class="post">
   <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
   <h1>${esc(p.meta.title)}</h1>
-  ${p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
+  ${p.meta.hero ? `<img class="post-image hero" src="${esc(p.meta.hero)}" alt="" width="${esc(p.meta.hero_w || "1200")}" height="${esc(p.meta.hero_h || "800")}">` : p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
   ${expandMarkers(p.body)}
 </article>
 <section class="block nl-end">${newsletterForm(langOf(p.url), { h: 2, place: "article" })}</section>`;
-  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date, image: p.meta.image });
+  render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: "post", date: p.meta.date, image: p.meta.hero || p.meta.image });
   sitemap.push(p.url);
 }
 
