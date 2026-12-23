@@ -798,9 +798,10 @@ function showItem(panel, n) {
       <button type="button" class="chip" data-go="${n + 1}" aria-label="${NOUN[panel]} suivante"${n < total - 1 ? "" : " disabled"}>Suivant</button><span class="at">${n + 1} sur ${total}</span></div>
     <h3 tabindex="-1"${panel === "log" ? en(x) : ""}>${esc(panel === "dates" ? x.text : titleOf(x))}</h3><p class="facts">${facts}</p>
     ${text ? `<p${panel === "log" && !x.summary_fr ? en(x) : ""}>${esc(text)}</p>` : ""}
-    <p><a class="btn" href="${esc(panel === "log" ? frUrl(x.url) : x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Lire la source : ${esc(x.src)}` : "Lire le texte source"}</a></p>
+    <p><a class="btn" href="${esc(panel === "log" ? frUrl(x.url) : x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Lire la source : ${esc(x.src)}` : x.source ? `Lire la source : ${esc(x.source)}` : "Lire le texte source"}</a></p>
+    ${rule && panel === "log" ? `<h4>Champ d'application</h4><p>${esc(rule.sub)}</p>` : ""}
     ${dates.length ? `<h4>Échéances à venir : ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))} : ${esc(d.text)}</li>`).join("")}</ul>` : ""}
-    ${rule && panel === "dates" ? `<h4>Documents à préparer</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
+    ${rule ? `<h4>Documents à préparer</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">Résumé : ${esc(rule.short)}</a></p>` : ""}`;
   $(panel).hidden = true; $(panel === "dates" ? "dates-axis" : "log-kinds").hidden = true;
   box.hidden = false; box.dataset.n = n; box.scrollTop = 0;
@@ -983,6 +984,16 @@ function start(data) {
   const fresh = LOG.entries.filter(isFresh).length;
   renderHero(String(LOG.generated).slice(0, 10), fresh);
   renderLog();
+  openLinked();
+}
+
+// Links in the update emails end in ?item=..., which opens that item in the changes panel.
+function openLinked() {
+  const id = LIVE ? new URLSearchParams(location.search).get("item") : null;
+  const n = id ? items.log.findIndex(e => e.id === id) : -1;
+  if (n < 0) return;
+  showItem("log", n);
+  $("p-log").scrollIntoView({ block: "start" });
 }
 
 $("year").textContent = new Date().getUTCFullYear();
