@@ -156,6 +156,7 @@ BODY = r"""
         <li>The quartile is the company's position among the scored companies in its vertical, by company score. Companies with the same score share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
         <li>"First reading" marks a company scored only from passages that a word search selected. It has no grade and does not count in quartiles or vertical averages until its full report is read.</li>
+        <li>A company on a US government restricted entity list has no grade, score, or labor review here, whatever its own reports say. Its row links to the official notice. It ranks below every scored company in its vertical when quartiles are set. A subsidiary or a parent company of a listed company may appear separately.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
       </ul>
       <h3>Themes, strengths, and gaps</h3>
@@ -372,11 +373,13 @@ function prepare(data) {
   // Quartile and grade within the vertical, once enough peers are scored.
   for (const v of new Set(scored.map((c) => c.vertical))) {
     const peers = scored.filter((c) => c.vertical === v && c.rated && !c.fr);
+    // A listed company has no score. It ranks below every scored company, so leaving it out lowers nobody's grade.
+    const below = (data.restricted || []).filter((c) => c.vertical === v).length;
     for (const c of peers) {
       c.peers = peers.length;
       if (peers.length < data.min_peers) continue;
       // Companies with the same average share the higher quartile.
-      const pct = 100 * (peers.filter((p) => p.avg <= c.avg).length - 1) / peers.length;
+      const pct = 100 * (below + peers.filter((p) => p.avg <= c.avg).length - 1) / (below + peers.length);
       c.q = pct >= 75 ? 0 : pct >= 50 ? 1 : pct >= 25 ? 2 : 3;
     }
   }
@@ -387,12 +390,16 @@ function prepare(data) {
   }
   // Lowest average first, as in the dashboard scorecard. Unrated companies follow, then the queue by list rank.
   scored.sort((a, b) => (a.avg ?? 9) - (b.avg ?? 9) || a.n.localeCompare(b.n));
-  ALL = scored.concat(data.queued.map((c) => ({ ...c, scoredFlag: false })).sort((a, b) => a.rank - b.rank));
+  // Companies on a government restricted list come first and have no grade.
+  ALL = (data.restricted || []).map((c) => ({ ...c, scoredFlag: false, listed: true })).concat(scored, data.queued.map((c) => ({ ...c, scoredFlag: false })).sort((a, b) => a.rank - b.rank));
 }
 
 const dimsFor = () => D.dims;
 
+const LISTED = (c) => `On a US government restricted entity list. Not graded. <a href="${esc(c.src[1])}" rel="noopener">${esc(c.src[0])}</a>`;
+
 function gradeCell(c) {
+  if (c.listed) return LISTED(c);
   if (!c.scoredFlag) return `<span class="muted">Not scored yet</span>`;
   if (!c.rated) return `<span class="muted">Not enough public information</span>`;
   if (c.fr) return `<span class="muted" title="Scored from selected passages. The grade follows once the full report is read.">First reading</span>`;
@@ -412,8 +419,8 @@ function render() {
     `<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="${v === vertical}">${v ? esc(v) : "All verticals"}</button>`).join("");
 
   let rows = ALL.filter((c) => (!vertical || c.vertical === vertical) && (!q || fold(c.n).includes(q)));
-  const hiddenQueue = !q ? rows.filter((c) => !c.scoredFlag).length : 0;
-  if (!q) rows = rows.filter((c) => c.scoredFlag);
+  const hiddenQueue = !q ? rows.filter((c) => !c.scoredFlag && !c.listed).length : 0;
+  if (!q) rows = rows.filter((c) => c.scoredFlag || c.listed);
   // Nothing is listed until the visitor searches or picks a vertical.
   const idle = !q && !vertical;
   if (idle || (view === "labor" && !q)) rows = [];
@@ -426,7 +433,7 @@ function render() {
 
   $("esgb").innerHTML = rows.map((c) => {
     const on = tracked.includes(c.n);
-    const track = `<button type="button" class="mini" data-track="${esc(c.n)}"${on ? " disabled" : ""}>${on ? "Tracked" : c.scoredFlag ? "Track" : "Request"}</button>`;
+    const track = `<button type="button" class="mini" data-track="${esc(c.n)}"${on ? " disabled" : ""}>${on ? "Tracked" : c.scoredFlag || c.listed ? "Track" : "Request"}</button>`;
     if (!c.scoredFlag) {
       return `<tr><td><b>${esc(c.n)}</b></td><td>${esc(c.vertical)}</td><td colspan="${3 + heads.length}">${gradeCell(c)}</td><td>${track}</td></tr>`;
     }
@@ -441,7 +448,7 @@ function render() {
     note = `No ESG scorecard matches "${esc(name)}". <button type="button" class="mini" data-track="${esc(name)}">Request a score for ${esc(name)}</button>`;
   } else if (hiddenQueue) {
     note = idle
-      ? `Search for a company or choose a vertical to see its scores. ${ALL.length - hiddenQueue} companies are scored, and ${hiddenQueue} more from the ${esc(D.list)} are in the scoring queue.`
+      ? `Search for a company or choose a vertical to see its scores. ${ALL.filter((c) => c.scoredFlag).length} companies are scored, and ${hiddenQueue} more from the ${esc(D.list)} are in the scoring queue.`
       : `${hiddenQueue} more ${esc(vertical)} companies from the ${esc(D.list)} are in the scoring queue. Search for one to request its score.`;
   }
   $("count").innerHTML = view === "labor" && !q ? "" : note;

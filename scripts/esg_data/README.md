@@ -25,6 +25,10 @@ The page computes averages, quartiles and grades. Do not store them.
 
 `"first_reading": true` marks a scorecard scored only from passages that a word search selected. The page shows its scores and evidence, gives it no grade, and leaves it out of quartiles and vertical averages. Read the full report, rescore the eight dimensions, and delete the field.
 
+## restricted_list.json
+
+Companies on a US government restricted entity list: `n`, `country`, `vertical`, `rank`, `src` (`[title, address]` of the official notice), and `checked`, the date the list was checked. The build publishes no grade, score, note, or labor review for them, even when another file has one. Remove a company only when the government removes it from the list.
+
 ## labor_reviews.json
 
 One object per company: `n`, `sector`, `reviewed`, `sc` (nine scores, 0 to 4 or `null`), `notes` (nine), `src`. The nine topics are in `LABOR_TOPICS` in `esg_scores.py`.
