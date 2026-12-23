@@ -6,6 +6,7 @@ Writes companies.json, labor.json and register.json in site/esg-scores/. The pag
 Inputs, all in scripts/esg_data/ (format in scripts/esg_data/README.md)
   esg_scored.json      one entry per company reviewed from its own documents
   esg_not_scored.json  companies that could not be reviewed, with the reason
+  restricted_list.json companies on a US government restricted entity list: no grade, score or labor review is published
   labor_reviews.json   labor and human rights reviews, nine topics per company, from several documents
   report_topics.json   topics found by a word search of each report (scripts/esg_topics.py)
   uk_register.json     modern slavery statements filed in the past 12 months (scripts/esg_register.py)
@@ -192,9 +193,11 @@ def add_topics(kept):
     return [[x[0], x[2]] for x in t["topics"]]
 
 
-def build_labor(names, folder):
+def build_labor(names, folder, listed):
     out = {}
     for c in load("labor_reviews.json"):
+        if plain(c["n"]) in listed:
+            continue
         assert len(c["sc"]) == len(c["notes"]) == 9, c["n"]
         out[c["n"]] = [c["reviewed"], c["sc"], c["notes"], [s for s in c["src"] if s[1].startswith("https://")]]
     write(folder / "labor.json", dict(topics=LABOR_TOPICS, reviews=out))
@@ -240,7 +243,12 @@ def write(path, obj):
 
 def main():
     verticals = load("esg_verticals.json")
-    scored = SCORED + load("esg_scored.json")
+    # A company on a restricted list is never graded, even if a later review adds it to another file.
+    restricted = load("restricted_list.json")
+    listed = {plain(c["n"]) for c in restricted}
+    for c in restricted:
+        assert c["vertical"] in verticals and len(c["src"]) == 2 and c["src"][1].startswith("https://"), c["n"]
+    scored = [c for c in SCORED + load("esg_scored.json") if plain(c["n"]) not in listed]
     names = [c["n"] for c in scored]
     assert len(names) == len(set(names)), "A company is scored twice"
     held, kept = [], []
@@ -252,31 +260,32 @@ def main():
             c["notes"] = c["notes"][:7] + [NOT_APPLICABLE]
         assert c["vertical"] in verticals, f"{c['n']}: vertical {c['vertical']} is not in esg_verticals.json"
         (held if third_party(c) else kept).append(c)
-    not_scored = load("esg_not_scored.json")
+    not_scored = [c for c in load("esg_not_scored.json") if plain(c["n"]) not in listed]
     assert not set(names) & {c["n"] for c in not_scored}, "A company is in both files"
     queued = [dict(n=c["n"], vertical=c["vertical"], rank=c["rank"]) for c in not_scored + held]
     queued.sort(key=lambda c: (c["rank"] is None, c["rank"] or 0, c["n"]))
     folder = pathlib.Path(__file__).resolve().parent.parent / "site/esg-scores"
     topics = add_topics(kept)
     names = {c["n"] for c in kept}
-    labor = build_labor(names, folder)
+    labor = build_labor(names, folder, listed)
     for c in kept:
         if c.pop("first_reading", None):
             c["fr"] = 1  # scored from searched passages only: no grade until the full report is read
         if c["n"] in labor:
             c["lr"] = 1
-    linked, reg_count, total = build_register(names, folder, labor)
+    linked, reg_count, total = build_register(names | {c["n"] for c in restricted}, folder, labor)
     out = dict(
         topics=topics, register=reg_count, total=total, labor=len(labor),
         updated=max(c["reviewed"] for c in kept), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=DIMS, scale=SCALE, list="Forbes Global 2000, 2026",
         no_traceability=sorted(v for v, d in verticals.items() if d.get("traceability") is False),
         scored=[{k: v for k, v in c.items() if k != "country"} for c in kept], queued=queued,
+        restricted=[{k: v for k, v in c.items() if k != "country"} for c in restricted],
     )
     path = pathlib.Path(__file__).resolve().parent.parent / "site/esg-scores/companies.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    print(f"{len(kept)} scored, {len(queued)} queued ({len(held)} held for third-party links) -> {path}")
+    print(f"{len(kept)} scored, {len(queued)} queued, {len(restricted)} on a restricted list ({len(held)} held for third-party links) -> {path}")
     if held:
         print("Held:", ", ".join(c["n"] for c in held))
 

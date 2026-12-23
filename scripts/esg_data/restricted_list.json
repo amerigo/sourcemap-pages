@@ -1,0 +1,35 @@
+[
+ {
+  "n": "Zijin Mining Group",
+  "country": "China",
+  "vertical": "Materials",
+  "rank": 181,
+  "src": [
+   "Federal Register, August 3, 2026",
+   "https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15628.htm"
+  ],
+  "checked": "2026-12-23"
+ },
+ {
+  "n": "Hikvision",
+  "country": "China",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 743,
+  "src": [
+   "Federal Register, October 9, 2019",
+   "https://www.govinfo.gov/content/pkg/FR-2019-10-09/html/2019-22210.htm"
+  ],
+  "checked": "2026-12-23"
+ },
+ {
+  "n": "TBEA",
+  "country": "China",
+  "vertical": "Capital Goods",
+  "rank": 889,
+  "src": [
+   "Federal Register, August 3, 2026",
+   "https://www.govinfo.gov/content/pkg/FR-2026-08-03/html/2026-15628.htm"
+  ],
+  "checked": "2026-12-23"
+ }
+]

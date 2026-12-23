@@ -7568,40 +7568,6 @@
   ]
  },
  {
-  "n": "TBEA",
-  "country": "China",
-  "vertical": "Capital Goods",
-  "rank": 889,
-  "reviewed": "2026-12-11",
-  "sc": [
-   3,
-   1,
-   2,
-   2,
-   3,
-   2,
-   2,
-   2
-  ],
-  "notes": [
-   "Plan to peak operational carbon emissions before 2030. Target to cut carbon emissions per 10,000 yuan of output 30% by 2030 against 2021, and all units met their 2025 energy performance targets (pp. 87, 88). Scope 1 and 2 emissions of 29.13 million tons of CO2e in 2025, with intensity of 299.57 tons per million yuan against 289.03 in 2024 (pp. 121, 122). No Science Based Targets initiative validation found.",
-   "No Scope 3 emissions figure found in the sustainability report. The company plans to set a Scope 3 reduction target in the long term as part of its product carbon footprint system (pp. 73, 74). Key suppliers are guided to report Scope 1 and 2 data (pp. 61, 62).",
-   "Renewable energy use of 207,300 tons of standard coal equivalent in 2025, from green certificates, a power purchase agreement and on-site solar. The company owns 4.04 GW of solar and wind plants (pp. 87, 88). No renewable electricity share or target found.",
-   "Labor policies ban forced labor, child labor and discrimination, and no cases of child or forced labor occurred in 2025 (pp. 109, 110). The supplier code covers labor rights, and suppliers are scored on 9 social items including forced labor and child labor (pp. 59 to 62). No human rights due diligence results or independent verification found.",
-   "4,482 suppliers had ESG assessments in 2025, 100% coverage. 120 suppliers in 43 categories were audited on site, and all with findings made corrective plans (pp. 61 to 64). Targets of 100% signing of the supplier code and compliance pledge, with 90.49% and 100% achieved (pp. 63, 64).",
-   "Water withdrawal of 27.35 million cubic meters and total waste of 2.17 million tons in 2025 (pp. 121 to 124). Business units have water intensity targets tracked monthly, and the 2025 targets were met (pp. 91, 92). No group reduction target found for water or waste.",
-   "Report prepared under Shanghai Stock Exchange guidelines with reference to ISSB standards and GRI, with an index (pp. 1, 2, 127, 128). Greenhouse gas inventory under ISO 14064 covers all domestic production sites (pp. 83, 84). No independent assurance statement on the report found.",
-   "The company does not buy conflict minerals directly. Business partners must keep raw material traceability systems, ban 3TG from conflict areas, and submit conflict minerals due diligence reports and traceability records for compliance audits (pp. 63, 64). No smelter count or traceability coverage figures found."
-  ],
-  "src": [
-   [
-    "TBEA 2025 Sustainability Report",
-    "https://static.cninfo.com.cn/finalpage/2026-04-16/1225105802.PDF",
-    "2026-04-16"
-   ]
-  ]
- },
- {
   "n": "XCMG Construction Machinery",
   "country": "China",
   "vertical": "Capital Goods",
@@ -17700,40 +17666,6 @@
   ]
  },
  {
-  "n": "Zijin Mining Group",
-  "country": "China",
-  "vertical": "Materials",
-  "rank": 181,
-  "reviewed": "2026-12-11",
-  "sc": [
-   3,
-   null,
-   2,
-   null,
-   null,
-   2,
-   null,
-   null
-  ],
-  "notes": [
-   "Carbon emission intensity fell to 1.61 tCO2 per RMB10,000 of industrial added value in 2025, 36.1% below 2020, meeting the 2025 target (p. 126). Internal carbon pricing guidelines cover Scope 1 and 2 for new projects (p. 126). No absolute target or Science Based Targets initiative validation found in the annual report.",
-   "The annual report says Scope 3 disclosure newly includes Category 3 and Category 5 but gives no figures (p. 126). The 2025 annual report only summarizes sustainability, and a fuller sustainability report exists. Read the Zijin Mining 2025 Sustainability Report next.",
-   "Clean energy installed capacity of 1,103.7 MW, with 952.46 GWh generated in 2025, up 69% (p. 127). New wind and solar projects in China, the DR Congo, Argentina and Suriname (p. 127). No renewable electricity share or target found in the annual report.",
-   "A Human Rights Policy and a Labour and Employment Policy were issued in 2025, with Board oversight and the ESG Committee in charge of implementation (p. 129). The annual report gives no due diligence, audit or grievance figures, and a fuller sustainability report exists. Read the Zijin Mining 2025 Sustainability Report next.",
-   "The annual report only says the company promotes responsible supply chains and raises supplier awareness (p. 120). No supplier assessment or audit figures in the annual report, and a fuller sustainability report exists. Read the Zijin Mining 2025 Sustainability Report next.",
-   "Water recycling rate of 90.52% in 2025 and no water intake or discharge violations (p. 128). Environmental audits at 42 subsidiaries and ISO 14001 at 46 (p. 128). No water withdrawal, waste or tailings figures or targets found in the annual report.",
-   "The annual report has a short sustainability section with no GRI index or assurance statement (pp. 126 to 131). A fuller 2025 sustainability report exists but was not read. Read the Zijin Mining 2025 Sustainability Report next.",
-   "The annual report mentions Responsible Gold Mining Principles audits at key mines and World Gold Council membership (pp. 34, 126). No mapping or traceability of the supply chain beyond direct suppliers in the annual report, and a fuller sustainability report exists. Read the Zijin Mining 2025 Sustainability Report next."
-  ],
-  "src": [
-   [
-    "Annual Report 2025",
-    "https://www.zijinmining.com/upload/file/2026/04/27/affdb3d7de9042f68bbbb538b76e1377.pdf",
-    "2026-04-27"
-   ]
-  ]
- },
- {
   "n": "ArcelorMittal",
   "country": "Luxembourg",
   "vertical": "Materials",
@@ -22019,40 +21951,6 @@
     "Flex 2026 Sustainability Report (covering calendar 2025)",
     "https://flex.com/downloads/2026-sustainability-report",
     "2026-11"
-   ]
-  ]
- },
- {
-  "n": "Hikvision",
-  "country": "China",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 743,
-  "reviewed": "2026-12-11",
-  "sc": [
-   2,
-   2,
-   2,
-   2,
-   2,
-   3,
-   3,
-   3
-  ],
-  "notes": [
-   "Scope 1 of 9,733 tCO2e and Scope 2 of 217,731 tCO2e in 2025, with total emissions up from 189,878 tCO2e in 2024 (p. 127). A third party verified the 2024 inventory for three sites under ISO 14064 (p. 49). The only targets are energy intensity targets for part of the company, met at 0.015 tce against a cap of 0.032 (pp. 40, 53). No Scope 1 and 2 reduction target and no SBTi target found.",
-   "Scope 3 emissions were inventoried for the first time, covering employee commuting, use of major products and key raw materials (p. 49). Supplier carbon footprint data is collected through an LCA platform (p. 53). No Scope 3 total or target found.",
-   "Clean energy from rooftop solar and green electricity certificates was 28,333 MWh in 2025, down from 33,990 MWh in 2024, against 440,239 MWh of purchased electricity (pp. 126, 129). No renewable electricity target found.",
-   "A Global Human Rights Policy and a Human Rights Risk Management Standard set out steps to identify, assess, mitigate and remedy risks, aligned with the UN Guiding Principles (pp. 73, 106). A slavery and human trafficking statement covers the supply chain. No child or forced labor incidents found among suppliers in 2025 (pp. 73, 92). No human rights impact assessment results found.",
-   "All suppliers covered by social responsibility assessments, through on-site audits or questionnaires, on a rolling three-year basis. 99% of new suppliers audited on site for environmental, labor and human rights compliance (p. 95). Suppliers are graded A to D on CSR risk. No suppliers with significant negative impacts found in 2025 (pp. 92, 95). No third-party audit counts found.",
-   "Water withdrawal of 6.47 million tonnes and 63.99% non-hazardous waste recycling in 2025 (pp. 127, 128). Targets of 85% industrial solid waste use, met at 97.23%, and per capita office water use of 22.5 cubic meters or less, met at 20.10 for part of the company (pp. 57, 58). No company-wide water reduction target found.",
-   "Report follows Shenzhen Stock Exchange guidelines with reference to GRI, with a GRI index and TCFD-based climate disclosure (pp. 43, 133, 135). An independent assurance report is appended, but its text could not be read (p. 134). Quantified targets with progress are disclosed by topic (pp. 40, 92).",
-   "Due diligence on tantalum, tin, gold, tungsten, cobalt and mica follows the OECD guidance. CMRT surveys covered 2,121 suppliers and EMRT surveys 499 suppliers (p. 96). 218 3TG smelters identified, with 97.25% sourced from RMI conformant facilities, and the smelter table is disclosed by mineral (pp. 96, 97). Targets of 100% CMRT and EMRT coverage were met (p. 92)."
-  ],
-  "src": [
-   [
-    "2025 Environmental, Social and Governance (ESG) Report (English version)",
-    "https://static.cninfo.com.cn/finalpage/2026-04-25/1225184924.PDF",
-    "2026-04-25"
    ]
   ]
  },
