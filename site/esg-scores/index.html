@@ -503,7 +503,8 @@ table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; bord
       <h3>Verticals, quartiles, and grades</h3>
       <ul>
         <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
-        <li>The quartile is the company's position among the scored companies in its vertical, by average score. Companies with the same average share the higher quartile.</li>
+        <li>The company score is the average of the company's own dimension scores, from 0 to 4. The vertical average is the average company score in its vertical.</li>
+        <li>The quartile is the company's position among the scored companies in its vertical, by company score. Companies with the same score share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
         <li>"First reading" marks a company scored only from passages that a word search selected. It has no grade and does not count in quartiles or vertical averages until its full report is read.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
@@ -620,7 +621,7 @@ const GRADE = ["A", "B", "C", "F"];
 const ORD = ["1st", "2nd", "3rd", "4th"];
 
 let D = null, ALL = [], vertical = "", selected = "";
-let REG = null, REGQ = [], regLoad = null, LAB = null, view = "esg", sector = -1, shown = 50, VAVG = {};
+let REG = null, REGQ = [], regLoad = null, LAB = null, view = "esg", sector = -1, shown = 50, VAVG = {}, VSCORE = {};
 const compared = [];
 const slug = (n) => fold(n).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const LEVEL_SHADE = [4, 3, 1, 0];
@@ -718,7 +719,7 @@ function renderCompare() {
   if (!cs.length) return;
   const row = (h, f) => `<tr><td>${h}</td>${cs.map((c) => `<td>${f(c)}</td>`).join("")}</tr>`;
   box.innerHTML = `<h3>Comparison</h3><div class="tw"><table class="cmp"><thead><tr><th></th>${cs.map((c) => `<th scope="col">${esc(c.n)}<br><button type="button" class="mini" data-uncmp="${esc(c.n)}">Remove</button></th>`).join("")}</tr></thead><tbody>`
-    + row("Vertical", (c) => esc(c.vertical)) + row("Grade", gradeCell) + row("Average of 4", (c) => c.avg == null ? "n/a" : c.avg.toFixed(1))
+    + row("Vertical", (c) => esc(c.vertical)) + row("Grade", gradeCell) + row("Company score, of 4", (c) => c.avg == null ? "n/a" : c.avg.toFixed(1)) + row("Vertical average", (c) => VSCORE[c.vertical] == null ? "n/a" : VSCORE[c.vertical].toFixed(1))
     + D.dims.map((d, i) => row(esc(d), (c) => cell(c.sc[i]))).join("") + `</tbody></table></div><p class="count">${cs.length < 4 ? "Open another company and choose Compare to add it, up to four. " : ""}Grades compare each company with its own vertical.</p>`;
 }
 const tracked = [];
@@ -744,6 +745,7 @@ function prepare(data) {
   }
   for (const v of new Set(scored.map((c) => c.vertical))) {
     const cs = scored.filter((c) => c.vertical === v && c.rated && !c.fr);
+    VSCORE[v] = cs.length >= 5 ? mean(cs.map((c) => c.avg)) : null;
     VAVG[v] = data.dims.map((_, i) => { const a = cs.map((c) => c.sc[i]).filter((x) => x != null); return a.length >= 5 ? mean(a) : null; });
   }
   // Lowest average first, as in the dashboard scorecard. Unrated companies follow, then the queue by list rank.
@@ -782,7 +784,7 @@ function render() {
 
   const verts = new Set(rows.filter((c) => c.scoredFlag).map((c) => c.vertical));
   const heads = dimsFor(verts.size === 1 ? [...verts][0] : "");
-  $("esgh").innerHTML = `<th scope="col">Company</th><th scope="col">Vertical</th><th scope="col">Grade</th><th scope="col" class="n">Quartile</th><th scope="col" class="n">Average</th>`
+  $("esgh").innerHTML = `<th scope="col">Company</th><th scope="col">Vertical</th><th scope="col">Grade</th><th scope="col" class="n">Quartile</th><th scope="col" class="n">Score</th>`
     + heads.map((d) => `<th scope="col" class="sc">${esc(d)}</th>`).join("") + `<th scope="col"><span class="sr">Track</span></th>`;
 
   $("esgb").innerHTML = rows.map((c) => {
@@ -833,7 +835,7 @@ function openDetail(name) {
       + `</div>${c.tu ? `<p class="docs">Searched in <a href="${esc(c.tu)}" rel="noopener">this report</a>.</p>` : ""}</details>`;
   }
   $("detail").innerHTML = `<h3>${esc(c.n)}</h3>
-    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span>Average ${c.avg.toFixed(1)} of 4</span>`}<span>Confidence: ${conf}</span>${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>
+    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span><b style="color:var(--ink)">Company score ${c.avg.toFixed(1)} of 4</b></span>${VSCORE[c.vertical] == null ? "" : `<span>${esc(c.vertical)} average ${VSCORE[c.vertical].toFixed(1)}</span>`}`}<span>Confidence: ${conf}</span>${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>
     <div class="themes">${bars}</div>${va.some((x) => x != null) ? `<p class="docs">The vertical line on each bar is the ${esc(c.vertical)} average.</p>` : ""}
     ${up.length || down.length ? `<div class="sg">${up.length ? `<div><h4>Strengths</h4><ul>${up.map(line).join("")}</ul></div>` : ""}${down.length ? `<div><h4>Gaps</h4><ul>${down.map(line).join("")}</ul></div>` : ""}</div>` : ""}`
     + c.sc.map((v, j) => `<div class="drow"><b class="s" style="${v == null ? "" : `background:${SHADE[v]};color:${v >= 3 ? "#FFFFFF" : "#12213F"}`}">${v == null ? "n/a" : v}</b><b>${esc(dims[j])}${va[j] == null ? "" : `<span class="pa">Vertical average ${va[j].toFixed(1)}</span>`}</b><span class="note">${esc(c.notes[j])}</span></div>`).join("")
