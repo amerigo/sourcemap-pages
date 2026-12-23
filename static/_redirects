@@ -84,6 +84,32 @@
 
 /posts/2023-10-23-fast-company-shipping-containers/  /posts/2023-05-02-fast-company-world-changing-ideas-2023/  301
 
+# Old pages that other websites link to, or that are in the old sitemap (added December 22, 2026).
+# Source: Google Search Console external links export and the old sitemap.
+/company/request-a-demo                          /contact/                                        301
+/company/contact-us                              /contact/                                        301
+/technology/supply-chain-visualization           /products/supply-chain-mapping/                  301
+/solutions/map-and-trace-to-origin               /products/supply-chain-mapping/                  301
+/solutions/forced-labor-supplier-risk            /solutions/forced-labor/                         301
+/solutions/deforestation-nature                  /solutions/eudr/                                 301
+/solutions/responsible-sourcing-program-impact   /solutions/responsible-sourcing/                 301
+/solutions/product-transparency-disclosure       /solutions/responsible-sourcing/                 301
+/solutions/carbon-scope-3                        /solutions/responsible-sourcing/                 301
+/solutions/critical-conflict-minerals            /industries/electronics-energy-minerals/         301
+/solutions/tariff-solution                       /solutions/                                      301
+/solutions/tariffs-trade-customs                 /solutions/                                      301
+/solutions/product-packaging-food                /solutions/                                      301
+/drafts/*                                        /                                                301
+# Interim: these go to the nearest page until the old page is migrated.
+/partner                                         /contact/                                        301
+/ebooks                                          /articles/                                       301
+/webinars-videos-podcasts                        /events/                                         301
+# Fallbacks for pieces not migrated yet. A rule for a single piece, placed above, takes priority.
+/webinars-videos-podcasts/*                      /events/                                         301
+/events/*                                        /events/                                         301
+/company/news/*                                  /news/                                           301
+/customer-stories/*                              /testimonials/                                   301
+
 /demo  /contact/  301
 /contact-us  /contact/  301
 
