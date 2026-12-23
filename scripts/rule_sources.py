@@ -92,7 +92,10 @@ def finish(entries, details):
     Returns the entries that may publish, and those whose source needs a decision."""
     ok, held = [], []
     for e in entries:
-        e.update(details.get(e["doc"], {}))
+        text = dict(details.get(e["doc"], {}))
+        # Text written before publication gives way to the agency's own summary once that exists.
+        if not text.pop("until_published", False) or e["summary"].startswith("Scheduled for publication"):
+            e.update(text)
         e["id"] = item_id(e["doc"])
         name = source_name(e["url"])
         # An item Leonardo approved by email publishes with its address as the source name.

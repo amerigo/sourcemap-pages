@@ -479,6 +479,7 @@ const CONFIG = {
 const RULES = [
   {
     id: "eo14411", short: "EO 14411", name: "Executive Order 14411, Strengthening Customs Enforcement",
+    who: "Every US importer of record.",
     sub: "Signed June 3, 2026. Applies to every US importer of record.",
     url: "https://www.federalregister.gov/documents/2026/06/10/2026-11595/strengthening-customs-enforcement",
     body: [
@@ -492,6 +493,7 @@ const RULES = [
   },
   {
     id: "cbp", short: "CBP rulemakings", name: "CBP interim final rule and advance notice",
+    who: "Every import entry, because each one must declare its importer of record. Foreign importers of record and the brokers they use face new requirements.",
     sub: "The first regulations issued under EO 14411.",
     url: "https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm",
     body: [
@@ -509,6 +511,7 @@ const RULES = [
   },
   {
     id: "eo14415", short: "EO 14415", name: "Executive Order 14415, Securing America's Defense Supply Chains",
+    who: "Department of War contractors and subcontractors at any tier.",
     sub: "Signed July 20, 2026. Applies to Department of War contractors and subcontractors at any tier.",
     url: "https://www.presidency.ucsb.edu/documents/executive-order-14415-securing-americas-defense-supply-chains-and-ensuring-domestic",
     body: [
@@ -524,6 +527,7 @@ const RULES = [
   },
   {
     id: "fcc", short: "FCC rule", name: "FCC component rule for equipment authorization",
+    who: "Companies that apply for FCC equipment authorization, and online marketplaces that sell the devices.",
     sub: "In effect since October 13, 2026. Applies to new FCC equipment authorization applications.",
     url: "https://www.federalregister.gov/documents/2026/09/11/2026-18535/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the",
     body: [
@@ -538,6 +542,7 @@ const RULES = [
   },
   {
     id: "s232", short: "Section 232", name: "Section 232 duties by product",
+    who: "Importers of the products each proclamation names, including metals, polysilicon, aircraft, drones, and anthracite coal.",
     sub: "Applies to importers of the products each proclamation names, including metals, polysilicon, robotics, wind turbines, aircraft, and drones.",
     url: "https://www.federalregister.gov/d/2026-06960",
     body: [
@@ -555,6 +560,7 @@ const RULES = [
   },
   {
     id: "critical", short: "Critical minerals", name: "Section 232 action on processed critical minerals",
+    who: "Importers of processed critical minerals and their derivative products. No duty applies yet.",
     sub: "Proclamation 11001, signed January 14, 2026. Covers processed critical minerals and their derivative products.",
     url: "https://www.govinfo.gov/content/pkg/FR-2026-01-20/pdf/2026-01045.pdf",
     body: [
@@ -569,6 +575,7 @@ const RULES = [
   },
   {
     id: "s301", short: "Section 301", name: "Section 301 duties",
+    who: "Importers, by country of origin. The forced labor duties cover products of 60 economies. Further duties are proposed for 14.",
     sub: "Forced labor duties in effect since July 24, 2026 for 60 economies. Further duties are proposed for 14 economies.",
     url: "https://www.federalregister.gov/d/2026-15181",
     body: [
@@ -584,6 +591,7 @@ const RULES = [
   },
   {
     id: "forcedlabor", short: "Forced labor", name: "CBP forced labor enforcement",
+    who: "Every US importer.",
     sub: "19 U.S.C. 1307 and related authorities. Applies to every US importer.",
     url: "https://www.cbp.gov/document/guides/cbp-forced-labor-enforcement-operational-guidance-importers",
     body: [
@@ -598,6 +606,7 @@ const RULES = [
   },
   {
     id: "conflict", short: "Conflict minerals", name: "SEC conflict minerals rule, Rule 13p-1 and Form SD",
+    who: "SEC-reporting companies whose products contain tin, tantalum, tungsten, or gold.",
     sub: "Dodd-Frank Section 1502. Applies to SEC-reporting companies whose products contain tin, tantalum, tungsten, or gold.",
     url: "https://www.ecfr.gov/current/title-17/section-240.13p-1",
     body: [
@@ -797,7 +806,7 @@ function showItem(panel, n) {
     <h3 tabindex="-1">${esc(panel === "dates" ? x.text : x.title)}</h3><p class="facts">${facts}</p>
     ${text ? `<p>${esc(text)}</p>` : ""}
     <p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Read the source: ${esc(x.src)}` : x.source ? `Read the source: ${esc(x.source)}` : "Read the source document"}</a></p>
-    ${rule && panel === "log" ? `<h4>Applies to</h4><p>${esc(rule.sub)}</p>` : ""}
+    ${rule && panel === "log" ? `<h4>Scope of ${esc(rule.short)}</h4><p>${esc(rule.who)}</p>` : ""}
     ${dates.length ? `<h4>Upcoming dates for ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))}: ${esc(d.text)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">${esc(rule.short)} summary</a></p>` : ""}`;

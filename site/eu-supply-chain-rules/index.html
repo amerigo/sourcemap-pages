@@ -479,6 +479,7 @@ const CONFIG = {
 const RULES = [
   {
     id: "eudr", short: "EUDR", name: "EU Deforestation Regulation, Regulation (EU) 2023/1115",
+    who: "Companies that place products made from cattle, cocoa, coffee, oil palm, rubber, soy, or wood on the EU market, or export them.",
     sub: "Applies from December 30, 2026 to large and medium operators and to traders. Covers cattle, cocoa, coffee, oil palm, rubber, soy, and wood.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
     body: [
@@ -493,6 +494,7 @@ const RULES = [
   },
   {
     id: "euflr", short: "Forced labor", name: "EU Forced Labour Regulation, Regulation (EU) 2024/3015",
+    who: "Every company that sells products in the EU or exports them from it.",
     sub: "Applies from December 14, 2027. Covers every product sold in or exported from the EU.",
     url: "https://eur-lex.europa.eu/eli/reg/2024/3015/oj",
     body: [
@@ -507,6 +509,7 @@ const RULES = [
   },
   {
     id: "csddd", short: "CSDDD", name: "Corporate Sustainability Due Diligence Directive, Directive (EU) 2024/1760",
+    who: "Companies with more than 5,000 employees and more than €1.5 billion in turnover.",
     sub: "As amended by Directive (EU) 2026/470. Applies from July 26, 2029 to companies with more than 5,000 employees and more than €1.5 billion in turnover.",
     url: "https://eur-lex.europa.eu/eli/dir/2024/1760/oj",
     body: [
@@ -521,6 +524,7 @@ const RULES = [
   },
   {
     id: "battery", short: "Batteries", name: "EU Battery Regulation, Regulation (EU) 2023/1542",
+    who: "Companies that place batteries, or products that contain them, on the EU market.",
     sub: "Battery passport from February 18, 2027. Due diligence from August 18, 2027.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
     body: [
@@ -536,6 +540,7 @@ const RULES = [
   },
   {
     id: "espr", short: "Ecodesign and DPP", name: "Ecodesign for Sustainable Products Regulation, Regulation (EU) 2024/1781",
+    who: "Companies that sell product groups named in the ecodesign acts. Iron and steel come first, then textiles.",
     sub: "Sets digital product passport requirements product group by product group. Iron and steel come first, then textiles.",
     url: "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
     body: [
@@ -551,6 +556,7 @@ const RULES = [
   },
   {
     id: "cbam", short: "CBAM", name: "Carbon Border Adjustment Mechanism, Regulation (EU) 2023/956",
+    who: "Importers of iron and steel, aluminum, cement, and fertilizers above 50 metric tons a year, and all importers of electricity and hydrogen.",
     sub: "Definitive period since January 1, 2026. Covers iron and steel, aluminum, cement, fertilizers, electricity, and hydrogen.",
     url: "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
     body: [
@@ -566,6 +572,7 @@ const RULES = [
   },
   {
     id: "ppwr", short: "Packaging", name: "Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40",
+    who: "Companies that place packaging or packaged products on the EU market.",
     sub: "Applies since August 12, 2026. Covers all packaging placed on the EU market.",
     url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
     body: [
@@ -581,6 +588,7 @@ const RULES = [
   },
   {
     id: "reach", short: "REACH", name: "REACH, Regulation (EC) No 1907/2006",
+    who: "Companies that produce, import, or supply substances, mixtures, or articles in the EU.",
     sub: "Candidate List of substances of very high concern: 253 entries after the February 4, 2026 update.",
     url: "https://echa.europa.eu/candidate-list-table",
     body: [
@@ -595,6 +603,7 @@ const RULES = [
   },
   {
     id: "cmr", short: "Conflict minerals", name: "EU Conflict Minerals Regulation, Regulation (EU) 2017/821",
+    who: "EU importers of tin, tantalum, tungsten, and gold above the Annex I volume thresholds.",
     sub: "Applies since January 1, 2021 to EU importers of tin, tantalum, tungsten, and gold above the Annex I volume thresholds.",
     url: "https://eur-lex.europa.eu/eli/reg/2017/821/oj",
     body: [
@@ -787,7 +796,7 @@ function showItem(panel, n) {
     <h3 tabindex="-1">${esc(panel === "dates" ? x.text : x.title)}</h3><p class="facts">${facts}</p>
     ${text ? `<p>${esc(text)}</p>` : ""}
     <p><a class="btn" href="${esc(x.url)}" target="_blank" rel="noopener">${panel === "dates" ? `Read the source: ${esc(x.src)}` : x.source ? `Read the source: ${esc(x.source)}` : "Read the source document"}</a></p>
-    ${rule && panel === "log" ? `<h4>Applies to</h4><p>${esc(rule.sub)}</p>` : ""}
+    ${rule && panel === "log" ? `<h4>Scope of ${esc(rule.short)}</h4><p>${esc(rule.who)}</p>` : ""}
     ${dates.length ? `<h4>Upcoming dates for ${esc(rule.short)}</h4><ul>${dates.map(d => `<li>${esc(fmt(d.d))}: ${esc(d.text)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<h4>Records to have ready</h4><ul>${rule.ready.map(i => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}
     ${rule ? `<p><a href="#rule-${rule.id}" data-rule="${rule.id}">${esc(rule.short)} summary</a></p>` : ""}`;
