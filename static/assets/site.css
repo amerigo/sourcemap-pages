@@ -717,3 +717,6 @@ figure.shot.shot-sm img { width: 100%; height: auto; }
 .prose { max-width: 760px; }
 .prose h2 { font-size: 1.25rem; margin-top: 1.8em; }
 .prose h3 { font-size: 1.05rem; margin-top: 1.4em; }
+
+/* Notice on a post that has a newer version */
+article.post .notice { margin: 12px 0 20px; padding: 12px 16px; border: 1px solid var(--line); border-left: 4px solid var(--accent); background: var(--panel); font-size: 0.95rem; max-width: 760px; }

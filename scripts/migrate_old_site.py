@@ -302,8 +302,9 @@ def main():
         slug = mapped.get(key)
         if not slug:  # the same piece may already be here under another old address
             best = max(posts, key=lambda s: difflib.SequenceMatcher(None, norm(posts[s].get("title", "")), norm(x["title"])).ratio(), default=None)
-            if best and difflib.SequenceMatcher(None, norm(posts[best].get("title", "")), norm(x["title"])).ratio() > 0.86:
-                slug = best
+            same_numbers = best and re.findall(r"\d+", posts[best].get("title", "")) == re.findall(r"\d+", x["title"])
+            if best and same_numbers and difflib.SequenceMatcher(None, norm(posts[best].get("title", "")), norm(x["title"])).ratio() > 0.9:
+                slug = best  # a title that differs only by a year or a number is a different piece
         state = "UPDATED" if slug else "NEW"
         if not slug:
             slug = f'{x["date"]}-{slugify(key.rsplit("/", 1)[1])}'

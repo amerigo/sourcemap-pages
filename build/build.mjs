@@ -588,10 +588,25 @@ for (const p of pages) {
   sitemap.push(p.url);
 }
 
+// content/superseded.json lists posts that have a newer version: { "old-post-slug": "newer-post-slug" }.
+// The older post shows a notice that links to the newer one.
+const superseded = JSON.parse(fs.readFileSync(path.join(ROOT, "content/superseded.json"), "utf8"));
+const newerNotice = (p) => {
+  const slug = superseded[p.url.split("/")[2]];
+  if (!slug) return "";
+  const n = posts.find((q) => q.url === `/posts/${slug}/`);
+  if (!n) throw new Error(`content/superseded.json: no post named ${slug}`);
+  return `<p class="notice">A newer version of this article is available: <a href="${n.url}">${esc(n.meta.title)}</a>, published ${longDate(n.meta.date)}.</p>`;
+};
+for (const slug of Object.keys(superseded)) {
+  if (!posts.some((q) => q.url === `/posts/${slug}/`)) throw new Error(`content/superseded.json: no post named ${slug}`);
+}
+
 for (const p of posts) {
   const body = `<article class="post">
   <p class="meta"><time datetime="${p.meta.date}">${longDate(p.meta.date)}</time>${tagLinks(p)}</p>
   <h1>${esc(p.meta.title)}</h1>
+  ${newerNotice(p)}
   ${p.meta.hero ? `<img class="post-image hero" src="${esc(p.meta.hero)}" alt="" width="${esc(p.meta.hero_w || "1200")}" height="${esc(p.meta.hero_h || "800")}">` : p.meta.image ? `<img class="post-image" src="${esc(p.meta.image)}" alt="" width="480" height="320">` : ""}
   ${expandMarkers(p.body)}
 </article>
