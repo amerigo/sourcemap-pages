@@ -23,6 +23,20 @@ A 0 means the documents were read and show nothing. `null` means the evidence ma
 
 The page computes averages, quartiles and grades. Do not store them.
 
+`"first_reading": true` marks a scorecard scored only from passages that a word search selected. The page shows its scores and evidence, gives it no grade, and leaves it out of quartiles and vertical averages. Read the full report, rescore the eight dimensions, and delete the field.
+
+## labor_reviews.json
+
+One object per company: `n`, `sector`, `reviewed`, `sc` (nine scores, 0 to 4 or `null`), `notes` (nine), `src`. The nine topics are in `LABOR_TOPICS` in `esg_scores.py`.
+
+## report_topics.json
+
+Written by `scripts/esg_topics.py`: for each report, the pages that mention each of 34 topics. A topic found is not a score.
+
+## uk_register.json
+
+Written by `scripts/esg_register.py` from the yearly files of the UK modern slavery statement registry. It has no email addresses and no names of people.
+
 ## esg_verticals.json
 
 One entry per vertical: `{"Automotive": {"forbes": ["Consumer Durables"]}}`. `forbes` lists the Forbes industry names that map to the vertical when they differ from its name. `"traceability": false` marks a vertical without physical supply chains: the build shows Supply chain traceability as not applicable for its companies and leaves it out of their averages.

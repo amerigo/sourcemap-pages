@@ -1,11 +1,14 @@
 """Builds the data file for the ESG score lookup page (site/esg-scores/).
 
 Run: python3 scripts/esg_scores.py
-Writes site/esg-scores/companies.json. The page reads that file.
+Writes companies.json, labor.json and register.json in site/esg-scores/. The page reads them.
 
 Inputs, all in scripts/esg_data/ (format in scripts/esg_data/README.md)
   esg_scored.json      one entry per company reviewed from its own documents
   esg_not_scored.json  companies that could not be reviewed, with the reason
+  labor_reviews.json   labor and human rights reviews, nine topics per company, from several documents
+  report_topics.json   topics found by a word search of each report (scripts/esg_topics.py)
+  uk_register.json     modern slavery statements filed in the past 12 months (scripts/esg_register.py)
   esg_verticals.json   the verticals and the Forbes industries each one covers
 The four companies in SCORED below were reviewed by hand before the files existed.
 
@@ -20,6 +23,8 @@ Rules for every entry
 """
 import json
 import pathlib
+import re
+import unicodedata
 import urllib.parse
 
 MIN_DIMS = 6          # scored dimensions a company needs before it is rated
@@ -131,6 +136,108 @@ def third_party(c):
     return all(any(h == t or h.endswith("." + t) for t in THIRD_PARTY_HOSTS) for h in hosts)
 
 
+def plain(name):
+    """A company name without accents, legal form or punctuation, for matching across sources."""
+    t = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().replace("&", " and ")
+    t = re.sub(r"\bs\.? ?a\.?$|\bn\.? ?v\.?$|\ba/s$", "", t.strip())
+    t = re.sub(r"[^a-z0-9 ]", " ", t.replace(".", "").replace("'", ""))
+    drop = {"plc", "limited", "ltd", "inc", "incorporated", "corp", "corporation", "company", "co", "ag", "se", "the", "llc", "asa", "ab", "spa", "gmbh", "kgaa"}
+    return " ".join(w for w in t.split() if w not in drop)
+
+
+LABOR_TOPICS = ["Child labor", "Forced labor", "Health and safety", "Freedom of association", "Discrimination",
+                "Wages and working hours", "Land rights", "Security forces", "Hazardous substances and waste"]
+
+# Disclosure levels for the modern slavery register. Each topic is worth 0 to 2 points and unanswered topics
+# are left out. The level is the share of the points available.
+LEVELS = [(85, "Advanced"), (55, "Established"), (30, "Basic"), (0, "Limited")]
+REGISTER_TOPICS = ["Organization and supply chain structure", "Policies", "Risk assessment", "Due diligence", "Training",
+                   "Goals and progress", "Worker and stakeholder engagement", "Workplace audits", "Grievance channels"]
+
+
+def register_points(r):
+    """Points per topic from the answers the organization filed. None means it did not answer."""
+    bits = lambda x: bin(x).count("1")
+    c = r["core"]
+    return [
+        2 if c & 1 else 0,
+        0 if r["pol"] == 0 or not c & 2 else 2 if r["pol"] and bits(r["pol"]) >= 5 else 1,
+        0 if not c & 4 else 2 if r["mit"] else 1,
+        0 if not c & 8 else 2 if r["tier"] >= 2 else 1,
+        0 if r["tr"] == 0 or not c & 16 else 2 if r["tr"] and r["tr"] & (16 | 32) else 1,
+        0 if not c & 32 else 2 if r["prog"] else 1,
+        None if r["en"] is None else 0 if not r["en"] else 2 if bits(r["en"]) >= 3 else 1,
+        None if r["au"] is None else 0 if not r["au"] else 2 if r["au"] & (2 | 8 | 32) else 1,
+        None if r["gr"] is None else 0 if not r["gr"] else 2 if bits(r["gr"]) >= 2 else 1,
+    ]
+
+
+def add_topics(kept):
+    """Adds the report topic search to each scorecard, only where the report is long enough and in English."""
+    t = load("report_topics.json")
+    found = {plain(k.split("|", 1)[1]): v for k, v in t["res"].items() if v["chars"] > 40000 and v["latin"] > 0.9}
+    ids = [x[1] for x in t["topics"]]
+    n = 0
+    for c in kept:
+        v = found.get(plain(c["n"]))
+        if not v:
+            continue
+        url = re.sub(r"^https?://web\.archive\.org/web/\d+(id_|if_)?/", "", v["url"]).replace("http://", "https://")
+        # [topic index, page, page, ...]. Files without pages list the topic alone.
+        c["tp"] = [[ids.index(i)] + (p if v["pages"] else []) for i, p in v["hit"].items()]
+        if url not in [s[1] for s in c["src"]] and url.startswith("https://"):
+            c["tu"] = url
+        n += 1
+    print(n, "scorecards with a topic search")
+    return [[x[0], x[2]] for x in t["topics"]]
+
+
+def build_labor(names, folder):
+    out = {}
+    for c in load("labor_reviews.json"):
+        assert len(c["sc"]) == len(c["notes"]) == 9, c["n"]
+        out[c["n"]] = [c["reviewed"], c["sc"], c["notes"], [s for s in c["src"] if s[1].startswith("https://")]]
+    write(folder / "labor.json", dict(topics=LABOR_TOPICS, reviews=out))
+    print(len(out), "labor reviews,", sum(n in names for n in out), "on a scorecard")
+    return out
+
+
+def build_register(names, folder, labor):
+    d = load("uk_register.json")
+    by_plain = {plain(n): n for n in names if len(plain(n)) >= 6}
+    parents, rows, tally, linked = [], [], {}, set()
+    index = {}
+    review = {plain(n): n for n in labor}
+    for r in sorted(d["rows"], key=lambda r: r["n"].lower()):
+        pts = register_points(r)
+        got = [x for x in pts if x is not None]
+        pct = round(100 * sum(got) / (2 * len(got)))
+        level = next(i for i, (low, _) in enumerate(LEVELS) if pct >= low)
+        # High: the detailed questions were answered. Low: only the six yes or no topics.
+        conf = 0 if len(got) == 9 else 1 if len(got) > 6 else 2
+        par = r["p"] if r["p"] and plain(r["p"]) != plain(r["n"]) else ""
+        if par and par not in index:
+            index[par] = len(parents); parents.append(par)
+        # Ferrari S.p.A. in the register belongs to Ferrari Group PLC, a logistics company, not to the car maker.
+        card = None if r["n"] == "Ferrari S.p.A." else by_plain.get(plain(r["n"])) or (by_plain.get(plain(par)) if par else None)
+        if card:
+            linked.add((card, r["n"]))
+        rows.append([r["n"], r["no"], index[par] if par else -1, r["u"], r["s"], r["t"] if r["t"] is not None else -1,
+                     "".join("-" if x is None else str(x) for x in pts), pct, level, conf,
+                     r["pol"] or 0, r["tr"] or 0, r["en"] or 0, r["au"] or 0, r["gr"] or 0, r["rk"], r["tier"], r["d"],
+                     card or 0, review.get(plain(r["n"]), 0) if not card else 0])
+        tally[LEVELS[level][1], conf] = tally.get((LEVELS[level][1], conf), 0) + 1
+    write(folder / "register.json", dict(topics=REGISTER_TOPICS, levels=[x[1] for x in LEVELS], bounds=[x[0] for x in LEVELS],
+          sectors=d["sectors"], labels=d["labels"], turnover=d["turnover"], parents=parents, rows=rows))
+    print(len(rows), "register companies,", len(parents), "parents,", len(linked), "linked to a scorecard", tally)
+    same = {plain(x[0]) for x in rows} & {plain(n) for n in names}
+    return linked, len(rows), len(rows) + len(names) - len(same)
+
+
+def write(path, obj):
+    path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main():
     verticals = load("esg_verticals.json")
     scored = SCORED + load("esg_scored.json")
@@ -149,7 +256,18 @@ def main():
     assert not set(names) & {c["n"] for c in not_scored}, "A company is in both files"
     queued = [dict(n=c["n"], vertical=c["vertical"], rank=c["rank"]) for c in not_scored + held]
     queued.sort(key=lambda c: (c["rank"] is None, c["rank"] or 0, c["n"]))
+    folder = pathlib.Path(__file__).resolve().parent.parent / "site/esg-scores"
+    topics = add_topics(kept)
+    names = {c["n"] for c in kept}
+    labor = build_labor(names, folder)
+    for c in kept:
+        if c.pop("first_reading", None):
+            c["fr"] = 1  # scored from searched passages only: no grade until the full report is read
+        if c["n"] in labor:
+            c["lr"] = 1
+    linked, reg_count, total = build_register(names, folder, labor)
     out = dict(
+        topics=topics, register=reg_count, total=total, labor=len(labor),
         updated=max(c["reviewed"] for c in kept), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=DIMS, scale=SCALE, list="Forbes Global 2000, 2026",
         no_traceability=sorted(v for v, d in verticals.items() if d.get("traceability") is False),
