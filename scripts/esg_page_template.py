@@ -12,8 +12,8 @@ services = re.search(r'<section class="block" aria-labelledby="h-svc">[\s\S]*?</
 privacy = re.findall(r"<p>(Sourcemap, Inc\. is the controller[\s\S]*?)</p>\s*<p>(Google \(Forms[\s\S]*?)</p>\s*<p>(We keep your details[\s\S]*?)</p>", T)[0]
 
 TITLE = "Sourcemap | Free Company ESG Scorecards"
-DESC = ("Sourcemap scores large public companies on eight ESG dimensions from their own public documents of the past 12 months, "
-        "and compares each company with its peers in the same vertical.")
+DESC = ("ESG scorecards for the world's largest companies and labor disclosure ratings for more than 11,000 more, "
+        "from public documents of the past 12 months, with the evidence behind every score.")
 URL = "https://amerigo.github.io/sourcemap-pages/esg-scores/"
 
 EXTRA_CSS = r"""
@@ -58,7 +58,37 @@ table.esg .muted, .muted { color: var(--ink-soft); }
 .acct p { margin: 0 0 10px; color: var(--ink-soft); font-size: 0.92rem; }
 .acct .line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .acct input[type="email"] { flex: 1; min-width: 220px; padding: 10px 12px; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; }
-@media (max-width: 560px) { .detail .drow { grid-template-columns: 44px minmax(0, 1fr); } .detail .drow .note { grid-column: 1 / -1; } }
+.views { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.views .chip { font-weight: 700; }
+.pick { display: block; margin: 0 0 14px; font-size: 0.88rem; color: var(--ink-soft); }
+.pick select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 8px 10px; margin-left: 8px; max-width: 100%; }
+p.tcap { font-size: 1rem; font-weight: 700; margin: 18px 0 6px; color: var(--ink); }
+table.esg.reg { min-width: 720px; }
+table.esg.reg td.n { text-align: right; }
+.lv { display: inline-block; font-weight: 700; font-size: 0.82rem; padding: 4px 9px; border-radius: 3px; border: 1px solid rgba(255, 255, 255, 0.28); white-space: nowrap; }
+.themes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px 22px; margin: 0 0 16px; }
+.theme { font-size: 0.88rem; }
+.theme .top { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
+.tbar { position: relative; height: 10px; background: var(--surface); border: 1px solid var(--rule); border-radius: 2px; }
+.tbar i { position: absolute; left: 0; top: 0; bottom: 0; background: #4AACDB; }
+.tbar u { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
+.sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 6px 28px; margin: 0 0 14px; font-size: 0.92rem; }
+.sg h4, .detail h4 { margin: 14px 0 6px; font-size: 0.95rem; }
+.sg ul { margin: 0; padding-left: 18px; }
+.detail .drow.reg { grid-template-columns: 76px 210px minmax(0, 1fr); }
+.detail .drow .pa { display: block; font-weight: 400; font-size: 0.78rem; color: var(--ink-soft); }
+.tps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 4px 28px; font-size: 0.86rem; }
+.tps h5 { margin: 8px 0 4px; font-size: 0.82rem; color: var(--ink-soft); }
+.tps div p { margin: 0; padding: 3px 0; border-top: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 10px; }
+.tps .no { color: var(--ink-soft); }
+.detail details { border-top: 1px solid var(--rule); padding: 10px 0; }
+.detail summary { cursor: pointer; font-weight: 700; font-size: 0.95rem; }
+table.cmp { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 560px; }
+table.cmp th, table.cmp td { padding: 7px 8px; border-bottom: 1px solid var(--rule); text-align: center; vertical-align: middle; }
+table.cmp th:first-child, table.cmp td:first-child { text-align: left; }
+table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; border-radius: 3px; font-weight: 700; border: 1px solid rgba(255, 255, 255, 0.28); }
+@media print { .search, .views, .filters, .pick, .tw, .count, #track, .method, .hero, footer, .hnav, .actions, .block:not(:has(.detail)) { display: none !important; } }
+@media (max-width: 560px) { .detail .drow, .detail .drow.reg { grid-template-columns: 44px minmax(0, 1fr); } .detail .drow .note { grid-column: 1 / -1; } }
 """
 
 BODY = r"""
@@ -74,7 +104,7 @@ BODY = r"""
     <div class="hero">
       <p class="title">ESG scores</p>
       <h1>Free Company ESG Scorecards</h1>
-      <p class="lede">Enter any company name in the search field to see its ESG scores as compared to peers in the same vertical. Each company was scored on eight dimensions from its own public documents of the past 12 months.</p>
+      <p class="lede">Search <b id="total">more than 12,000</b> companies. The largest have an ESG scorecard with eight dimensions, page-cited evidence, and a grade against peers. The others have a labor disclosure rating from the statement they filed with the UK government.</p>
       <p class="meta" id="meta">Loading the scores.</p>
     </div>
 
@@ -83,7 +113,10 @@ BODY = r"""
       <div class="search">
         <input type="search" id="q" placeholder="Company name" aria-label="Company name" autocomplete="off" maxlength="120">
       </div>
+      <div class="views" id="views" role="group" aria-label="Type of rating"></div>
       <div class="filters" id="verticals" role="group" aria-label="Vertical"></div>
+      <label class="pick" id="secpick" hidden>Sector<select id="sector"></select></label>
+      <p class="tcap" id="cap1" hidden>ESG scorecards</p>
       <div class="tw">
         <table class="esg" id="tbl">
           <thead><tr id="esgh"></tr></thead>
@@ -91,12 +124,22 @@ BODY = r"""
         </table>
       </div>
       <p class="count" id="count" role="status"></p>
+      <p class="tcap" id="cap2" hidden>Labor disclosure ratings</p>
+      <div class="tw">
+        <table class="esg reg" id="tblr" hidden>
+          <thead><tr><th scope="col">Company</th><th scope="col">Sector</th><th scope="col">Disclosure level</th><th scope="col" class="n">Points</th><th scope="col">Confidence</th><th scope="col"><span class="sr">Track</span></th></tr></thead>
+          <tbody id="regb"></tbody>
+        </table>
+      </div>
+      <p class="count" id="countr" role="status"></p>
+      <div class="detail" id="compare" hidden tabindex="-1"></div>
       <div class="detail" id="detail" hidden tabindex="-1"></div>
       <noscript><p>The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
     </section>
 
     <section class="block method" aria-labelledby="h-method">
       <h2 id="h-method">Scoring method</h2>
+      <h3>ESG scorecards</h3>
       <div class="scale" id="scale" aria-hidden="true"></div>
       <ul id="scale-list"></ul>
       <h3>Sources</h3>
@@ -111,7 +154,30 @@ BODY = r"""
         <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
         <li>The quartile is the company's position among the scored companies in its vertical, by average score. Companies with the same average share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
+        <li>"First reading" marks a company scored only from passages that a word search selected. It has no grade and does not count in quartiles or vertical averages until its full report is read.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
+      </ul>
+      <h3>Themes, strengths, and gaps</h3>
+      <ul>
+        <li>Environment is the average of the emissions targets, Scope 3, renewable electricity, and water and waste scores. Sustainable procurement is the average of supplier assessments and supply chain traceability. Labor and human rights is the human rights score. Themes do not change the grade.</li>
+        <li>A strength is a dimension at least 0.75 points above the vertical average. A gap is at least 0.75 points below it.</li>
+        <li>Confidence is High when every dimension that applies was assessed, Medium when one was not, and Low when more were not. A first reading is always Low.</li>
+      </ul>
+      <h3>Topics found in the report</h3>
+      <ul>
+        <li>A word search of the company's full report looks for 34 topics in environment, labor and human rights, ethics, and sustainable procurement, and lists up to three pages for each. Page numbers count from the first page of the file.</li>
+        <li>A topic found means that the report mentions it. It is not a score and does not judge performance. A topic not found may be covered in another document.</li>
+      </ul>
+      <h3>Labor and human rights reviews</h3>
+      <p>For <span id="n-labor">290</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
+      <h3>Labor disclosure ratings</h3>
+      <ul>
+        <li>The source is the UK modern slavery statement registry, for private organizations whose statement was added or updated in the past 12 months. Public bodies, charities, and schools are left out. Subsidiaries that file or are named in a group statement are listed separately, with their parent company.</li>
+        <li>The rating uses the answers each organization gave about its own statement. Sourcemap has not verified them. It rates disclosure, and it is not a finding on working conditions.</li>
+        <li>Nine topics earn 0 to 2 points: 0 when the organization says it does not cover the topic, 1 when it does, and 2 when it gives detail, such as third-party or unannounced audits, risks beyond direct suppliers, or training for suppliers.</li>
+        <li>A topic the organization did not answer is left out. The level is the share of the available points: Advanced from 85%, Established from 55%, Basic from 30%, and Limited below that.</li>
+        <li>Confidence is High when all nine topics were answered, Medium for seven or eight, and Low when only the six yes or no questions were answered. Those six alone can earn at most 58%.</li>
+        <li>Contains public sector information from the <a href="https://modern-slavery-statement-registry.service.gov.uk/" rel="noopener">modern slavery statement registry</a>, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">Open Government Licence v3.0</a> and downloaded on December 17, 2026.</li>
       </ul>
       <h3>Corrections</h3>
       <p>A company that finds an error or has published a newer document can ask for a correction. Open the company and choose "Request a correction".</p>
@@ -191,6 +257,107 @@ const GRADE = ["A", "B", "C", "F"];
 const ORD = ["1st", "2nd", "3rd", "4th"];
 
 let D = null, ALL = [], vertical = "", selected = "";
+let REG = null, REGQ = [], regLoad = null, LAB = null, view = "esg", sector = -1, shown = 50, VAVG = {};
+const compared = [];
+const slug = (n) => fold(n).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const LEVEL_SHADE = [4, 3, 1, 0];
+const CONF = ["High", "Medium", "Low"];
+const THEMES = [["Environment", [0, 1, 2, 5]], ["Labor and human rights", [3]], ["Sustainable procurement", [4, 7]], ["Disclosure and assurance", [6]]];
+const THEME_NAME = { E: "Environment", L: "Labor and human rights", T: "Ethics", P: "Sustainable procurement" };
+const mean = (a) => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null;
+const theme = (sc, ix) => mean(ix.map((i) => sc[i]).filter((v) => v != null));
+const lvl = (i) => `<span class="lv" style="background:${SHADE[LEVEL_SHADE[i]]};color:${i < 2 ? "#FFFFFF" : "#12213F"}">${REG.levels[i]}</span>`;
+const MSS = "https://modern-slavery-statement-registry.service.gov.uk/statement-summary/";
+// Most register names are filed in capitals. They are shown in title case for reading.
+const nice = (n) => n === n.toUpperCase() && /[A-Z]{4}/.test(n)
+  ? n.toLowerCase().replace(/(^|[\s(\-\/&.])([a-z])/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(Uk|Plc|Llp|Usa|Eu|Gb|Ii|Iii|Iv|Nv|Bv|Ag|Sa|Hsbc|Bmw|Bp|Bt|It|Tv)\b/g, (m) => m.toUpperCase()).replace(/\b(And|Of|The|For|In)\b(?!$)/g, (m, x, o) => o ? m.toLowerCase() : m)
+  : n;
+
+function loadRegister() {
+  return regLoad ||= fetch("register.json").then((r) => r.json()).then((d) => {
+    REG = d;
+    REGQ = d.rows.map((r) => fold(r[0] + " " + (r[2] >= 0 ? d.parents[r[2]] : "")));
+    $("sector").innerHTML = `<option value="-1">Choose a sector</option>` + d.sectors.map((s, i) => [s, i, d.rows.filter((r) => r[4].includes(i)).length]).filter((x) => x[2]).sort((a, b) => a[0].localeCompare(b[0])).map(([s, i, n]) => `<option value="${i}">${esc(s)} (${n.toLocaleString("en-US")})</option>`).join("");
+    render();
+  }).catch(() => { regLoad = null; $("countr").textContent = "The labor disclosure ratings could not be loaded. Reload the page to try again."; });
+}
+
+function renderRegister(q) {
+  const on = Boolean(q) || view === "labor";
+  $("cap1").hidden = !q; $("cap2").hidden = !q;
+  $("secpick").hidden = view !== "labor";
+  let hits = [];
+  if (on && REG && (q || sector >= 0)) {
+    for (let i = 0; i < REG.rows.length; i++) if ((!q || REGQ[i].includes(q)) && (view !== "labor" || sector < 0 || REG.rows[i][4].includes(sector))) hits.push(i);
+    // Names that start with the search come first, then the highest share of points.
+    hits.sort((a, b) => (q ? REGQ[b].startsWith(q) - REGQ[a].startsWith(q) : 0) || REG.rows[b][7] - REG.rows[a][7] || REG.rows[a][9] - REG.rows[b][9] || REG.rows[a][0].localeCompare(REG.rows[b][0]));
+  }
+  $("tblr").hidden = !hits.length;
+  $("regb").innerHTML = hits.slice(0, shown).map((i) => {
+    const r = REG.rows[i], par = r[2] >= 0 ? REG.parents[r[2]] : "", t = tracked.includes(r[0]);
+    return `<tr aria-selected="${selected === r[3]}"><td><button type="button" class="name" data-reg="${i}">${esc(nice(r[0]))}</button>${par ? `<br><span class="muted">${esc(nice(par))}</span>` : ""}</td><td>${esc(r[4].map((s) => REG.sectors[s])[0] || "")}</td>`
+      + `<td>${lvl(r[8])}</td><td class="n">${r[7]}%</td><td>${CONF[r[9]]}</td><td><button type="button" class="mini" data-track="${esc(r[0])}"${t ? " disabled" : ""}>${t ? "Tracked" : "Track"}</button></td></tr>`;
+  }).join("");
+  $("countr").innerHTML = !on ? "" : !REG ? "Loading the labor disclosure ratings."
+    : hits.length > shown ? `${Math.min(shown, hits.length)} of ${hits.length.toLocaleString("en-US")} companies shown. <button type="button" class="mini" data-more="1">Show 100 more</button>`
+    : q && !hits.length ? "No match in the labor disclosure ratings." : !q && sector < 0 ? `Choose a sector, or search by company or parent name. ${REG.rows.length.toLocaleString("en-US")} companies are rated.` : `${hits.length.toLocaleString("en-US")} ${hits.length === 1 ? "company" : "companies"}.`;
+}
+
+function openRegister(i) {
+  const r = REG.rows[i]; selected = r[3];
+  const pts = [...r[6]].map((x) => x === "-" ? null : +x), par = r[2] >= 0 ? REG.parents[r[2]] : "";
+  const peers = REG.rows.filter((x) => x[4][0] === r[4][0]);
+  const below = Math.round(100 * peers.filter((x) => x[7] < r[7]).length / peers.length);
+  const pick = (key, mask, extra) => mask ? REG.labels[key].filter((_, k) => mask >> k & 1).map((x) => esc(x.replace(/labour/g, "labor").replace(/organisation/g, "organization"))).join("; ") + (mask >> REG.labels[key].length & 1 ? "; other" : "") : extra;
+  const had = (k, yes, no) => pts[k] == null ? "Not answered by the organization." : pts[k] === 0 ? no : yes;
+  const notes = [
+    had(0, "The statement covers it.", "The organization says its statement does not cover it."),
+    had(1, pick("Policies", r[10], "The statement covers policies. The organization did not list them."), "The organization says it has no policies on this, or that its statement does not cover them."),
+    had(2, r[15] ? `${r[15]} ${r[15] === 1 ? "risk" : "risks"} described.` : "The statement covers it. No risk was described in the registry.", "The organization says its statement does not cover it."),
+    had(3, r[16] ? `Risks identified as far as Tier ${r[16]}${r[16] === 3 ? " and below" : ""}.` : "The statement covers it. No supply chain tier was named in the registry.", "The organization says its statement does not cover it."),
+    had(4, pick("Training", r[11], "The statement covers training. The organization did not say who is trained."), "The organization says it gives no training on this, or that its statement does not cover it."),
+    had(5, pts[5] === 2 ? "The statement covers goals, and the registry entry describes progress." : "The statement covers goals. No progress was described in the registry.", "The organization says its statement does not cover it."),
+    had(6, pick("WorkingConditionsEngagement", r[12], ""), "The organization says it did not engage with others on this."),
+    had(7, pick("SocialAudits", r[13], ""), "The organization says it used no workplace audits."),
+    had(8, pick("GrievanceMechanisms", r[14], ""), "The organization says it has no such channel."),
+  ];
+  const W = ["None", "Covered", "Detailed"], S = [0, 2, 4];
+  const sib = r[2] >= 0 ? REG.rows.filter((x) => x[2] === r[2]).length : REG.rows.filter((x) => x[2] >= 0 && REG.parents[x[2]] === r[0]).length;
+  $("detail").innerHTML = `<h3>${esc(nice(r[0]))}</h3>
+    <p class="facts"><span>${lvl(r[8])} ${r[7]}% of the available points</span><span>Confidence: ${CONF[r[9]]}</span><span>Above ${below}% of ${peers.length.toLocaleString("en-US")} companies in the sector</span></p>
+    <p class="facts">${par ? `<span>Parent: ${esc(nice(par))}</span>` : ""}${sib > 1 ? `<span>${sib} companies of the group are rated</span>` : ""}${r[4].length ? `<span>${r[4].map((s) => esc(REG.sectors[s])).join("; ")}</span>` : ""}${r[5] >= 0 ? `<span>Turnover: ${esc(REG.turnover[r[5]])}</span>` : ""}${r[1] ? `<span>Company number ${esc(r[1])}</span>` : ""}<span>Statement updated ${esc(fmt(r[17]))}</span></p>`
+    + REG.topics.map((t, k) => `<div class="drow reg"><b class="s" style="font-size:0.78rem;${pts[k] == null ? "" : `background:${SHADE[S[pts[k]]]};color:${pts[k] === 2 ? "#FFFFFF" : "#12213F"}`}">${pts[k] == null ? "n/a" : W[pts[k]]}</b><b>${esc(t)}</b><span class="note">${notes[k]}</span></div>`).join("")
+    + (r[19] ? `<div id="lab"></div>` : "")
+    + `<p class="docs">Source: <a href="${MSS}${esc(r[3])}" rel="noopener">registry entry and statement</a>. The answers are the organization's own and have not been verified.</p>
+    <div class="actions">${r[18] ? `<button type="button" class="mini" data-open="${esc(r[18])}">ESG scorecard of ${esc(r[18])}</button>` : ""}<button type="button" class="mini" data-track="${esc(r[0])}">Track this company</button><button type="button" class="mini" data-link="r=${esc(r[3])}">Copy link</button><button type="button" class="mini" data-fix="${esc(r[0])}">Request a correction</button></div>`;
+  $("detail").hidden = false;
+  if (r[19]) labor(r[19]);
+  history.replaceState(null, "", "#r=" + r[3]);
+  render(); reveal("detail");
+}
+function reveal(id) { $(id).focus({ preventScroll: true }); $(id).scrollIntoView({ block: "start", behavior: "smooth" }); }
+
+// Labor and human rights review, loaded when a company that has one is opened.
+let labLoad = null;
+async function labor(name) {
+  LAB ||= await (labLoad ||= fetch("labor.json").then((r) => r.json()));
+  const x = LAB.reviews[name], box = $("lab");
+  if (!x || !box) return;
+  const v = x[1].filter((s) => s != null);
+  box.innerHTML = `<details><summary>Labor and human rights review: ${v.length} topics scored, average ${mean(v).toFixed(1)} of 4</summary>`
+    + LAB.topics.map((t, i) => `<div class="drow"><b class="s" style="${x[1][i] == null ? "" : `background:${SHADE[x[1][i]]};color:${x[1][i] >= 3 ? "#FFFFFF" : "#12213F"}`}">${x[1][i] ?? "n/a"}</b><b>${esc(t)}</b><span class="note">${esc(x[2][i])}</span></div>`).join("")
+    + `<p class="docs">Documents: ${x[3].map((s) => `<a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a>`).join(" · ")}. Reviewed ${esc(fmt(x[0]))}.</p></details>`;
+}
+
+function renderCompare() {
+  const box = $("compare"), cs = compared.map((n) => ALL.find((c) => c.n === n));
+  box.hidden = !cs.length;
+  if (!cs.length) return;
+  const row = (h, f) => `<tr><td>${h}</td>${cs.map((c) => `<td>${f(c)}</td>`).join("")}</tr>`;
+  box.innerHTML = `<h3>Comparison</h3><div class="tw"><table class="cmp"><thead><tr><th></th>${cs.map((c) => `<th scope="col">${esc(c.n)}<br><button type="button" class="mini" data-uncmp="${esc(c.n)}">Remove</button></th>`).join("")}</tr></thead><tbody>`
+    + row("Vertical", (c) => esc(c.vertical)) + row("Grade", gradeCell) + row("Average of 4", (c) => c.avg == null ? "n/a" : c.avg.toFixed(1))
+    + D.dims.map((d, i) => row(esc(d), (c) => cell(c.sc[i]))).join("") + `</tbody></table></div><p class="count">${cs.length < 4 ? "Open another company and choose Compare to add it, up to four. " : ""}Grades compare each company with its own vertical.</p>`;
+}
 const tracked = [];
 
 function prepare(data) {
@@ -203,7 +370,7 @@ function prepare(data) {
   });
   // Quartile and grade within the vertical, once enough peers are scored.
   for (const v of new Set(scored.map((c) => c.vertical))) {
-    const peers = scored.filter((c) => c.vertical === v && c.rated);
+    const peers = scored.filter((c) => c.vertical === v && c.rated && !c.fr);
     for (const c of peers) {
       c.peers = peers.length;
       if (peers.length < data.min_peers) continue;
@@ -211,6 +378,10 @@ function prepare(data) {
       const pct = 100 * (peers.filter((p) => p.avg <= c.avg).length - 1) / peers.length;
       c.q = pct >= 75 ? 0 : pct >= 50 ? 1 : pct >= 25 ? 2 : 3;
     }
+  }
+  for (const v of new Set(scored.map((c) => c.vertical))) {
+    const cs = scored.filter((c) => c.vertical === v && c.rated && !c.fr);
+    VAVG[v] = data.dims.map((_, i) => { const a = cs.map((c) => c.sc[i]).filter((x) => x != null); return a.length >= 5 ? mean(a) : null; });
   }
   // Lowest average first, as in the dashboard scorecard. Unrated companies follow, then the queue by list rank.
   scored.sort((a, b) => (a.avg ?? 9) - (b.avg ?? 9) || a.n.localeCompare(b.n));
@@ -222,12 +393,18 @@ const dimsFor = () => D.dims;
 function gradeCell(c) {
   if (!c.scoredFlag) return `<span class="muted">Not scored yet</span>`;
   if (!c.rated) return `<span class="muted">Not enough public information</span>`;
+  if (c.fr) return `<span class="muted" title="Scored from selected passages. The grade follows once the full report is read.">First reading</span>`;
   if (c.q == null) return `<span class="muted" title="${c.peers} of ${D.min_peers} peers scored">Pending</span>`;
   return `<span class="grade g-${GRADE[c.q]}">${GRADE[c.q]}</span>`;
 }
 
 function render() {
   const q = fold($("q").value.trim());
+  $("views").innerHTML = [["esg", `ESG scorecards (${ALL.filter((c) => c.scoredFlag).length})`], ["labor", `Labor disclosure ratings (${D.register.toLocaleString("en-US")})`]]
+    .map(([v, t]) => `<button type="button" class="chip" data-view="${v}" aria-pressed="${v === view}">${t}</button>`).join("");
+  $("verticals").hidden = view !== "esg";
+  if (q || view === "labor") loadRegister();
+  renderRegister(q);
   const scoredVerts = [...new Set(ALL.filter((c) => c.scoredFlag).map((c) => c.vertical))].sort();
   $("verticals").innerHTML = [""].concat(scoredVerts).map((v) =>
     `<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="${v === vertical}">${v ? esc(v) : "All verticals"}</button>`).join("");
@@ -237,8 +414,8 @@ function render() {
   if (!q) rows = rows.filter((c) => c.scoredFlag);
   // Nothing is listed until the visitor searches or picks a vertical.
   const idle = !q && !vertical;
-  if (idle) rows = [];
-  $("tbl").hidden = idle;
+  if (idle || (view === "labor" && !q)) rows = [];
+  $("tbl").hidden = !rows.length;
 
   const verts = new Set(rows.filter((c) => c.scoredFlag).map((c) => c.vertical));
   const heads = dimsFor(verts.size === 1 ? [...verts][0] : "");
@@ -259,13 +436,13 @@ function render() {
   const name = $("q").value.trim();
   let note = "";
   if (q && !rows.length) {
-    note = `No company in the list matches "${esc(name)}". <button type="button" class="mini" data-track="${esc(name)}">Request a score for ${esc(name)}</button>`;
+    note = `No ESG scorecard matches "${esc(name)}". <button type="button" class="mini" data-track="${esc(name)}">Request a score for ${esc(name)}</button>`;
   } else if (hiddenQueue) {
     note = idle
       ? `Search for a company or choose a vertical to see its scores. ${ALL.length - hiddenQueue} companies are scored, and ${hiddenQueue} more from the ${esc(D.list)} are in the scoring queue.`
       : `${hiddenQueue} more ${esc(vertical)} companies from the ${esc(D.list)} are in the scoring queue. Search for one to request its score.`;
   }
-  $("count").innerHTML = note;
+  $("count").innerHTML = view === "labor" && !q ? "" : note;
 }
 
 function openDetail(name) {
@@ -273,18 +450,42 @@ function openDetail(name) {
   if (!c) return;
   selected = name;
   const dims = dimsFor(c.vertical);
-  const place = c.q == null
+  const place = c.fr ? "First reading: scored from selected passages, with the grade to follow once the full report is read" : c.q == null
     ? (c.rated ? `Quartile and grade pending: ${c.peers} of ${D.min_peers} ${esc(c.vertical)} companies scored` : "Not enough public information for a grade")
     : `${gradeCell(c)} ${ORD[c.q]} quartile of ${c.peers} ${esc(c.vertical)} companies`;
+  const va = VAVG[c.vertical] || [], na = (D.no_traceability || []).includes(c.vertical);
+  const miss = c.sc.filter((v, i) => v == null && !(na && i === 7)).length, conf = CONF[c.fr ? 2 : Math.min(miss, 2)];
+  const diff = c.sc.map((v, i) => [i, c.fr || v == null || va[i] == null ? 0 : v - va[i]]);
+  const line = ([i]) => `<li>${esc(dims[i])}: ${c.sc[i]}, against a vertical average of ${va[i].toFixed(1)}</li>`;
+  const up = diff.filter((x) => x[1] >= 0.75).sort((x, y) => y[1] - x[1]), down = diff.filter((x) => x[1] <= -0.75).sort((x, y) => x[1] - y[1]);
+  const bars = THEMES.map(([n, ix]) => {
+    const s = theme(c.sc, ix), v = theme(va, ix);
+    return `<div class="theme"><div class="top"><b>${n}</b><span>${s == null ? "n/a" : s.toFixed(1) + " of 4"}</span></div><div class="tbar">${s == null ? "" : `<i style="width:${25 * s}%"></i>`}${v == null ? "" : `<u style="left:${25 * v}%" title="Vertical average ${v.toFixed(1)}"></u>`}</div></div>`;
+  }).join("");
+  let tps = "";
+  if (c.tp) {
+    const f = new Map(c.tp.map((x) => [x[0], x.slice(1)]));
+    tps = `<details><summary>Topics found in the report: ${f.size} of ${D.topics.length}</summary><div class="tps">` + Object.entries(THEME_NAME).map(([k, n]) => `<div><h5>${n}</h5>`
+      + D.topics.map((x, i) => x[0] !== k ? "" : `<p${f.has(i) ? "" : ` class="no"`}><span>${esc(x[1])}</span><span>${!f.has(i) ? "Not found" : f.get(i).length ? "p. " + f.get(i).join(", ") : "Found"}</span></p>`).join("") + `</div>`).join("")
+      + `</div>${c.tu ? `<p class="docs">Searched in <a href="${esc(c.tu)}" rel="noopener">this report</a>.</p>` : ""}</details>`;
+  }
   $("detail").innerHTML = `<h3>${esc(c.n)}</h3>
-    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span>Average ${c.avg.toFixed(1)} of 4</span>`}${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>`
-    + c.sc.map((v, j) => `<div class="drow"><b class="s" style="${v == null ? "" : `background:${SHADE[v]};color:${v >= 3 ? "#FFFFFF" : "#12213F"}`}">${v == null ? "n/a" : v}</b><b>${esc(dims[j])}</b><span class="note">${esc(c.notes[j])}</span></div>`).join("")
-    + `<p class="docs">Documents: ` + c.src.map((s) => `<a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a> (${esc(fmt(s[2]))})`).join(" · ") + `</p>
-    <div class="actions"><button type="button" class="mini" data-track="${esc(c.n)}">Track ${esc(c.n)}</button><button type="button" class="mini" data-fix="${esc(c.n)}">Request a correction</button></div>`;
+    <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span>Average ${c.avg.toFixed(1)} of 4</span>`}<span>Confidence: ${conf}</span>${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>
+    <div class="themes">${bars}</div>${va.some((x) => x != null) ? `<p class="docs">The vertical line on each bar is the ${esc(c.vertical)} average.</p>` : ""}
+    ${up.length || down.length ? `<div class="sg">${up.length ? `<div><h4>Strengths</h4><ul>${up.map(line).join("")}</ul></div>` : ""}${down.length ? `<div><h4>Gaps</h4><ul>${down.map(line).join("")}</ul></div>` : ""}</div>` : ""}`
+    + c.sc.map((v, j) => `<div class="drow"><b class="s" style="${v == null ? "" : `background:${SHADE[v]};color:${v >= 3 ? "#FFFFFF" : "#12213F"}`}">${v == null ? "n/a" : v}</b><b>${esc(dims[j])}${va[j] == null ? "" : `<span class="pa">Vertical average ${va[j].toFixed(1)}</span>`}</b><span class="note">${esc(c.notes[j])}</span></div>`).join("")
+    + (c.lr ? `<div id="lab"></div>` : "") + tps + `<div id="ukl"></div>
+    <p class="docs">Documents: ` + c.src.map((s) => `<a href="${esc(s[1])}" rel="noopener">${esc(s[0])}</a> (${esc(fmt(s[2]))})`).join(" · ") + `</p>
+    <div class="actions"><button type="button" class="mini" data-track="${esc(c.n)}">Track ${esc(c.n)}</button><button type="button" class="mini" data-cmp="${esc(c.n)}">Compare</button><button type="button" class="mini" data-link="c=${esc(slug(c.n))}">Copy link</button><button type="button" class="mini" data-print="1">Print</button><button type="button" class="mini" data-fix="${esc(c.n)}">Request a correction</button></div>`;
   $("detail").hidden = false;
-  render();
-  $("detail").focus({ preventScroll: true });
-  $("detail").scrollIntoView({ block: "nearest", behavior: "smooth" });
+  history.replaceState(null, "", "#c=" + slug(c.n));
+  if (c.lr) labor(c.n);
+  // Statements filed in the UK registry by the company or its subsidiaries.
+  loadRegister().then(() => {
+    const own = REG ? REG.rows.map((r, i) => [r, i]).filter(([r]) => r[18] === c.n) : [];
+    if (own.length && selected === c.n) $("ukl").innerHTML = `<details><summary>Labor disclosure ratings in the group: ${own.length}</summary>${own.slice(0, 40).map(([r, i]) => `<div class="drow" style="grid-template-columns:110px minmax(0,1fr)">${lvl(r[8])}<span><button type="button" class="mini" data-reg="${i}">${esc(nice(r[0]))}</button></span></div>`).join("")}</details>`;
+  });
+  render(); reveal("detail");
 }
 
 function fmt(d) {
@@ -330,6 +531,16 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest?.("button");
   if (!b) return;
   if (b.dataset.v != null) { vertical = b.dataset.v; render(); }
+  else if (b.dataset.view) { view = b.dataset.view; shown = 50; render(); }
+  else if (b.dataset.more) { shown += 100; render(); }
+  else if (b.dataset.reg) openRegister(+b.dataset.reg);
+  else if (b.dataset.print) { document.querySelectorAll("#detail details").forEach((d) => { d.open = true; }); print(); }
+  else if (b.dataset.link) {
+    const url = location.origin + location.pathname + "#" + b.dataset.link;
+    navigator.clipboard?.writeText(url).then(() => { b.textContent = "Link copied"; }, () => { b.textContent = url; });
+  }
+  else if (b.dataset.cmp) { if (!compared.includes(b.dataset.cmp)) { if (compared.length >= 4) compared.shift(); compared.push(b.dataset.cmp); } renderCompare(); reveal("compare"); }
+  else if (b.dataset.uncmp) { compared.splice(compared.indexOf(b.dataset.uncmp), 1); renderCompare(); }
   else if (b.dataset.open) openDetail(b.dataset.open);
   else if (b.dataset.track) track(b.dataset.track);
   else if (b.dataset.drop) { tracked.splice(tracked.indexOf(b.dataset.drop), 1); renderTracked(); }
@@ -340,7 +551,15 @@ document.addEventListener("click", (e) => {
     f.message.focus();
   }
 });
-$("q").addEventListener("input", render);
+$("q").addEventListener("input", () => { shown = 50; render(); });
+$("sector").addEventListener("change", (e) => { sector = +e.target.value; shown = 50; render(); });
+// Links to one company: #c=name for a scorecard, #r=code for a registry entry.
+function fromHash() {
+  const [k, v] = [location.hash.slice(1, 2), decodeURIComponent(location.hash.slice(3))];
+  if (k === "c") { const c = ALL.find((x) => x.scoredFlag && slug(x.n) === v); if (c && c.n !== selected) openDetail(c.n); }
+  else if (k === "r" && v !== selected) loadRegister().then(() => { const i = REG.rows.findIndex((r) => r[3] === v); if (i >= 0) openRegister(i); });
+}
+addEventListener("hashchange", fromHash);
 
 // Tracking request: one row in the leads sheet, with the company list.
 $("lead").addEventListener("submit", async (e) => {
@@ -355,7 +574,7 @@ $("lead").addEventListener("submit", async (e) => {
     msg.textContent = "Choose at least one company to track, or write a note.";
     return;
   }
-  const scoredNames = new Set(ALL.filter((c) => c.scoredFlag).map((c) => c.n));
+  const scoredNames = new Set(ALL.filter((c) => c.scoredFlag).map((c) => c.n).concat(REG ? REG.rows.map((r) => r[0]) : []));
   const payload = {
     name: data.get("name"), email, company: data.get("company"), role: data.get("role"),
     rules: "ESG score updates",
@@ -473,12 +692,14 @@ fetch(CONFIG.DATA_URL, { cache: "no-store" })
   .then((data) => {
     prepare(data);
     const n = data.scored.length, v = new Set(data.scored.map((c) => c.vertical)).size;
-    $("meta").textContent = `${n} companies scored in ${v} ${v === 1 ? "vertical" : "verticals"}. Last review: ${fmt(data.updated)}.`;
+    $("meta").textContent = `${n} ESG scorecards in ${v} verticals (${data.scored.filter((c) => c.fr).length} are first readings) and ${data.register.toLocaleString("en-US")} labor disclosure ratings. Last review: ${fmt(data.updated)}.`;
+    $("total").textContent = data.total.toLocaleString("en-US"); $("n-labor").textContent = data.labor;
     $("min-dims").textContent = data.min_dims; $("min-peers").textContent = data.min_peers; $("list-name").textContent = data.list;
     $("scale").innerHTML = SHADE.map((c, i) => `<span style="background:${c};color:${i >= 3 ? "#FFFFFF" : "#12213F"}">${i}</span>`).join("");
     $("scale-list").innerHTML = data.scale.map((s) => `<li>${esc(s)}</li>`).join("");
     render();
     account.start();
+    fromHash();
   })
   .catch(() => { $("meta").textContent = "The scores could not be loaded. Reload the page to try again."; });
 """
@@ -510,7 +731,7 @@ html = f"""<!doctype html>
 <meta property="og:image" content="{URL}og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Free Company ESG Scorecards, by Sourcemap. Eight dimensions, scored from public documents and compared by vertical.">
+<meta property="og:image:alt" content="Free Company ESG Scorecards, by Sourcemap. Scored from public documents and compared by vertical.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Company ESG Scorecards, by Sourcemap">
 <meta name="twitter:description" content="{DESC}">

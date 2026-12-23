@@ -7,46 +7,11 @@
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
  },
  {
-  "n": "Saudi Aramco",
-  "vertical": "Oil & Gas Operations",
-  "rank": 5,
-  "country": "Saudi Arabia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "ExxonMobil",
-  "vertical": "Oil & Gas Operations",
-  "rank": 14,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Wells Fargo",
   "vertical": "Banking",
   "rank": 20,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "PetroChina",
-  "vertical": "Oil & Gas Operations",
-  "rank": 22,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Taiwan Semiconductor",
-  "vertical": "Semiconductors",
-  "rank": 31,
-  "country": "Taiwan",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "UBS",
-  "vertical": "Diversified Financials",
-  "rank": 46,
-  "country": "Switzerland",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "SK Hynix",
@@ -61,13 +26,6 @@
   "rank": 52,
   "country": "United States",
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
-  "n": "Nestlé",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 59,
-  "country": "Switzerland",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Eli Lilly",
@@ -89,27 +47,6 @@
   "rank": 78,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "BMO",
-  "vertical": "Banking",
-  "rank": 80,
-  "country": "Canada",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Cisco Systems",
-  "vertical": "IT Software & Services",
-  "rank": 83,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Sinopec",
-  "vertical": "Oil & Gas Operations",
-  "rank": 84,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "PepsiCo",
@@ -168,13 +105,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "PNC Financial Services",
-  "vertical": "Banking",
-  "rank": 136,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "AbbVie",
   "vertical": "Drugs & Biotechnology",
   "rank": 140,
@@ -196,25 +126,11 @@
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
  },
  {
-  "n": "British American Tobacco",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 147,
-  "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Thermo Fisher Scientific",
   "vertical": "Health Care Equipment & Services",
   "rank": 154,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "NAB - National Australia Bank",
-  "vertical": "Banking",
-  "rank": 156,
-  "country": "Australia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Manulife",
@@ -238,13 +154,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Lloyds Banking Group",
-  "vertical": "Banking",
-  "rank": 169,
-  "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Amgen",
   "vertical": "Drugs & Biotechnology",
   "rank": 174,
@@ -252,31 +161,10 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "Unilever",
-  "vertical": "Household & Personal Products",
-  "rank": 177,
-  "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Marathon Petroleum",
   "vertical": "Oil & Gas Operations",
   "rank": 190,
   "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "ASML Holding",
-  "vertical": "Semiconductors",
-  "rank": 198,
-  "country": "Netherlands",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "E.ON",
-  "vertical": "Utilities",
-  "rank": 199,
-  "country": "Germany",
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
@@ -294,24 +182,10 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "América Móvil",
-  "vertical": "Telecommunications Services",
-  "rank": 207,
-  "country": "Mexico",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
   "n": "HCA Healthcare",
   "vertical": "Health Care Equipment & Services",
   "rank": 210,
   "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Safran",
-  "vertical": "Aerospace & Defense",
-  "rank": 211,
-  "country": "France",
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
@@ -320,20 +194,6 @@
   "rank": 212,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Deutsche Post",
-  "vertical": "Transportation",
-  "rank": 214,
-  "country": "Germany",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Oversea-Chinese Banking",
-  "vertical": "Banking",
-  "rank": 215,
-  "country": "Singapore",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Qatar National Bank",
@@ -385,20 +245,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Kweichow Moutai",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 261,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Newmont",
-  "vertical": "Materials",
-  "rank": 265,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "TJX Cos",
   "vertical": "Retailing",
   "rank": 266,
@@ -418,13 +264,6 @@
   "rank": 273,
   "country": "China",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Eaton",
-  "vertical": "Capital Goods",
-  "rank": 277,
-  "country": "Ireland",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "China Resources Land",
@@ -448,13 +287,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Sun Life Financial",
-  "vertical": "Insurance",
-  "rank": 298,
-  "country": "Canada",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Poste Italiane",
   "vertical": "Transportation",
   "rank": 299,
@@ -474,13 +306,6 @@
   "rank": 304,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "Amphenol",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 308,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
  },
  {
   "n": "Exelon",
@@ -508,13 +333,6 @@
   "vertical": "Insurance",
   "rank": 324,
   "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Tesco",
-  "vertical": "Food Markets",
-  "rank": 329,
-  "country": "United Kingdom",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -602,13 +420,6 @@
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
  },
  {
-  "n": "Saudi Telecom",
-  "vertical": "Telecommunications Services",
-  "rank": 387,
-  "country": "Saudi Arabia",
-  "reason": "Report published only as web pages. Not yet read."
- },
- {
   "n": "Royal Caribbean Group",
   "vertical": "Hotels, Restaurants & Leisure",
   "rank": 391,
@@ -651,31 +462,10 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Intel",
-  "vertical": "Semiconductors",
-  "rank": 429,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Kuwait Finance House",
   "vertical": "Banking",
   "rank": 431,
   "country": "Kuwait",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Thales",
-  "vertical": "Aerospace & Defense",
-  "rank": 433,
-  "country": "France",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Starbucks",
-  "vertical": "Hotels, Restaurants & Leisure",
-  "rank": 434,
-  "country": "United States",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -697,13 +487,6 @@
   "vertical": "Business Services & Supplies",
   "rank": 440,
   "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Femsa",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 441,
-  "country": "Mexico",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -791,20 +574,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Ericsson",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 508,
-  "country": "Sweden",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Coca-Cola Europacific Partners",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 511,
-  "country": "United Kingdom",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
   "n": "Corning",
   "vertical": "Technology Hardware & Equipment",
   "rank": 513,
@@ -840,25 +609,11 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "TE Connectivity",
-  "vertical": "Semiconductors",
-  "rank": 533,
-  "country": "Ireland",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "East Japan Railway",
   "vertical": "Transportation",
   "rank": 535,
   "country": "Japan",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Vertex Pharmaceuticals",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 540,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Jardine Matheson",
@@ -875,13 +630,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Michelin Group",
-  "vertical": "Auto Parts",
-  "rank": 556,
-  "country": "France",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Kansai Electric Power",
   "vertical": "Utilities",
   "rank": 559,
@@ -896,25 +644,11 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "Haleon",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 573,
-  "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Targa Resources",
   "vertical": "Oil & Gas Operations",
   "rank": 578,
   "country": "United States",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Corteva",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 581,
-  "country": "United States",
-  "reason": "Report published only as web pages. Not yet read."
  },
  {
   "n": "Bayer",
@@ -938,24 +672,10 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "NXP Semiconductors",
-  "vertical": "Semiconductors",
-  "rank": 598,
-  "country": "Netherlands",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Resona Holdings",
   "vertical": "Banking",
   "rank": 603,
   "country": "Japan",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Aegon",
-  "vertical": "Insurance",
-  "rank": 605,
-  "country": "Netherlands",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -994,13 +714,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Stellantis",
-  "vertical": "Automotive",
-  "rank": 622,
-  "country": "Netherlands",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Canara Bank",
   "vertical": "Banking",
   "rank": 628,
@@ -1013,13 +726,6 @@
   "rank": 629,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "Arista Networks",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 634,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Medline Industries",
@@ -1078,13 +784,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Bunge Global",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 662,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Infosys",
   "vertical": "IT Software & Services",
   "rank": 663,
@@ -1103,13 +802,6 @@
   "vertical": "Drugs & Biotechnology",
   "rank": 667,
   "country": "Australia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Colgate-Palmolive",
-  "vertical": "Household & Personal Products",
-  "rank": 670,
-  "country": "United States",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -1146,20 +838,6 @@
   "rank": 686,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Baidu",
-  "vertical": "IT Software & Services",
-  "rank": 688,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Fidelity National Information (FIS)",
-  "vertical": "IT Software & Services",
-  "rank": 704,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "TDK",
@@ -1218,13 +896,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Las Vegas Sands",
-  "vertical": "Hotels, Restaurants & Leisure",
-  "rank": 767,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Diamondback Energy",
   "vertical": "Oil & Gas Operations",
   "rank": 774,
@@ -1264,13 +935,6 @@
   "vertical": "IT Software & Services",
   "rank": 801,
   "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Tenaris",
-  "vertical": "Materials",
-  "rank": 802,
-  "country": "Luxembourg",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -1341,13 +1005,6 @@
   "vertical": "Diversified Financials",
   "rank": 846,
   "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Tyson Foods",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 848,
-  "country": "United States",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -1495,13 +1152,6 @@
   "vertical": "Diversified Financials",
   "rank": 945,
   "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Schindler Holding",
-  "vertical": "Capital Goods",
-  "rank": 953,
-  "country": "Switzerland",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
