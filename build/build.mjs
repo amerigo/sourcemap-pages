@@ -474,7 +474,7 @@ function renderNav(url) {
   }).join("\n        ");
 }
 
-function structuredData({ url, title, description, type, date }) {
+function structuredData({ url, title, description, type, date, image }) {
   const org = { "@type": "Organization", name: "Sourcemap", url: BASE + "/", logo: BASE + "/assets/logo.png" };
   // Offices, for search engines. Keep in step with the footer in templates/base.html.
   const offices = {
@@ -489,9 +489,24 @@ function structuredData({ url, title, description, type, date }) {
   const data = type === "home"
     ? { "@context": "https://schema.org", ...org, ...offices, description }
     : type === "post"
-      ? { "@context": "https://schema.org", "@type": "Article", headline: title, description, datePublished: date, url: BASE + url, publisher: org }
+      ? { "@context": "https://schema.org", "@type": "Article", headline: title, description, datePublished: date, dateModified: date, url: BASE + url,
+          mainEntityOfPage: BASE + url, ...(image ? { image: BASE + image } : {}), author: org, publisher: org }
       : { "@context": "https://schema.org", "@type": "WebPage", name: title, description, url: BASE + url, publisher: org };
   return JSON.stringify(data).replace(/</g, "\\u003c");
+}
+
+// Search engines show about 160 characters. Longer descriptions are cut at the end of a sentence,
+// or at a word. The full text still goes to the sharing tags and to llms.txt.
+function searchDescription(text) {
+  const t = String(text).replace(/\s+/g, " ").trim();
+  if (t.length <= 160) return t;
+  let out = "";
+  for (const s of t.split(/(?<=[.?!])\s+(?=[A-Z0-9“"])/)) {
+    if ((out + " " + s).trim().length > 160) break;
+    out = (out + " " + s).trim();
+  }
+  if (out.length >= 70) return out;
+  return t.slice(0, 159).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + "…";
 }
 
 function render({ url, title, description, body, type = "page", date, image }) {
@@ -501,12 +516,13 @@ function render({ url, title, description, body, type = "page", date, image }) {
   const vars = {
     title: esc(fullTitle),
     og_title: esc(title),
-    description: esc(description || site.description),
+    description: esc(searchDescription(description || site.description)),
+    og_description: esc(description || site.description),
     canonical: BASE + url,
     og_image: BASE + (image || site.og_image || "/assets/logo.png"),
     og_type: type === "post" ? "article" : "website",
     robots: site.launched ? "index, follow, max-image-preview:large" : "noindex, nofollow",
-    jsonld: structuredData({ url, title, description: description || site.description, type, date }),
+    jsonld: structuredData({ url, title, description: description || site.description, type, date, image }),
     nav: renderNav(url),
     demo: lang === "fr" ? "/fr/contact/" : "/contact/",
     js_lead: LEAD_V,
@@ -631,7 +647,7 @@ for (const [tag, label] of Object.entries(site.tags)) {
   if (pageUrls.has(url)) continue;
   const list = posts.filter((p) => p.meta.tags.includes(tag));
   if (!list.length) continue;
-  render({ url, title: label, description: `${label} from Sourcemap.`, body: listing(label, list) });
+  render({ url, title: label, description: (site.tag_descriptions || {})[tag] || `${label} from Sourcemap.`, body: listing(label, list) });
   sitemap.push(url);
 }
 
@@ -748,7 +764,16 @@ for (const item of site.nav.filter((n) => n.section)) {
 }
 const company = pages.filter((p) => ["about", "testimonials", "accessibility"].includes(p.section));
 if (company.length) llms += `## Company\n\n${company.map(llmLine).join("\n")}\n\n`;
-if (posts.length) llms += `## Posts\n\n${posts.slice(0, 30).map(llmLine).join("\n")}\n`;
+// Every post, grouped by type, newest first.
+const listed = new Set();
+for (const [tag, label] of Object.entries(site.tags)) {
+  const list = posts.filter((p) => p.meta.tags.includes(tag) && !listed.has(p.url) && tag !== "articles");
+  list.forEach((p) => listed.add(p.url));
+  if (list.length) llms += `## ${label}\n\n${list.map((p) => llmLine(p).replace("](", ` (${p.meta.date})](`)).join("\n")}\n\n`;
+}
+const rest = posts.filter((p) => !listed.has(p.url));
+if (rest.length) llms += `## Articles\n\n${rest.map(llmLine).join("\n")}\n\n`;
+llms += `## Policies\n\n- [Privacy policy](${BASE}/privacy-policy/)\n- [Terms and conditions](${BASE}/terms-conditions/)\n`;
 write("/llms.txt", llms);
 
 // Reminder: the Free ESG Scorecard is closed to search engines while its scores are under review.

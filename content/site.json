@@ -131,5 +131,17 @@
       "close": "Fermer le formulaire",
       "contact": "Nous contacter"
     }
+  },
+  "tag_descriptions": {
+    "regulatory": "Updates and analysis from Sourcemap on supply chain regulations, including the EUDR, the EU Forced Labour Regulation, US forced labor enforcement and tariffs.",
+    "industry": "News on supply chain mapping and traceability by industry, from food and agriculture to automotive, apparel and electronics.",
+    "insights": "Sourcemap explains supply chain mapping, traceability and transparency, and how companies use them for compliance and risk.",
+    "news": "Company news from Sourcemap: product launches, partnerships, funding and customer announcements.",
+    "press": "Press coverage of Sourcemap and of its customers' supply chain traceability programs.",
+    "awards": "Awards and industry recognition for Sourcemap's supply chain mapping and traceability software.",
+    "events": "Sourcemap webinars, conference talks and events on supply chain traceability and compliance, with recordings where available.",
+    "testimonials": "Customer stories from companies that map and trace their supply chains with Sourcemap.",
+    "webinars": "Sourcemap webinars on supply chain traceability and compliance.",
+    "downloads": "Guides and downloads from Sourcemap on supply chain mapping and compliance."
   }
 }
