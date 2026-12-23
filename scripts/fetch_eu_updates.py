@@ -257,9 +257,9 @@ def commission_news(previous):
 CELLAR = "https://publications.europa.eu/resource/celex/"
 APPLIES = re.compile(r"(?:It|This (?:Regulation|Decision|Directive)) shall apply (?:from|as from|as of) (\d{1,2} [A-Z][a-z]+ 20\d\d)")
 FORCE = re.compile(r"This (?:Regulation|Decision|Directive) shall enter into force on (the (?:day|\w+ day) following that of its publication|\d{1,2} [A-Z][a-z]+ 20\d\d)")
-FORCE_TEXT = {"the day following that of its publication": "In force the day after publication.",
-              "the third day following that of its publication": "In force 3 days after publication.",
-              "the twentieth day following that of its publication": "In force 20 days after publication."}
+FORCE_TEXT = {"the day following that of its publication": "Enters into force the day after publication in the Official Journal.",
+              "the third day following that of its publication": "Enters into force 3 days after publication in the Official Journal.",
+              "the twentieth day following that of its publication": "Enters into force 20 days after publication in the Official Journal."}
 
 
 def act_text(celex):
