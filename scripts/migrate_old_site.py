@@ -190,6 +190,9 @@ def video(src, title):
             f'</div>\n')
 
 
+DEFAULT_OG = set()  # filled in main(): sharing images used by many pages are site defaults
+
+
 def fix_headings(body):
     """Headings start at h2 and never skip a level (the page title is the h1)."""
     used = sorted({int(n) for n in re.findall(r"<h([2-6])>", body)})
@@ -244,6 +247,20 @@ def extract(path, page_url, images):
             desc = (desc + " " + sentence).strip()
         desc = desc[:240]
     words = len(plain.split())
+    # The key image is the large picture shown between the title and the text. The old site's sharing
+    # image is used only when it is the piece's own (many pieces share the site-wide default).
+    key = ""
+    if body:
+        for im in body.find_all_previous("img"):
+            src = (im.get("src") or "").split("?")[0]
+            if "framerusercontent.com/images/" in src and int(re.sub(r"\D", "", str(im.get("width") or "0")) or 0) >= 600:
+                key = src
+                break
+            if im.find_parent(attrs={"data-framer-name": "Date"}) or len(key) > 0:
+                break
+    if not key and og and os.path.basename(og) not in DEFAULT_OG:
+        key = og
+    og = key
     return dict(title=title, description=desc, og=og, date=date, body=out, words=words)
 
 
@@ -264,6 +281,7 @@ def main():
     ap.add_argument("--only")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--skip", default="", help="comma-separated words; old addresses containing one are left alone")
     a = ap.parse_args()
     rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(a.export, "pages.tsv"), encoding="utf8")][1:]
     pages = {}
@@ -271,6 +289,12 @@ def main():
         p = U.urlparse(url).path
         if code == "200" and kind_of(p):
             pages[U.unquote(p).rstrip("/")] = (os.path.join(a.export, f), url, p.rstrip("/"))
+    counts = {}
+    for f, code, url in rows:
+        m = re.search(r'property="og:image" content="([^"?]+)', open(os.path.join(a.export, f), encoding="utf8").read(200000))
+        if m:
+            counts[os.path.basename(m.group(1))] = counts.get(os.path.basename(m.group(1)), 0) + 1
+    DEFAULT_OG.update(k for k, v in counts.items() if v >= 5)
     if a.only:
         want = [U.unquote(U.urlparse(l.strip()).path).rstrip("/") for l in open(a.only, encoding="utf8") if l.strip()]
         want = [w for w in want if kind_of(w)]
@@ -292,6 +316,9 @@ def main():
     for key in want:
         if key not in pages:
             report.append(("MISSING", key, "", 0))
+            continue
+        if any(w and w in key.lower() for w in a.skip.split(",")):
+            report.append(("SKIPPED", key, "", 0))
             continue
         f, url, rawpath = pages[key]
         kind = kind_of(key)
@@ -316,6 +343,12 @@ def main():
         hero = images.put(x["og"]) if x["og"] else None
         thumb = images.thumb(x["og"], slug) if x["og"] else None
         body = x["body"] or (f"<p>{html.escape(x['description'], quote=False)}</p>" if x["description"] else "")
+        # Never replace a post that is already here with a shorter text from the old site.
+        have = os.path.join(ROOT, "content/posts", slug + ".html")
+        if os.path.exists(have):
+            current = open(have, encoding="utf8").read().split("---", 2)[2].strip()
+            if len(re.sub(r"<[^>]+>", " ", current).split()) > x["words"]:
+                body, state = current, "KEPT"
         meta = [("title", old.get("title") or x["title"]), ("description", x["description"] if (old.get("description") or "").startswith("About Sourcemap.") else (old.get("description") or x["description"] or x["title"])),
                 ("date", old.get("date") or x["date"]), ("tags", tags)]
         src = old.get("source") or ("Webinar" if kind == "webinar" else "")
