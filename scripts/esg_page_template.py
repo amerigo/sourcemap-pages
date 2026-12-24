@@ -194,7 +194,7 @@ BODY = r"""
         <li>A topic found means that the report mentions it. It is not a score and does not judge performance. A topic not found may be covered in another document.</li>
       </ul>
       <h3>Labor and human rights reviews</h3>
-      <p>For <span id="n-labor">944</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
+      <p>For <span id="n-labor">1,457</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
       <ul>
         <li>1 is a policy. 2 is a process for the risk. 3 is a result with figures for that risk. 4 adds verified results, remediation, and targets.</li>
         <li>A general supplier audit figure scores 3 only when the document says the audits cover that risk. Union coverage alone scores 2. A statement that no cases were found is not a result by itself. Between two scores, the lower one is given.</li>
