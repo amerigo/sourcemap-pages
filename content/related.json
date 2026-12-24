@@ -1,0 +1,139 @@
+{
+  "/products/supply-chain-mapping/": [
+    "supply chain mapping",
+    "n-tier",
+    "tier-n",
+    "sub-supplier"
+  ],
+  "/products/bill-of-materials-mapping/": [
+    "bill of materials",
+    "\\bBOM\\b",
+    "EO 14415",
+    "section 232"
+  ],
+  "/products/transaction-traceability/": [
+    "chain of custody",
+    "traceability",
+    "transaction"
+  ],
+  "/products/watchlist-monitoring/": [
+    "watchlist",
+    "entity list",
+    "entities list",
+    "restricted",
+    "sanction"
+  ],
+  "/products/supplier-engagement/": [
+    "supplier engagement",
+    "supplier outreach",
+    "data requests",
+    "suppliers receiving"
+  ],
+  "/products/document-review/": [
+    "document review",
+    "\\bAI\\b",
+    "AI-generated"
+  ],
+  "/products/integrations/": [
+    "integration",
+    "\\bSAP\\b",
+    "TRACES",
+    "\\bERP\\b",
+    "Salesforce"
+  ],
+  "/solutions/eudr/": [
+    "EUDR",
+    "deforestation"
+  ],
+  "/solutions/forced-labor/": [
+    "forced labo",
+    "EUFLR",
+    "detention",
+    "withhold release",
+    "\\bCBP\\b"
+  ],
+  "/solutions/csddd/": [
+    "CSDDD",
+    "CS3D",
+    "due diligence directive",
+    "omnibus",
+    "CSRD"
+  ],
+  "/solutions/ctpat/": [
+    "CTPAT"
+  ],
+  "/solutions/due-diligence/": [
+    "due diligence",
+    "LkSG",
+    "modern slavery",
+    "S-211"
+  ],
+  "/solutions/mock-detention/": [
+    "mock",
+    "detention",
+    "admissibility",
+    "release package"
+  ],
+  "/solutions/responsible-sourcing/": [
+    "responsible sourcing",
+    "sustainab",
+    "carbon",
+    "scope 3",
+    "certif"
+  ],
+  "/solutions/risk-resilience/": [
+    "\\brisk",
+    "resilien",
+    "tariff",
+    "disruption"
+  ],
+  "/solutions/upstream-quality/": [
+    "quality",
+    "food safety",
+    "FSMA",
+    "recall"
+  ],
+  "/industries/food-agriculture/": [
+    "cocoa",
+    "coffee",
+    "palm",
+    "\\bfood",
+    "seafood",
+    "agricultur",
+    "hazelnut"
+  ],
+  "/industries/apparel-footwear-luxury/": [
+    "apparel",
+    "cotton",
+    "fashion",
+    "footwear",
+    "leather",
+    "luxury",
+    "textile"
+  ],
+  "/industries/automotive-industrial/": [
+    "automotive",
+    "\\bauto\\b",
+    "vehicle",
+    "steel",
+    "aluminum",
+    "section 232"
+  ],
+  "/industries/life-sciences-personal-care/": [
+    "pharma",
+    "life sciences",
+    "cosmetic",
+    "beauty",
+    "personal care"
+  ],
+  "/industries/electronics-energy-minerals/": [
+    "batter",
+    "mineral",
+    "electronics",
+    "solar",
+    "semiconductor",
+    "polysilicon",
+    "cobalt",
+    "lithium"
+  ]
+}

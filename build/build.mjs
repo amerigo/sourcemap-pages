@@ -596,9 +596,42 @@ copyDir(path.join(ROOT, "static"), OUT);
 const sitemap = [];
 
 const CTA_SECTIONS = ["products", "solutions", "industries"];
+// Long product, solution and industry pages get a menu of their sections under the page heading.
+function inPageMenu(body) {
+  const items = [];
+  const out = body.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, inner) => {
+    const text = inner.replace(/<[^>]+>/g, "").trim();
+    const id = text.toLowerCase().replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    if (!id || items.some((i) => i.id === id)) return m;
+    items.push({ id, text });
+    return `<h2 id="${id}">${inner}</h2>`;
+  });
+  if (items.length < 5) return body;
+  const nav = `\n<nav class="toc" aria-label="On this page"><ul>${items.map((i) => `<li><a href="#${i.id}">${i.text}</a></li>`).join("")}</ul></nav>\n`;
+  const end = out.indexOf("</section>");
+  return end < 0 ? out : out.slice(0, end + 10) + nav + out.slice(end + 10);
+}
+
+// content/related.json lists, for each page, the words that mark an article as related to it.
+// The page shows its four newest matching articles.
+const relatedWords = JSON.parse(fs.readFileSync(path.join(ROOT, "content/related.json"), "utf8"));
+function relatedArticles(url) {
+  const words = relatedWords[url];
+  if (!words) return "";
+  const re = new RegExp(words.join("|"), "i");
+  const match = (list) => list.filter((q) => re.test(`${q.meta.title} ${q.meta.description || ""}`));
+  let list = match(posts.filter((q) => q.meta.tags.includes("articles")));
+  if (list.length < 4) list = [...list, ...match(posts.filter((q) => !q.meta.tags.includes("articles")))];
+  list = list.slice(0, 4);
+  if (!list.length) return "";
+  return `\n<section class="block">\n  <h2>Related articles</h2>\n  <ul class="related">\n${list.map((q) =>
+    `    <li><a href="${q.url}">${esc(q.meta.title)}</a><span>${longDate(q.meta.date)}</span></li>`).join("\n")}\n  </ul>\n</section>`;
+}
+
 for (const p of pages) {
   let body = expandMarkers(p.body, langOf(p.url));
   // Every product, solution and industry page ends with a consultation request that opens in place.
+  if (CTA_SECTIONS.includes(p.section) && langOf(p.url) === "en") body = inPageMenu(body) + relatedArticles(p.url);
   if (CTA_SECTIONS.includes(p.section) && !/lead-form/.test(body)) body += `\n<section class="block lead-cta">\n${leadReveal("consultation", langOf(p.url))}\n</section>`;
   render({ url: p.url, title: p.meta.title, description: p.meta.description, body, type: p.url === "/" ? "home" : "page" });
   sitemap.push(p.url);
