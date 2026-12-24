@@ -1139,45 +1139,6 @@
   ]
  },
  {
-  "n": "Verizon Communications",
-  "sector": "Telecommunications Services",
-  "reviewed": "2026-12-16",
-  "sc": [
-   3,
-   3,
-   3,
-   3,
-   3,
-   3,
-   0,
-   0,
-   2
-  ],
-  "notes": [
-   "The Supplier Code forbids child labor, and the Risk Intelligence Team screens vendors for child labor indicators (Modern slavery statement, pp. 2, 4). JAC audits cover child labor, with 1,361 supplier audits completed since 2010 and 151 in 2025 (Modern slavery statement, p. 5). Scored 3 on audit coverage; no remediation figures or targets for this risk.",
-   "The Supplier Code forbids forced labor, and screening of prospective and active vendors targets forced labor indicators (Modern slavery statement, pp. 2, 4). Verizon has assessed 802 key suppliers through EcoVadis (Modern slavery statement, p. 4). JAC audits cover forced labor, with 151 audits completed in 2025 (Modern slavery statement, p. 5). No targets given.",
-   "Verizon holds ISO 45001 certification for its EHS management system and runs internal and third-party compliance audits at facilities (Sustainability report, p. 16). JAC audits cover worker health and safety, with 151 audits completed in 2025 (Modern slavery statement, p. 5). Scored 3 on certification and audit coverage.",
-   "The Supplier Code protects freedom of association and collective bargaining as permitted by local laws (Modern slavery statement, p. 2). JAC audits cover freedom of association, with 151 audits completed in 2025 (Modern slavery statement, p. 5). Scored 3 on audit coverage only.",
-   "The Supplier Code prohibits discrimination, and non-discrimination was identified as a salient issue (Modern slavery statement, pp. 2, 3). JAC audits cover non-discrimination, with 151 audits completed in 2025 (Modern slavery statement, p. 5). Own-workforce results were not in the pages read.",
-   "JAC audits cover working hours, wages and compensation, with 1,210 audits completed through 2024 and 150 in 2024 (Sustainability report, p. 9). The newer statement reports 151 audits completed in 2025 (Modern slavery statement, p. 5). Scored 3 on audit coverage only.",
-   "Scored 0. The documents cover supply chain, human rights and EHS topics in some depth but shows nothing on land rights, resettlement, indigenous peoples or FPIC. Conflict minerals text concerns armed groups, not land (Sustainability report, p. 9). The Human rights policy was listed but no pages from it were in the pages read.",
-   "Scored 0. No text on the conduct of public or private security guards was found in the pages. The conflict minerals language (Sustainability report, p. 9) concerns financing of armed groups through materials, not guard conduct. The Human rights policy was listed but no pages from it were in the pages read.",
-   "The EHS department provides guidance and training on handling batteries and hazardous materials, with annual internal and third-party compliance audits at facilities and ISO 14001 certification (Sustainability report, p. 16). No hazardous waste tonnes, audit findings or targets were found. Nothing was found on mercury or persistent pollutants. Scored 2 for a described process without results."
-  ],
-  "src": [
-   [
-    "2025 TCFD Report",
-    "https://www.verizon.com/about/sites/default/files/Verizon-2025-TCFD-Report.pdf",
-    "2025-12"
-   ],
-   [
-    "information regarding our due diligence on human rights risks information regarding our due diligence on human rights risks",
-    "https://www.verizon.com/business/resources/terms/modern-slavery-act-statement-2025.pdf",
-    "2025"
-   ]
-  ]
- },
- {
   "n": "AT&T",
   "sector": "Telecommunications Services",
   "reviewed": "2026-12-16",
@@ -1423,50 +1384,6 @@
     "Modern slavery statement, Broadcom Inc.",
     "https://modernslaveryregister.gov.au/statements/E8BHtko3LkppVSv/pdf/",
     "2022"
-   ]
-  ]
- },
- {
-  "n": "SoftBank",
-  "sector": "Telecommunications Services",
-  "reviewed": "2026-12-16",
-  "sc": [
-   1,
-   1,
-   1,
-   1,
-   2,
-   1,
-   null,
-   null,
-   null
-  ],
-  "notes": [
-   "Policy only. The supplier code bars child labor and sets a minimum working age (Supplier code of conduct, p. 2). The human rights policy bars child labor in the value chain (Human rights policy, p. 2). No process, audit results or cases on child labor found.",
-   "Policy only. The supplier code requires voluntary labor and bars bonded or prison labor (Supplier code of conduct, p. 2). The human rights policy bars forced labor in the value chain (Human rights policy, p. 2). Forced labor is a pre-investment theme for the Vision Funds (Sustainability report, p. 40), but that covers portfolio companies and gives no results, so scored 1.",
-   "Policy only. The supplier code sets safety, injury reporting and training expectations for suppliers (Supplier code of conduct, p. 3). No injury rates, audit results or own-site process found.",
-   "Policy only. The human rights policy and supplier code both respect the right to organize and bargain collectively (Human rights policy, p. 2; Supplier code of conduct, p. 3). No coverage data or process found.",
-   "Process without results. Code of Conduct training covers discrimination and harassment, and a helpline takes reports (Sustainability report, p. 67). Discrimination and harassment are a pre-investment theme (Sustainability report, p. 40). Policy bars both (Human rights policy, p. 2). No case counts or pay data found, so not 3.",
-   "Policy only. The human rights policy commits to pay above the living wage and reduce excessive hours (Human rights policy, pp. 2, 3). The supplier code requires minimum wage and limits on hours (Supplier code of conduct, p. 2). No audit results found.",
-   "Not scored. The report is an integrated report, not a full sustainability report.",
-   "Not scored. The report is an integrated report, not a full sustainability report.",
-   "Not scored. The report is an integrated report, not a full sustainability report."
-  ],
-  "src": [
-   [
-    "SoftBank Group Report 2026 (integrated report)",
-    "https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/annual_reports/annual-report_fy2026_en.pdf",
-    "2026-07-27"
-   ],
-   [
-    "Human Rights Policy Open PDF file (183KB/4 pages)",
-    "https://group.softbank/media/Project/sbg/sbg/pdf/sustainability/society/society_20210201_01_en.pdf",
-    "not dated"
-   ],
-   [
-    "Supplier Code of Conduct Open PDF file (366KB/10 pages)",
-    "https://group.softbank/media/Project/sbg/sbg/pdf/sustainability/society/society_20210531_01_en.pdf",
-    "not dated"
    ]
   ]
  },
@@ -2232,45 +2149,6 @@
     "Annual Report 2025 (with sustainability statements)",
     "https://cdn.builder.io/o/assets%2F2e5c7fb020194c1a8ee80f743d0b923e%2Fd7a8d20d461b4393a95a7346beba6d5b?alt=media&token=2e0b9ff1-3c17-4fa4-8ac6-0644e748c733&apiKey=2e5c7fb020194c1a8ee80f743d0b923e",
     "2026-02-12"
-   ]
-  ]
- },
- {
-  "n": "NTT",
-  "sector": "Telecommunications Services",
-  "reviewed": "2026-12-17",
-  "sc": [
-   1,
-   1,
-   1,
-   1,
-   1,
-   1,
-   0,
-   0,
-   1
-  ],
-  "notes": [
-   "Policy only. The policy prohibits child labor and asks the value chain to identify child labor risks (Human rights policy, pp. 8, 10). Due diligence and supplier audits are described in general terms, not as covering child labor, and no audit findings or cases were found. Scored 1, not 2, because the process is not tied to this risk.",
-   "Policy only. The policy prohibits forced and compulsory labor and human trafficking, and says transactions may be suspended if forced labor is recognized (Human rights policy, pp. 8, 11). No audit findings, cases or remediation were found. Scored 1 because the supplier audit process is not stated to cover forced labor (Sustainability report, p. 62).",
-   "Commitment and target only. The policy commits to a safe and healthy workplace (Human rights policy, p. 8). The report sets a target of 0 occupational accidents every year (Sustainability report, p. 31). No accident rates, hours worked or results were found.",
-   "Policy only. The policy respects the right to join a union and bargain collectively (Human rights policy, p. 8). No coverage rates, agreements or grievance results were found.",
-   "Policy only. The policy lists prohibition of discrimination and commits to act on discrimination found in the value chain (Human rights policy, pp. 2, 11). The report describes a customer harassment policy with training and support systems (Sustainability report, p. 62). That covers customer harassment only and gives no cases. No confirmed discrimination or harassment cases were found. Scored 1, not 2, for that reason.",
-   "Policy only. The policy commits to a living wage and to supervising long working hours (Human rights policy, p. 8). Wages below the minimum wage are named as a value chain risk (Human rights policy, p. 10). No wage or hours audit results were found.",
-   "Score 0. The report is a full integrated report and its pages show nothing on land rights, resettlement, indigenous peoples or FPIC. Only biodiversity at sites is mentioned (Sustainability report, p. 13).",
-   "Score 0. The report is a full integrated report and its pages show nothing on guards or security forces. Security content found is information security only (Sustainability report, p. 87).",
-   "Commitment and target only. The report lists a commitment to proper treatment, storage and management of hazardous waste (Sustainability report, p. 13). It sets a target of 0 PCB-related waste disposal legal violations every year (Sustainability report, p. 31). No tonnes, violations or incident results were found."
-  ],
-  "src": [
-   [
-    "NTT Group Integrated Report 2026",
-    "https://group.ntt/en/ir/library/annual/pdf/integrated_report_26e.pdf",
-    "2026"
-   ],
-   [
-    "NTT Group Human Rights Policy",
-    "https://group.ntt/en/newsrelease/2021/11/10/pdf/211110ca.pdf",
-    "2021"
    ]
   ]
  },
@@ -3266,50 +3144,6 @@
     "Sustainable Procurement Read more",
     "https://www.sanofi.com/en/our-company/sustainability/responsible-business-values/environment-social-governance-index/sustainable-procurement",
     "not dated"
-   ]
-  ]
- },
- {
-  "n": "Hitachi",
-  "sector": "Capital Goods",
-  "reviewed": "2026-12-17",
-  "sc": [
-   2,
-   3,
-   3,
-   2,
-   3,
-   2,
-   1,
-   0,
-   3
-  ],
-  "notes": [
-   "Policy and process only. Hitachi reviews official documents to confirm age at hiring and runs business and human rights e-learning (Sustainability report, p. 95). Its procurement guidelines state that child labor must be eliminated, and it uses EcoVadis and audits that include labor and human rights (Sustainability report, p. 95). No child labor findings or audit counts are given for this risk, so the score stays at 2.",
-   "A Southeast Asia equity-method group company was found to have required workers to pay recruitment fees, and affected employees were reimbursed within three months (Sustainability report, p. 94). Hitachi High-Tech conducted SAQ-based interviews with 100 procurement partners on forced labor issues and continues to monitor progress (Sustainability report, p. 94). No target specific to forced labor was found, so the score is 3 and not 4.",
-   "Results are given. The TRIFR was 0.13 and fatal incidents were 2 cases in fiscal 2024, against 0 cases targeted (Sustainability report, p. 82). The FY2027 targets are zero fatalities and a TRIFR of 0.1 or lower (Sustainability report, p. 82). The system meets ISO 45001 requirements and about 160 employees were certified as internal auditors in fiscal 2024 (Sustainability report, p. 83). The fatal incident target was missed and third-party verification of the results is not shown, so the score is 3 and not 4.",
-   "Policy and dialogue, with union coverage. Hitachi recognizes the right to organize and collective bargaining and has had a collective agreement with the Hitachi Workers Union since 1951 (Sustainability report, p. 91). Union membership is approximately 99% in 60 major Japan group companies (Sustainability report, p. 91). The report states that no operating sites reported violations in fiscal 2024, but no audit or site count supports it (Sustainability report, p. 91). Union coverage alone is a 2.",
-   "Hitachi refuses discrimination on bases such as gender, age and race, and runs harassment e-learning (Sustainability report, pp. 92, 95). Through the Global Compliance Hotline, 773 harassment reports were resolved in fiscal 2024, of which 284 were confirmed as compliance-related issues, with corrective action taken as necessary (Sustainability report, p. 96). The hotline received 865 harassment reports in fiscal 2024 (Sustainability report, p. 119).",
-   "Hitachi, Ltd. pays overtime, late-night and holiday premiums of 30%, 30%, and 45%, above the legal 25%, 25%, and 35% (Sustainability report, p. 90). It tracks working hours with PC-based checks and alerts (Sustainability report, p. 90). Procurement guidelines cap working hours at 60 hours per week where no local limit exists (Sustainability report, p. 100). Older audit results, from the 2018 document: of 18 suppliers audited in fiscal 2017, 14 had overtime work exceeding stipulated rules (Responsible sourcing document, p. 1). No current audit figures on wages or hours were found in the Sustainability report. Capped at 2 because the supplier audit results are from fiscal 2017, more than three years old.",
-   "Policy only. The May 2025 revision of the Sustainable Procurement Guidelines added respect for land rights as a new item (Sustainability report, p. 98). No process, resettlement, indigenous peoples or FPIC content and no results were found in the pages read.",
-   "No page in the pages read mentions security forces, guards or their conduct. The documents cover sustainability in full, so this is a 0. The Human rights policy lists six salient issues and security forces is not among them (Human rights policy, p. 2).",
-   "Hazardous waste results are given. Hitachi generated 154 kt of waste and valuables in fiscal 2024, of which 14 kt was hazardous under the Basel Convention (Sustainability report, p. 133). It states it ensures thorough compliance with laws and proper disposal of hazardous waste (Sustainability report, p. 61). Older audits found insufficient hazardous waste management at 7 of 18 suppliers in fiscal 2017 (Responsible sourcing document, p. 1). No mercury or persistent pollutant content was found, and no hazardous waste target or remediation evidence, so the score is 3."
-  ],
-  "src": [
-   [
-    "Hitachi Sustainability Report 2026",
-    "https://www.hitachi.com/content/dam/hitachi/global/en/sustainability/media/download/en_sustainability2026.pdf",
-    "2026-09"
-   ],
-   [
-    "Hitachi Group Human Rights Policy",
-    "https://www.hitachi.com/content/dam/hitachi/global/en/sustainability/media/policies/human_rights_policy.pdf",
-    "not dated"
-   ],
-   [
-    "Engaging in Responsible Procurement (PDF format)",
-    "https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/library/integrated/2018/ar2018e_18.pdf",
-    "2018"
    ]
   ]
  },
@@ -9170,50 +9004,6 @@
   ]
  },
  {
-  "n": "Johnson Controls International",
-  "sector": "Capital Goods",
-  "reviewed": "2026-12-19",
-  "sc": [
-   2,
-   2,
-   3,
-   2,
-   3,
-   1,
-   0,
-   2,
-   3
-  ],
-  "notes": [
-   "Policy says the company employs workers who are at least 16 years old (Human rights policy, p. 2). New hires must show valid identification and proof of age before they are hired (Sustainability report, p. 72). The company states it found no plants or operations at significant risk of child labor (Sustainability report, p. 72). No audit counts or findings on child labor were found in the pages read. Scored 2 because a hiring check is described without figures.",
-   "Suppliers are expected to have a compliance plan to ensure that human trafficking and forced labor are not used (Modern slavery statement, p. 2). A third-party review assesses suppliers on environment, labor and human rights, ethics and sustainable procurement (Sustainability report, p. 72). The company states no operations were identified as having significant risk of forced labor (Sustainability report, p. 72). No audit findings, cases or corrective actions on forced labor were found in the pages read. Scored 2 for a described process without results.",
-   "The total recordable incident rate was 0.34 in 2024, with 428 total recordable incidents (Sustainability report, p. 87). The rate fell by a 39% reduction since 2017 (Sustainability report, p. 40). The report lists 1 work-related fatality for 2024 (Sustainability report, p. 87). An independent third-party vendor audits selected operations against the global health and safety standards (Sustainability report, p. 74). 99% of active contractor companies met the new qualification criteria (Sustainability report, p. 40). The next goal is a 3% reduction over the average rate of the previous three years (Sustainability report, p. 40). Scored 3, not 4, because no remediation evidence for specific incidents, including the fatality, was found.",
-   "Policy says the company respects employees' voluntary freedom of association and the right to bargain collectively (Human rights policy, p. 2). The report gives 23 as the percentage of employees covered by collective bargaining agreements in 2024 (Sustainability report, p. 86). It states no operations were identified as at significant risk for prohibiting freedom of association (Sustainability report, p. 86). Scored 2 because coverage alone is a 2 and no audit findings or grievance results on this risk were found.",
-   "Policy says workplaces are free of unlawful discrimination and harassment (Human rights policy, p. 2). Employees are asked to report harassment to a manager or human resources for prompt investigation (Sustainability report, p. 72). Training on discrimination and harassment reached 99% completion in fiscal year 2024 (Sustainability report, p. 69). The report lists 147 incidents of discrimination in 2024 and 133 in 2023, and says all were investigated with corrective actions implemented (Sustainability report, p. 86). Scored 3, not 4, because no target for this risk was found.",
-   "Policy says the company complies with applicable wage laws and sets work hours to comply with local law (Human rights policy, p. 2). The report lists entry-level wage ratios to local minimum wage, such as 1.87 for men in Canada in 2024 (Sustainability report, p. 85). No audit results, no described process and no working-hours data were found. Torn between 1 and 3; gave the lower score because the ratios are not audit findings or a described process.",
-   "Nothing on land rights, eviction, resettlement, indigenous peoples or free, prior and informed consent was found in the pages from the full sustainability report or the other documents. Scored 0. No fuller document on this risk is named in the pages read.",
-   "Security personnel are employed directly or through vendors and are trained in the Code of Ethics, including human rights policies and procedures (Sustainability report, p. 75). Their responsibility is described as primarily physical security (Sustainability report, p. 75). No incident counts, audits or results on guard conduct were found. Scored 2 for a described training process without results.",
-   "Hazardous waste totaled 5,697 metric tons in 2024, against 6,494 in 2023 (Sustainability report, p. 84). Disposal contractors must provide data and documentation of each pickup from the sites (Sustainability report, p. 84). The overall landfill diversion rate was 92% (Sustainability report, p. 84). No mention of mercury or persistent pollutants was found in the pages read, and no incident counts or targets for hazardous waste were found. Scored 3 for tonnage figures on hazardous waste only."
-  ],
-  "src": [
-   [
-    "2026 Sustainability Report",
-    "https://tyco.widen.net/s/7v7pvdnkvw/hq2512001_2026-sustainability-report_2_1_final",
-    "2026-04-22"
-   ],
-   [
-    "Slavery & Human Trafficking Policy",
-    "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/documents/msa-policy-final-03172021.pdf",
-    "not dated"
-   ],
-   [
-    "Human Rights and Sustainability Policy",
-    "https://www.johnsoncontrols.com/-/media/project/jci-global/johnson-controls/us-region/united-states-johnson-controls/corporate-sustainability/documents/human-rights-policy102017.pdf",
-    "not dated"
-   ]
-  ]
- },
- {
   "n": "Cummins",
   "sector": "Auto Parts",
   "reviewed": "2026-12-19",
@@ -9366,40 +9156,6 @@
     "FY25 NIKE, Inc. Sustainability Data",
     "https://nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/FY25_NIKE,-Inc.-Sustainability-Data-1.pdf?s=0c1e7dd731fc605d0a7029c07fca209c3997fdfa9f1fc4ca629c778416ceef75&dl=0",
     "2026-08-19"
-   ]
-  ]
- },
- {
-  "n": "Indian Oil",
-  "sector": "Oil & Gas Operations",
-  "reviewed": "2026-12-19",
-  "sc": [
-   3,
-   3,
-   3,
-   1,
-   3,
-   3,
-   1,
-   0,
-   3
-  ],
-  "notes": [
-   "The complaint table shows 0 child labour complaints filed in FY 2024-25 and 0 in FY 2023-24 (Sustainability report, p. 33). Child labour is listed at 100% of plants and offices assessed (Sustainability report, p. 34). Tenders include a provision against child labour (Sustainability report, p. 19). The assessment for value chain partners is marked Nil (Sustainability report, p. 34). No audit counts or supplier findings are given. Scored 3.",
-   "The complaint table shows 0 forced or involuntary labour complaints filed in FY 2024-25 and 0 in FY 2023-24 (Sustainability report, p. 33). Forced or involuntary labour is listed at 100% of plants and offices assessed (Sustainability report, p. 34). The assessment for value chain partners is marked Nil (Sustainability report, p. 34). No audit counts or case findings are given. Scored 3.",
-   "Lost time injury frequency rate rows show 0.083 for employees and 0.068 for workers in FY 2024-25 (Sustainability report, p. 26). Health and safety practices of value chain partners were assessed at 100% (Sustainability report, p. 28). Incidents are investigated and corrective actions follow (Sustainability report, p. 28). No targets were found. Scored 3.",
-   "Freedom of association is named only as a key HR principle with mechanisms in place (Sustainability report, p. 32). No union membership, bargaining coverage, process or results were found in the pages read. Scored 1.",
-   "Discrimination complaints were 5 filed and 0 pending in FY 2024-25, against 0 and 0 in FY 2023-24 (Sustainability report, p. 33). Sexual harassment complaints were 4 filed and 3 pending in FY 2024-25, and 1 of the POSH complaints was upheld (Sustainability report, p. 33). Discrimination at workplace is listed at 100% of plants and offices assessed (Sustainability report, p. 34). Internal Committees are set up at all Units, Regional Offices, and Head Office (Sustainability report, p. 34). No targets were found. Scored 3.",
-   "Wage complaints were 56 filed and 26 pending in FY 2024-25, against 41 and 20 in FY 2023-24 (Sustainability report, p. 33). Of 1,24,633 other than permanent workers, 83,576 were paid the equal minimum wage (Sustainability report, p. 32). Wages are listed at 100% of plants and offices assessed (Sustainability report, p. 34). Nothing on working hours was found. Scored 3.",
-   "Respect for land, resource, and indigenous rights appears only in a description of a compliance and governance risk (Sustainability report, p. 9). Social impact assessments and rehabilitation and resettlement projects are both marked Not Applicable (Sustainability report, p. 46). No land policy, FPIC process or results were found. A community grievance channel exists but is not specific to land. Scored 1.",
-   "Nothing on security forces or guards was found in the pages read, which covers the sustainability report in full. Scored 0.",
-   "Hazardous waste reclaimed in FY 2024-25 was 50.8 tonnes re-used, 30 recycled and 30.1 safely disposed (Sustainability report, p. 21). Persistent organic pollutants were 0.03 tonnes in FY 2024-25 against NIL the year before (Sustainability report, p. 36). Waste disposal data has external assurance by TUV India Private Limited (Sustainability report, p. 38). Mercury is not mentioned. No targets were found. Scored 3."
-  ],
-  "src": [
-   [
-    "Business Responsibility and Sustainability Report 2025-26",
-    "https://iocl.com/uploads/IndianOil_BRSR-2025-26.pdf",
-    "2026-08"
    ]
   ]
  },
@@ -9785,40 +9541,6 @@
     "Learn more",
     "https://www.eand.com/content/dam/eand/assets/docs/general/etisalat-supplier-code-of-ethical-conduct-group-legal-and-compliance-v2.pdf",
     "not dated"
-   ]
-  ]
- },
- {
-  "n": "Paccar",
-  "sector": "Capital Goods",
-  "reviewed": "2026-12-19",
-  "sc": [
-   1,
-   1,
-   3,
-   1,
-   1,
-   1,
-   1,
-   0,
-   1
-  ],
-  "notes": [
-   "The Code of Business states no tolerance for child labor, and the supplier code requires compliance with laws on minimum employment age (Sustainability report, pp. 17, 26). Suppliers certify compliance with these laws (Sustainability report, p. 30). No audit findings, cases or corrective actions on child labor were found in the pages read.",
-   "The supplier code strictly prohibits forced labor and human trafficking in all supply chains, and noncompliance is grounds for termination (Sustainability report, pp. 26, 30). Suppliers certify compliance (Sustainability report, p. 30). No audit results or cases on forced labor were found. The conflict minerals due diligence process covers minerals and not forced labor.",
-   "The report gives an injury and illness rate for employees and contractors of 1.6 recordables per 200,000 hours worked in 2024 and 2.1 in 2023 (Sustainability report, p. 19). It states that one workplace fatality occurred in the last decade, in 2023 (Sustainability report, p. 19). Training, safety departments and safety software are described (Sustainability report, p. 19). No remediation evidence or numeric targets for safety were found, so the score is not higher.",
-   "The supplier code asks suppliers to respect applicable laws on the right of employees to join or not to join lawful organizations (Sustainability report, p. 26). No process, bargaining coverage, grievance results or audit findings on this topic were found in the pages read.",
-   "The report states that PACCAR is an equal opportunity employer with a workplace free from discrimination and harassment, and the supplier code bars discrimination and harassment (Sustainability report, pp. 19, 26). Diversity councils and a women's association are named (Sustainability report, p. 19). No case counts, pay equity data or complaint process results were found.",
-   "The supplier code requires compliance with laws on working conditions and compensation, and suppliers certify compliance (Sustainability report, pp. 26, 30). No wage or working hours data, audit findings or corrective actions were found in the pages read.",
-   "The supplier code asks suppliers to respect the rights of indigenous peoples wherever business is conducted (Sustainability report, p. 26). No process on land rights, resettlement or free prior and informed consent, and no results, were found.",
-   "The documents show nothing on conduct of public or private security forces. The only related text is about conflict minerals and armed groups, which is not guard conduct (Sustainability report, pp. 26, 30). The document is a full sustainability report, so the score is zero.",
-   "The supplier code asks suppliers to restrict or eliminate mercury, cadmium and lead in components, and PACCAR's environmental policy states that toxic and hazardous waste must be identified and classified (Sustainability report, pp. 7, 27). Manufacturing locations are ISO 14001 certified (Sustainability report, p. 7). No waste tonnes, incident counts or audit findings on hazardous substances were found. The text is mostly commitments."
-  ],
-  "src": [
-   [
-    "PACCAR IFRS-SASB-ESG Report 2026",
-    "https://s202.q4cdn.com/173635405/files/doc_downloads/ESG/2026/May/IFRS-Sustainability-Report-Apr-2026rev1.pdf",
-    "2026-05-01"
    ]
   ]
  },
@@ -10794,55 +10516,6 @@
     "Supplier Code of Conduct",
     "https://www.regeneron.com/downloads/supplier_code_of_conduct.pdf",
     "not dated"
-   ]
-  ]
- },
- {
-  "n": "Marriott International",
-  "sector": "Hotels, Restaurants & Leisure",
-  "reviewed": "2026-12-19",
-  "sc": [
-   1,
-   2,
-   1,
-   1,
-   3,
-   0,
-   0,
-   0,
-   0
-  ],
-  "notes": [
-   "The human rights policy says Marriott does not recruit child labor and condemns all forms of exploitation of children (Human rights policy, p. 1). Suppliers are told to employ only workers of the minimum age (Supplier code of conduct, p. 4). Central procurement groups may use certifications, audit reports and traceability to judge whether forced or child labor may be involved (Modern slavery statement, p. 4). No child labor audit findings or corrective actions were found. Scored 1 rather than 2 because the process wording is permissive and not specific to this risk.",
-   "A reporting process exists: six potential human trafficking incidents were reported through the Business Integrity Line, four were unsubstantiated, one went to law enforcement and one led to a termination (Modern slavery statement, p. 6). More than 1.7 million associates completed human trafficking awareness training (Modern slavery statement, p. 7). Those incidents concern third parties using hotel facilities, not forced labor in suppliers. No supplier audit findings on forced labor were found, so scored 2 rather than 3.",
-   "The human rights policy commits to a safe and healthy working environment (Human rights policy, p. 1). The supplier guidelines expect a safe and healthy workplace that meets legal or industry standards (Supplier code of conduct, p. 4). No injury rates, audit results or safety process were found. Scored 1.",
-   "The human rights policy supports freedom of association and the right to choose a collective bargaining representative (Human rights policy, p. 1). The supplier guidelines encourage suppliers to respect freedom of association (Supplier code of conduct, p. 4). No process, coverage figures or results were found. Scored 1.",
-   "Marriott says it conducts pay equity audits annually in the U.S., and its early review found U.S. associates who identified as female earn approximately 98% of what male associates earn after adjusting for role, tenure and location (Sustainability report, p. 16). The human rights policy and supplier guidelines commit to non-discrimination and anti-harassment (Human rights policy, p. 1; Supplier code of conduct, p. 4). Harassment complaints are investigated and retaliation is prohibited (Modern slavery statement, p. 6).",
-   "The documents cover sustainability broadly and the pages show nothing on this risk. Pay equity content sits under discrimination, not wages or hours. No fuller document on this risk is named in the pages read.",
-   "The documents cover sustainability broadly and the pages show nothing on this risk. No land rights, resettlement, indigenous peoples or consent content appears in the sustainability report, the modern slavery statement or the policies. No fuller document on this risk is named in the pages read.",
-   "The documents cover sustainability broadly and the pages show nothing on this risk. Global Safety and Security appears only as an investigation and reporting function, not as guard conduct. No fuller document on this risk is named in the pages read.",
-   "The documents cover sustainability broadly and the pages show nothing on this risk. No mercury, persistent pollutant or hazardous waste content appears in the pages read. No fuller document on this risk is named in the pages read."
-  ],
-  "src": [
-   [
-    "2026 Serve 360 Report: Global Progress",
-    "https://serve360.marriott.com/wp-content/uploads/2026/06/2026GlobalProgress.pdf",
-    "2026-06-30"
-   ],
-   [
-    "MODERN SLAVERY STATEMENT (PDF)",
-    "http://serve360.marriott.com/wp-content/uploads/2026/05/Modern-Slavery-Statement-2026.pdf",
-    "2026"
-   ],
-   [
-    "opens in a new window View human rights policy (PDF)",
-    "http://serve360.marriott.com/wp-content/uploads/2026/05/HumanRightsStatement.pdf",
-    "2026"
-   ],
-   [
-    "opens in a new window VIEW SUPPLIER CONDUCT GUIDELINES (PDF)",
-    "http://serve360.marriott.com/wp-content/uploads/2019/05/Supplier-Conduct-Guidelines2.pdf",
-    "2019"
    ]
   ]
  },
@@ -12835,7 +12508,7 @@
    "Policy bans child labor, and third-party RBA assessments review controls to prevent it at each assessed site (Sustainability report, p. 38). The statement reports no instances of child labor in independent RBA assessments, though the sentence is cut off in the pages read (Australian modern slavery statement, p. 9). Buyer education and a supplier webinar are described (Sustainability report, p. 78). No target specific to child labor or remediation case was found, and no count of assessments is given.",
    "Policy sets zero tolerance, with buyer and supplier training and verification through RBA assessments (Sustainability report, p. 78). The statement reports no instances of forced labor in independent RBA assessments, though the sentence is cut off in the pages read (Australian modern slavery statement, p. 9). Forced labor prevention and other topics were covered in training for over 470 global sourcing managers (Australian modern slavery statement, p. 9). No target or remediation case specific to forced labor was found.",
    "Manufacturing sites are certified for health and safety management by accredited third parties (Sustainability report, p. 39). Total recordable incident rate was 0.03 in FY 2025/26, with 0 employee fatalities and 0 contractor fatalities (Sustainability report, p. 90). No quantified safety target or remediation of specific incidents was found.",
-   "The company upholds the UN Global Compact principle on freedom of association (Sustainability report, p. 38). RBA auditors interview workers on freedom of association and collective bargaining (Sustainability report, p. 74). No findings, coverage rates or other results for this risk were found.",
+   "The company upholds the UN Global Compact principle on freedom of association (Sustainability report, p. 38). RBA-approved auditors interview workers at supplier sites on freedom of association and collective bargaining, and about 95% of suppliers by spend had an RBA or equivalent third-party assessment in FY 2025/26 (Sustainability report, p. 74). No findings specific to this risk were found in the pages read.",
    "Policy and Code of Conduct prohibit discrimination and harassment, with anti-harassment training (Sustainability report, p. 52). The adjusted mean gender pay gap was 3.3% in FY 2025/26 (Sustainability report, p. 87). Women executives rose from 18 percent in 2018 to 25 percent in 2025 (Sustainability report, p. 52). No count of discrimination or harassment cases, verification of these results or current target was found.",
    "Excessive working hours and insufficient time off were the most common supplier assessment findings, and outsourced manufacturers report hours monthly (Sustainability report, p. 75). Approximately 95 percent of suppliers by spend had an RBA or equivalent third-party assessment in FY 2025/26 (Sustainability report, p. 74). Living wage guidance is only being explored (Sustainability report, p. 78). No count of wage or hour findings or target specific to this risk was found.",
    "The full sustainability report and the statement pages show nothing on land rights, eviction, resettlement or consent of indigenous peoples. The indigenous language work concerns digital inclusion (Sustainability report, p. 54).",
@@ -13174,40 +12847,6 @@
     "Daiwa House Group Human Rights Policy",
     "https://www.daiwahouse.com/English/sustainable/social/jinken/pdf/jinkenhousin2026.pdf",
     "2026"
-   ]
-  ]
- },
- {
-  "n": "Shaanxi Coal Industry",
-  "sector": "Materials",
-  "reviewed": "2026-12-23",
-  "sc": [
-   1,
-   1,
-   3,
-   2,
-   1,
-   2,
-   0,
-   0,
-   2
-  ],
-  "notes": [
-   "The report is filed by the parent, Shaanxi Coal and Chemical Industry Group, and covers the group and its subsidiaries (Sustainability report, p. 4). It states a ban on hiring child labor and cites rules on the protection of minors (Sustainability report, p. 43). No child labor due diligence, training, supplier audit or result was found.",
-   "The parent group report states a ban on forced labor (Sustainability report, p. 43). No forced labor due diligence, training, grievance channel for this risk, supplier audit or result was found.",
-   "The parent group report says the group had no larger or more serious production safety accidents for 50 consecutive months (Sustainability report, p. 11). It reports emergency response training for safety staff in 9 sessions with 1538 people (Sustainability report, p. 43). No injury rate, fatality count, third-party verification of safety results or numeric safety target was found.",
-   "The parent group report describes a staff representative congress through which representatives take part in consultation and democratic decisions on annual tasks and targets (Sustainability report, p. 43). A subsidiary mine union runs a mutual aid insurance plan for workers (Sustainability report, p. 45). No statement on freedom of association or collective bargaining and no coverage figure was found.",
-   "The parent group report states that discrimination based on gender, age, race, religion and other grounds is to be prevented (Sustainability report, p. 43). No discrimination or harassment process, case count or equal pay result was found.",
-   "The parent group report describes total payroll management, a position and performance pay system and tighter control of pay distribution (Sustainability report, p. 43). It states a commitment to rest and leave rights under labor law (Sustainability report, p. 43). No working hours data, living wage check, pay audit result or finding was found.",
-   "The parent group report was searched and shows nothing on land rights, eviction, resettlement or indigenous peoples. It reports treatment of mining subsidence areas as environmental restoration, with no mention of affected land users (Sustainability report, p. 32).",
-   "The parent group report was searched and shows nothing on the conduct of public or private security guards. No policy, training or incident record on security forces was found.",
-   "The parent group report describes hazardous waste ledgers, transfer manifests, traceability and checks on disposal contractors (Sustainability report, p. 31). It plans to clear and reuse 135万吨 of phosphogypsum by the end of 2027 (Sustainability report, p. 31). No hazardous waste tonnage, disposal result or third-party verification was found, and the phosphogypsum figure is a plan and not a result."
-  ],
-  "src": [
-   [
-    "2025 Sustainability Report (Shaanxi Coal Industry Co., Ltd.)",
-    "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-25/12181340.PDF",
-    "2026-04-25"
    ]
   ]
  },
@@ -14206,74 +13845,6 @@
   ]
  },
  {
-  "n": "China Coal Energy",
-  "sector": "Materials",
-  "reviewed": "2026-12-23",
-  "sc": [
-   2,
-   1,
-   3,
-   2,
-   1,
-   2,
-   0,
-   0,
-   3
-  ],
-  "notes": [
-   "The report bans child labor and describes recruitment checks of identity cards and household registers (Sustainability report, p. 50). It says a contract is terminated and those responsible are held to account if child labor or forced labor occurs (Sustainability report, p. 50). No audit results, cases or supplier checks on child labor were found in the pages read.",
-   "The report bans forced labor and says a contract is terminated and those responsible are held to account if it occurs (Sustainability report, p. 50). It says forced work is prevented and lawful overtime is offset with rest or paid (Sustainability report, p. 51). Scored as a commitment only because no due diligence, training or grievance process for forced labor is described. No results or supplier checks were found.",
-   "In 2024 there were no production safety liability accidents of the larger class or above, safety training had 145,847 participations and risk protection training coverage was 90.5% (Sustainability report, p. 42). Work days lost to work injury, counted by insurance compensation days, totaled 8,429 (Sustainability report, p. 42). The report states a goal of zero deaths, injuries and accidents (Sustainability report, p. 42). Work-related fatalities are among the indicators given limited assurance, but the value was not in the pages read (Sustainability report, p. 85). Not given the top score because verified results and remediation evidence for incidents were not shown. No recordable injury rate or hours worked were found.",
-   "The company has 27 trade unions with 100% membership and held employee representative congresses 36 times in the year (Sustainability report, p. 51). It reports no collective labor disputes in 2024 (Sustainability report, p. 51). The union membership rate is among the indicators given limited assurance (Sustainability report, p. 85). Not scored higher because union coverage and representative meetings alone do not show how freedom of association is protected. No supplier results were found.",
-   "The report commits to equal employment, bans all employment discrimination and says hiring considers gender and ethnic diversity (Sustainability report, p. 50). It reports 7,180 female employees and 1,049 ethnic minority employees in 2024 (Sustainability report, p. 50). These are headcounts and do not show how discrimination is managed. No harassment process, equal pay analysis or discrimination cases were found.",
-   "The company says it manages working time, offsets lawful overtime with rest or pay and protects paid leave (Sustainability report, p. 51). The annual leave rate was 91% in 2024 (Sustainability report, p. 51). The social insurance coverage rate, in percent, was 100 from 2022 to 2024 (Sustainability report, p. 81). Not scored higher because the leave and insurance figures say little about wage adequacy or overtime. No wage or hours audits, findings or supplier results were found.",
-   "Nothing on land rights, eviction, resettlement, indigenous peoples or consent was found in the sustainability report. Scored as silent because this is a full report and the documents name no fuller document.",
-   "Nothing on the conduct of public or private security guards was found in the sustainability report. Scored as silent because this is a full report and the documents name no fuller document.",
-   "Hazardous waste, mainly waste salts and oils, is stored under controlled conditions, recorded in ledgers and sent to qualified firms for disposal (Sustainability report, p. 33). Hazardous waste generated was 14.2 in 2022, 17.4 in 2023 and 22.7 in 2024, in units of ten thousand tonnes (Sustainability report, p. 80). The 2024 quantity is among the indicators given limited assurance (Sustainability report, pp. 80, 85). The stated target is lawful and compliant disposal (Sustainability report, p. 33). Not given the top score because no remediation evidence or quantified reduction target was found. Mercury and persistent pollutants were not found in the pages read."
-  ],
-  "src": [
-   [
-    "2025 Environmental, Social and Governance (ESG) Report",
-    "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0420/2026042000676.pdf",
-    "2026-04-20"
-   ]
-  ]
- },
- {
-  "n": "Targa Resources",
-  "sector": "Oil & Gas Operations",
-  "reviewed": "2026-12-23",
-  "sc": [
-   null,
-   null,
-   3,
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
-  ],
-  "notes": [
-   "Not found in what was read. No policy, process or result on child labor was found.",
-   "Not found in what was read. No policy, process or result on forced labor was found.",
-   "The company reports reducing its total recordable incident rate (TRIR) by 25% since 2021 (Sustainability report, p. 1). It reports 55,000 hours of Environment, Safety & Health training in 2023 (Sustainability report, p. 1). These are results with figures, so the score is 3.",
-   "Not found in what was read. No policy, process or result on freedom of association was found.",
-   "Not found in what was read. No policy, process or result on discrimination, harassment or equal pay was found.",
-   "Not found in what was read. No policy, process or result on wages or working hours was found.",
-   "Not found in what was read. Nothing on land rights, resettlement, indigenous peoples or consent was found.",
-   "Not found in what was read. Nothing on the conduct of security guards was found.",
-   "Not found in what was read. Nothing on mercury, persistent pollutants or hazardous waste was found. Methane results on the page do not cover this risk."
-  ],
-  "src": [
-   [
-    "Targa Resources 2025 Sustainability Report (Energy for Our Future)",
-    "https://www.targaresources.com/static-files/c1b40a6f-e956-4bd7-8673-4ed0928803ce",
-    "2025"
-   ]
-  ]
- },
- {
   "n": "Tokyo Electron",
   "sector": "Capital Goods",
   "reviewed": "2026-12-23",
@@ -14743,45 +14314,6 @@
    [
     "Group Policy Human Rights_general use_new.pdf Policy on Human Rights",
     "https://www.leonardo.com/documents/15646808/16737734/Group%20Policy%20Human%20Rights_general%20use_new.pdf?t=1581339111551",
-    "not dated"
-   ]
-  ]
- },
- {
-  "n": "Coal India",
-  "sector": "Materials",
-  "reviewed": "2026-12-23",
-  "sc": [
-   1,
-   1,
-   3,
-   2,
-   3,
-   3,
-   3,
-   0,
-   3
-  ],
-  "notes": [
-   "The report states that child labor is strictly prohibited (Sustainability report, p. 6). It says human rights requirements form part of business agreements and contracts (Sustainability report, p. 27). It gives no assessment percentage for child labor and relies on compliance with the law (Sustainability report, p. 28). No human rights due diligence has been conducted (Sustainability report, p. 28). The complaints table layout does not allow a child labor count to be read reliably (Sustainability report, p. 27). No child labor process or audit results were found.",
-   "The report states that forced or compulsory labor is strictly prohibited (Sustainability report, p. 6). It says human rights requirements form part of business agreements and contracts (Sustainability report, p. 27). It gives no assessment percentage for forced labor and relies on compliance with the law (Sustainability report, p. 28). No human rights due diligence has been conducted (Sustainability report, p. 28). No forced labor process or audit results were found.",
-   "Fatalities in FY'2024-25 were 15 among employees and 15 among workers (Sustainability report, p. 21). The lost time injury frequency rate was 0.22 for employees and 0.17 for workers (Sustainability report, p. 21). Safety audits covered 286 producing mines, and the report says audit recommendations are being complied with (Sustainability report, p. 22). An external assurance statement lists the safety incident figures (Sustainability report, p. 56). The report describes a zero harm vision but the pages show no measurable safety target (Sustainability report, p. 23). The missing target keeps the score below the top level. No total recordable rate or hours worked were found.",
-   "Committees with management and trade union representatives address workplace issues, including human rights issues (Sustainability report, p. 26). The company holds corporate-level industrial relation meetings with union leaders (Sustainability report, p. 24). The report says all employees enjoy the right to freedom (Sustainability report, p. 6). No union membership figures, coverage rate or freedom of association assessment results were found in the pages read.",
-   "The company has an equal opportunity policy and a policy against discrimination and harassment (Sustainability report, p. 18). Sexual harassment complaints under the workplace act were 0 in FY 2024-25, and upheld complaints were 0 (Sustainability report, p. 27). Gross wages paid to females were 6.62% of total wages (Sustainability report, p. 26). The discrimination complaint counts cannot be read reliably from the table layout (Sustainability report, p. 27). No targets or remediation evidence were found.",
-   "The minimum wage table shows 100 percent of permanent and other than permanent workers paid more than minimum wage (Sustainability report, p. 26). Contracts with service providers require compliance with labor laws (Sustainability report, pp. 26, 27). No working hours results, wage audit findings or targets were found.",
-   "The report lists ongoing rehabilitation and resettlement projects with affected families, coverage and amounts paid (Sustainability report, pp. 39, 40). For example, Balaram had 3858 project affected families with 34.94% covered, and Mahalaxmi had 1887 with 29.89% covered (Sustainability report, p. 40). Grievance cells and committees handle land compensation and community issues (Sustainability report, p. 40). No free, prior and informed consent process, verification of these results or coverage targets were found.",
-   "The report was searched and the pages show nothing on the conduct of public or private security guards. No security force policy, training or incident results were found.",
-   "Other hazardous waste was 4,459.16 metric tonnes and battery waste was 404.74 in FY'2024-25 (Sustainability report, p. 31). Mercury, cadmium, chromium and other air pollutants are reported at 55 microgram per cubic meter, and persistent organic pollutants are marked NA (Sustainability report, p. 30). Hazardous waste is handled by authorized vendors (Sustainability report, p. 16). An external assurance statement lists the waste figures (Sustainability report, p. 55). No hazardous waste reduction target or remediation evidence was found."
-  ],
-  "src": [
-   [
-    "Business Responsibility and Sustainability Report 2025-26",
-    "https://d3u7ubx0okog7j.cloudfront.net/documents/CIL_BRSR_07.08.26-Website.pdf",
-    "2026-08-07"
-   ],
-   [
-    "Coal India - Whistle Blower Policy",
-    "https://d3u7ubx0okog7j.cloudfront.net/documents/whistle-blower-policy_TYEsLJw.pdf",
     "not dated"
    ]
   ]
@@ -15382,40 +14914,6 @@
     "Otsuka Group Human Rights Policy",
     "https://www.otsuka.com/en/sustainability/society/people/pdf/human-rights.pdf",
     "not dated"
-   ]
-  ]
- },
- {
-  "n": "Lennar",
-  "sector": "Construction",
-  "reviewed": "2026-12-23",
-  "sc": [
-   0,
-   0,
-   2,
-   0,
-   2,
-   0,
-   0,
-   0,
-   1
-  ],
-  "notes": [
-   "The full sustainability report was searched and shows nothing on child labor. A policy, supplier due diligence or audit results were expected and not found.",
-   "The full sustainability report was searched and shows nothing on forced labor. A policy, supplier due diligence or audit results were expected and not found.",
-   "Regional safety managers oversee the divisions, every division has a safety committee, and the board regularly reviews worker safety metrics (Sustainability report, p. 18). Field associates take safety courses including hazard communication training (Sustainability report, p. 18). No injury rates, audit results or targets were found, so the score stays at a described process.",
-   "The full sustainability report was searched and shows nothing on freedom of association or collective bargaining. A policy or coverage figure was expected and not found.",
-   "Mandatory training for all associates includes a review of preventing sexual harassment training (Sustainability report, p. 18). An ethics hotline is available to all associates and third parties (Sustainability report, p. 27). The company describes efforts to diversify its workforce (Sustainability report, p. 17). No case figures, pay equity results or targets were found.",
-   "The full sustainability report was searched and shows nothing on wages or working hours for associates or trade partner workers. A policy, pay data or audit results were expected and not found.",
-   "The full sustainability report was searched and shows nothing on land rights, eviction, resettlement or indigenous peoples. A policy or consultation process was expected and not found.",
-   "The full sustainability report was searched and shows nothing on the conduct of security guards. A policy or training for guards was expected and not found.",
-   "The company says it is subject to rules on the disposal of construction waste and is committed to complying with environmental laws (Sustainability report, p. 8). Its environmental management program covers environmental due diligence and spill control (Sustainability report, p. 8). The score is held at a commitment because no process or figures specific to hazardous waste, mercury or persistent pollutants were found."
-  ],
-  "src": [
-   [
-    "2025 Annual Report (Form 10-K for the fiscal year ended November 30, 2025)",
-    "https://www.sec.gov/Archives/edgar/data/920760/000119312526073519/d50263dars.pdf",
-    "2026-02-26"
    ]
   ]
  },
@@ -16746,45 +16244,6 @@
   ]
  },
  {
-  "n": "Ferguson Enterprises",
-  "sector": "Trading Companies",
-  "reviewed": "2026-12-23",
-  "sc": [
-   2,
-   3,
-   3,
-   2,
-   2,
-   2,
-   0,
-   0,
-   2
-  ],
-  "notes": [
-   "The supplier code prohibits child labor (Modern slavery statement, p. 2). Supplier audit protocols cover presence of child labor (Modern slavery statement, p. 4). Over 1,500 suppliers have pledged not to use child, forced or involuntary labor (Modern slavery statement, p. 2). No audit results specific to child labor were found. The reported audit result refers to modern slavery and human trafficking, with no audit count, so this counts as a process without results (Modern slavery statement, p. 4).",
-   "Higher risk suppliers get adverse media screening, site audits and contract commitments (Modern slavery statement, p. 3). During the five-month period to December 31, 2025, approximately 1,360 suppliers were screened (Modern slavery statement, pp. 1, 4). Screening found no red flags and supplier audits identified no modern slavery or trafficking risks or incidents (Modern slavery statement, p. 4). The number of audits was not found. No specific remediation measures for forced labor have been taken (Modern slavery statement, p. 5).",
-   "Safety committees, field inspections and contractor safety requirements are described (Sustainability report, p. 10). The associate recordable incident rate was 1.57 in 2024 and 1.79 in 2025, and the lost time rate was 0.42 and 0.59 (Sustainability report, p. 35). The hours base for the rates and third-party verification were not found. A measurable safety target was not found either, but injury results are reported.",
-   "Company policies state that associates have a right to freedom of association (Modern slavery statement, p. 1). Supplier audit protocols cover freedom of association (Modern slavery statement, p. 4). Audit findings on this risk and union or bargaining coverage figures were not found.",
-   "Policies state that associates are to be free from harassment or discrimination (Modern slavery statement, p. 1). Associates are trained on the conduct code, and a confidential Ethics Helpline accepts reports of unfair treatment (Modern slavery statement, p. 2). Female associates were 24% and minority associates 33% in 2025 (Sustainability report, p. 35). Discrimination or harassment cases and equal pay results were not found. Representation figures alone do not show how cases are handled.",
-   "The supplier code sets minimum standards for working conditions, hours and compensation, with compliance checked as appropriate through inspections and audits (Sustainability report, p. 17). Supplier audit protocols cover working hours and wages (Modern slavery statement, p. 4). Findings or figures on wages and hours were not found.",
-   "Nothing on land rights, eviction, resettlement, indigenous peoples or consent was found in the pages from the sustainability report and modern slavery statement.",
-   "Nothing on the conduct of public or private security guards was found in the pages from the sustainability report and modern slavery statement. The supply chain security program mentioned concerns customs and anti-terrorism controls (Sustainability report, p. 18).",
-   "The company launched hazmat shipping training, gave PFAS guidance and uses a partner for chemical and hazardous waste reporting compliance (Sustainability report, p. 11). Hazardous waste tonnes, mercury data and results on persistent pollutants were not found."
-  ],
-  "src": [
-   [
-    "CDP Corporate Questionnaire 2026",
-    "https://s201.q4cdn.com/465729859/files/doc_document_list/2026/Sep/18/Ferguson-2026-CDP-Response-b606f4.pdf",
-    "2026-09-18"
-   ],
-   [
-    "Modern Slavery Statement",
-    "https://s201.q4cdn.com/465729859/files/doc_governance/2026/May/Transition-Period-Modern-Slavery-Statement.pdf",
-    "not dated"
-   ]
-  ]
- },
- {
   "n": "TD SYNNEX",
   "sector": "Trading Companies",
   "reviewed": "2026-12-23",
@@ -17580,40 +17039,6 @@
   ]
  },
  {
-  "n": "Turkish Airlines",
-  "sector": "Transportation",
-  "reviewed": "2026-12-23",
-  "sc": [
-   3,
-   3,
-   3,
-   2,
-   3,
-   2,
-   0,
-   0,
-   3
-  ],
-  "notes": [
-   "Child labor is prohibited and the company expects suppliers to follow legal age rules (Sustainability report, p. 33). Supplier audits cover child labor, and 33 companies were audited on social issues in 2024 (Sustainability report, p. 22). No child labor findings, remediation cases or targets for this risk were found.",
-   "Forced labor is strictly prohibited (Sustainability report, p. 78). Supplier audits cover forced labor, and 33 companies were audited on social issues in 2024 (Sustainability report, p. 22). A modern slavery statement was planned for 2025 (Sustainability report, p. 78). No forced labor findings or remediation cases were found.",
-   "The accident frequency rate was 17.99 per 1,000,000 working hours in 2024, with 1,144 field inspections (Sustainability report, p. 96). Work-related fatalities were 3, from a traffic accident and cardiovascular diseases (Sustainability report, p. 134). No verification of these results or safety performance targets were found, so this is not a 4.",
-   "The company supports the right to organize and bargain collectively, reports 72% union membership and 78% collective agreement coverage in 2024, and no lost workdays from industrial relations issues (Sustainability report, p. 78). It signed protocols with the union (Sustainability report, p. 38). No audit results or findings on freedom of association were found. Coverage figures alone are a 2.",
-   "The company states zero tolerance for discrimination and upholds equal pay for equal work (Sustainability report, p. 79). Discrimination grievances numbered 20 in 2024 and 14 in 2023 (Sustainability report, p. 129). Women were 14.5% of senior management (Sustainability report, p. 79). A goal seeks at least 25 per cent women on the board by 2030 (Sustainability report, p. 36). No verified results or confirmed case counts were found.",
-   "A fair pay policy describes how salaries are set (Sustainability report, p. 80). Annual leave of 20 days and flexible working hours are described (Sustainability report, p. 81). Collective agreement coverage was 78% and the agreement includes remuneration rules (Sustainability report, p. 78). No audit findings on wages or working hours and no living wage or overtime results were found.",
-   "The full sustainability report was searched and the documents show nothing on land rights, eviction, resettlement, indigenous peoples or consent. No policy or process on this risk was found.",
-   "The group has a private security subsidiary (Sustainability report, p. 9). A training table has a security personnel row under employee training, with 0 in 2024 (Sustainability report, p. 135). No policy, process or results on the conduct of guards were found.",
-   "Hazardous waste per employee fell from 3.07 kg/person in 2023 to 2.83 kg/person in 2024, against a 3% reduction target (Sustainability report, p. 121). Waste handling, including hazardous waste delivery, is regularly audited (Sustainability report, p. 122). No third-party verification of these results was found, and mercury and persistent pollutants are not addressed."
-  ],
-  "src": [
-   [
-    "Turkish Airlines Integrated Annual Report 2025",
-    "https://investor.turkishairlines.com/documents/thy_frae_2025_uyg_uyg38_yuksek-1.pdf",
-    "2026"
-   ]
-  ]
- },
- {
   "n": "Eiffage",
   "sector": "Construction",
   "reviewed": "2026-12-23",
@@ -17897,79 +17322,6 @@
     "Daiichi Sankyo Sustainability Report 2026 (English)",
     "https://www.daiichisankyo.com/files/investors/library/annual_report/index/pdf/susreport_E_2026.pdf",
     "2026"
-   ]
-  ]
- },
- {
-  "n": "Dow",
-  "sector": "Chemicals",
-  "reviewed": "2026-12-23",
-  "sc": [
-   1,
-   1,
-   3,
-   2,
-   3,
-   1,
-   1,
-   2,
-   3
-  ],
-  "notes": [
-   "The report says child labor risks at manufacturing and lab locations are embedded in the Code of Conduct and that no risk incidents have resulted from code evaluations to date (Sustainability report, p. 105). It also says no specific measures on child labor were taken in the reporting period (Sustainability report, p. 105). Suppliers must follow child labor laws and not hire or buy from workers below the legal minimum age (Supplier code of conduct, p. 8). No audit volume or child labor due diligence results were found. Scored as a commitment only.",
-   "The supplier code bans forced labor, requires suppliers to map their business for it and to complete Dow training if requested (Supplier code of conduct, p. 8). The report says no forced labor risks or incidents have resulted from code evaluations to date and no specific measures were taken in the reporting period (Sustainability report, p. 105). No audit results for this risk were found. The supplier requirements are not evidence of a Dow process with results, so the lower score applies.",
-   "The total recordable injury rate for all workers was 0.18 in 2024, with 130 recordable injuries over 144,381,442 worker hours (Sustainability report, p. 96). There were no fatalities in 2024 (Sustainability report, p. 95). Dow has a goal of comprehensive control of workplace health risks (Sustainability report, p. 89). Global actions on open-ended lines followed loss of containment incidents in 2024 (Sustainability report, p. 91). A footnote implies an external review by Deloitte of newer data but the pages do not state directly that the injury figures were assured (Sustainability report, p. 95). Scored below the top level for that reason.",
-   "Approximately 20% of the workforce was covered by collective bargaining agreements in 2024 (Sustainability report, p. 46). Employee representation relationships are managed locally through meetings and negotiations (Sustainability report, p. 45). The report says no risks to freedom of association have resulted from code evaluations and no specific measures were taken in the reporting period (Sustainability report, p. 105). Suppliers must respect the right to organize and bargain (Supplier code of conduct, p. 8). No audit results for this risk were found.",
-   "The global women to men pay ratio was 1.00:1.00 in 2024 (Sustainability report, p. 103). Reports of discrimination are tracked and used to plan remediation, and incident figures are omitted for confidentiality (Sustainability report, p. 104). Sexual harassment was among the most common substantiated issue types in 2024, with no separate count given (Sustainability report, p. 43). No external verification or measurable discrimination target was found in the pages read.",
-   "Dow states that base salary meets at least the minimum wage in each country (Sustainability report, p. 84). Suppliers must respect minimum wage requirements (Supplier code of conduct, p. 9). The CEO to median employee pay ratio was 213:1 in 2024, which does not show how wage or working hour risks are managed (Sustainability report, p. 140). No working hours process or wage audit results were found.",
-   "Suppliers must respect ownership of lands, forests and waters and protect livelihoods (Supplier code of conduct, p. 10). Dow says it aims to protect the rights of Indigenous people and does not collect incidents of violations of those rights (Sustainability report, p. 106). No due diligence process on land acquisition, resettlement or consent was found.",
-   "The security organization has given guidance on the use of force to local law enforcement and contract security providers, and procedures exist for event management and use of force (Sustainability report, p. 106). The report says security personnel are not trained on human rights (Sustainability report, p. 106). Suppliers must not intimidate employees with the use of force by security personnel (Supplier code of conduct, p. 8). No incident figures or audit results were found.",
-   "Hazardous waste generated was 426,679 metric tons in 2024, up from 400,764 in 2023 (Sustainability report, p. 79). Disposal facilities are certified by Dow using third-party auditing (Sustainability report, p. 79). Suppliers must not use or dispose of mercury or persistent organic pollutants in breach of the Minamata and Stockholm Conventions (Supplier code of conduct, p. 5). No external verification of the waste figures or remediation evidence was found in the pages read."
-  ],
-  "src": [
-   [
-    "2025 INtersections Progress Report",
-    "https://s23.q4cdn.com/981382065/files/doc_downloads/2026/06/2025-INtersectionsProgress-Report.pdf",
-    "2026-06"
-   ],
-   [
-    "View our Code of Business Conduct for Suppliers",
-    "https://corporate.dow.com/content/dam/corp/documents/legal/066-00383-01-dow-code-of-business-conduct-for-suppliers.pdf",
-    "not dated"
-   ]
-  ]
- },
- {
-  "n": "Nippon Steel",
-  "sector": "Materials",
-  "reviewed": "2026-12-23",
-  "sc": [
-   2,
-   2,
-   3,
-   2,
-   3,
-   3,
-   0,
-   0,
-   3
-  ],
-  "notes": [
-   "The group states that it opposes child labor and has a policy to prevent and eradicate it, with regular monitoring of group companies (Sustainability report, pp. 118, 119). A human rights due diligence system covers child labor, and suppliers in the mining sector received questionnaires, five companies in FY2024 and twenty-five in FY2025, followed by dialogue with each (Sustainability report, p. 118). Scored 2 rather than 3 because no findings, cases or corrective actions from these questionnaires were seen (Sustainability report, p. 118).",
-   "The group states that it opposes forced labor and has a policy to prevent and eradicate it, with regular monitoring of group companies (Sustainability report, pp. 118, 119). A human rights due diligence system covers forced labor, and suppliers in the mining sector received questionnaires, five companies in FY2024 and twenty-five in FY2025, followed by dialogue with each (Sustainability report, p. 118). Scored 2 rather than 3 because no findings, cases or corrective actions from these questionnaires were seen (Sustainability report, p. 118).",
-   "The lost time injury frequency rate was 0.18 in 2024, with 14 lost time accidents for the company and 18 for cooperating companies, each including fatal cases of one (Sustainability report, p. 106). All steelworks have third-party certification of their health and safety management system, and accidents are analyzed to prevent recurrence (Sustainability report, p. 106). Targets are zero fatalities and a frequency rate of less than 0.10 (Sustainability report, p. 106). Scored 3 rather than 4 because no external verification of the injury results was seen, and no total recordable rate was found (Sustainability report, p. 106).",
-   "Disputes over collective agreements and labor-management agreements go to a grievance committee of labor and management, set up under an agreement with the labor union (Sustainability report, p. 119). Executives receive training on building sound labor-management relations (Sustainability report, p. 119). No explicit commitment to freedom of association, bargaining coverage rate or results were found in the pages read (Sustainability report, p. 119).",
-   "Discriminatory treatment is prohibited (Sustainability report, p. 118). Harassment is addressed through training, an annual campaign, dedicated reporting contacts and investigation of cases (Sustainability report, p. 117). Female employees in management positions numbered 65 in FY2023, 70 in FY2024 and 91 in FY2025 (Sustainability report, p. 115). The employment rate of persons with disabilities was 2.62% in June 2025 (Sustainability report, p. 117). No count of confirmed discrimination or harassment cases and no equal pay results were found, so the score is not higher than 3 (Sustainability report, pp. 115, 117, 119).",
-   "The company commits to complying with wage laws and to paying a living wage (Sustainability report, p. 119). In FY2024 average overtime per worker per month was 24.9 hours and the ratio of paid holidays taken was 80.0% (Sustainability report, p. 116). A goal of less than 2,000 total annual working hours on average is reported as achieved (Sustainability report, p. 116). No external verification, living wage results or supplier findings on wages and hours were found, so the score is not higher than 3 (Sustainability report, pp. 116, 119).",
-   "The report is a full integrated report, and the pages read show nothing on land rights, resettlement, indigenous peoples or free, prior and informed consent. No fuller document on this risk is named in the pages read.",
-   "The report is a full integrated report, and the pages read show nothing on the conduct of public or private security guards. No fuller document on this risk is named in the pages read.",
-   "Hazardous materials such as PCB and mercury are being replaced with alternatives or disposed of under safe handling standards (Sustainability report, p. 85). For FY2024 the company reports 323 t/year of listed chemical emissions to air, 22 t/year to water and 19,953 t/year of waste transferred off-site (Sustainability report, p. 85). Benzene emissions were 73 t/year against a target of 172 t/year or below (Sustainability report, p. 85). Disposal contractors are evaluated and inspected on site (Sustainability report, p. 85). No external verification or mercury quantities were found, so the score is not higher than 3 (Sustainability report, p. 85)."
-  ],
-  "src": [
-   [
-    "Nippon Steel Integrated Report 2026",
-    "https://www.nipponsteel.com/en/ir/library/annual_report/pdf/nsc_en_ir_2026_all.pdf",
-    "2026-09"
    ]
   ]
  },
@@ -19018,45 +18370,6 @@
   ]
  },
  {
-  "n": "Pernod Ricard",
-  "sector": "Food, Drink & Tobacco",
-  "reviewed": "2026-12-23",
-  "sc": [
-   1,
-   1,
-   3,
-   1,
-   3,
-   1,
-   1,
-   1,
-   null
-  ],
-  "notes": [
-   "The policy does not tolerate child labor and calls for a collaborative approach with suppliers and partners (Human rights policy, p. 9). Suppliers are required to prohibit it, and risk-based due diligence covers supply chain risks in general (Human rights policy, p. 14). Remediation is defined in a glossary (Human rights policy, p. 21). No process specific to child labor, audit findings or cases were found. Scored as a commitment because the due diligence described is general.",
-   "The policy prohibits forced labor, bonded labor, trafficking, recruitment debt and retention of documents (Human rights policy, p. 10). Supplier expectations include a ban on recruitment fees charged to workers, within a general risk-based due diligence approach (Human rights policy, p. 14). No process specific to forced labor, audit findings or cases were found.",
-   "The report shows a -55% change in lost time accident frequency rate since FY22 (Sustainability report, p. 80). It states an aim to tend towards zero lost time accidents (Sustainability report, p. 31). The policy commits to risk assessments, prevention measures and health and safety management systems (Human rights policy, p. 13). No recordable injury rate, remediation evidence or verification of this result was found, so the score is not 4.",
-   "The policy respects the right to organize and bargain collectively and expects suppliers to enable alternative representation where law restricts these rights (Human rights policy, p. 11). It commits to collective representation structures where applicable (Human rights policy, p. 13). No bargaining coverage, findings or cases were found.",
-   "The report shows 1.6% beside the aim to maintain gender pay equity (Sustainability report, p. 31). It reports 40% women in top management (Sustainability report, p. 80). The policy commits to non-discrimination and zero tolerance for harassment (Human rights policy, p. 13). Discrimination and harassment case counts and remediation evidence were not found in the pages read.",
-   "The policy expects wages that meet at least legal requirements and says compulsory overtime is not acceptable (Human rights policy, p. 10). Enhanced due diligence may apply where working time risks are heightened (Human rights policy, p. 10). No wage or working hours results, audit findings or living wage assessment were found.",
-   "The policy expects respect for land tenure and customary rights and recognizes free, prior and informed consent (Human rights policy, p. 12). It commits to environmental and social risk assessments in higher-risk contexts and to remediation where impacts are identified (Human rights policy, p. 16). These are stated as commitments, with no land cases, assessment results or consultations reported.",
-   "The policy expects security providers to act proportionately, with reference to the Voluntary Principles on Security and Human Rights (Human rights policy, p. 11). It expects selection, contract requirements, oversight and human rights training for providers where relevant (Human rights policy, p. 11). No training figures, assessments or incidents involving guards were found.",
-   "Not found in what was read. The policy mentions water pollution as a potential community impact (Human rights policy, p. 15). Nothing on mercury, persistent pollutants or hazardous waste was found. The pages read are not a full sustainability report, and the policy names the Universal Registration Document for annual disclosures on own workforce incidents (Human rights policy, p. 17)."
-  ],
-  "src": [
-   [
-    "Universal Registration Document 2025-2026",
-    "https://www.pernod-ricard.com/system/files/2026-09/PERNOD_RICARD_DEU_2025-2026_EN.pdf",
-    "2026-09"
-   ],
-   [
-    "Pernod%20Ricard_Global%20Human%20Rights%20Policy_FY26.pdf",
-    "https://www.pernod-ricard.com/system/files/2026-06/Pernod%20Ricard_Global%20Human%20Rights%20Policy_FY26.pdf",
-    "2026"
-   ]
-  ]
- },
- {
   "n": "Tenaris",
   "sector": "Materials",
   "reviewed": "2026-12-23",
@@ -19087,40 +18400,6 @@
     "Tenaris 2025 Annual Report (incl. Sustainability Statement)",
     "https://ir.tenaris.com/static-files/2408a2e7-23f9-4aae-aa00-ad40390a22b6",
     "2025"
-   ]
-  ]
- },
- {
-  "n": "Vingroup",
-  "sector": "Construction",
-  "reviewed": "2026-12-23",
-  "sc": [
-   1,
-   1,
-   3,
-   0,
-   2,
-   0,
-   1,
-   0,
-   3
-  ],
-  "notes": [
-   "The report states that the group strictly prohibits child labor (Sustainability report, p. 115). The GRI index lists the child labor disclosure (Sustainability report, p. 137). No due diligence process, audits or findings on child labor were found in the pages read. Scored as a policy only.",
-   "The report states that the group strictly prohibits forced labor (Sustainability report, p. 115). The GRI index lists the forced labor disclosure (Sustainability report, p. 137). No due diligence process, audits or findings on forced labor were found in the pages read. Scored as a policy only.",
-   "The VinFast Hai Phong plant held a certified occupational health and safety management system valid from June 11, 2023, to March 16, 2026 (Sustainability report, p. 111). That end date is before the review date, and no renewal was found in the pages read. Vinhomes holds a certification for building management and operation services valid from December 28, 2024, to December 27, 2027 (Sustainability report, p. 111). Scored for third-party certification. No injury rates, hours worked, remediation or safety targets were found in the pages read.",
-   "Freedom of association appears in the GRI index (Sustainability report, p. 137). No policy statement, process or coverage figure on unions or collective bargaining was found in the pages read. An index entry alone was not counted as a commitment.",
-   "The group prohibits workplace discrimination through the Code of Conduct of its companies, and every new employee receives training on diversity, equity, and inclusion (Sustainability report, p. 115). The report also states a commitment to equal pay (Sustainability report, p. 33). The GRI index lists incidents of discrimination and corrective actions (Sustainability report, p. 137). No case counts, audit results or corrective actions were found in the pages read.",
-   "The report gives general commitments to the national Labor Code and to labor standards (Sustainability report, p. 115). It also mentions protecting labor rights and equal pay (Sustainability report, p. 33). No policy, process or figure specific to wage levels or working hours was found in the pages read. The general statements were not counted for this risk.",
-   "The report states adherence to the United Nations Declaration on the Rights of Indigenous Peoples (Sustainability report, p. 115). The GRI index lists violations involving rights of indigenous peoples (Sustainability report, p. 137). No process or results on land acquisition, resettlement, eviction or consent were found in the pages read. Scored as a commitment only.",
-   "Nothing on the conduct of public or private security guards was found in the pages read from the sustainability report. No policy, training or incident data was found.",
-   "Total hazardous waste was 4,443 tons in 2024, against 3,034 in 2023 (Sustainability report, p. 86). Hazardous waste accounted for 2.3% of waste generated in 2024 (Sustainability report, p. 86). VinFast hazardous waste that cannot be recycled goes to licensed treatment contractors (Sustainability report, p. 87). Vinhomes urban areas have contracts with licensed companies for hazardous waste treatment (Sustainability report, p. 88). No verification of the waste data, remediation evidence or hazardous waste reduction target was found in the pages read. Nothing on mercury or persistent pollutants was found."
-  ],
-  "src": [
-   [
-    "2025 Sustainability Report",
-    "https://ircdn.vingroup.net/storage/Uploads/0_Quan%20he%20co%20dong/0_Vingroup_2026/T7/Vingroup_ESG%20Report%202025.pdf",
-    "2026-07"
    ]
   ]
  },
@@ -19710,55 +18989,6 @@
     "UCB Integrated Annual Report 2025 (includes CSRD Sustainability Statement)",
     "https://www.ucb.com/sites/default/files/2026-02/IAR_2025.pdf",
     "2026-02-26"
-   ]
-  ]
- },
- {
-  "n": "Adani Enterprises",
-  "sector": "Trading Companies",
-  "reviewed": "2026-12-23",
-  "sc": [
-   3,
-   3,
-   3,
-   2,
-   3,
-   3,
-   1,
-   0,
-   2
-  ],
-  "notes": [
-   "The report says human rights assessments cover own operations, joint ventures and first-tier suppliers with support from third-party experts, and child labor is among the indicators at business units and offices (Sustainability report, p. 16). It reports 100% coverage and Nil risks identified for own operations and suppliers (Sustainability report, p. 16). First-tier suppliers are noted as confirming compliance by acknowledging the supplier code, and the number of sites or suppliers assessed was not found (Sustainability report, p. 16). No child labor targets or remediation cases were found, so a higher score is not supported.",
-   "Forced labor is among the indicators assessed at business units and offices, within human rights assessments that extend to joint ventures and first-tier suppliers (Sustainability report, p. 16). The report gives 100% coverage and Nil risks identified for own operations and suppliers (Sustainability report, p. 16). The supplier code bars forced and bonded labor (Supplier code of conduct, p. 1). The number of sites or suppliers assessed, targets and remediation cases were not found.",
-   "The report states a safety assessment of 100% of units and offices, incident investigations and safety requirements in contractor agreements (Sustainability report, p. 19). Employee fatalities were 0 and contractor fatalities were 4 in FY 2025 (Sustainability report, p. 19). LTIFR in FY 2025 was 0.14 for employees and 0.13 for contractors (Sustainability report, p. 19). It mentions targets and external verification, but target values, verified results and remediation of the fatalities were not found (Sustainability report, p. 19).",
-   "The report says due diligence monitors freedom of association risks (Sustainability report, p. 15). It states that 100% of the workforce is covered by committees that serve as forums for collective bargaining (Sustainability report, p. 16). Freedom of association is not in the listed assessment indicators, and no findings or union coverage figures were found (Sustainability report, p. 16). Coverage alone does not support a higher score.",
-   "Sexual harassment and discrimination are among the assessed indicators, with 100% coverage and Nil risks identified for own operations (Sustainability report, p. 16). The report lists 1 under Discrimination & Harassment in its FY 2025 reporting on whistleblower breaches (Sustainability report, p. 22). It says pay data were verified by a third-party agency during the statutory audit (Sustainability report, p. 15). Targets on discrimination and the remedy for the reported case were not found.",
-   "Wages are among the indicators assessed at business units and offices, with 100% coverage and Nil risks identified for own operations and first-tier suppliers (Sustainability report, p. 16). The report says it pays above the minimum wage set by authorities and monitors overtime (Sustainability report, p. 14). No results on working hours, targets or remediation cases were found.",
-   "The report commits to respect community rights on land, livelihoods and cultural heritage (Sustainability report, p. 15). Its biodiversity policy mentions collaboration with indigenous communities (Sustainability report, p. 13). A process for land acquisition, resettlement or FPIC and any results were not found.",
-   "Nothing on the conduct of public or private security guards was found in the report, the policies or the supplier code, which were searched by keyword across their full text. No security training, assessment or incident reporting was found.",
-   "The report says e-waste such as batteries and damaged solar panels is returned to equipment makers for repair, refurbishment or material recovery (Sustainability report, p. 11). It states that hazardous waste and e-waste processes comply with statutory obligations (Sustainability report, p. 11). The waste table gives waste totals, but a clear hazardous waste figure was not found, and nothing on mercury or persistent pollutants was found (Sustainability report, p. 11)."
-  ],
-  "src": [
-   [
-    "Integrated Annual Report 2025-26",
-    "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Annual-Report/AEL-FY26.pdf",
-    "2026-05"
-   ],
-   [
-    "View Policy",
-    "https://www.adanienterprises.com/-/media/project/enterprises/investors/corporate-governance/polices/human-rights-policy.pdf",
-    "not dated"
-   ],
-   [
-    "Supplier Code of Conduct",
-    "https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/corporate-governance/polices/supplier-code-of-conduct.pdf",
-    "not dated"
-   ],
-   [
-    "Whistle Blower Policy",
-    "https://www.adanienterprises.com/-/media/project/enterprisesv1/investors/corporate-governance/polices/ael_whistle_blower_policy.pdf",
-    "not dated"
    ]
   ]
  },
@@ -20757,40 +19987,6 @@
   ]
  },
  {
-  "n": "Tokyo Gas",
-  "sector": "Oil & Gas Operations",
-  "reviewed": "2026-12-23",
-  "sc": [
-   3,
-   3,
-   2,
-   1,
-   3,
-   1,
-   1,
-   null,
-   2
-  ],
-  "notes": [
-   "The group has a human rights policy and lists child labor among its identified human rights issues (Sustainability report, p. 54). Sustainable Procurement Guidelines went to approximately 1,500 key business partners (Sustainability report, p. 55). In FY2024 about 1,000 companies answered a partner check on the guidelines, and no serious risks such as child labor or forced labor were identified (Sustainability report, p. 55). This rests on partner self-reporting, and no audits, verification or targets for this risk were found.",
-   "The group has a human rights policy and lists forced labor among its identified human rights issues (Sustainability report, p. 54). Sustainable Procurement Guidelines went to approximately 1,500 key business partners (Sustainability report, p. 55). In FY2024 about 1,000 companies answered a partner check on the guidelines, and no serious risks such as child labor or forced labor were identified (Sustainability report, p. 55). This rests on partner self-reporting, and no audits, verification or targets for this risk were found.",
-   "Occupational health and safety is a listed human rights issue (Sustainability report, p. 54). The FY2024 review covered management of labor accidents involving non-Japanese workers in domestic operations (Sustainability report, p. 55). Managers receive mental health training and younger employees get annual health consultations (Sustainability report, p. 59). No injury rates, fatalities, safety audit results or targets were found in the pages read.",
-   "Violations of freedom of association and collective bargaining are listed as a human rights issue under the group human rights framework (Sustainability report, p. 54). No specific process, union coverage figure or result for this risk was found.",
-   "The female manager ratio reached 12.0% and the gender pay gap has been gradually narrowing (Sustainability report, p. 58). Women's average annual salary relative to men's is charted on a non-consolidated basis, with values including 78.0 (Sustainability report, p. 58). Discrimination and harassment are a listed human rights issue (Sustainability report, p. 54). No harassment or discrimination case counts, third-party verification or remediation evidence were found.",
-   "Long working hours and wages are listed as a human rights issue (Sustainability report, p. 54). Management of technical intern trainees in domestic operations was reviewed in FY2023 (Sustainability report, p. 55). No process specific to wages or hours, and no working hour or wage compliance results, were found. Scored low because the review and grievance channel are not tied to this risk.",
-   "Land grabbing is listed as a human rights issue, and local communities are defined to include indigenous peoples and minorities (Sustainability report, p. 54). No process for resettlement or free, prior and informed consent and no results were found.",
-   "Not found in what was read. The integrated report summarizes sustainability topics and refers to a separate factbook for data (Sustainability report, p. 91). It lists local community suppression and involvement in armed conflict as human rights issues but says nothing on the conduct of public or private guards (Sustainability report, p. 54).",
-   "Industrial waste generation was 25,383 t in FY2024, with 20,998 t recycled and a recycling rate of 83% (Sustainability report, p. 91). Used gas pipes are recycled and wastewater management is listed among risk reduction actions (Sustainability report, p. 53). Not scored higher because the figures do not separate hazardous waste, and nothing on mercury or persistent pollutants was found."
-  ],
-  "src": [
-   [
-    "Tokyo Gas Group Integrated Report 2026",
-    "https://www.tokyo-gas.co.jp/en/IR/library/pdf/anual/26english.pdf",
-    "2026-10-05"
-   ]
-  ]
- },
- {
   "n": "Amrize",
   "sector": "Construction",
   "reviewed": "2026-12-23",
@@ -21645,40 +20841,6 @@
     "MCC 2025 ESG and Sustainability Report",
     "https://www.mcc.com.cn/mcc_en/diversifiedmcc/socialresponsibility/202604/W020260402518580804095.pdf",
     "2026-04-02"
-   ]
-  ]
- },
- {
-  "n": "TELUS",
-  "sector": "Telecommunications Services",
-  "reviewed": "2026-12-23",
-  "sc": [
-   2,
-   2,
-   3,
-   2,
-   3,
-   2,
-   2,
-   0,
-   null
-  ],
-  "notes": [
-   "Supplier audits through the Joint Alliance for CSR are run by an independent firm, cover child labor and are followed by corrective action plans (Sustainability report, p. 66). No audit count, child labor findings or cases were found in the pages read (Sustainability report, p. 66). The self-assessment figure is not an audit result and is not counted (Sustainability report, p. 66).",
-   "Joint Alliance for CSR audits by an independent firm cover forced labor, with corrective action plans followed until closure (Sustainability report, p. 66). No audit count, forced labor findings or cases were found in the pages read (Sustainability report, p. 66).",
-   "A hazard prevention program, training and a drilling audit that led to corrective actions are described (Sustainability report, p. 40). The report gives 62 recordable work-related injuries and a rate of 0.34 (Sustainability report, p. 78). Not scored 4 because verification of these injury figures and a quantified safety target were not shown (Sustainability report, pp. 40, 78).",
-   "The company states that it respects freedom of association and has union consultation committees under its collective agreements (Sustainability report, p. 52). Supplier audits also cover freedom of association (Sustainability report, p. 66). No coverage rate, findings or cases were found in the pages read (Sustainability report, pp. 52, 66).",
-   "A gender pay equity review for 2024 reports an overall average differential of 2.0% (Sustainability report, p. 43). Human rights cases are reported with 8 new and 7 closed (Sustainability report, p. 78). Not scored 4 because verified results on this topic were not shown (Sustainability report, pp. 43, 78).",
-   "Market pay reviews and salary range adjustments are described for team members outside collective agreements (Sustainability report, p. 43). Supplier audits cover working hours, wages and compensation (Sustainability report, p. 66). No wage or working hour findings were found in the pages read, and total payroll spend is not treated as a result on this risk (Sustainability report, pp. 43, 66).",
-   "The company commits to the UN Declaration on the Rights of Indigenous Peoples and describes collaboration with Indigenous governments on projects affecting their lands (Sustainability report, p. 14). Human rights risk mapping assigns this topic to a responsible unit (Sustainability report, p. 57). No results on land disputes, consent or violations were found in the pages read (Sustainability report, pp. 14, 57). A separate Indigenous Reconciliation and Connectivity Report is named for connectivity goals and is the next document to read (Sustainability report, p. 19).",
-   "The only item found is an index line on security personnel trained in human rights that points to other pages of this report (Sustainability report, p. 81). No policy, training or results on the conduct of guards were found in the pages read, and an index line alone is not counted (Sustainability report, p. 81).",
-   "Not found in what was read on mercury, persistent pollutants or hazardous waste."
-  ],
-  "src": [
-   [
-    "2025 Management's discussion and analysis",
-    "https://assets.ctfassets.net/fltupc9ltp8m/5XMfEtySOfXg9mh25TUeS/2b711837335ec72e214a6130cae20392/TELUS_2025_MD_A_and_Financial_Statements__EN.pdf",
-    "2026-02-12"
    ]
   ]
  },
@@ -22658,40 +21820,6 @@
     "TEPCO Integrated Report 2025",
     "https://www.tepco.co.jp/en/hd/about/ir/library/integratedreport/pdf/TP2025_en_web.pdf",
     "2025"
-   ]
-  ]
- },
- {
-  "n": "Anhui Conch Cement",
-  "sector": "Construction",
-  "reviewed": "2026-12-23",
-  "sc": [
-   2,
-   2,
-   3,
-   2,
-   2,
-   2,
-   0,
-   0,
-   3
-  ],
-  "notes": [
-   "The company prohibits child labor and screens and verifies age and identity at recruitment (Sustainability report, p. 44). It reports that no child labor incidents occurred in the reporting period (Sustainability report, p. 44). Illegal recruitment of child labor is named as a supplier risk, addressed through a Supplier Code of Conduct (Sustainability report, p. 54). No audit volume or audit results on child labor were found, so the bare statement of no incidents is not scored as a result with figures.",
-   "The company opposes all forms of forced labor and reports that no forced labor incidents occurred in the reporting period (Sustainability report, p. 44). It describes a human rights due diligence and risk assessment mechanism as preliminarily established (Sustainability report, p. 45). Forced labor is named as a supplier risk, addressed through a Supplier Code of Conduct (Sustainability report, p. 54). No audit volume or audit results on forced labor were found, so the bare statement of no incidents is not scored as a result with figures.",
-   "The injury rate per thousand employees was 0.958 and work-related fatalities of suppliers and contractors numbered 2 in 2024 (Sustainability report, p. 52). The indicator table, whose layout is broken in the extracted text, appears to show 5 persons under work-related fatalities for 2024 (Sustainability report, p. 64). Occupational health and safety management certification covers 130 subsidiaries, or 86% of the total (Sustainability report, p. 50). Safety targets are set and reported as achieved (Sustainability report, p. 52). No external assurance of the safety data or account of corrective actions after the fatalities was found, which keeps the score below the top level.",
-   "The company states support for freedom of association and collective negotiation, and its trade union inspected collective agreement signing at subsidiaries (Sustainability report, p. 45). The signing rate of collective agreements was 100% in 2024, covering all employees (Sustainability report, p. 45). Coverage alone is scored as a process. No findings or cases on freedom of association were found.",
-   "The company prohibits discrimination, conducts regular internal anti-discrimination inspections and offers feedback channels on discrimination and harassment (Sustainability report, p. 45). It compares pay data by gender and states there was no gender pay gap in the reporting period (Sustainability report, p. 45). No pay gap figures, inspection results or case counts were found, so the higher score is not given.",
-   "An online attendance system is used to monitor monthly working hours, daily overtime and work scheduling (Sustainability report, p. 44). The company states that it pays statutory social insurance and housing fund contributions for all employees (Sustainability report, p. 49). No results on overtime, wage findings or living wage assessment were found.",
-   "The report is a full environmental, social and governance report, and the pages show nothing on land rights, resettlement, indigenous peoples or consent. This is so although it describes new projects in Uzbekistan and Cambodia (Sustainability report, p. 7).",
-   "The report is a full environmental, social and governance report, and the pages show nothing on the conduct of public or private security guards.",
-   "The company generated 7,849 tonnes of hazardous waste in the reporting period and reports 100% compliant disposal (Sustainability report, p. 38). The comparable totals were 5,283 tonnes in 2023 and 7,849 tonnes in 2024 (Sustainability report, p. 63). A goal of 100% compliant disposal of hazardous waste is reported as completed (Sustainability report, p. 34). No external assurance or remediation evidence was found, and mercury is not addressed in the pages read, which keeps the score below the top level."
-  ],
-  "src": [
-   [
-    "2025 Annual Report",
-    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0413/2026041300560.pdf",
-    "2026-04-13"
    ]
   ]
  },

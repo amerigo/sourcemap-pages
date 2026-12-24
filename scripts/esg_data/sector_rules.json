@@ -116,7 +116,7 @@
   "Lindt & Sprungli": [
    true,
    true,
-   "The report gives 100% of cocoa products as traced from the farm to the first point of purchase (p. 64). Farms are mapped in its Farming Program, which covers 72.2% of cocoa volume (pp. 72, 98). It says more than 2,000 children received support after child labor was found (p. 96)."
+   "72.2% of cocoa volume came through the Farming Program in 2025, where all farms are mapped (pp. 72, 98). The report also gives 100% of cocoa products as traced from the farm to the first point of purchase (p. 64), without explaining the rest, so the condition rests on the 72.2%. It says more than 2,000 children received support after child labor was found (p. 96)."
   ],
   "Lululemon Athletica": [
    false,
@@ -398,6 +398,125 @@
    "src": [
     "https://ww.fashionnetwork.com/news/Italy-court-lifts-controls-on-lvmh-s-dior-italian-unit-over-labour-practices,1707533.html",
     "https://fashionunited.uk/news/business/milan-court-lifts-dior-italian-unit-judicial-administration/2025030380413"
+   ]
+  },
+  {
+   "n": "NAB - National Australia Bank",
+   "what": "Undertaking to pay A$127 million to 65,999 current and former staff who were underpaid. The bank admitted breaches and apologized",
+   "by": "Fair Work Ombudsman, Australia",
+   "date": "2026-11-12",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.bankingday.com/nab-makes-enforceable-undertaking-after-underpaying-workers-127ml",
+    "https://www.brokernews.com.au/news/breaking-news/nab-admits-136m-staff-underpayment-signs-fair-work-undertaking-290299.aspx"
+   ]
+  },
+  {
+   "n": "Ford Motor",
+   "what": "Settlement of $2.3 million over race and national origin harassment at the Buffalo stamping plant. Ford says it acted when the issues were raised",
+   "by": "US Equal Employment Opportunity Commission",
+   "date": "2026-09-02",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.detroitnews.com/story/business/autos/ford/2026/09/02/ford-settlement-equaly-employment-opportunity-commission-eeoc-race-harassment-national-origin/91579132007/",
+    "https://www.btpm.org/local/2026-09-02/ford-to-pay-2-3-million-to-settle-ethnic-harassment-charge-at-hamburg-plant"
+   ]
+  },
+  {
+   "n": "Repsol",
+   "what": "Order to raise 2025 pay by 3.31% at group companies in Spain, where the company had argued for 2.20%",
+   "by": "Supreme Court of Spain",
+   "date": "2026-11",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.lavozdepuertollano.es/web/contenido/comarca/el-tribunal-supremo-reconoce-el-derecho-de-la-plantilla-de-repsol-a-una-subida-salarial-del-3-31-en-2025-segun-ugt52569.html",
+    "https://www.lanzadigital.com/provincia/puertollano/ccoo-anuncia-que-el-tribunal-supremo-ha-ratificado-un-331-de-incremento-salarial-en-repsol-en-vez-del-220/"
+   ]
+  },
+  {
+   "n": "Repsol",
+   "what": "Order to pay full allowances to Repsol Química staff on reduced hours for family care",
+   "by": "Supreme Court of Spain",
+   "date": "2025-07-04",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://cecot.org/wp-content/uploads/2025/07/sts_3526_2025.pdf"
+   ]
+  },
+  {
+   "n": "Accenture",
+   "what": "Settlement of $25 million over alleged discrimination in US employment. No liability was determined, and the company says it complies with the law",
+   "by": "US Department of Justice",
+   "date": "2026-09-14",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.justice.gov/opa/pr/accenture-agrees-pay-25m-resolve-alleged-employment-discrimination-violations",
+    "https://www.hr-brew.com/stories/accenture-agrees-to-usd25-million-settlement-with-department-of-justice-over-its-diversity-efforts"
+   ]
+  },
+  {
+   "n": "Lockheed Martin",
+   "what": "Settlement of about $29.5 million over alleged race discrimination in ratings, bonuses, and pay. No liability was determined, and the company denies the allegations",
+   "by": "US Department of Justice and US Equal Employment Opportunity Commission",
+   "date": "2026-11-03",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.eeoc.gov/newsroom/lockheed-martin-agrees-pay-295-million-resolve-alleged-employment-discrimination",
+    "https://www.justice.gov/opa/pr/lockheed-martin-agrees-pay-295m-resolve-alleged-employment-discrimination-violations"
+   ]
+  },
+  {
+   "n": "Hanwha Aerospace",
+   "what": "Special inspection with 473 safety violations at Daejeon, after an explosion on June 1, 2026 killed five workers. The company says it will correct every point",
+   "by": "Ministry of Employment and Labor, South Korea",
+   "date": "2026-10-01",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.khan.co.kr/article/202610011350001/",
+    "https://www.labortoday.co.kr/news/articleView.html?idxno=237036"
+   ]
+  },
+  {
+   "n": "TotalEnergies",
+   "what": "Conviction of TotalEnergies Raffinage France for involuntary manslaughter after a contractor's worker fell to his death in 2019, with a fine of 250,000 euros. The company had sought acquittal",
+   "by": "Criminal court of Le Havre",
+   "date": "2026-02-19",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.tendanceouest.com/actualite-436579-gonfreville-l-orcher-chute-mortelle-a-la-raffinerie-totalenergies-reconnu-coupable-250-000-d-amende-pour-homicide-involontaire",
+    "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/une-filiale-de-totalenergies-condamnee-a-une-amende-de-250-000-euros-apres-la-chute-mortelle-d-un-travailleur-dans-une-raffinerie-de-gonfreville-l-orcher-pres-du-havre-3302214.html"
+   ]
+  },
+  {
+   "n": "SK",
+   "what": "SK Multi Utility fined over the death of a contract worker in Ulsan in 2022",
+   "by": "Ulsan District Court",
+   "date": "2025-03-06",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.hankyung.com/article/2026082776911",
+    "https://www.labortoday.co.kr/news/articleView.html?idxno=226685"
+   ]
+  },
+  {
+   "n": "S.F. Holding",
+   "what": "Kerry Distribution Services (Hong Kong), a group company, fined over the death of a delivery worker in 2023",
+   "by": "Kwun Tong Magistrates' Courts",
+   "date": "2025-01-09",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.info.gov.hk/gia/general/202501/09/P2025010900337.htm",
+    "https://www.kln.com/media/0qvhibdv/e_00636ar_20250429_web.pdf"
    ]
   }
  ],
