@@ -177,8 +177,8 @@ BODY = r"""
       <ul>
         <li>A labor finding limits the grade to a B in every vertical while it is under appeal or for two years after the decision, unless the company's own report names it and says what was fixed.</li>
         <li>Forced labor and child labor count at any size. Other findings count when they cover 100 workers or more, cost 1 million US dollars or more, or concern a practice across sites. A worker's death counts at any size when a court or agency finds the company at fault. Settlements on discrimination count the same way as other settlements. A case of one person is shown and does not limit the grade.</li>
-        <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations, news reports, and lawsuits without a decision do not.</li>
-        <li>Findings were searched for <span id="n-searched">94</span> companies, mostly in luxury, apparel, food, and retail. The search of all companies with an A is under way. For other companies, no finding shown means that no search was made.</li>
+        <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations, news reports, and lawsuits without a decision do not. A pending lawsuit on child labor, forced labor, or trafficking is shown on the card with the company's answer.</li>
+        <li>Findings were searched for <span id="n-searched">94</span> companies, mostly in luxury, apparel, food, and retail. Every company with an A was also searched, with one or two searches each. For other companies, no finding shown means that no search was made.</li>
       </ul>
       <h3>Customers</h3>
       <p>Some companies rated here are or have been Sourcemap customers. The same rules apply to all, and only public documents are used.</p>
@@ -194,7 +194,7 @@ BODY = r"""
         <li>A topic found means that the report mentions it. It is not a score and does not judge performance. A topic not found may be covered in another document.</li>
       </ul>
       <h3>Labor and human rights reviews</h3>
-      <p>For <span id="n-labor">944</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
+      <p>For <span id="n-labor">1,457</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
       <ul>
         <li>1 is a policy. 2 is a process for the risk. 3 is a result with figures for that risk. 4 adds verified results, remediation, and targets.</li>
         <li>A general supplier audit figure scores 3 only when the document says the audits cover that risk. Union coverage alone scores 2. A statement that no cases were found is not a result by itself. Between two scores, the lower one is given.</li>
