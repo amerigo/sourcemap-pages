@@ -50,6 +50,7 @@ One entry per vertical: `{"Automotive": {"forbes": ["Consumer Durables"]}}`. `fo
 The rules that act on a grade after the quartile is set. The page applies them in this order: quartile, at least a C, at most a B.
 
 - `high_bar`: the verticals where an A needs two conditions.
+- `also_high_bar`: companies in other verticals that need the same two conditions.
 - `conditions`: per company, `[traceability met, labor problems disclosed, reason]`. A company in a `high_bar` vertical without an entry gets at most a B, and the page says that the conditions have not been checked yet.
 - `findings`: court and agency findings on labor. `caps` is true when the finding limits the grade to a B. The limit ends by itself two years after `date`, unless `status` says it is under appeal. Give the end of a case with its start, and never name a private person.
 - `findings_searched`: the number of companies searched for findings.

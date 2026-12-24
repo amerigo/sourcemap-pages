@@ -513,7 +513,7 @@ table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; bord
       </ul>
       <h3>High-risk verticals</h3>
       <ul>
-        <li>Luxury and jewelry, apparel and footwear, food, drink and tobacco, and food markets have a higher bar. An A needs two conditions in the company's own documents. A company that misses one gets at most a B, and the A does not pass to the next company.</li>
+        <li>Luxury and jewelry, apparel and footwear, food, drink and tobacco, and food markets have a higher bar. It also applies to Marks &amp; Spencer, a retailer with large food sales. An A needs two conditions in the company's own documents. A company that misses one gets at most a B, and the A does not pass to the next company.</li>
         <li>The first condition is a measured share of a main material traced to a named point, such as a farm, mine, mill, slaughterhouse, or tannery. A country or a tier is not a named point.</li>
         <li>The second condition is a finding of forced labor, child labor, or a wage violation in the supply chain, with a number or a case, and the action taken.</li>
         <li>A company that meets both gets at least a C.</li>
@@ -528,7 +528,7 @@ table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; bord
       <ul>
         <li>A labor finding limits the grade to a B in every vertical while it is under appeal or for two years after the decision, unless the company's own report names it and says what was fixed.</li>
         <li>Forced labor and child labor count at any size. Other findings count when they cover 100 workers or more, cost 1 million US dollars or more, or concern a practice across sites. A case of one person is shown and does not limit the grade.</li>
-        <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations and news reports alone do not.</li>
+        <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations, news reports, and lawsuits without a decision do not.</li>
         <li>Findings were searched for <span id="n-searched">94</span> companies, mostly in luxury, apparel, food, and retail. For other companies, no finding shown means that no search was made.</li>
       </ul>
       <h3>Customers</h3>
@@ -764,8 +764,8 @@ const counts = (f) => {
 function grade(c, high) {
   c.g = c.q; c.why = [];
   const both = c.cond && c.cond[0] && c.cond[1];
-  if (high && both && c.g === 3) { c.g = 2; c.why.push("Raised to a C: both conditions for this vertical are met."); }
-  if (high && !both && c.g === 0) { c.g = 1; c.why.push(c.cond ? "Limited to a B: an A in this vertical needs both conditions below." : "Limited to a B: the two conditions for an A in this vertical have not been checked yet for this company."); }
+  if (high && both && c.g === 3) { c.g = 2; c.why.push("Raised to a C: both conditions below are met."); }
+  if (high && !both && c.g === 0) { c.g = 1; c.why.push(c.cond ? "Limited to a B: an A needs both conditions below." : "Limited to a B: the two conditions for an A in this vertical have not been checked yet for this company."); }
   if ((c.find || []).some(counts)) {
     if (c.g === 0) { c.g = 1; c.why.push("Limited to a B: a court or agency finding on labor counts."); }
     else if (c.q === 0) c.why.push("A court or agency finding on labor also limits this company to a B.");
@@ -791,7 +791,7 @@ function prepare(data) {
       // Companies with the same average share the higher quartile.
       const pct = 100 * (below + peers.filter((p) => p.avg <= c.avg).length - 1) / (below + peers.length);
       c.q = pct >= 75 ? 0 : pct >= 50 ? 1 : pct >= 25 ? 2 : 3;
-      grade(c, (data.high_bar || []).includes(v));
+      grade(c, (data.high_bar || []).includes(v) || (data.also_high_bar || []).includes(c.n));
     }
   }
   for (const v of new Set(scored.map((c) => c.vertical))) {

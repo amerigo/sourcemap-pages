@@ -116,7 +116,7 @@
   "Lindt & Sprungli": [
    true,
    true,
-   "Cocoa to the farm; more than 2,000 children found in child labor and supported."
+   "The report gives 100% of cocoa products as traced from the farm to the first point of purchase (p. 64). Farms are mapped in its Farming Program, which covers 72.2% of cocoa volume (pp. 72, 98). It says more than 2,000 children received support after child labor was found (p. 96)."
   ],
   "Lululemon Athletica": [
    false,
@@ -127,6 +127,11 @@
    true,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Marks & Spencer": [
+   true,
+   false,
+   "No supply chain labor findings disclosed."
   ],
   "Moncler": [
    true,
@@ -412,6 +417,21 @@
     "The report is marked as a draft on the company's website.",
     ""
    ]
+  ],
+  "Lindt & Sprungli": [
+   [
+    "Pending lawsuit: on May 8, 2026, International Rights Advocates sued two Lindt companies in Washington, D.C., alleging that they mislead consumers about child labor in their cocoa supply chain. The case moved to federal court on July 21, 2026 (1:26-cv-02569). Lindt denies the allegations. No ruling was found as of December 24, 2026. A lawsuit without a decision does not change the grade.",
+    "https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv02569/294690"
+   ]
+  ],
+  "Marks & Spencer": [
+   [
+    "Marks & Spencer is compared with retailers. The conditions for food companies also apply to it, because food is a large part of its sales.",
+    ""
+   ]
   ]
- }
+ },
+ "also_high_bar": [
+  "Marks & Spencer"
+ ]
 }

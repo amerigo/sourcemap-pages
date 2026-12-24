@@ -298,7 +298,7 @@ def main():
         topics=topics, register=reg_count, total=total, labor=len(labor),
         updated=max(c["reviewed"] for c in kept), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=DIMS, scale=SCALE, list="Forbes Global 2000, 2026",
-        high_bar=rules["high_bar"], searched=rules["findings_searched"],
+        high_bar=rules["high_bar"], also_high_bar=rules["also_high_bar"], searched=rules["findings_searched"],
         no_traceability=sorted(v for v, d in verticals.items() if d.get("traceability") is False),
         scored=[{k: v for k, v in c.items() if k != "country"} for c in kept], queued=queued,
         restricted=[{k: v for k, v in c.items() if k != "country"} for c in restricted],
