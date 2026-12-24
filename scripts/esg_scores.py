@@ -128,7 +128,7 @@ def check(c):
     assert len(c["sc"]) == 8 and len(c["notes"]) == 8, c["n"]
     assert all(s is None or (isinstance(s, int) and 0 <= s <= 4) for s in c["sc"]), c["n"]
     assert all(isinstance(t, str) and t.strip() for t in c["notes"]), c["n"]
-    assert c["src"] and all(len(x) == 3 and x[1].startswith("https://") for x in c["src"]), c["n"]
+    assert c["src"] and all(len(x) == 3 and x[1].startswith(("https://", "http://")) for x in c["src"]), c["n"]
     assert "|" not in c["n"], c["n"]
 
 
@@ -186,7 +186,7 @@ def add_topics(kept):
         url = re.sub(r"^https?://web\.archive\.org/web/\d+(id_|if_)?/", "", v["url"]).replace("http://", "https://")
         # [topic index, page, page, ...]. Files without pages list the topic alone.
         c["tp"] = [[ids.index(i)] + (p if v["pages"] else []) for i, p in v["hit"].items()]
-        if url not in [s[1] for s in c["src"]] and url.startswith("https://"):
+        if url not in [s[1] for s in c["src"]] and url.startswith("https://") and not third_party({"src": [["", url, ""]]}):
             c["tu"] = url
         n += 1
     print(n, "scorecards with a topic search")
@@ -199,7 +199,7 @@ def build_labor(names, folder, listed):
         if plain(c["n"]) in listed:
             continue
         assert len(c["sc"]) == len(c["notes"]) == 9, c["n"]
-        out[c["n"]] = [c["reviewed"], c["sc"], c["notes"], [s for s in c["src"] if s[1].startswith("https://")]]
+        out[c["n"]] = [c["reviewed"], c["sc"], c["notes"], [s for s in c["src"] if s[1].startswith(("https://", "http://"))]]
     write(folder / "labor.json", dict(topics=LABOR_TOPICS, reviews=out))
     print(len(out), "labor reviews,", sum(n in names for n in out), "on a scorecard")
     return out
@@ -235,6 +235,25 @@ def build_register(names, folder, labor):
     print(len(rows), "register companies,", len(parents), "parents,", len(linked), "linked to a scorecard", tally)
     same = {plain(x[0]) for x in rows} & {plain(n) for n in names}
     return linked, len(rows), len(rows) + len(names) - len(same)
+
+
+def add_rules(kept, verticals):
+    """Adds the two conditions for an A, the court and agency findings, and company notes to each scorecard."""
+    rules = load("sector_rules.json")
+    by = {c["n"]: c for c in kept}
+    assert set(rules["high_bar"]) <= set(verticals)
+    for n, c in rules["conditions"].items():
+        assert len(c) == 3, n
+        if n in by:
+            by[n]["cond"] = c
+    for f in rules["findings"]:
+        assert f["src"] and all(u.startswith("https://") for u in f["src"]) and re.fullmatch(r"\d{4}-\d{2}(-\d{2})?", f["date"]), f["n"]
+        if f["n"] in by:
+            by[f["n"]].setdefault("find", []).append({k: v for k, v in f.items() if k != "n"})
+    for n, v in rules["company_notes"].items():
+        if n in by:
+            by[n]["say"] = v
+    return rules
 
 
 def write(path, obj):
@@ -273,11 +292,13 @@ def main():
             c["fr"] = 1  # scored from searched passages only: no grade until the full report is read
         if c["n"] in labor:
             c["lr"] = 1
+    rules = add_rules(kept, verticals)
     linked, reg_count, total = build_register(names | {c["n"] for c in restricted}, folder, labor)
     out = dict(
         topics=topics, register=reg_count, total=total, labor=len(labor),
         updated=max(c["reviewed"] for c in kept), min_dims=MIN_DIMS, min_peers=MIN_PEERS,
         dims=DIMS, scale=SCALE, list="Forbes Global 2000, 2026",
+        high_bar=rules["high_bar"], searched=rules["findings_searched"],
         no_traceability=sorted(v for v, d in verticals.items() if d.get("traceability") is False),
         scored=[{k: v for k, v in c.items() if k != "country"} for c in kept], queued=queued,
         restricted=[{k: v for k, v in c.items() if k != "country"} for c in restricted],

@@ -2,6 +2,9 @@
  "Aerospace & Defense": {
   "forbes": []
  },
+ "Apparel & Footwear": {
+  "forbes": []
+ },
  "Auto Parts": {
   "forbes": [
    "Consumer Durables"
@@ -69,6 +72,9 @@
    "Banking and Financial Services"
   ],
   "traceability": false
+ },
+ "Luxury & Jewelry": {
+  "forbes": []
  },
  "Materials": {
   "forbes": []
