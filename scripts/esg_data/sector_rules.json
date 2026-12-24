@@ -13,40 +13,130 @@
    true,
    ""
   ],
+  "Aeon": [
+   false,
+   true,
+   "The report gives no percentage of any material traced to a farm, mill, vessel or other named point. Traceability appears only as one label in a chart of actions (p. 46). The rest is certified product counts (MSC, ASC, fair trade) and a count of 21 company-run farms (p. 22), without the share of produce they supply."
+  ],
+  "Ag Anadolu Grubu Holding Anonim Sirketi": [
+   false,
+   false,
+   "The report gives no percentage of a material traced to a farm. It describes contract buying of barley (107,000 tons, p. 38) and pulses bought directly from more than 500 farmers (p. 37), without the share of the total. Full traceability is a goal for 2030 and 2035 (p. 35). The report counts suppliers with negative social impacts, 50 at Migros and 27 at CCI, all with agreed correction plans (p. 35). It does not say whether child labor, forced labor or wages were involved."
+  ],
+  "Ajinomoto": [
+   true,
+   true,
+   "In fiscal 2025, 85% of sugarcane was traced to the sugar mill, across six Group companies that make up over 90% of the Group's procurement (p. 84). Sugarcane is an ingredient of AJI-NO-MOTO, the company's best-known product (p. 74). Visits to work sites showed that migrant workers in the Group's own companies in Japan had paid recruitment costs in their home countries, and the Group paid these costs back (p. 111). A separate report counts 77 workers at one Group company, repaid from September to December 2025 (another company document, p. 4)."
+  ],
+  "Altria Group": [
+   false,
+   false,
+   "Tobacco is bought from about 875 directly contracted growers and from other suppliers (p. 13), but no document read gives the share of the tobacco that comes from contracted farms. The 100% figure is grower participation in a certification program (p. 30), which is certification and not a percentage of tobacco traced. The report says that 16 contracted growers missed certification in 2025 and that 11 were removed from the supply chain (p. 30). It does not say that forced labor, child labor or wages were the reason, and the company's grower web page cites missing documents and crop failure."
+  ],
+  "Anheuser-Busch InBev": [
+   false,
+   false,
+   "The report counts more than 20,500 direct farmers and says that 100% of them are skilled, connected and financially empowered (p. 47, p. 185). That is a share of farmers, not of barley or another crop, and no share of any crop bought directly or traced to farms is given. Forced and child labor appear only as risks and as policy topics. The company checks high-risk suppliers with the SMETA audit method (p. 184), but it publishes no findings, numbers or cases, and no repair."
+  ],
   "Anta Sports Products": [
    false,
    true,
    "Nearly 100% of leather is traced, but to a country only."
+  ],
+  "Arca Continental": [
+   false,
+   false,
+   "Origin traceability for sugar is described through the mills the company owns or holds a stake in, but no share of its sugar is given (p. 85). The one percentage for raw materials, 39.51%, is for international certification, not tracing (p. 86). No labor finding is reported. A human rights due diligence process was carried out to identify potential and actual impacts, but the report does not say what it found (p. 93). Supplier assessments and 92 improvement plans are totals without a labor topic (p. 80)."
   ],
   "Archer Daniels Midland": [
    true,
    true,
    "South American soy to the farm; two recruitment fee cases and the action."
   ],
+  "Asahi Group Holdings": [
+   false,
+   true,
+   "No percentage of any raw material traced is given. Traceability of all agricultural raw materials is a goal for 2050 (p. 57). The figures reported concern certification, such as credits for 75% of palm oil at one subsidiary (p. 58), or purchases of about 75,000 tons of barley from growers in Australia with no share of the total (p. 59)."
+  ],
+  "BIM Birlesik Magazalar": [
+   false,
+   false,
+   "The only figure is that products traceable throughout the supply chain make up 5.49% of revenue (p. 34, p. 110). The report names neither the products nor the point they are traced to. The company ended work with 9 suppliers after 1,074 audits, but because of quality standards and expectations (p. 39). No finding of child labor, forced labor or wages is named."
+  ],
   "Barry Callebaut": [
    true,
    true,
    "97.6% of cocoa farmers mapped; 15,271 child labor cases and the action."
+  ],
+  "British American Tobacco": [
+   false,
+   true,
+   "The report never gives a percentage of tobacco traced to farms. It says that its farm assessment covers directly contracted farmers and those of third-party suppliers, together over 94% of tobacco bought by volume in 2025 (p. 123), which is a coverage figure, and the number of farmers behind third-party suppliers is only an estimate (p. 117). The one traced figure, 99.99%, is for wood used in curing, traced to verified deforestation-free sources that need be known only to a sub-national area (p. 100, p. 165)."
   ],
   "Brunello Cucinelli": [
    false,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
   ],
+  "Bunge Global": [
+   false,
+   false,
+   "In 2025 Bunge traced 100% of soy to farm, direct and indirect, but only in priority regions of Brazil, Argentina and Paraguay (p. 53). The report does not say what share of its total soy these regions make up, and gives no farm figure for soy from elsewhere. It also traced 96% of its palm oil worldwide to plantation (p. 57), but does not show palm oil as one of its three largest materials. The report counts 48 farms in Brazil blocked under modern slave labor legislation as of December 31, 2025 (p. 55). It does not say that these farms were in Bunge's supply chain or describe any case, so this may be a screening list and not a finding at suppliers. It gives no other forced labor, child labor or wage finding, and none is in the Modern Slavery Statement pages read (another company document, p. 8 to p. 12)."
+  ],
   "CP All": [
    false,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Carlsberg": [
+   false,
+   false,
+   "No current percentage of barley, malt or another main material is given as traced to a farm or other named point. The closest passage is a promise for one beer in France, 1664 Blonde, whose barley malt is to be 100% traceable from 2026 (p. 72). The other percentages are for regenerative (2%) or sustainably sourced (5%) raw materials, and the regenerative figure includes mass balance volumes (p. 73). The Human Rights Report names wages (175 findings) and freely chosen employment (90 findings, a small number of them about recruitment, including fees paid by workers) from 378 supplier audits in 2024 and 2025 (another company document, p. 8). It says what is done in general, corrective action plans with completion verified by independent auditors, but gives no result for these findings: no fees repaid, no wages corrected and no number of findings closed."
   ],
   "Chow Tai Fook Jewellery": [
    false,
    false,
    "Traced only to country or region; labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
   ],
+  "Coca-Cola": [
+   false,
+   false,
+   "The document on file covers only water, packaging and emissions (p. 2). A full search found nothing on the tracing of sugar, juice, coffee or any other ingredient. A full search of the document on file found nothing on forced labor, child labor or wages. The company's website refused access, so its human rights documents could not be read."
+  ],
+  "Coca-Cola Europacific Partners": [
+   false,
+   false,
+   "The report gives shares of sugar, paper and coffee bought from suppliers that comply with its farming principles, for example 87.8% of sugar in 2025, but compliance is shown through certificates such as Bonsucro and supplier declarations (p. 246, p. 270). No percentage is traced to a named farm, mill or other point. The report names no finding of forced labor, child labor or wage violations. It says that no severe human rights issues connected to its own workforce were reported (p. 250), and gives 22 discrimination incidents, which are not one of the three topics. It gives no labor findings at suppliers."
+  ],
+  "Coles Group": [
+   false,
+   true,
+   "No document gives a percentage of a main product traced to a named point. The figure that all own-brand fresh meat, milk and eggs and more than 97.5% of fresh produce come from Australia names a country, not a farm (another company document, p. 20). For beef, the company says that whole-of-life traceability is not within its control (another company document, p. 18)."
+  ],
+  "Constellation Brands": [
+   false,
+   false,
+   "The report gives no origin or traceability information for barley, corn, grapes or other ingredients. The only traceability passage about materials is a supplier code rule on tin, tantalum, tungsten and gold, which are not ingredients (another company document, p. 5). No findings are reported. The report leaves the supplier audit conformance metric without a figure (p. 43), and the supply chain statement lists only policies and a right to audit (another company document, p. 1)."
+  ],
+  "Corteva": [
+   false,
+   false,
+   "Corteva sells seed and crop protection products and buys thousands of raw materials (p. 8). The report gives no percentage of seed, active ingredients or any other material traced to a farm, factory or other point. Its use of the word traceability is about emissions data (p. 25). The report states a policy against child labor and forced labor and describes supplier checks (p. 61), but gives no finding on child labor, forced labor or wages. The 43 confirmed cases it reports are discrimination, harassment and retaliation (p. 48). The company's statement on child and forced labor holds rules only."
+  ],
   "Danone": [
    false,
    true,
    "Palm oil only, not a main material."
+  ],
+  "Deckers Outdoor": [
+   true,
+   false,
+   "The closest passage says six of 51 new Tier 2 suppliers failed the first check for zero tolerance findings including minimum wage violations or fire safety concerns, and three were approved after repair (p. 121). It does not say how many were wage cases, and these suppliers were not yet approved for production. The report shows zero forced labor and zero child labor findings, and only a few older procedural findings listed as remediated (p. 119). The answer was close and the stricter one was chosen."
+  ],
+  "Diageo": [
+   false,
+   true,
+   "The company says that it works with suppliers to trace priority crops toward farm level, but gives no percentage (modern slavery statement, p. 11). The figures for sourcing are more than 92% of raw material volume from in-country suppliers in six countries and more than 75% in Africa (p. 23), and a country is not a named point."
   ],
   "Ermenegildo Zegna": [
    false,
@@ -58,6 +148,26 @@
    true,
    ""
   ],
+  "Femsa": [
+   false,
+   false,
+   "No percentage of any material traced to a named point was found. The closest figure is 83% of purchases from local suppliers (p. 89), and local sourcing is not traceability; the coffee farmer program reports people trained, not coffee traced (p. 88 and p. 111). The report gives a total of 9,890 ethics line reports, 42% of closed ones substantiated, by broad groups such as People, Finance and Operations (p. 127). It names forced labor, child labor and pay only as policy commitments and risks (p. 156)."
+  ],
+  "First Pacific": [
+   true,
+   false,
+   "The report records zero cases of forced labor and child labor at the company and its subsidiaries in 2025 (p. 63). It describes day care centers and age checks as prevention (p. 64, p. 65), not a finding and its remedy."
+  ],
+  "Foshan Haitian Flavouring and Food": [
+   false,
+   false,
+   "The report traces oysters: 100% to the processing plant, and 64.78% of seafood to the farm (p. 70). The main materials it names are soybeans, wheat, sugar, salt and packaging (p. 12), and for core materials it gives only origin to county level, without a percentage (p. 68). The report says that no child labor or forced labor occurred in 2025 (p. 58). It counts 9 labor disputes without giving their subject or outcome (p. 86). Six core suppliers passed audits after correction, but the problems are not named (p. 70)."
+  ],
+  "Gap, Inc.": [
+   false,
+   true,
+   "Gap counts garments, not a share: it traced preferred fibers in 165 million garments in 2025 (p. 19), with no percentage of cotton or polyester and no named point such as a farm or gin. The 100% for cotton is a share from more sustainable sources, which are mostly certification programs (p. 19, p. 51), and that is not traced."
+  ],
   "General Mills": [
    false,
    false,
@@ -68,25 +178,60 @@
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
   ],
+  "Grupo Bimbo": [
+   false,
+   false,
+   "The company traced 96% of its direct palm oil to the mill and 52% to the plantation in the 2025 exercise, which uses 2024 volumes (p. 127, p. 129; another company document, p. 1-2). Palm oil is not a main material: the company names wheat, corn, potatoes and sugar as its key ingredients (p. 111), and gives no traced percentage for any of them. The reports name no finding of forced labor, child labor or wages with a number or a case. The company says it found no high-risk issues in its own operations (p. 124), and a review of one palm oil producer in Guatemala found labor gaps that are not described (another company document, p. 12)."
+  ],
   "H&M - Hennes & Mauritz": [
    false,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Heineken": [
+   false,
+   false,
+   "The report says 78% of its barley and 90% of its hops were sustainably sourced in 2025 (p. 24). That means certified under a farm sustainability scheme and confirmed by suppliers (p. 243), not traced to a named farm or malt house. Its Traceability standard is about blocking and recalling products (p. 44). The report says no severe human rights cases were reported in the value chain (p. 212) or among its own workers (p. 206), the two topics being child labor and forced labor (p. 247). It counts 57 social and human rights complaints without naming a topic, and says audit findings on contract workers will be shared with suppliers, without giving them (p. 214)."
   ],
   "Hermès International": [
    false,
    true,
    ""
   ],
+  "ITC": [
+   true,
+   false,
+   "No finding of forced labor, child labor or wage violations is given with a number or a case. The report describes human rights checks in the leaf tobacco supply chain without results (p. 75), and the 2026 business responsibility report shows zero complaints on child labor, forced labor and wages (another company document, p. 33). The 19 suppliers with substantial actual or potential negative impacts are a total with no labor topic (p. 141)."
+  ],
   "Inditex": [
    false,
    true,
    ""
   ],
+  "Inner Mongolia Yili": [
+   true,
+   false,
+   "The report counts 131 Sedex audits and 315 issues closed (p. 54) but does not say what the issues were. The 73 suppliers removed are reported under supplier integrity and fraud (p. 54). Forced labor, child labor and wages appear only as rules for its own staff (p. 60)."
+  ],
+  "International Flavors & Fragrances": [
+   true,
+   false,
+   "No finding of forced labor, child labor or wage violations is given with a number or a case. The reports describe risk assessments and say that child labor is widespread in farm supply chains in general (p. 51; another company document, p. 10). The closest finding is limited gaps to a living wage among its own employees in a small number of countries, with no number and with a fix still to come (another company document, p. 11)."
+  ],
+  "Itochu": [
+   false,
+   false,
+   "All palm oil handled, 376,000 tons in 2025, was traceable to the mills (p. 203), which is a measured figure to a named point. The reports do not show that palm oil is one of the three largest materials of this general trading company, which also trades metals, fuels, grain, pulp and textiles. The reports say that no violations or serious negative impacts were found: in the factory audit in Thailand (p. 195), in the palm oil review of 89 suppliers (p. 203) and in the 2025 review of 56 machinery partners (another company document, p. 2). The supplier survey rechecked 39 companies and asked for no corrective action (p. 196)."
+  ],
   "J Sainsbury": [
    false,
    false,
    "No supply chain labor findings disclosed."
+  ],
+  "JBS": [
+   false,
+   false,
+   "In 2025 about 99% of the cattle processed by Friboi, the company's beef business in Brazil, were enrolled in its Transparent Livestock Platform (p. 37). Being enrolled is not the same as being traced: the report does not say what share of cattle has a known birth or rearing farm, and it gives no figure for beef outside Brazil or for chicken and pork. JBS says it screens 100% of direct suppliers in Brazil for labor compliance and blocks any with a link to child or slave-like labor (p. 35), but does not say how many were found or blocked. Its ethics line gives 9,495 cases by broad category (p. 54, p. 55), with no forced labor, child labor or wage finding."
   ],
   "Kering": [
    true,
@@ -103,10 +248,20 @@
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
   ],
+  "Kirin Holdings": [
+   false,
+   false,
+   "No document gives a percentage of a material traced to a named point. The closest figure is that audits were completed at 12 of about 100 tea plantations by September 2026 (another company document, p. 11), which is audit progress and not a traced share. The palm oil figure of 100% rests on RSPO mass balance and credits (p. 19). The company reports zero cases of child labor and forced labor at suppliers (p. 50). Its 2024 supplier checks found points to improve on wage management and employment contracts, and it says the improvements were completed, but it gives no number and no identifiable case (another company document, p. 10)."
+  ],
   "Kraft Heinz Company": [
    false,
    false,
    "No supply chain labor findings disclosed."
+  ],
+  "Kweichow Moutai": [
+   false,
+   false,
+   "The report describes certified planting bases for sorghum and wheat, about 104,000 hectares with organic certification (p. 38). It gives no percentage of sorghum or wheat traced to a farm or base, and a certified area is not traceability. The report says that forced labor and child labor are prohibited (p. 66) and that supplier issues found in 95 on-site inspections were corrected (p. 28). It names no labor finding, number or case. The seven suppliers placed on a blacklist broke anti-corruption rules, not labor rules (p. 20)."
   ],
   "LVMH": [
    false,
@@ -116,12 +271,17 @@
   "Lindt & Sprungli": [
    true,
    true,
-   "72.2% of cocoa volume came through the Farming Program in 2025, where all farms are mapped (pp. 72, 98). The report also gives 100% of cocoa products as traced from the farm to the first point of purchase (p. 64), without explaining the rest, so the condition rests on the 72.2%. It says more than 2,000 children received support after child labor was found (p. 96)."
+   "72.2% of cocoa volume came through the Farming Program in 2025, where farms are mapped (pp. 72, 98). Lindt also reports 100% first mile traceability, which allows mixing after the first point of purchase (pp. 64, 254). More than 2,000 children in the program received remediation support in 2024/25 (p. 96)."
   ],
   "Lululemon Athletica": [
    false,
    false,
    "No supply chain labor findings disclosed."
+  ],
+  "Luzhou Lao Jiao": [
+   false,
+   false,
+   "The report gives no percentage of sorghum or any other material traced to a farm. It describes organic sorghum bases in more than ten townships of Luzhou (p. 39) and a digital farm system that records planting (p. 26), but not what share of the sorghum comes from them. The report says that no child labor, forced labor or discrimination occurred in 2025 (p. 48). The 27 problems found in on-site supplier checks concern production quality (p. 39), and no labor finding is described."
   ],
   "MBRF Global Foods Company": [
    true,
@@ -132,6 +292,16 @@
    true,
    false,
    "No supply chain labor findings disclosed."
+  ],
+  "Marubeni": [
+   false,
+   false,
+   "The integrated report gives no percentage of any material traced to a named point; it only says that individual procurement policies exist for high-risk products (p. 58). The company's supply chain web page states that 100% of the 446,379 cattle shipped by Creekstone in 2025 were traceable to the feedlots, but this is one US beef subsidiary and nothing read shows beef among the group's three largest materials. The company names forced labor and child labor as the subject of 185 supplier investigations, but says that they found nothing leading to a real suspicion of either (forced labor report, p. 3). The integrated report mentions corrective measures in some hotline cases, without a topic or a number (p. 58)."
+  ],
+  "Molson Coors Brewing": [
+   false,
+   false,
+   "The report gives no percentage of barley traced to farms. It says that the company worked with 610 US farmers in 2025, who report their practices in a digital system, and that it contracts barley in Alberta (p. 10), but not the share of all barley. The report says only that Sedex is used to screen, identify and monitor potential issues at suppliers (p. 19). It gives no finding, number or case on child labor, forced labor or wages."
   ],
   "Moncler": [
    true,
@@ -148,6 +318,11 @@
    false,
    "Traced only to country or region; no supply chain labor findings disclosed."
   ],
+  "Muyuan Foods": [
+   false,
+   false,
+   "The report states a pork products traceability rate of 100% for 2025 (p. 49) but does not say to which point the pork is traced. The figure is a food safety indicator tied to batch testing and recall, and the system is described only as running from source to point of sale (p. 48). For soy, 42.6% of purchases were certified as sustainable (p. 67), which is not tracing. Grain bought directly from farmers is given in tons only, 944,200, with no share (p. 68). The report says there were no child labor or forced labor incidents in 2025 (p. 58) and no recorded violations of the supplier code (p. 66). It gives no finding on wages, only rules and a count of employee messages without a breakdown."
+  ],
   "Nestlé": [
    false,
    false,
@@ -163,15 +338,30 @@
    true,
    ""
   ],
+  "Nongfu Spring": [
+   false,
+   false,
+   "No percentage traced is given for any material. The report says that every drop of its water is traceable to its origin and names 15 main water source areas (p. 4), and that it progressively achieved full traceability control over tea leaves (p. 33), but neither statement gives a measured share or defines the point reached. The report states that there were no child labor or forced labor incidents (p. 55). It counts 37 key suppliers with potential ESG risks and corrective actions, without naming a labor finding (p. 65)."
+  ],
   "Pandora": [
    false,
    true,
    ""
   ],
+  "PepsiCo": [
+   false,
+   true,
+   "The company's deforestation web page gives measured figures for 2025: 98% of palm oil traceable to the mill, 100% of reported fiber volume to the mill, and 97% of sugarcane to a 'first point of aggregation', which is not explained. None of these is shown to be one of its three largest materials, and no traced percentage is given for potatoes, corn or oats. The methodology says that the ability to trace supply to individual farms is limited (another company document, p. 16)."
+  ],
+  "Pernod Ricard": [
+   false,
+   false,
+   "The report says that 99% of key agricultural raw materials are traced (p. 163), measured by spend (p. 243). But the point is not a named one: hotspot terroirs are traced to the terroir and priority terroirs only to the country (p. 160). No percentage is given for a single named material such as wheat, grapes or agave. No finding of forced labor, child labor or wage violations is reported. The report lists materials and countries at potential risk and says that no human rights complaints from value chain workers were recorded (p. 199), and it counts zero severe human rights incidents in its own workforce (p. 192). Supplier audits are mentioned without their labor findings (p. 225)."
+  ],
   "Philip Morris International": [
    true,
    true,
-   "Tobacco 98% to the farm; 41 wage and 12 child labor cases and the action."
+   "98% of tobacco purchased in 2025 came from contracted farms, and 2% from auctions (p. 81). The report gives 41 wage cases in 2025 and 12 child labor cases in 2024, all resolved (pp. 83, 130). It does not say how they were resolved."
   ],
   "Prada": [
    false,
@@ -198,10 +388,25 @@
    true,
    ""
   ],
+  "Shanxi Xinghuacun Fen Wine Factory": [
+   false,
+   false,
+   "The company reports 1.5 million mu (about 100,000 hectares) of grain planting bases in several provinces (p. 5) and says it runs them with unified planting, management, purchasing and storage (p. 29). It does not say what percentage of its grain comes from them. The report names no finding of forced labor, child labor or wages, in its own plants or at suppliers. It states only that it follows labor law and that all employees have signed contracts (p. 37, p. 38)."
+  ],
   "Signet Jewelers": [
    false,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Swire Pacific": [
+   false,
+   false,
+   "The Group report gives no traced percentage (another company document, p. 83). Its drinks company says that about 60% by weight of its key farm ingredients in one market came from farms independently verified against the Coca-Cola farming standard in 2025 (another company document, p. 49). This measures compliance with a standard in one market and does not say that the origin was traced. The reports describe policies and audits but no finding of forced labor, child labor or wages. About 240 drinks suppliers were reviewed in 2025, with no results given (another company document, p. 83)."
+  ],
+  "Sysco": [
+   false,
+   false,
+   "No percentage of a material traced to a named point was found. The seafood figures, such as 93% and 99% of volume, count certified fisheries and farms or improvement projects (p. 13), and the coffee figures count certifications and a farmer program (p. 24). Sysco reports 251 human rights audits in 22 countries and says that one facility had a perfect score, but it does not name what was found at the others (p. 29)."
   ],
   "Tapestry": [
    false,
@@ -212,6 +417,11 @@
    false,
    true,
    ""
+  ],
+  "Thai Beverage": [
+   false,
+   false,
+   "No percentage of any crop is traced to a farm, plantation or mill. The 100% for key agricultural raw materials means responsibly sourced under certification and audit programs (p. 162), and traceability in the report is about carbon footprint data (p. 162). The only cases described are three harassment complaints, for which the employees responsible were dismissed (p. 75). Forced labor, child labor and pay appear only as topics assessed (p. 72), and the two salient issues are both occupational health and safety (p. 73)."
   ],
   "The Hershey Company": [
    true,
@@ -228,10 +438,30 @@
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
   ],
+  "Tyson Foods": [
+   false,
+   false,
+   "The report gives no percentage of cattle, hogs, chickens or grain traced to a farm. The closest figure is a 2019 risk assessment that found low or no deforestation risk on 94% of the known land footprint for select commodities (p. 34), which is a risk rating and not tracing. Corn is bought directly from local farmers (p. 34), but no share is given. The report says more than 90 SMETA audits were completed in fiscal 2025 and that findings lead to corrective action plans (p. 19), but it does not say what was found. Child labor and forced labor appear only as policy, risk areas and training (p. 19)."
+  ],
+  "US Foods": [
+   false,
+   false,
+   "The 100% figure is the share of Exclusive Brands seafood suppliers that provided traceability data, by supplier count, not a share of seafood volume (p. 51). It covers one product group of the company's own brands, and the report does not show seafood to be a main product. No labor finding is reported. The report describes policies and the monitoring of human rights risk for wild-caught species (p. 50), and a supplier non-compliance framework to be tried in 2026 (p. 51)."
+  ],
+  "WH Group": [
+   false,
+   false,
+   "About 33% of livestock supply comes from owned and contract farms (p. 22), so the farm is known for a minority of the main material, and the report does not present this as tracing. The only traced figures are 6% of palm oil to plantations and 12% of seafood to catch areas or farms (p. 35), and neither is a main material. The report says no incidents of non-compliance on child labor or forced labor were recorded in 2025 (p. 51). It describes audits and age checks for contractors (p. 52) but gives no finding on forced labor, child labor or wages."
+  ],
   "Wilmar International": [
    true,
    false,
    "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Woolworths": [
+   false,
+   true,
+   "No percentage of a main product is stated as traced to a farm, mill or vessel. The figures given are country shares (96% of fresh fruit and vegetables and 100% of fresh meat from Australia p. 3) or certificates, and cotton is described as traceable only to its country of origin (another company document, p. 16). Beef from direct suppliers was checked at the last farm or feedlot, but no share is given (another company document, p. 7)."
   ]
  },
  "findings": [
@@ -518,6 +748,52 @@
     "https://www.info.gov.hk/gia/general/202501/09/P2025010900337.htm",
     "https://www.kln.com/media/0qvhibdv/e_00636ar_20250429_web.pdf"
    ]
+  },
+  {
+   "n": "Cognizant",
+   "what": "Finding of a practice of discrimination in US terminations, for a class of about 2,300 employees. Damages are not decided. Cognizant says it will appeal",
+   "by": "US District Court, Central District of California",
+   "date": "2025-12-05",
+   "status": "decided, appeal announced",
+   "caps": true,
+   "src": [
+    "https://www.sec.gov/Archives/edgar/data/0001058290/000105829026000031/ctsh-20260630.htm"
+   ]
+  },
+  {
+   "n": "Aena",
+   "what": "Ruling that cutting an attendance bonus for staff on reduced hours for family care was indirect sex discrimination",
+   "by": "Supreme Court of Spain",
+   "date": "2025-09-23",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.asecops.com/wp-content/uploads/2025/11/STS_4135_2025_Plus-absentismo.pdf"
+   ]
+  },
+  {
+   "n": "Qantas Airways",
+   "what": "Penalty of A$90 million for illegally outsourcing 1,820 ground workers in 2020, after A$120 million in compensation. Qantas accepted the decision",
+   "by": "Federal Court of Australia",
+   "date": "2025-08-18",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://theconversation.com/the-wrong-kind-of-sorry-will-a-record-fine-for-qantas-deter-other-companies-from-breaking-the-law-263324",
+    "https://psnews.com.au/qantas-fined-90-million-for-illegally-sacking-then-outsourcing-ground-handling-workforce/164785/"
+   ]
+  },
+  {
+   "n": "Standard Chartered",
+   "what": "Order to recalculate the pensions of 629 former employees of Standard Chartered Bank Kenya and refund KSh 1.1 billion. The last appeal ended in 2025",
+   "by": "Retirement Benefits Appeals Tribunal and Supreme Court of Kenya",
+   "date": "2025-09-05",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://kenyanwallstreet.com/stanchart-kenyas-loses-multibillion-pension-case",
+    "https://www.standardmedia.co.ke/crime-and-justice/article/2001555641/reprieve-for-stanchart-in-sh7-billion-pension-payout-dispute"
+   ]
   }
  ],
  "company_notes": {
@@ -547,6 +823,58 @@
    [
     "Marks & Spencer is compared with retailers. The conditions for food companies also apply to it, because food is a large part of its sales.",
     ""
+   ]
+  ],
+  "Nestlé": [
+   [
+    "Pending lawsuit: International Rights Advocates sued Nestlé USA in Washington, D.C. in 2025 (2025-CAB-003482), alleging that its claim of zero tolerance for child labor in cocoa is deceptive. Nestlé USA asked the court to dismiss the case. No ruling was found as of November 11, 2026. A lawsuit without a decision does not change the grade.",
+    "https://www.internationalrightsadvocates.org/cases/cocoa"
+   ]
+  ],
+  "Mondelez International": [
+   [
+    "Pending lawsuit: International Rights Advocates sued Mondelez and two other companies in Washington, D.C. on November 28, 2023 (2023-CAB-7264), alleging that they mislead consumers about child labor in cocoa from Ghana. On January 21, 2026 the court dismissed part of the claims against Mondelez and let the rest go on. This is not a finding of liability. A lawsuit without a decision does not change the grade.",
+    "https://www.internationalrightsadvocates.org/s/012226-MTD-in-Kassim-et-al-v-Cargill-et-al.pdf"
+   ],
+   [
+    "Pending lawsuit: a consumer sued Mondelez in federal court in Illinois on August 16, 2024 (1:24-cv-07368), alleging that its sustainable cocoa claims mislead because of child and forced labor in the supply chain. On December 18, 2025 the court dismissed part of the case and let the misrepresentation claim go on. Mondelez argues that the claims show no deception.",
+    "https://www.courthousenews.com/wp-content/uploads/2025/12/mondelez-faces-misrepresentation-suit-over-arguably-sustainable-cocoa.pdf"
+   ]
+  ],
+  "Costco Wholesale": [
+   [
+    "Pending lawsuit: two Costco members sued in federal court in Oregon on October 1, 2026 (3:26-cv-02035), alleging that Costco misrepresents its ethical sourcing while selling products linked to child or forced labor. Costco asked the court to dismiss the case on December 22, 2026, saying its supplier standards are not a promise of perfection. No ruling yet. A lawsuit without a decision does not change the grade.",
+    "https://www.undercurrentnews.com/2026/12/23/us-retail-giant-costco-argues-ethical-sourcing-commitments-are-not-guarantees-in-response-to-class-action-suit/"
+   ]
+  ],
+  "Tesco": [
+   [
+    "Pending lawsuit: 129 workers from Myanmar claim forced labor and unlawfully low pay at a factory in Thailand that made clothing for Tesco from 2017 to 2020. On December 21, 2026 the High Court in London ruled that the claims can go on in England. It decided nothing on the allegations. Tesco denies liability. A lawsuit without a decision does not change the grade.",
+    "https://www.ecotextile.com/2026122268294/news/social-compliance-and-csr/tesco-loses-forced-labour-high-court-case/"
+   ]
+  ],
+  "Starbucks": [
+   [
+    "Pending lawsuit: eight coffee workers from Brazil sued Starbucks in federal court in Seattle on June 18, 2026 (2:26-cv-02126), alleging trafficking and forced labor on plantations that they say supplied it. An earlier case in Washington, D.C. was dismissed for lack of jurisdiction. Starbucks asked the court to dismiss the new case, saying the plaintiffs have not shown that the plantations supplied its beans. No ruling was found. A lawsuit without a decision does not change the grade.",
+    "https://www.law360.com/classaction/articles/2541321"
+   ]
+  ],
+  "Apple": [
+   [
+    "Pending lawsuit: International Rights Advocates sued Apple in Washington, D.C. on November 25, 2025, alleging that its supply chain includes minerals linked to child and forced labor and that its marketing misleads consumers. Apple says the claims have no basis in fact. No ruling was found. A lawsuit without a decision does not change the grade.",
+    "https://www.aljazeera.com/economy/2025/11/26/us-group-sues-apple-over-dr-congo-conflict-minerals"
+   ]
+  ],
+  "Salesforce": [
+   [
+    "Pending lawsuits: plaintiffs in Illinois, Texas, and California allege that Salesforce software helped a website used for sex trafficking. Most of the cases are stayed. Salesforce says it will defend itself vigorously. A lawsuit without a decision does not change the grade.",
+    "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000190/crm-20260731.htm"
+   ]
+  ],
+  "VINCI": [
+   [
+    "Criminal investigation: a VINCI construction subsidiary is under formal investigation in France over alleged forced labor on building sites in Qatar. France's highest court rejected its appeal against that step in May 2025. The subsidiary disputes the evidence. An investigation without a decision does not change the grade.",
+    "https://www.batiweb.com/actualites/justice/chantiers-au-qatar-mise-en-examen-confirmee-pour-une-filiale-du-groupe-vinci-46517"
    ]
   ]
  },
