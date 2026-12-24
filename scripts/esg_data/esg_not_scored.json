@@ -21,13 +21,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Oracle",
-  "vertical": "IT Software & Services",
-  "rank": 52,
-  "country": "United States",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
   "n": "Eli Lilly",
   "vertical": "Drugs & Biotechnology",
   "rank": 71,
@@ -49,25 +42,11 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "PepsiCo",
-  "vertical": "Food, Drink & Tobacco",
-  "rank": 90,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Tesla",
   "vertical": "Automotive",
   "rank": 96,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Mitsubishi Corporation",
-  "vertical": "Trading Companies",
-  "rank": 100,
-  "country": "Japan",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Iberdrola",
@@ -126,13 +105,6 @@
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
  },
  {
-  "n": "Thermo Fisher Scientific",
-  "vertical": "Health Care Equipment & Services",
-  "rank": 154,
-  "country": "United States",
-  "reason": "Report published only as web pages. Not yet read."
- },
- {
   "n": "Manulife",
   "vertical": "Insurance",
   "rank": 157,
@@ -145,27 +117,6 @@
   "rank": 161,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "SAP",
-  "vertical": "IT Software & Services",
-  "rank": 164,
-  "country": "Germany",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Amgen",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 174,
-  "country": "United States",
-  "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "Marathon Petroleum",
-  "vertical": "Oil & Gas Operations",
-  "rank": 190,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
  },
  {
   "n": "Phillips 66",
@@ -185,13 +136,6 @@
   "n": "HCA Healthcare",
   "vertical": "Health Care Equipment & Services",
   "rank": 210,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Mastercard",
-  "vertical": "Business Services & Supplies",
-  "rank": 212,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
  },
@@ -224,52 +168,10 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Union Pacific",
-  "vertical": "Transportation",
-  "rank": 238,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Suncor Energy",
-  "vertical": "Oil & Gas Operations",
-  "rank": 256,
-  "country": "Canada",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Talanx",
-  "vertical": "Insurance",
-  "rank": 259,
-  "country": "Germany",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "TJX Cos",
-  "vertical": "Retailing",
-  "rank": 266,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Applied Materials",
   "vertical": "Capital Goods",
   "rank": 272,
   "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "JD.com",
-  "vertical": "Retailing",
-  "rank": 273,
-  "country": "China",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "China Resources Land",
-  "vertical": "Construction",
-  "rank": 279,
-  "country": "Hong Kong",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -278,13 +180,6 @@
   "rank": 289,
   "country": "Thailand",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Saint-Gobain",
-  "vertical": "Construction",
-  "rank": 297,
-  "country": "France",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Poste Italiane",
@@ -364,13 +259,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Merck KGaA, Darmstadt, Germany and its affiliates",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 345,
-  "country": "Germany",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Fannie Mae",
   "vertical": "Business Services & Supplies",
   "rank": 351,
@@ -385,20 +273,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Denso",
-  "vertical": "Auto Parts",
-  "rank": 355,
-  "country": "Japan",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Booking Holdings",
-  "vertical": "Business Services & Supplies",
-  "rank": 356,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Adobe",
   "vertical": "IT Software & Services",
   "rank": 359,
@@ -409,20 +283,6 @@
   "n": "Freddie Mac",
   "vertical": "Business Services & Supplies",
   "rank": 360,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Nu Holdings",
-  "vertical": "Banking",
-  "rank": 369,
-  "country": "Brazil",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
-  "n": "Royal Caribbean Group",
-  "vertical": "Hotels, Restaurants & Leisure",
-  "rank": 391,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
  },
@@ -448,34 +308,6 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "Veolia Environnement",
-  "vertical": "Utilities",
-  "rank": 422,
-  "country": "France",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Bank of Nanjing",
-  "vertical": "Banking",
-  "rank": 428,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Kuwait Finance House",
-  "vertical": "Banking",
-  "rank": 431,
-  "country": "Kuwait",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Regeneron Pharmaceuticals",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 436,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
   "n": "Wanhua Chemical Group",
   "vertical": "Chemicals",
   "rank": 439,
@@ -487,27 +319,6 @@
   "vertical": "Business Services & Supplies",
   "rank": 440,
   "country": "United Kingdom",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Maybank",
-  "vertical": "Banking",
-  "rank": 455,
-  "country": "Malaysia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "TAQA",
-  "vertical": "Utilities",
-  "rank": 458,
-  "country": "United Arab Emirates",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "CME Group",
-  "vertical": "Diversified Financials",
-  "rank": 461,
-  "country": "United States",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -529,13 +340,6 @@
   "vertical": "Transportation",
   "rank": 474,
   "country": "Denmark",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "CRRC",
-  "vertical": "Capital Goods",
-  "rank": 475,
-  "country": "China",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
@@ -564,34 +368,6 @@
   "vertical": "Oil & Gas Operations",
   "rank": 500,
   "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Canadian National Railway",
-  "vertical": "Transportation",
-  "rank": 502,
-  "country": "Canada",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Corning",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 513,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Bank Mandiri",
-  "vertical": "Banking",
-  "rank": 516,
-  "country": "Indonesia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Naturgy Energy Group",
-  "vertical": "Oil & Gas Operations",
-  "rank": 519,
-  "country": "Spain",
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
@@ -707,13 +483,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "AutoZone",
-  "vertical": "Retailing",
-  "rank": 622,
-  "country": "United States",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
   "n": "Canara Bank",
   "vertical": "Banking",
   "rank": 628,
@@ -726,13 +495,6 @@
   "rank": 629,
   "country": "United States",
   "reason": "Report published only as web pages. Not yet read."
- },
- {
-  "n": "Medline Industries",
-  "vertical": "Health Care Equipment & Services",
-  "rank": 637,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Markel",
@@ -749,13 +511,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "BOE Technology Group",
-  "vertical": "Technology Hardware & Equipment",
-  "rank": 650,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Block",
   "vertical": "Business Services & Supplies",
   "rank": 655,
@@ -766,13 +521,6 @@
   "n": "Hengli Petrochemical",
   "vertical": "Chemicals",
   "rank": 656,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Meituan",
-  "vertical": "IT Software & Services",
-  "rank": 659,
   "country": "China",
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
@@ -798,13 +546,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "CSL",
-  "vertical": "Drugs & Biotechnology",
-  "rank": 667,
-  "country": "Australia",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Hewlett Packard Enterprise",
   "vertical": "Technology Hardware & Equipment",
   "rank": 670,
@@ -817,13 +558,6 @@
   "rank": 672,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "TS Financial Holding",
-  "vertical": "Diversified Financials",
-  "rank": 675,
-  "country": "Taiwan",
-  "reason": "Report published only as web pages. Not yet read."
  },
  {
   "n": "VakifBank",
@@ -847,13 +581,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "AIB Group",
-  "vertical": "Banking",
-  "rank": 713,
-  "country": "Ireland",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Marvell Technology",
   "vertical": "Semiconductors",
   "rank": 715,
@@ -866,13 +593,6 @@
   "rank": 716,
   "country": "South Korea",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "EnBW Energie Baden-Wurttemberg",
-  "vertical": "Utilities",
-  "rank": 724,
-  "country": "Germany",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "TransDigm Group",
@@ -903,13 +623,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "Sinopharm Group",
-  "vertical": "Health Care Equipment & Services",
-  "rank": 782,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Annaly Capital Management",
   "vertical": "Diversified Financials",
   "rank": 784,
@@ -924,20 +637,6 @@
   "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
-  "n": "China Resources Power",
-  "vertical": "Utilities",
-  "rank": 795,
-  "country": "Hong Kong",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Roper Technologies",
-  "vertical": "IT Software & Services",
-  "rank": 801,
-  "country": "United States",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "PPG",
   "vertical": "Chemicals",
   "rank": 808,
@@ -945,39 +644,11 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "KASIKORNBANK",
-  "vertical": "Banking",
-  "rank": 813,
-  "country": "Thailand",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Shopify",
-  "vertical": "IT Software & Services",
-  "rank": 814,
-  "country": "Canada",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
   "n": "DoorDash",
   "vertical": "Transportation",
   "rank": 816,
   "country": "United States",
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
-  "n": "CenterPoint Energy",
-  "vertical": "Utilities",
-  "rank": 823,
-  "country": "United States",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
-  "n": "CLP Holdings",
-  "vertical": "Utilities",
-  "rank": 826,
-  "country": "Hong Kong",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Beijing-Shanghai High-Speed Railway",
@@ -1001,13 +672,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "GF Securities",
-  "vertical": "Diversified Financials",
-  "rank": 846,
-  "country": "China",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "SK Innovation",
   "vertical": "Oil & Gas Operations",
   "rank": 854,
@@ -1015,25 +679,11 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "Huadian New Energy Group Corporation",
-  "vertical": "Utilities",
-  "rank": 857,
-  "country": "China",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
   "n": "Monster Beverage",
   "vertical": "Food, Drink & Tobacco",
   "rank": 862,
   "country": "United States",
   "reason": "No sustainability report found on the company's site or filings."
- },
- {
-  "n": "Eurobank",
-  "vertical": "Banking",
-  "rank": 863,
-  "country": "Greece",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "AppLovin",
@@ -1064,13 +714,6 @@
   "reason": "Report published only as web pages. Not yet read."
  },
  {
-  "n": "Dassault Aviation",
-  "vertical": "Aerospace & Defense",
-  "rank": 905,
-  "country": "France",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
   "n": "Echostar",
   "vertical": "Telecommunications Services",
   "rank": 910,
@@ -1085,13 +728,6 @@
   "reason": "No sustainability report found on the company's site or filings."
  },
  {
-  "n": "Bank Of Chengdu",
-  "vertical": "Banking",
-  "rank": 913,
-  "country": "China",
-  "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
   "n": "Corebridge Financial",
   "vertical": "Insurance",
   "rank": 921,
@@ -1099,32 +735,11 @@
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
  },
  {
-  "n": "Sanlam",
-  "vertical": "Insurance",
-  "rank": 922,
-  "country": "South Africa",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
- },
- {
-  "n": "Krung Thai Bank",
-  "vertical": "Banking",
-  "rank": 925,
-  "country": "Thailand",
-  "reason": "No sustainability report found on the company's site or filings."
- },
- {
   "n": "Phoenix Holdings",
   "vertical": "Insurance",
   "rank": 930,
   "country": "Israel",
   "reason": "Report PDF is scanned images with no extractable text. Needs OCR."
- },
- {
-  "n": "Indian Bank",
-  "vertical": "Banking",
-  "rank": 931,
-  "country": "India",
-  "reason": "Report found but could not be downloaded automatically. Not yet read."
  },
  {
   "n": "Omnicom",
@@ -1314,5 +929,3344 @@
   "rank": 975,
   "country": "Japan",
   "reason": "Latest integrated report is Integrated Report 2024 (reporting period to March 2024), outside the 12-month window. No in-window sustainability report or annual filing found on nidec.com; reporting delayed by an accounting investigation in 2026."
+ },
+ {
+  "n": "Sompo",
+  "vertical": "Insurance",
+  "rank": 368,
+  "country": "Japan",
+  "reason": "Scored, with the link to the company's own document to be found."
+ },
+ {
+  "n": "NetEase",
+  "vertical": "IT Software & Services",
+  "rank": 472,
+  "country": "China",
+  "reason": "Scored, with the link to the company's own document to be found."
+ },
+ {
+  "n": "Samsung Life Insurance",
+  "vertical": "Insurance",
+  "rank": 372,
+  "country": "South Korea",
+  "reason": "Scored, with the link to the company's own document to be found."
+ },
+ {
+  "n": "Bank Rakyat Indonesia (BRI)",
+  "vertical": "Banking",
+  "rank": 375,
+  "country": "Indonesia",
+  "reason": "Scored, with the link to the company's own document to be found."
+ },
+ {
+  "n": "Greenland Holdings Group",
+  "vertical": "Construction",
+  "rank": 1001,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Rocket Companies",
+  "vertical": "Business Services & Supplies",
+  "rank": 1007,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "American Airlines Group",
+  "vertical": "Transportation",
+  "rank": 1007,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Attijariwafa Bank",
+  "vertical": "Banking",
+  "rank": 1009,
+  "country": "Morocco",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Fastenal",
+  "vertical": "Trading Companies",
+  "rank": 1011,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kaspi.kz JSC",
+  "vertical": "Business Services & Supplies",
+  "rank": 1012,
+  "country": "Kazakhstan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jeronimo Martins",
+  "vertical": "Food Markets",
+  "rank": 1015,
+  "country": "Portugal",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "STMicroelectronics",
+  "vertical": "Semiconductors",
+  "rank": 1017,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "International Paper",
+  "vertical": "Materials",
+  "rank": 1018,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Norsk Hydro",
+  "vertical": "Materials",
+  "rank": 1019,
+  "country": "Norway",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Coinbase",
+  "vertical": "Diversified Financials",
+  "rank": 1021,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Banque Saudi Fransi",
+  "vertical": "Banking",
+  "rank": 1024,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Db Insurance",
+  "vertical": "Insurance",
+  "rank": 1028,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SM Investments",
+  "vertical": "Retailing",
+  "rank": 1030,
+  "country": "Philippines",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Leidos",
+  "vertical": "IT Software & Services",
+  "rank": 1035,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shanghai International Port",
+  "vertical": "Transportation",
+  "rank": 1038,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Datang International Power",
+  "vertical": "Utilities",
+  "rank": 1039,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Constellation Software",
+  "vertical": "IT Software & Services",
+  "rank": 1040,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Coupang",
+  "vertical": "Retailing",
+  "rank": 1041,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Rockwell Automation",
+  "vertical": "Capital Goods",
+  "rank": 1045,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "American Water Works",
+  "vertical": "Utilities",
+  "rank": 1046,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sichuan Road & Bridge",
+  "vertical": "Construction",
+  "rank": 1047,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Adani Ports & Special Economic Zone",
+  "vertical": "Transportation",
+  "rank": 1049,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Eoptolink Technology",
+  "vertical": "Capital Goods",
+  "rank": 1049,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SDIC Power Holdings",
+  "vertical": "Utilities",
+  "rank": 1054,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wheaton Precious Metals",
+  "vertical": "Materials",
+  "rank": 1055,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "DICK'S Sporting Goods",
+  "vertical": "Retailing",
+  "rank": 1056,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sabesp",
+  "vertical": "Utilities",
+  "rank": 1059,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Equitable Holdings",
+  "vertical": "Insurance",
+  "rank": 1059,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hua Nan Financial",
+  "vertical": "Banking",
+  "rank": 1061,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jones Lang LaSalle",
+  "vertical": "Construction",
+  "rank": 1065,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Resources Pharmaceutical Group",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1066,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Harel Insurance Investments & Financial Services",
+  "vertical": "Insurance",
+  "rank": 1076,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Best Buy",
+  "vertical": "Retailing",
+  "rank": 1077,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Huadian Power International",
+  "vertical": "Utilities",
+  "rank": 1077,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wuchan Zhongda Group",
+  "vertical": "Trading Companies",
+  "rank": 1082,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BDO Unibank",
+  "vertical": "Banking",
+  "rank": 1082,
+  "country": "Philippines",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Uni-President",
+  "vertical": "Food Markets",
+  "rank": 1086,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Huarong Asset Management",
+  "vertical": "Diversified Financials",
+  "rank": 1087,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Strategy",
+  "vertical": "IT Software & Services",
+  "rank": 1088,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Daqin Railway",
+  "vertical": "Transportation",
+  "rank": 1089,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "NARI Technology Development",
+  "vertical": "Capital Goods",
+  "rank": 1090,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Casey's General Stores",
+  "vertical": "Retailing",
+  "rank": 1092,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CoreWeave",
+  "vertical": "IT Software & Services",
+  "rank": 1094,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Korea Investment Holdings",
+  "vertical": "Diversified Financials",
+  "rank": 1096,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CDW",
+  "vertical": "IT Software & Services",
+  "rank": 1098,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CNPC Capital",
+  "vertical": "Banking",
+  "rank": 1099,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China National Building",
+  "vertical": "Construction",
+  "rank": 1105,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "WESCO International",
+  "vertical": "Trading Companies",
+  "rank": 1109,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zijin Gold International",
+  "vertical": "Materials",
+  "rank": 1112,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Extra Space Storage",
+  "vertical": "Diversified Financials",
+  "rank": 1118,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ningxia Baofeng Energy Group",
+  "vertical": "Chemicals",
+  "rank": 1120,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Experian",
+  "vertical": "Business Services & Supplies",
+  "rank": 1121,
+  "country": "Ireland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "All Nippon Airways",
+  "vertical": "Transportation",
+  "rank": 1122,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Paramount",
+  "vertical": "Media",
+  "rank": 1125,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Autodesk",
+  "vertical": "IT Software & Services",
+  "rank": 1126,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Coca-Cola HBC",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1129,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Csc Financial",
+  "vertical": "Diversified Financials",
+  "rank": 1130,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shenwan Hongyuan Group",
+  "vertical": "Diversified Financials",
+  "rank": 1132,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Osaka Gas",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1134,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Cathay Pacific Airways",
+  "vertical": "Transportation",
+  "rank": 1136,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Brookfield Wealth Solutions",
+  "vertical": "Insurance",
+  "rank": 1138,
+  "country": "Bermuda",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Arab National Bank",
+  "vertical": "Banking",
+  "rank": 1139,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tractor Supply",
+  "vertical": "Retailing",
+  "rank": 1142,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Cemex",
+  "vertical": "Construction",
+  "rank": 1144,
+  "country": "Mexico",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ball",
+  "vertical": "Materials",
+  "rank": 1145,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Greentown China Holdings",
+  "vertical": "Construction",
+  "rank": 1147,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "OM",
+  "vertical": "Insurance",
+  "rank": 1148,
+  "country": "South Africa",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Corpay",
+  "vertical": "Business Services & Supplies",
+  "rank": 1151,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Penske Automotive",
+  "vertical": "Retailing",
+  "rank": 1152,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Formosa Petrochemical",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1153,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hyundai Glovis",
+  "vertical": "Transportation",
+  "rank": 1156,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Adani Power Limited",
+  "vertical": "Utilities",
+  "rank": 1158,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alcoa",
+  "vertical": "Materials",
+  "rank": 1161,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sun Pharma Industries",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1162,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Southern Airlines",
+  "vertical": "Transportation",
+  "rank": 1164,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Workday",
+  "vertical": "IT Software & Services",
+  "rank": 1165,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Volvo Car",
+  "vertical": "Automotive",
+  "rank": 1166,
+  "country": "Sweden",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Voya Financial",
+  "vertical": "Insurance",
+  "rank": 1166,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Amadeus IT Group",
+  "vertical": "IT Software & Services",
+  "rank": 1169,
+  "country": "Spain",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Top Frontier Investment Holdings",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1170,
+  "country": "Philippines",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "WEG",
+  "vertical": "Capital Goods",
+  "rank": 1171,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Albertsons",
+  "vertical": "Food Markets",
+  "rank": 1172,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Circle",
+  "vertical": "IT Software & Services",
+  "rank": 1173,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "GS Holdings",
+  "vertical": "Food Markets",
+  "rank": 1174,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "DiDi Global",
+  "vertical": "IT Software & Services",
+  "rank": 1174,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Electronic Arts",
+  "vertical": "IT Software & Services",
+  "rank": 1177,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shimao Property Holdings",
+  "vertical": "Construction",
+  "rank": 1177,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Franklin Resources",
+  "vertical": "Diversified Financials",
+  "rank": 1180,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Franco-Nevada",
+  "vertical": "Materials",
+  "rank": 1181,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jefferies Financial",
+  "vertical": "Diversified Financials",
+  "rank": 1182,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jiangsu Hengrui Pharmaceuticals",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1184,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zoom Video Communications",
+  "vertical": "IT Software & Services",
+  "rank": 1185,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Pinnacle Financial Partners",
+  "vertical": "Banking",
+  "rank": 1186,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "AntarChile",
+  "vertical": "Diversified Financials",
+  "rank": 1188,
+  "country": "Chile",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Agilent Technologies",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1190,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dover",
+  "vertical": "Capital Goods",
+  "rank": 1191,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jiangsu Hengrui Medicine",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1194,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "MSCI",
+  "vertical": "Business Services & Supplies",
+  "rank": 1196,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank Negara Indonesia",
+  "vertical": "Banking",
+  "rank": 1197,
+  "country": "Indonesia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "First Horizon",
+  "vertical": "Banking",
+  "rank": 1198,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Chandra Asri Petrochemical",
+  "vertical": "Chemicals",
+  "rank": 1200,
+  "country": "Indonesia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kaisa Group Holdings",
+  "vertical": "Construction",
+  "rank": 1200,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hanwha Ocean",
+  "vertical": "Capital Goods",
+  "rank": 1202,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Viking Holdings",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1205,
+  "country": "Bermuda",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Reliance Steel",
+  "vertical": "Materials",
+  "rank": 1208,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "WT Microelectronics",
+  "vertical": "Trading Companies",
+  "rank": 1210,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Evergy",
+  "vertical": "Utilities",
+  "rank": 1215,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "TMX Group",
+  "vertical": "Diversified Financials",
+  "rank": 1217,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Keysight Technologies",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1219,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Li Auto",
+  "vertical": "Automotive",
+  "rank": 1224,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CF Industries Holdings",
+  "vertical": "Chemicals",
+  "rank": 1225,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Longfor Group Holdings",
+  "vertical": "Construction",
+  "rank": 1225,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "ResMed",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1229,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CJ Corporation",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1232,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Partners Group Holding",
+  "vertical": "Diversified Financials",
+  "rank": 1235,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SoFi",
+  "vertical": "Business Services & Supplies",
+  "rank": 1237,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Mitsubishi Chemical",
+  "vertical": "Chemicals",
+  "rank": 1240,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yokohama Financial Group",
+  "vertical": "Banking",
+  "rank": 1243,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alpha Bank",
+  "vertical": "Banking",
+  "rank": 1249,
+  "country": "Greece",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Eastern Airlines",
+  "vertical": "Transportation",
+  "rank": 1250,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Doosan",
+  "vertical": "Capital Goods",
+  "rank": 1254,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shanghai Electric Group",
+  "vertical": "Capital Goods",
+  "rank": 1258,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zhongjin Gold Corp., Ltd.",
+  "vertical": "Materials",
+  "rank": 1259,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Indian Railway Finance",
+  "vertical": "Business Services & Supplies",
+  "rank": 1260,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "MasTec",
+  "vertical": "Construction",
+  "rank": 1260,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Korea Gas",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1262,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dongfang Electric",
+  "vertical": "Capital Goods",
+  "rank": 1264,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ares Management",
+  "vertical": "Diversified Financials",
+  "rank": 1265,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shaanxi Construction Engineering Group",
+  "vertical": "Construction",
+  "rank": 1266,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zions Bancorp",
+  "vertical": "Banking",
+  "rank": 1268,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Pan Pacific International Holdings",
+  "vertical": "Retailing",
+  "rank": 1269,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Adyen",
+  "vertical": "Business Services & Supplies",
+  "rank": 1271,
+  "country": "Netherlands",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Lonza Group",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1275,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Qinghai Salt Lake Industry",
+  "vertical": "Chemicals",
+  "rank": 1279,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bombardier",
+  "vertical": "Aerospace & Defense",
+  "rank": 1284,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "C.H. Robinson",
+  "vertical": "Transportation",
+  "rank": 1286,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Migdal Insurance",
+  "vertical": "Insurance",
+  "rank": 1287,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Teradyne",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1288,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sigma Healthcare",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1290,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Charoen Pokphand Group",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1292,
+  "country": "Thailand",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Equity Residential",
+  "vertical": "Diversified Financials",
+  "rank": 1293,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "NVR",
+  "vertical": "Construction",
+  "rank": 1296,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wuliangye Yibin",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1301,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CIFI Holdings Group",
+  "vertical": "Construction",
+  "rank": 1303,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "DISCO Corp.",
+  "vertical": "Capital Goods",
+  "rank": 1304,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Military Commercial Joint Stock Bank",
+  "vertical": "Banking",
+  "rank": 1306,
+  "country": "Vietnam",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "MGM Resorts",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1311,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jyske Bank",
+  "vertical": "Banking",
+  "rank": 1313,
+  "country": "Denmark",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "NetApp",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1316,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "XP",
+  "vertical": "Diversified Financials",
+  "rank": 1317,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Genuine Parts",
+  "vertical": "Trading Companies",
+  "rank": 1319,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ubiquiti",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1322,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CarMax",
+  "vertical": "Retailing",
+  "rank": 1323,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Olam Group",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1326,
+  "country": "Singapore",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Toll Brothers",
+  "vertical": "Construction",
+  "rank": 1328,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CAPITEC",
+  "vertical": "Insurance",
+  "rank": 1329,
+  "country": "South Africa",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank Of Guiyang",
+  "vertical": "Banking",
+  "rank": 1332,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Daou Data",
+  "vertical": "Trading Companies",
+  "rank": 1334,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "UMB Financial",
+  "vertical": "Banking",
+  "rank": 1336,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Epiroc",
+  "vertical": "Capital Goods",
+  "rank": 1339,
+  "country": "Sweden",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ingram Micro Holding",
+  "vertical": "IT Software & Services",
+  "rank": 1341,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "GAIL India",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1342,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shenzhen Mindray Bio-Medical Electronics",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1343,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Investec",
+  "vertical": "Diversified Financials",
+  "rank": 1343,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kiwoom Securities",
+  "vertical": "Diversified Financials",
+  "rank": 1345,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Metro",
+  "vertical": "Food Markets",
+  "rank": 1350,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "NH Investment & Securities",
+  "vertical": "Diversified Financials",
+  "rank": 1351,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yunnan Aluminium",
+  "vertical": "Materials",
+  "rank": 1354,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hong Leong Financial",
+  "vertical": "Banking",
+  "rank": 1355,
+  "country": "Malaysia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wintrust Financial",
+  "vertical": "Banking",
+  "rank": 1356,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hyundai Marine & Fire",
+  "vertical": "Insurance",
+  "rank": 1357,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SMC",
+  "vertical": "Capital Goods",
+  "rank": 1363,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank of Qingdao",
+  "vertical": "Banking",
+  "rank": 1364,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "HMM",
+  "vertical": "Transportation",
+  "rank": 1368,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Japan Airlines",
+  "vertical": "Transportation",
+  "rank": 1371,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Banca Transilvania",
+  "vertical": "Banking",
+  "rank": 1375,
+  "country": "Romania",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Aselsan Elektronik Sanayi ve Ticaret",
+  "vertical": "Aerospace & Defense",
+  "rank": 1378,
+  "country": "Turkey",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Elia System Operator",
+  "vertical": "Utilities",
+  "rank": 1381,
+  "country": "Belgium",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Metropolitan Bank & Trust",
+  "vertical": "Banking",
+  "rank": 1382,
+  "country": "Philippines",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "EQT AB",
+  "vertical": "Diversified Financials",
+  "rank": 1386,
+  "country": "Sweden",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SGS",
+  "vertical": "Business Services & Supplies",
+  "rank": 1387,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ingersoll Rand",
+  "vertical": "Capital Goods",
+  "rank": 1388,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alfa Laval",
+  "vertical": "Capital Goods",
+  "rank": 1389,
+  "country": "Sweden",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yuexiu Property",
+  "vertical": "Construction",
+  "rank": 1391,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Iron Mountain",
+  "vertical": "Diversified Financials",
+  "rank": 1393,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "AVIC Chengdu Aircraft",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1397,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Samsung Securities",
+  "vertical": "Diversified Financials",
+  "rank": 1398,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Insurance Australia Group",
+  "vertical": "Insurance",
+  "rank": 1401,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Fukuoka Financial Group",
+  "vertical": "Banking",
+  "rank": 1406,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "ZTO Express (Cayman)",
+  "vertical": "Transportation",
+  "rank": 1407,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Fuyao Glass Industry Group",
+  "vertical": "Auto Parts",
+  "rank": 1408,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Old National Bank",
+  "vertical": "Banking",
+  "rank": 1409,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Three Gorges Renewables (Group)",
+  "vertical": "Utilities",
+  "rank": 1411,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "AutoNation",
+  "vertical": "Retailing",
+  "rank": 1413,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Valeo",
+  "vertical": "Auto Parts",
+  "rank": 1416,
+  "country": "France",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Smithfield Foods",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1418,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shenzhen Longsys Electronics",
+  "vertical": "Semiconductors",
+  "rank": 1419,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bullish",
+  "vertical": "IT Software & Services",
+  "rank": 1422,
+  "country": "Cayman Islands",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "American Financial Group",
+  "vertical": "Insurance",
+  "rank": 1422,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Macy's",
+  "vertical": "Retailing",
+  "rank": 1424,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Heico",
+  "vertical": "Aerospace & Defense",
+  "rank": 1430,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "KE Holdings",
+  "vertical": "Construction",
+  "rank": 1430,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Burlington Stores",
+  "vertical": "Retailing",
+  "rank": 1433,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Chang Hwa Bank",
+  "vertical": "Banking",
+  "rank": 1439,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China International Marine",
+  "vertical": "Materials",
+  "rank": 1442,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BJ's Wholesale Club",
+  "vertical": "Retailing",
+  "rank": 1444,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Millicom International",
+  "vertical": "Telecommunications Services",
+  "rank": 1447,
+  "country": "Luxembourg",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Axis Capital Holdings",
+  "vertical": "Insurance",
+  "rank": 1449,
+  "country": "Bermuda",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Vipshop Holdings",
+  "vertical": "Retailing",
+  "rank": 1451,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Suncorp Group",
+  "vertical": "Insurance",
+  "rank": 1453,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Merchants Energy Shipping",
+  "vertical": "Transportation",
+  "rank": 1458,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Veeva Systems",
+  "vertical": "IT Software & Services",
+  "rank": 1460,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "McCormick",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1463,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Industries Qatar",
+  "vertical": "Materials",
+  "rank": 1464,
+  "country": "Qatar",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Celltrion",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1465,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Victory Giant Technology",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1466,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SiriusXM Holdings",
+  "vertical": "Media",
+  "rank": 1467,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hubbell",
+  "vertical": "Capital Goods",
+  "rank": 1472,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Waters",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1473,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BBMG",
+  "vertical": "Construction",
+  "rank": 1476,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Asia Vital Components Company",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1477,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Nuclear Engineering Corporation",
+  "vertical": "Construction",
+  "rank": 1479,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Rajesh Exports",
+  "vertical": "Consumer Durables",
+  "rank": 1480,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Commercial International Bank",
+  "vertical": "Banking",
+  "rank": 1481,
+  "country": "Egypt",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "VeriSign",
+  "vertical": "IT Software & Services",
+  "rank": 1483,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dexcom",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1484,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Toray Industries",
+  "vertical": "Household & Personal Products",
+  "rank": 1485,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CrowdStrike",
+  "vertical": "IT Software & Services",
+  "rank": 1486,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Vibra Energia",
+  "vertical": "Retailing",
+  "rank": 1492,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jackson Financial",
+  "vertical": "Insurance",
+  "rank": 1494,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank Albilad",
+  "vertical": "Banking",
+  "rank": 1498,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kyoto Financial Group",
+  "vertical": "Banking",
+  "rank": 1499,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "E-mart",
+  "vertical": "Retailing",
+  "rank": 1500,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Transurban Group",
+  "vertical": "Transportation",
+  "rank": 1500,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tongling Nonferrous Metals",
+  "vertical": "Materials",
+  "rank": 1500,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Longi Green Energy Technology",
+  "vertical": "Semiconductors",
+  "rank": 1503,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zhuhai Huafa Properties",
+  "vertical": "Construction",
+  "rank": 1505,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Cambricon Technologies",
+  "vertical": "Semiconductors",
+  "rank": 1511,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Molina Healthcare",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1513,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tradeweb Markets",
+  "vertical": "Diversified Financials",
+  "rank": 1514,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Columbia Banking System",
+  "vertical": "Banking",
+  "rank": 1515,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Veralto",
+  "vertical": "Capital Goods",
+  "rank": 1518,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hygon Information Technology",
+  "vertical": "IT Software & Services",
+  "rank": 1522,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Rithm Capital",
+  "vertical": "Diversified Financials",
+  "rank": 1526,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bharat Electronics",
+  "vertical": "Aerospace & Defense",
+  "rank": 1527,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Galaxy Digital",
+  "vertical": "Diversified Financials",
+  "rank": 1527,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "PTC",
+  "vertical": "IT Software & Services",
+  "rank": 1529,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Aramark",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1531,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Reddit",
+  "vertical": "IT Software & Services",
+  "rank": 1531,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dongguan Rural Commercial Bank",
+  "vertical": "Banking",
+  "rank": 1534,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Guangzhou Automobile Group",
+  "vertical": "Automotive",
+  "rank": 1535,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Inner Mongolia Baotou Steel",
+  "vertical": "Materials",
+  "rank": 1539,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank of Maharashtra",
+  "vertical": "Banking",
+  "rank": 1540,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hengtong Optic-Electric",
+  "vertical": "Capital Goods",
+  "rank": 1544,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sun Communities",
+  "vertical": "Diversified Financials",
+  "rank": 1547,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jinke Property Group",
+  "vertical": "Construction",
+  "rank": 1553,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Qnity Electronics",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1554,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "FICO",
+  "vertical": "Business Services & Supplies",
+  "rank": 1556,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Snap-on",
+  "vertical": "Consumer Durables",
+  "rank": 1557,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SS&C Technologies",
+  "vertical": "IT Software & Services",
+  "rank": 1557,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BAC Holding International",
+  "vertical": "Business Services & Supplies",
+  "rank": 1560,
+  "country": "Colombia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ciena",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1562,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ultrapar Participacoes",
+  "vertical": "Retailing",
+  "rank": 1564,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Schroders",
+  "vertical": "Diversified Financials",
+  "rank": 1566,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Liberty Media Corporation Series A Liberty Formula One",
+  "vertical": "Media",
+  "rank": 1567,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank of Guizhou",
+  "vertical": "Banking",
+  "rank": 1571,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Anhui Construction Engineering Group",
+  "vertical": "Construction",
+  "rank": 1573,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tianshan Material",
+  "vertical": "Construction",
+  "rank": 1574,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Datadog",
+  "vertical": "IT Software & Services",
+  "rank": 1576,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sunac China Holdings",
+  "vertical": "Construction",
+  "rank": 1576,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Cullen/Frost Bankers",
+  "vertical": "Banking",
+  "rank": 1580,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Rocket Lab",
+  "vertical": "Aerospace & Defense",
+  "rank": 1582,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hunan Valin Steel",
+  "vertical": "Materials",
+  "rank": 1583,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SK Telecom",
+  "vertical": "Telecommunications Services",
+  "rank": 1584,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jiangsu Changshu Rural Commercial Bank",
+  "vertical": "Banking",
+  "rank": 1584,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Aumovio",
+  "vertical": "Auto Parts",
+  "rank": 1586,
+  "country": "Germany",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Oriental Land",
+  "vertical": "Media",
+  "rank": 1588,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Origin Energy",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1589,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alamos Gold",
+  "vertical": "Materials",
+  "rank": 1591,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Montage Technology",
+  "vertical": "Semiconductors",
+  "rank": 1593,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Guangdong Haid Group",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1595,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yuzhou Group Holdings",
+  "vertical": "Construction",
+  "rank": 1596,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "LS Corp",
+  "vertical": "Capital Goods",
+  "rank": 1597,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Metro Group",
+  "vertical": "Food Markets",
+  "rank": 1598,
+  "country": "Germany",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CTP",
+  "vertical": "Construction",
+  "rank": 1598,
+  "country": "Netherlands",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hyundai Steel",
+  "vertical": "Materials",
+  "rank": 1601,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Caesars Entertainment",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1603,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "World Kinect",
+  "vertical": "Trading Companies",
+  "rank": 1603,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CJ Cheiljedang",
+  "vertical": "Transportation",
+  "rank": 1606,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Cerebras Systems",
+  "vertical": "IT Software & Services",
+  "rank": 1612,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Admiral Group",
+  "vertical": "Insurance",
+  "rank": 1618,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zheshang Development Group",
+  "vertical": "Trading Companies",
+  "rank": 1619,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Knowledge Atlas Technology Joint Stock",
+  "vertical": "IT Software & Services",
+  "rank": 1621,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Range Intelligent Computing Technology Group",
+  "vertical": "Business Services & Supplies",
+  "rank": 1622,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BOK Financial",
+  "vertical": "Banking",
+  "rank": 1622,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Capital A Berhad",
+  "vertical": "Transportation",
+  "rank": 1624,
+  "country": "Malaysia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wen's Foodstuff Group",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1625,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jointown Pharmaceutical Group",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1628,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Lear",
+  "vertical": "Auto Parts",
+  "rank": 1629,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "United Natural Foods",
+  "vertical": "Food Markets",
+  "rank": 1631,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hokuhoku Financial Group",
+  "vertical": "Banking",
+  "rank": 1633,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BG Financial Group",
+  "vertical": "Banking",
+  "rank": 1634,
+  "country": "Panama",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Steris",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1635,
+  "country": "Ireland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank OZK",
+  "vertical": "Banking",
+  "rank": 1636,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Snowflake",
+  "vertical": "IT Software & Services",
+  "rank": 1637,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Avenue Supermarts",
+  "vertical": "Retailing",
+  "rank": 1639,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "WUS PRINTED CIRCUIT (KUNSHAN) CO., LTD.",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1642,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Murphy USA",
+  "vertical": "Retailing",
+  "rank": 1643,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tongwei",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1652,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Microchip Technology",
+  "vertical": "Semiconductors",
+  "rank": 1654,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Evonik Industries",
+  "vertical": "Chemicals",
+  "rank": 1656,
+  "country": "Germany",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SJ Semiconductor",
+  "vertical": "Semiconductors",
+  "rank": 1657,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Pinnacle West",
+  "vertical": "Utilities",
+  "rank": 1659,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "AGC",
+  "vertical": "Consumer Durables",
+  "rank": 1661,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Evolution Gaming Group AB",
+  "vertical": "IT Software & Services",
+  "rank": 1664,
+  "country": "Sweden",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "B3",
+  "vertical": "Diversified Financials",
+  "rank": 1666,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "FIBI Holdings",
+  "vertical": "Banking",
+  "rank": 1667,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Asics",
+  "vertical": "Household & Personal Products",
+  "rank": 1668,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Flagstar Bank",
+  "vertical": "Banking",
+  "rank": 1668,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "F.N.B.",
+  "vertical": "Banking",
+  "rank": 1668,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yunnan Copper",
+  "vertical": "Materials",
+  "rank": 1673,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shengyi Technology",
+  "vertical": "Capital Goods",
+  "rank": 1674,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ceconomy",
+  "vertical": "Retailing",
+  "rank": 1676,
+  "country": "Germany",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Giga Device Semiconductor",
+  "vertical": "Semiconductors",
+  "rank": 1678,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "XPO",
+  "vertical": "Transportation",
+  "rank": 1680,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CapitaLand Integrated Commercial Trust",
+  "vertical": "Diversified Financials",
+  "rank": 1686,
+  "country": "Singapore",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Moore Threads Technology",
+  "vertical": "Semiconductors",
+  "rank": 1687,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Suzhou TFC Optical Communication",
+  "vertical": "Semiconductors",
+  "rank": 1689,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kyushu Financial Group",
+  "vertical": "Banking",
+  "rank": 1689,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Randstad N.V.",
+  "vertical": "Business Services & Supplies",
+  "rank": 1691,
+  "country": "Netherlands",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Norwegian Cruise Line Holdings",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1693,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Jiangxi Bank",
+  "vertical": "Banking",
+  "rank": 1693,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Banco BBVA Peru",
+  "vertical": "Banking",
+  "rank": 1696,
+  "country": "Peru",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zhejiang Chint Electrics",
+  "vertical": "Capital Goods",
+  "rank": 1703,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Medipal Holdings",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1707,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "DapuStor",
+  "vertical": "Semiconductors",
+  "rank": 1708,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Avnet",
+  "vertical": "Trading Companies",
+  "rank": 1712,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Azrieli Group",
+  "vertical": "Construction",
+  "rank": 1714,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Coeur Mining",
+  "vertical": "Materials",
+  "rank": 1715,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hangzhou Binjiang Real Estate Group",
+  "vertical": "Construction",
+  "rank": 1717,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Luzerner Kantonalbank",
+  "vertical": "Banking",
+  "rank": 1719,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank of Xi'an",
+  "vertical": "Banking",
+  "rank": 1721,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "MetaX Integrated Circuits (Shanghai)",
+  "vertical": "Semiconductors",
+  "rank": 1723,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank of Lanzhou",
+  "vertical": "Banking",
+  "rank": 1724,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Asbury Automotive Group",
+  "vertical": "Retailing",
+  "rank": 1726,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "WHSP-WH Soul Pattinson & Co",
+  "vertical": "Diversified Financials",
+  "rank": 1728,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Founder Securities",
+  "vertical": "Diversified Financials",
+  "rank": 1730,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "UniMicron Technology Corp.",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1731,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Power Assets Holdings",
+  "vertical": "Utilities",
+  "rank": 1732,
+  "country": "Hong Kong",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BeOne Medicines",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1735,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Gen Digital",
+  "vertical": "IT Software & Services",
+  "rank": 1736,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Saipem",
+  "vertical": "Construction",
+  "rank": 1738,
+  "country": "Italy",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Inventec",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1739,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "National Bank of Ras Al-Khaimah (P.S.C.)",
+  "vertical": "Banking",
+  "rank": 1740,
+  "country": "United Arab Emirates",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tryg",
+  "vertical": "Insurance",
+  "rank": 1743,
+  "country": "Denmark",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Qingdao Rural Commercial Bank",
+  "vertical": "Banking",
+  "rank": 1743,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Astera Labs",
+  "vertical": "Semiconductors",
+  "rank": 1746,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Advanced Micro-Fabrication Equipment Inc. China",
+  "vertical": "Capital Goods",
+  "rank": 1748,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BorgWarner",
+  "vertical": "Capital Goods",
+  "rank": 1750,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Saudi Investment Bank",
+  "vertical": "Banking",
+  "rank": 1756,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Gold.com",
+  "vertical": "Diversified Financials",
+  "rank": 1757,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zhongsheng Group Holdings",
+  "vertical": "Retailing",
+  "rank": 1760,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BayWa",
+  "vertical": "Trading Companies",
+  "rank": 1761,
+  "country": "Germany",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Empire",
+  "vertical": "Food Markets",
+  "rank": 1765,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SQM",
+  "vertical": "Chemicals",
+  "rank": 1770,
+  "country": "Chile",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "OneMain Holdings",
+  "vertical": "Business Services & Supplies",
+  "rank": 1771,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alaska Air Group",
+  "vertical": "Transportation",
+  "rank": 1772,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "EasyJet",
+  "vertical": "Transportation",
+  "rank": 1772,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Daito Trust Construction",
+  "vertical": "Construction",
+  "rank": 1775,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "iM Financial Group",
+  "vertical": "Banking",
+  "rank": 1776,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Menora Mivtachim Holdings",
+  "vertical": "Insurance",
+  "rank": 1778,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hera",
+  "vertical": "Utilities",
+  "rank": 1783,
+  "country": "Italy",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Mobile Telecommunications KSC",
+  "vertical": "Telecommunications Services",
+  "rank": 1786,
+  "country": "Kuwait",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Xiamen Bank",
+  "vertical": "Banking",
+  "rank": 1789,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Orkla",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1790,
+  "country": "Norway",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "SLM",
+  "vertical": "Business Services & Supplies",
+  "rank": 1793,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Boyd Gaming",
+  "vertical": "Hotels, Restaurants & Leisure",
+  "rank": 1801,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Equifax",
+  "vertical": "Business Services & Supplies",
+  "rank": 1802,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Grupo Nutresa",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1804,
+  "country": "Colombia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zall Smart Commerce Group",
+  "vertical": "Transportation",
+  "rank": 1807,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Digital China Group",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1809,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Genmab",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1810,
+  "country": "Denmark",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Oi",
+  "vertical": "Telecommunications Services",
+  "rank": 1812,
+  "country": "Brazil",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Banco Davivienda",
+  "vertical": "Banking",
+  "rank": 1814,
+  "country": "Colombia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank Of Gansu",
+  "vertical": "Banking",
+  "rank": 1816,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Mueller Industries",
+  "vertical": "Materials",
+  "rank": 1818,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Kimco Realty",
+  "vertical": "Diversified Financials",
+  "rank": 1818,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Starwood Property Trust",
+  "vertical": "Diversified Financials",
+  "rank": 1818,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Banque Centrale Populaire",
+  "vertical": "Banking",
+  "rank": 1818,
+  "country": "Morocco",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Lotte Chemical",
+  "vertical": "Chemicals",
+  "rank": 1822,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hengyi Petrochemical",
+  "vertical": "Household & Personal Products",
+  "rank": 1823,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Alfresa Holdings",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1826,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dr. Sulaiman Al-Habib Medical Services Group",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1828,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bausch Health Companies",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1832,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "LG Innotek Co.,",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1835,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Ampol",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1837,
+  "country": "Australia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sparebanken Vest",
+  "vertical": "Banking",
+  "rank": 1840,
+  "country": "Norway",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "CP Axtra",
+  "vertical": "Food Markets",
+  "rank": 1841,
+  "country": "Thailand",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "XPeng",
+  "vertical": "Automotive",
+  "rank": 1841,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "ARC Resources",
+  "vertical": "Oil & Gas Operations",
+  "rank": 1843,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Lasertec",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1845,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "MiniMax Group",
+  "vertical": "IT Software & Services",
+  "rank": 1849,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Credo Technology Group Holding",
+  "vertical": "IT Software & Services",
+  "rank": 1850,
+  "country": "Cayman Islands",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Samsung Heavy Industries",
+  "vertical": "Capital Goods",
+  "rank": 1852,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Satellite Chemical",
+  "vertical": "Chemicals",
+  "rank": 1858,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Seazen Group",
+  "vertical": "Construction",
+  "rank": 1860,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Royal Gold",
+  "vertical": "Materials",
+  "rank": 1867,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Airports of Thailand",
+  "vertical": "Transportation",
+  "rank": 1870,
+  "country": "Thailand",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "FTAI Aviation",
+  "vertical": "Aerospace & Defense",
+  "rank": 1872,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Revolution Medicines",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1872,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shandong Hi-Speed Road & Bridge Group",
+  "vertical": "Construction",
+  "rank": 1872,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Roblox",
+  "vertical": "IT Software & Services",
+  "rank": 1876,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sino-Ocean Group Holding",
+  "vertical": "Construction",
+  "rank": 1876,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tower Semiconductor",
+  "vertical": "Semiconductors",
+  "rank": 1879,
+  "country": "Israel",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Westlake Corporation",
+  "vertical": "Chemicals",
+  "rank": 1880,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Prosperity Bancshares",
+  "vertical": "Banking",
+  "rank": 1886,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Manpower",
+  "vertical": "Business Services & Supplies",
+  "rank": 1887,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "YTO Express Group",
+  "vertical": "Transportation",
+  "rank": 1894,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Twilio",
+  "vertical": "IT Software & Services",
+  "rank": 1894,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Curtiss Wright Corporation",
+  "vertical": "Aerospace & Defense",
+  "rank": 1896,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Wise",
+  "vertical": "Business Services & Supplies",
+  "rank": 1896,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Chroma Ate",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1898,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bajaj Holdings & Investment",
+  "vertical": "Diversified Financials",
+  "rank": 1901,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sydbank",
+  "vertical": "Banking",
+  "rank": 1901,
+  "country": "Denmark",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Chailease Holding",
+  "vertical": "Business Services & Supplies",
+  "rank": 1903,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Industrial Securities",
+  "vertical": "Diversified Financials",
+  "rank": 1906,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Merchants Port Group",
+  "vertical": "Transportation",
+  "rank": 1907,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Lion Finance Group",
+  "vertical": "Banking",
+  "rank": 1908,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Northern Rare Earth High-Tech",
+  "vertical": "Chemicals",
+  "rank": 1910,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "New Hope Liuhe",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1911,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Shandong Humon Smelting",
+  "vertical": "Materials",
+  "rank": 1911,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sinotrans Ltd.",
+  "vertical": "Transportation",
+  "rank": 1916,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hanwa",
+  "vertical": "Trading Companies",
+  "rank": 1917,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Petroleum Engineering",
+  "vertical": "Chemicals",
+  "rank": 1918,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bureau Veritas",
+  "vertical": "Business Services & Supplies",
+  "rank": 1919,
+  "country": "France",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "nVent Electric",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1919,
+  "country": "United Kingdom",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Gaming And Leisure Properties",
+  "vertical": "Diversified Financials",
+  "rank": 1919,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "KakaoBank",
+  "vertical": "Banking",
+  "rank": 1923,
+  "country": "South Korea",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Mercuries & Associates",
+  "vertical": "Insurance",
+  "rank": 1925,
+  "country": "Taiwan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Saputo",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1927,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sumec Corporation",
+  "vertical": "Capital Goods",
+  "rank": 1927,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Tourism Group Duty Free",
+  "vertical": "Retailing",
+  "rank": 1933,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Emirates Integrated Telecom",
+  "vertical": "Telecommunications Services",
+  "rank": 1933,
+  "country": "United Arab Emirates",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "EFG International",
+  "vertical": "Diversified Financials",
+  "rank": 1933,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bolsa de Valores de Colombia",
+  "vertical": "Diversified Financials",
+  "rank": 1936,
+  "country": "Colombia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Biwin Storage Technology",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1937,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Yes Bank",
+  "vertical": "Banking",
+  "rank": 1937,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Moncler SpA",
+  "vertical": "Household & Personal Products",
+  "rank": 1940,
+  "country": "Italy",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Aeroports de Paris",
+  "vertical": "Transportation",
+  "rank": 1945,
+  "country": "France",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Guangdong Songfa Ceramics",
+  "vertical": "Consumer Durables",
+  "rank": 1946,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tongkun Group",
+  "vertical": "Household & Personal Products",
+  "rank": 1950,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "E-L Financial",
+  "vertical": "Insurance",
+  "rank": 1950,
+  "country": "Canada",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Navient",
+  "vertical": "Business Services & Supplies",
+  "rank": 1956,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sime Darby",
+  "vertical": "Trading Companies",
+  "rank": 1958,
+  "country": "Malaysia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Guangzhou Friendship Group",
+  "vertical": "Diversified Financials",
+  "rank": 1960,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Dangote Cement",
+  "vertical": "Construction",
+  "rank": 1962,
+  "country": "Nigeria",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Valiant Holding",
+  "vertical": "Banking",
+  "rank": 1966,
+  "country": "Switzerland",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "China Aviation Oil",
+  "vertical": "Trading Companies",
+  "rank": 1967,
+  "country": "Singapore",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Tingyi Holding",
+  "vertical": "Food, Drink & Tobacco",
+  "rank": 1968,
+  "country": "China",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Juroku  Financial Group",
+  "vertical": "Banking",
+  "rank": 1968,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Natera",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1970,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Hikari Tsushin",
+  "vertical": "Utilities",
+  "rank": 1972,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BrightSpring Health Services",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1977,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Neurocrine Biosciences",
+  "vertical": "Drugs & Biotechnology",
+  "rank": 1981,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Open House",
+  "vertical": "Construction",
+  "rank": 1983,
+  "country": "Japan",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Bank Aljazira",
+  "vertical": "Banking",
+  "rank": 1986,
+  "country": "Saudi Arabia",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Invesco",
+  "vertical": "Diversified Financials",
+  "rank": 1988,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "BitGo Holdings",
+  "vertical": "Business Services & Supplies",
+  "rank": 1990,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Sanmina-SCI",
+  "vertical": "Technology Hardware & Equipment",
+  "rank": 1990,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Baxter International",
+  "vertical": "Health Care Equipment & Services",
+  "rank": 1996,
+  "country": "United States",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Asian Paints",
+  "vertical": "Chemicals",
+  "rank": 1996,
+  "country": "India",
+  "reason": "Report not found or not readable."
+ },
+ {
+  "n": "Zscaler",
+  "vertical": "IT Software & Services",
+  "rank": 1998,
+  "country": "United States",
+  "reason": "Report not found or not readable."
  }
 ]

@@ -74,6 +74,7 @@ table.esg.reg td.n { text-align: right; }
 .tbar u { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); }
 .sg { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 6px 28px; margin: 0 0 14px; font-size: 0.92rem; }
 .sg h4, .detail h4 { margin: 14px 0 6px; font-size: 0.95rem; }
+.gn { margin: 0 0 14px; padding-left: 18px; font-size: 0.92rem; } .gn li { margin-bottom: 6px; } .gn a { color: var(--ink); }
 .sg ul { margin: 0; padding-left: 18px; }
 .detail .drow.reg { grid-template-columns: 76px 210px minmax(0, 1fr); }
 .detail .drow .pa { display: block; font-weight: 400; font-size: 0.78rem; color: var(--ink-soft); }
@@ -144,7 +145,7 @@ BODY = r"""
       <ul id="scale-list"></ul>
       <h3>Sources</h3>
       <ul>
-        <li>Scores use only documents the company published in the 12 months before the review date: sustainability and annual reports, data books, and policy pages.</li>
+        <li>Scores use only documents the company published in the 12 months before the review date: sustainability and annual reports, data books, stock exchange filings, and policy pages. A draft that the company published is used and marked as a draft.</li>
         <li>Every score has a note with the figure behind it and a link to the document.</li>
         <li>"Not assessed" means the pages on that dimension were not read. It does not count toward the average. A score of 0 means the documents were read and show nothing on that dimension.</li>
         <li>A company with fewer than <span id="min-dims">6</span> scored dimensions is shown as "Not enough public information" and has no grade. Where supply chain traceability does not apply, one fewer is needed.</li>
@@ -154,16 +155,38 @@ BODY = r"""
         <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
         <li>The company score is the average of the company's own dimension scores, from 0 to 4. The vertical average is the average company score in its vertical.</li>
         <li>The quartile is the company's position among the scored companies in its vertical, by company score. Companies with the same score share the higher quartile.</li>
-        <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth.</li>
-        <li>"First reading" marks a company scored only from passages that a word search selected. It has no grade and does not count in quartiles or vertical averages until its full report is read.</li>
+        <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth. The rules below can then raise or limit it.</li>
+        <li>A grade is a position among peers. One point on one dimension can change it.</li>
         <li>A company on a US government restricted entity list has no grade, score, or labor review here, whatever its own reports say. Its row links to the official notice. It ranks below every scored company in its vertical when quartiles are set. A subsidiary or a parent company of a listed company may appear separately.</li>
         <li>Quartiles and grades appear once <span id="min-peers">4</span> companies in a vertical are scored.</li>
       </ul>
+      <h3>High-risk verticals</h3>
+      <ul>
+        <li>Luxury and jewelry, apparel and footwear, food, drink and tobacco, and food markets have a higher bar. It also applies to Marks &amp; Spencer, a retailer with large food sales. An A needs two conditions in the company's own documents. A company that misses one gets at most a B, and the A does not pass to the next company.</li>
+        <li>The first condition is a measured share of a main material traced to a named point, such as a farm, mine, mill, slaughterhouse, or tannery. A country or a tier is not a named point.</li>
+        <li>The second condition is a finding of forced labor, child labor, or a wage violation in the supply chain, with a number or a case, and the action taken.</li>
+        <li>A company that meets both gets at least a C.</li>
+        <li>"No supply chain labor findings disclosed" describes the documents read. It is not a statement on working conditions.</li>
+      </ul>
+      <h3>Traceability scores</h3>
+      <ul>
+        <li>The companies checked for these conditions, and the largest retailers, were scored again on a stricter traceability scale: 1 for a goal or policy, 2 for a described system, 3 for a measured share of at least one key material, and 4 for measured shares of the main materials with a target and outside verification.</li>
+        <li>A certificate, such as Fairtrade, is recorded as a certificate. It does not count as traceability or due diligence by itself. A company without a public supplier list loses no points.</li>
+      </ul>
+      <h3>Court and agency findings on labor</h3>
+      <ul>
+        <li>A labor finding limits the grade to a B in every vertical while it is under appeal or for two years after the decision, unless the company's own report names it and says what was fixed.</li>
+        <li>Forced labor and child labor count at any size. Other findings count when they cover 100 workers or more, cost 1 million US dollars or more, or concern a practice across sites. A worker's death counts at any size when a court or agency finds the company at fault. Settlements on discrimination count the same way as other settlements. A case of one person is shown and does not limit the grade.</li>
+        <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations, news reports, and lawsuits without a decision do not.</li>
+        <li>Findings were searched for <span id="n-searched">94</span> companies, mostly in luxury, apparel, food, and retail. The search of all companies with an A is under way. For other companies, no finding shown means that no search was made.</li>
+      </ul>
+      <h3>Customers</h3>
+      <p>Some companies rated here are or have been Sourcemap customers. The same rules apply to all, and only public documents are used.</p>
       <h3>Themes, strengths, and gaps</h3>
       <ul>
         <li>Environment is the average of the emissions targets, Scope 3, renewable electricity, and water and waste scores. Sustainable procurement is the average of supplier assessments and supply chain traceability. Labor and human rights is the human rights score. Themes do not change the grade.</li>
         <li>A strength is a dimension at least 0.75 points above the vertical average. A gap is at least 0.75 points below it.</li>
-        <li>Confidence is High when every dimension that applies was assessed, Medium when one was not, and Low when more were not. A first reading is always Low.</li>
+        <li>Confidence is High when every dimension that applies was assessed, Medium when one was not, and Low when more were not.</li>
       </ul>
       <h3>Topics found in the report</h3>
       <ul>
@@ -171,7 +194,11 @@ BODY = r"""
         <li>A topic found means that the report mentions it. It is not a score and does not judge performance. A topic not found may be covered in another document.</li>
       </ul>
       <h3>Labor and human rights reviews</h3>
-      <p>For <span id="n-labor">290</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
+      <p>For <span id="n-labor">944</span> companies, up to nine labor and human rights topics were scored 0 to 4 from several of their documents, such as the modern slavery statement, human rights policy, and supplier code of conduct. The review does not change the grade.</p>
+      <ul>
+        <li>1 is a policy. 2 is a process for the risk. 3 is a result with figures for that risk. 4 adds verified results, remediation, and targets.</li>
+        <li>A general supplier audit figure scores 3 only when the document says the audits cover that risk. Union coverage alone scores 2. A statement that no cases were found is not a result by itself. Between two scores, the lower one is given.</li>
+      </ul>
       <h3>Labor disclosure ratings</h3>
       <ul>
         <li>The source is the UK modern slavery statement registry, for private organizations whose statement was added or updated in the past 12 months. Public bodies, charities, and schools are left out. Subsidiaries that file or are named in a group statement are listed separately, with their parent company.</li>
@@ -362,6 +389,26 @@ function renderCompare() {
 }
 const tracked = [];
 
+// The grade follows the quartile. Then: at least a C for a company that meets both conditions of a high-risk
+// vertical, at most a B for one that does not, and at most a B while a labor finding counts.
+const counts = (f) => {
+  if (!f.caps) return false;
+  if (/appeal/.test(f.status)) return true;
+  const d = new Date((f.date.length === 7 ? f.date + "-28" : f.date) + "T12:00:00Z");
+  d.setUTCFullYear(d.getUTCFullYear() + 2);
+  return d >= new Date();
+};
+function grade(c, high) {
+  c.g = c.q; c.why = [];
+  const both = c.cond && c.cond[0] && c.cond[1];
+  if (high && both && c.g === 3) { c.g = 2; c.why.push("Raised to a C: both conditions below are met."); }
+  if (high && !both && c.g === 0) { c.g = 1; c.why.push(c.cond ? "Limited to a B: an A needs both conditions below." : "Limited to a B: the two conditions for an A in this vertical have not been checked yet for this company."); }
+  if ((c.find || []).some(counts)) {
+    if (c.g === 0) { c.g = 1; c.why.push("Limited to a B: a court or agency finding on labor counts."); }
+    else if (c.q === 0) c.why.push("A court or agency finding on labor also limits this company to a B.");
+  }
+}
+
 function prepare(data) {
   D = data;
   const scored = data.scored.map((c) => {
@@ -381,6 +428,7 @@ function prepare(data) {
       // Companies with the same average share the higher quartile.
       const pct = 100 * (below + peers.filter((p) => p.avg <= c.avg).length - 1) / (below + peers.length);
       c.q = pct >= 75 ? 0 : pct >= 50 ? 1 : pct >= 25 ? 2 : 3;
+      grade(c, (data.high_bar || []).includes(v) || (data.also_high_bar || []).includes(c.n));
     }
   }
   for (const v of new Set(scored.map((c) => c.vertical))) {
@@ -404,7 +452,7 @@ function gradeCell(c) {
   if (!c.rated) return `<span class="muted">Not enough public information</span>`;
   if (c.fr) return `<span class="muted" title="Scored from selected passages. The grade follows once the full report is read.">First reading</span>`;
   if (c.q == null) return `<span class="muted" title="${c.peers} of ${D.min_peers} peers scored">Pending</span>`;
-  return `<span class="grade g-${GRADE[c.q]}">${GRADE[c.q]}</span>`;
+  return `<span class="grade g-${GRADE[c.g]}"${c.why.length ? ` title="${esc(c.why.join(" "))}"` : ""}>${GRADE[c.g]}</span>`;
 }
 
 function render() {
@@ -454,6 +502,17 @@ function render() {
   $("count").innerHTML = view === "labor" && !q ? "" : note;
 }
 
+// Conditions, findings and notes shown under the grade.
+function gradeNotes(c) {
+  const li = [], link = (u, t) => `<a href="${esc(u)}" rel="noopener">${esc(t)}</a>`;
+  const host = (u) => new URL(u).hostname.replace(/^www\./, "");
+  (c.why || []).forEach((t) => li.push(esc(t)));
+  if (c.cond) li.push(`Measured traceability of a main material to a named point: ${c.cond[0] ? "yes" : "no"}. Forced labor, child labor, or wage findings disclosed with the action taken: ${c.cond[1] ? "yes" : "no"}.${c.cond[2] ? " " + esc(c.cond[2]) : ""}`);
+  (c.find || []).forEach((f) => li.push(`${esc(f.what)}. ${esc(f.by)}, ${esc(fmtMonth(f.date))}, ${esc(f.status)}.${counts(f) ? "" : " Does not limit the grade."} Source: ${f.src.map((u) => link(u, host(u))).join(", ")}.`));
+  (c.say || []).forEach(([t, u]) => li.push(esc(t) + (u ? ` Source: ${link(u, host(u))}.` : "")));
+  return li.length ? `<h4>Grade notes</h4><ul class="gn">${li.map((x) => `<li>${x}</li>`).join("")}</ul>` : "";
+}
+
 function openDetail(name) {
   const c = ALL.find((x) => x.n === name && x.scoredFlag);
   if (!c) return;
@@ -481,6 +540,7 @@ function openDetail(name) {
   $("detail").innerHTML = `<h3>${esc(c.n)}</h3>
     <p class="facts"><span>${place}</span>${c.avg == null ? "" : `<span><b style="color:var(--ink)">Company score ${c.avg.toFixed(1)} of 4</b></span>${VSCORE[c.vertical] == null ? "" : `<span>${esc(c.vertical)} average ${VSCORE[c.vertical].toFixed(1)}</span>`}`}<span>Confidence: ${conf}</span>${c.rank ? `<span>${esc(D.list)} rank ${c.rank}</span>` : ""}<span>Reviewed ${esc(fmt(c.reviewed))}</span></p>
     <div class="themes">${bars}</div>${va.some((x) => x != null) ? `<p class="docs">The vertical line on each bar is the ${esc(c.vertical)} average.</p>` : ""}
+    ${gradeNotes(c)}
     ${up.length || down.length ? `<div class="sg">${up.length ? `<div><h4>Strengths</h4><ul>${up.map(line).join("")}</ul></div>` : ""}${down.length ? `<div><h4>Gaps</h4><ul>${down.map(line).join("")}</ul></div>` : ""}</div>` : ""}`
     + c.sc.map((v, j) => `<div class="drow"><b class="s" style="${v == null ? "" : `background:${SHADE[v]};color:${v >= 3 ? "#FFFFFF" : "#12213F"}`}">${v == null ? "n/a" : v}</b><b>${esc(dims[j])}${va[j] == null ? "" : `<span class="pa">Vertical average ${va[j].toFixed(1)}</span>`}</b><span class="note">${esc(c.notes[j])}</span></div>`).join("")
     + (c.lr ? `<div id="lab"></div>` : "") + tps + `<div id="ukl"></div>
@@ -495,6 +555,10 @@ function openDetail(name) {
     if (own.length && selected === c.n) $("ukl").innerHTML = `<details><summary>Labor disclosure ratings in the group: ${own.length}</summary>${own.slice(0, 40).map(([r, i]) => `<div class="drow" style="grid-template-columns:110px minmax(0,1fr)">${lvl(r[8])}<span><button type="button" class="mini" data-reg="${i}">${esc(nice(r[0]))}</button></span></div>`).join("")}</details>`;
   });
   render(); reveal("detail");
+}
+
+function fmtMonth(d) {
+  return d.length === 7 ? new Date(d + "-15T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", timeZone: "UTC" }) : fmt(d);
 }
 
 function fmt(d) {
@@ -701,8 +765,8 @@ fetch(CONFIG.DATA_URL, { cache: "no-store" })
   .then((data) => {
     prepare(data);
     const n = data.scored.length, v = new Set(data.scored.map((c) => c.vertical)).size;
-    $("meta").textContent = `${n} ESG scorecards in ${v} verticals (${data.scored.filter((c) => c.fr).length} are first readings) and ${data.register.toLocaleString("en-US")} labor disclosure ratings. Last review: ${fmt(data.updated)}.`;
-    $("total").textContent = data.total.toLocaleString("en-US"); $("n-labor").textContent = data.labor;
+    $("meta").textContent = `${n} ESG scorecards in ${v} verticals and ${data.register.toLocaleString("en-US")} labor disclosure ratings. Last review: ${fmt(data.updated)}.`;
+    $("total").textContent = data.total.toLocaleString("en-US"); $("n-labor").textContent = data.labor.toLocaleString("en-US"); $("n-searched").textContent = data.searched;
     $("min-dims").textContent = data.min_dims; $("min-peers").textContent = data.min_peers; $("list-name").textContent = data.list;
     $("scale").innerHTML = SHADE.map((c, i) => `<span style="background:${c};color:${i >= 3 ? "#FFFFFF" : "#12213F"}">${i}</span>`).join("");
     $("scale-list").innerHTML = data.scale.map((s) => `<li>${esc(s)}</li>`).join("");

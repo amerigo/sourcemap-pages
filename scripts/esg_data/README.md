@@ -1,6 +1,6 @@
 # ESG score data
 
-`scripts/esg_scores.py` reads these three files and writes `site/esg-scores/companies.json`, which the page loads.
+`scripts/esg_scores.py` reads the files below and writes `site/esg-scores/companies.json`, which the page loads.
 
 ## esg_scored.json
 
@@ -15,7 +15,7 @@ A JSON array with one object per company reviewed.
 | `reviewed` | string | Review date, `YYYY-MM-DD`. |
 | `sc` | array of 8 | Integer 0 to 4, or `null` when the pages on that dimension were not read. |
 | `notes` | array of 8 strings | One note per score, in the same order, with page numbers. |
-| `src` | array | One `[title, address, published]` per document read. The address starts with `https://`. |
+| `src` | array | One `[title, address, published]` per document read. The address is the company's own, or an official filing. `http://` is accepted only where the company site has no secure address. |
 
 The eight scores are always in this order: Scope 1 and 2 targets, Scope 3, Renewable electricity, Human rights, Supplier assessments, Water and waste, Disclosure and assurance, Supply chain traceability.
 
@@ -44,6 +44,19 @@ Written by `scripts/esg_register.py` from the yearly files of the UK modern slav
 ## esg_verticals.json
 
 One entry per vertical: `{"Automotive": {"forbes": ["Consumer Durables"]}}`. `forbes` lists the Forbes industry names that map to the vertical when they differ from its name. `"traceability": false` marks a vertical without physical supply chains: the build shows Supply chain traceability as not applicable for its companies and leaves it out of their averages.
+
+## sector_rules.json
+
+The rules that act on a grade after the quartile is set. The page applies them in this order: quartile, at least a C, at most a B.
+
+- `high_bar`: the verticals where an A needs two conditions.
+- `also_high_bar`: companies in other verticals that need the same two conditions.
+- `conditions`: per company, `[traceability met, labor problems disclosed, reason]`. A company in a `high_bar` vertical without an entry gets at most a B, and the page says that the conditions have not been checked yet.
+- `findings`: court and agency findings on labor. `caps` is true when the finding limits the grade to a B. The limit ends by itself two years after `date`, unless `status` says it is under appeal. Give the end of a case with its start, and never name a private person.
+- `findings_searched`: the number of companies searched for findings.
+- `company_notes`: lines of text shown with the grade, each with a source address or an empty string.
+
+Update `status` when an appeal is decided or an order is lifted.
 
 ## esg_not_scored.json
 

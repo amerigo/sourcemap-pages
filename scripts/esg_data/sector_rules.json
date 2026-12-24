@@ -1,0 +1,556 @@
+{
+ "checked": "2026-12-23",
+ "findings_searched": 94,
+ "high_bar": [
+  "Luxury & Jewelry",
+  "Apparel & Footwear",
+  "Food, Drink & Tobacco",
+  "Food Markets"
+ ],
+ "conditions": {
+  "Adidas": [
+   false,
+   true,
+   ""
+  ],
+  "Anta Sports Products": [
+   false,
+   true,
+   "Nearly 100% of leather is traced, but to a country only."
+  ],
+  "Archer Daniels Midland": [
+   true,
+   true,
+   "South American soy to the farm; two recruitment fee cases and the action."
+  ],
+  "Barry Callebaut": [
+   true,
+   true,
+   "97.6% of cocoa farmers mapped; 15,271 child labor cases and the action."
+  ],
+  "Brunello Cucinelli": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "CP All": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Chow Tai Fook Jewellery": [
+   false,
+   false,
+   "Traced only to country or region; labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Danone": [
+   false,
+   true,
+   "Palm oil only, not a main material."
+  ],
+  "Ermenegildo Zegna": [
+   false,
+   false,
+   "Leather is traced to the farm for 25% only, main fibers to geography of origin; names unfair pay and forced labor as topics, with no number or case."
+  ],
+  "Fast Retailing": [
+   false,
+   true,
+   ""
+  ],
+  "General Mills": [
+   false,
+   false,
+   "Traced only to country or region; labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Giorgio Armani": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "H&M - Hennes & Mauritz": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Hermès International": [
+   false,
+   true,
+   ""
+  ],
+  "Inditex": [
+   false,
+   true,
+   ""
+  ],
+  "J Sainsbury": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "Kering": [
+   true,
+   true,
+   "Leather 88.5% to the slaughterhouse; a wages case with the action taken."
+  ],
+  "Kerry Group": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Keurig Dr Pepper": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Kraft Heinz Company": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "LVMH": [
+   false,
+   false,
+   "Traced only to country or region; no supply chain labor findings disclosed."
+  ],
+  "Lindt & Sprungli": [
+   true,
+   true,
+   "72.2% of cocoa volume came through the Farming Program in 2025, where all farms are mapped (pp. 72, 98). The report also gives 100% of cocoa products as traced from the farm to the first point of purchase (p. 64), without explaining the rest, so the condition rests on the 72.2%. It says more than 2,000 children received support after child labor was found (p. 96)."
+  ],
+  "Lululemon Athletica": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "MBRF Global Foods Company": [
+   true,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Marks & Spencer": [
+   true,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "Moncler": [
+   true,
+   true,
+   "Down 100% to the farm: 6% of volume, but the material its best-known product is made for; wages are 8% of non-compliances, with plans."
+  ],
+  "Mondelez International": [
+   false,
+   false,
+   "Palm oil only, not a main material; no finding named with a number or case."
+  ],
+  "Mowi ASA": [
+   false,
+   false,
+   "Traced only to country or region; no supply chain labor findings disclosed."
+  ],
+  "Nestlé": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "Next": [
+   false,
+   true,
+   "Cotton, its main fiber, is mostly mass balance; 64% of man-made cellulosic fibers, 5% of its textiles, come from traced sources, with no point named."
+  ],
+  "Nike": [
+   false,
+   true,
+   ""
+  ],
+  "Pandora": [
+   false,
+   true,
+   ""
+  ],
+  "Philip Morris International": [
+   true,
+   true,
+   "Tobacco 98% to the farm; 41 wage and 12 child labor cases and the action."
+  ],
+  "Prada": [
+   false,
+   false,
+   "Traced only to country or region; no supply chain labor findings disclosed."
+  ],
+  "Ralph Lauren": [
+   false,
+   true,
+   ""
+  ],
+  "Richemont": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "Royal Ahold Delhaize N.V.": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Seven & I Holdings": [
+   false,
+   true,
+   ""
+  ],
+  "Signet Jewelers": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Tapestry": [
+   false,
+   false,
+   "A traced percentage, but the point is not named; no supply chain labor findings disclosed."
+  ],
+  "Tesco": [
+   false,
+   true,
+   ""
+  ],
+  "The Hershey Company": [
+   true,
+   true,
+   "Cocoa to the farm; child labor, wages and forced labor with numbers and action."
+  ],
+  "Titan (India)": [
+   false,
+   false,
+   "No supply chain labor findings disclosed."
+  ],
+  "Tod's": [
+   false,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ],
+  "Wilmar International": [
+   true,
+   false,
+   "Labor findings disclosed, but none on forced labor, child labor or wages with the action taken."
+  ]
+ },
+ "findings": [
+  {
+   "n": "Walmart",
+   "what": "Child labor settlement of $7.8 million in Pennsylvania",
+   "by": "Pennsylvania Department of Labor & Industry",
+   "date": "2026-11-09",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.pennlive.com/news/2026/11/pa-secures-historic-78m-settlement-with-major-retailer-over-child-labor-violations.html",
+    "https://www.insurancejournal.com/news/east/2026/11/10/892203.htm"
+   ]
+  },
+  {
+   "n": "Carrefour",
+   "what": "Order to pay R$5 million over harassment and worker mental health at Atacadão, a Carrefour company",
+   "by": "Regional labor court of Rio de Janeiro (TRT-RJ)",
+   "date": "2025-08",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://www.prt1.mpt.mp.br/informe-se/noticias-do-mpt-rj/2677-atacadao-e-condenado-em-r-5-milhoes-por-adoecimento-mental-de-trabalhadores-assedio-moral-sexual-e-materno",
+    "https://www.diariodocentrodomundo.com.br/essencial/adoecimento-mental-trabalho-condenacao-atacadao-nr-1"
+   ]
+  },
+  {
+   "n": "Amazon",
+   "what": "Order to bargain with workers at a San Francisco warehouse, about 120 workers",
+   "by": "National Labor Relations Board administrative law judge",
+   "date": "2026-06-22",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://finance.yahoo.com/economy/policy/articles/nlrb-judge-rules-against-amazon-130000276.html",
+    "https://www.nlrbedge.com/p/06252026-amazon-ordered-to-bargain"
+   ]
+  },
+  {
+   "n": "H&M - Hennes & Mauritz",
+   "what": "Order to end routine checks of workers' bags and lockers at stores in Spain",
+   "by": "Spanish High Court (Audiencia Nacional), labor chamber",
+   "date": "2026-07-23",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.infobae.com/espana/2026/08/11/la-audiencia-nacional-declara-ilegales-los-registros-diarios-de-bolsos-y-taquillas-impuestos-por-hm-a-sus-empleados-para-evitar-que-se-lleven-ropa/",
+    "https://www.economistjurist.es/actualidad-juridica/jurisprudencia/tu-empresa-no-puede-tratarte-como-sospechoso-la-audiencia-nacional-anula-los-registros-rutinarios-de-bolsos-y-taquillas-a-la-empresa-hm/"
+   ]
+  },
+  {
+   "n": "Fast Retailing",
+   "what": "Work schedule settlement covering 434 Uniqlo store workers in New York City",
+   "by": "New York City Department of Consumer and Worker Protection",
+   "date": "2025-08-28",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.nyc.gov/site/dca/news/026-25/in-honor-labor-day-nyc-department-consumer-worker-protection-3-million",
+    "https://cdn.crainsnewyork.com/politics-policy/nyc-settles-uniqlo-allsaints-getir-workers-violations"
+   ]
+  },
+  {
+   "n": "Starbucks",
+   "what": "Work schedule settlement of $38.9 million in New York City",
+   "by": "New York City Department of Consumer and Worker Protection",
+   "date": "2025-12-01",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.nyc.gov/mayors-office/news/2025/12/mayor-adams--dcwp-announce--38-million-settlement-with-starbucks"
+   ]
+  },
+  {
+   "n": "LVMH",
+   "what": "Loro Piana, an LVMH company, placed under court administration over worker exploitation at subcontractors",
+   "by": "Court of Milan",
+   "date": "2025-07",
+   "status": "lifted early in April 2026",
+   "caps": true,
+   "src": [
+    "https://fashionunited.uk/news/business/exploited-labour-loro-piana-lvmh-is-no-longer-under-judicial-administration/2026042187572",
+    "https://www.irishtimes.com/business/2025/07/14/lvmhs-loro-piana-placed-under-court-administration-over-worker-exploitation/"
+   ]
+  },
+  {
+   "n": "Next",
+   "what": "Equal pay ruling covering 3,540 store workers, partly upheld on appeal",
+   "by": "Employment Appeal Tribunal, upholding part of a 2024 Leeds Employment Tribunal ruling",
+   "date": "2026-09-07",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://assets.publishing.service.gov.uk/media/6a9add70f5b35599aec19258/1__Next_Retail_Ltd_2__Next_Distribution_Ltd_v_Miss_M_Thandi_and_others__2026__EAT_130.pdf"
+   ]
+  },
+  {
+   "n": "Walmart",
+   "what": "Sexual harassment and retaliation case at one store in Lewisburg, West Virginia, settled for $415,112",
+   "by": "U.S. Equal Employment Opportunity Commission",
+   "date": "2025-03-24",
+   "status": "settled",
+   "caps": false,
+   "src": [
+    "https://www.eeoc.gov/newsroom/walmart-pay-415112-eeoc-sexual-harassment-and-retaliation-suit"
+   ]
+  },
+  {
+   "n": "CVS Health",
+   "what": "Refusal to bargain with a pharmacists' union at three stores",
+   "by": "National Labor Relations Board",
+   "date": "2026-08-05",
+   "status": "under appeal",
+   "caps": false,
+   "src": [
+    "https://www.nlrb.gov/case/01-CA-365034",
+    "https://www.onthelaborfront.com/nlrb-orders-cvs-pharmacy-to-bargain-with-unionized-rhode-island-pharmacists/"
+   ]
+  },
+  {
+   "n": "Richemont",
+   "what": "A Richemont company ruled to be the employer of six subcontractor workers",
+   "by": "Labor court of Florence",
+   "date": "2026-11-26",
+   "status": "decided",
+   "caps": false,
+   "src": [
+    "https://live.euronext.com/en/financial-news/italian-court-orders-richemont-reinstate-workers-landmark-ruling",
+    "https://www.publiceye.ch/en/news/detail/exploitation-made-in-italy-major-victory-for-workers-against-swiss-luxury-group-richemont"
+   ]
+  },
+  {
+   "n": "Nike",
+   "what": "Verdict of sex discrimination in pay and promotion in one person's case",
+   "by": "Federal jury, Portland, Oregon",
+   "date": "2026-07-22",
+   "status": "decided",
+   "caps": false,
+   "src": [
+    "https://www.klcc.org/crime-law-justice/2026-07-22/jury-finds-nike-discriminated-against-former-employee-due-to-gender",
+    "https://www.oregonlive.com/business/2026/07/sex-discrimination-verdict-against-nike-sets-up-possible-appellate-showdown.html"
+   ]
+  },
+  {
+   "n": "Adidas",
+   "what": "Verdict of a racially hostile work environment in one person's case",
+   "by": "Oregon state court jury",
+   "date": "2026-11",
+   "status": "decided",
+   "caps": false,
+   "src": [
+    "https://www.oregonlive.com/business/2026/11/black-former-adidas-manager-who-alleged-racial-discrimination-awarded-123m.html",
+    "https://wwd.com/footwear-news/shoe-industry-news/adidas-racial-discrimination-former-manager-lawsuit-jury-1239427974/"
+   ]
+  },
+  {
+   "n": "LVMH",
+   "what": "A Dior production company placed under court administration over worker exploitation at suppliers",
+   "by": "Court of Milan",
+   "date": "2024-06",
+   "status": "lifted early on February 28, 2025",
+   "caps": false,
+   "src": [
+    "https://ww.fashionnetwork.com/news/Italy-court-lifts-controls-on-lvmh-s-dior-italian-unit-over-labour-practices,1707533.html",
+    "https://fashionunited.uk/news/business/milan-court-lifts-dior-italian-unit-judicial-administration/2025030380413"
+   ]
+  },
+  {
+   "n": "NAB - National Australia Bank",
+   "what": "Undertaking to pay A$127 million to 65,999 current and former staff who were underpaid. The bank admitted breaches and apologized",
+   "by": "Fair Work Ombudsman, Australia",
+   "date": "2026-11-12",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.bankingday.com/nab-makes-enforceable-undertaking-after-underpaying-workers-127ml",
+    "https://www.brokernews.com.au/news/breaking-news/nab-admits-136m-staff-underpayment-signs-fair-work-undertaking-290299.aspx"
+   ]
+  },
+  {
+   "n": "Ford Motor",
+   "what": "Settlement of $2.3 million over race and national origin harassment at the Buffalo stamping plant. Ford says it acted when the issues were raised",
+   "by": "US Equal Employment Opportunity Commission",
+   "date": "2026-09-02",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.detroitnews.com/story/business/autos/ford/2026/09/02/ford-settlement-equaly-employment-opportunity-commission-eeoc-race-harassment-national-origin/91579132007/",
+    "https://www.btpm.org/local/2026-09-02/ford-to-pay-2-3-million-to-settle-ethnic-harassment-charge-at-hamburg-plant"
+   ]
+  },
+  {
+   "n": "Repsol",
+   "what": "Order to raise 2025 pay by 3.31% at group companies in Spain, where the company had argued for 2.20%",
+   "by": "Supreme Court of Spain",
+   "date": "2026-11",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.lavozdepuertollano.es/web/contenido/comarca/el-tribunal-supremo-reconoce-el-derecho-de-la-plantilla-de-repsol-a-una-subida-salarial-del-3-31-en-2025-segun-ugt52569.html",
+    "https://www.lanzadigital.com/provincia/puertollano/ccoo-anuncia-que-el-tribunal-supremo-ha-ratificado-un-331-de-incremento-salarial-en-repsol-en-vez-del-220/"
+   ]
+  },
+  {
+   "n": "Repsol",
+   "what": "Order to pay full allowances to Repsol Química staff on reduced hours for family care",
+   "by": "Supreme Court of Spain",
+   "date": "2025-07-04",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://cecot.org/wp-content/uploads/2025/07/sts_3526_2025.pdf"
+   ]
+  },
+  {
+   "n": "Accenture",
+   "what": "Settlement of $25 million over alleged discrimination in US employment. No liability was determined, and the company says it complies with the law",
+   "by": "US Department of Justice",
+   "date": "2026-09-14",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.justice.gov/opa/pr/accenture-agrees-pay-25m-resolve-alleged-employment-discrimination-violations",
+    "https://www.hr-brew.com/stories/accenture-agrees-to-usd25-million-settlement-with-department-of-justice-over-its-diversity-efforts"
+   ]
+  },
+  {
+   "n": "Lockheed Martin",
+   "what": "Settlement of about $29.5 million over alleged race discrimination in ratings, bonuses, and pay. No liability was determined, and the company denies the allegations",
+   "by": "US Department of Justice and US Equal Employment Opportunity Commission",
+   "date": "2026-11-03",
+   "status": "settled",
+   "caps": true,
+   "src": [
+    "https://www.eeoc.gov/newsroom/lockheed-martin-agrees-pay-295-million-resolve-alleged-employment-discrimination",
+    "https://www.justice.gov/opa/pr/lockheed-martin-agrees-pay-295m-resolve-alleged-employment-discrimination-violations"
+   ]
+  },
+  {
+   "n": "Hanwha Aerospace",
+   "what": "Special inspection with 473 safety violations at Daejeon, after an explosion on June 1, 2026 killed five workers. The company says it will correct every point",
+   "by": "Ministry of Employment and Labor, South Korea",
+   "date": "2026-10-01",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.khan.co.kr/article/202610011350001/",
+    "https://www.labortoday.co.kr/news/articleView.html?idxno=237036"
+   ]
+  },
+  {
+   "n": "TotalEnergies",
+   "what": "Conviction of TotalEnergies Raffinage France for involuntary manslaughter after a contractor's worker fell to his death in 2019, with a fine of 250,000 euros. The company had sought acquittal",
+   "by": "Criminal court of Le Havre",
+   "date": "2026-02-19",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.tendanceouest.com/actualite-436579-gonfreville-l-orcher-chute-mortelle-a-la-raffinerie-totalenergies-reconnu-coupable-250-000-d-amende-pour-homicide-involontaire",
+    "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/une-filiale-de-totalenergies-condamnee-a-une-amende-de-250-000-euros-apres-la-chute-mortelle-d-un-travailleur-dans-une-raffinerie-de-gonfreville-l-orcher-pres-du-havre-3302214.html"
+   ]
+  },
+  {
+   "n": "SK",
+   "what": "SK Multi Utility fined over the death of a contract worker in Ulsan in 2022",
+   "by": "Ulsan District Court",
+   "date": "2025-03-06",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.hankyung.com/article/2026082776911",
+    "https://www.labortoday.co.kr/news/articleView.html?idxno=226685"
+   ]
+  },
+  {
+   "n": "S.F. Holding",
+   "what": "Kerry Distribution Services (Hong Kong), a group company, fined over the death of a delivery worker in 2023",
+   "by": "Kwun Tong Magistrates' Courts",
+   "date": "2025-01-09",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.info.gov.hk/gia/general/202501/09/P2025010900337.htm",
+    "https://www.kln.com/media/0qvhibdv/e_00636ar_20250429_web.pdf"
+   ]
+  }
+ ],
+ "company_notes": {
+  "Moncler": [
+   [
+    "Down is about 6% of the materials Moncler purchases by volume. It counts as a main material because the company is known for down jackets.",
+    ""
+   ],
+   [
+    "On July 16, 2026, Italian police asked Moncler and eight other fashion companies for supply chain audit documents. Reuters reported that none of them was under investigation.",
+    "https://live.euronext.com/en/financial-news/italian-police-visit-fashion-firms-including-cucinelli-and-moncler-labour-probe"
+   ]
+  ],
+  "ExxonMobil": [
+   [
+    "The report is marked as a draft on the company's website.",
+    ""
+   ]
+  ],
+  "Lindt & Sprungli": [
+   [
+    "Pending lawsuit: on May 8, 2026, International Rights Advocates sued two Lindt companies in Washington, D.C., alleging that they mislead consumers about child labor in their cocoa supply chain. The case moved to federal court on July 21, 2026 (1:26-cv-02569). Lindt denies the allegations. No ruling was found as of December 24, 2026. A lawsuit without a decision does not change the grade.",
+    "https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv02569/294690"
+   ]
+  ],
+  "Marks & Spencer": [
+   [
+    "Marks & Spencer is compared with retailers. The conditions for food companies also apply to it, because food is a large part of its sales.",
+    ""
+   ]
+  ]
+ },
+ "also_high_bar": [
+  "Marks & Spencer"
+ ]
+}
