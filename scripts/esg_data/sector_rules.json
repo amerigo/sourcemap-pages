@@ -703,14 +703,14 @@
   },
   {
    "n": "Hanwha Aerospace",
-   "what": "Special inspection with 473 safety violations at Daejeon, after an explosion on June 1, 2026 killed five workers. The company says it will correct every point",
+   "what": "Special inspection with 473 safety violations at the Daejeon plant and research campus. It followed an explosion on June 1, 2026 that killed five workers. The inspection does not say what caused the explosion, and that inquiry was still open. The company says it will correct every point",
    "by": "Ministry of Employment and Labor, South Korea",
    "date": "2026-10-01",
    "status": "decided",
-   "caps": true,
+   "caps": false,
    "src": [
-    "https://www.khan.co.kr/article/202610011350001/",
-    "https://www.labortoday.co.kr/news/articleView.html?idxno=237036"
+    "https://www.korea.kr/common/download.do?fileId=198563601&tblKey=GMN",
+    "https://www.khan.co.kr/article/202610011350001/"
    ]
   },
   {
@@ -723,18 +723,6 @@
    "src": [
     "https://www.tendanceouest.com/actualite-436579-gonfreville-l-orcher-chute-mortelle-a-la-raffinerie-totalenergies-reconnu-coupable-250-000-d-amende-pour-homicide-involontaire",
     "https://france3-regions.franceinfo.fr/normandie/seine-maritime/havre/une-filiale-de-totalenergies-condamnee-a-une-amende-de-250-000-euros-apres-la-chute-mortelle-d-un-travailleur-dans-une-raffinerie-de-gonfreville-l-orcher-pres-du-havre-3302214.html"
-   ]
-  },
-  {
-   "n": "SK",
-   "what": "SK Multi Utility fined over the death of a contract worker in Ulsan in 2022",
-   "by": "Ulsan District Court",
-   "date": "2025-03-06",
-   "status": "decided",
-   "caps": true,
-   "src": [
-    "https://www.hankyung.com/article/2026082776911",
-    "https://www.labortoday.co.kr/news/articleView.html?idxno=226685"
    ]
   },
   {
@@ -793,6 +781,137 @@
    "src": [
     "https://kenyanwallstreet.com/stanchart-kenyas-loses-multibillion-pension-case",
     "https://www.standardmedia.co.ke/crime-and-justice/article/2001555641/reprieve-for-stanchart-in-sh7-billion-pension-payout-dispute"
+   ]
+  },
+  {
+   "n": "SK",
+   "what": "Six-month business suspension of SK ecoplant, an SK company, for negligent construction after a bridge collapse in 2024 that killed one worker. A court put the order on hold while SK ecoplant contests it. SK ecoplant says the collapse was outside its supervision",
+   "by": "Ministry of Land, Infrastructure and Transport, South Korea",
+   "date": "2025-10-22",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://www.sisajournal-e.com/news/articleView.html?idxno=424376",
+    "https://megaeconomy.co.kr/news/newsview.php?ncode=1065572462688017"
+   ]
+  },
+  {
+   "n": "Hana Financial Group",
+   "what": "Conviction of Hana Bank for sex discrimination in hiring from 2013 to 2016, with a fine of 7 million won. The group says it respects the decision",
+   "by": "Supreme Court of Korea",
+   "date": "2026-01-29",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.ajunews.com/view/20260129104633533",
+    "https://www.etoday.co.kr/news/view/2550852"
+   ]
+  },
+  {
+   "n": "Hyundai Engineering",
+   "what": "Two business suspension orders against Hyundai Engineering Co. after a bridge collapse in 2025 that killed four workers. Courts put both orders on hold while the company contests them",
+   "by": "Seoul Metropolitan Government and Ministry of Land, Infrastructure and Transport, South Korea",
+   "date": "2026-11-10",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://www.huffingtonpost.kr/article/262837",
+    "https://www.speconomy.com/news/articleView.html?idxno=420832"
+   ]
+  },
+  {
+   "n": "Hyundai Engineering",
+   "what": "Fine of 20 million won for Hyundai Engineering Co. over the deaths of two contract workers at a building site in 2021. This is a first ruling",
+   "by": "Suwon District Court",
+   "date": "2026-11",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.kyeongin.com/article/1775566",
+    "https://newsspace.kr/news/article.html?no=17585"
+   ]
+  },
+  {
+   "n": "Latam Airlines",
+   "what": "Order to count cabin crew in the apprentice quota in Brazil and to pay R$500,000. The company had argued that it met the quota",
+   "by": "Superior Labor Court of Brazil",
+   "date": "2025-03-12",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.migalhas.com.br/arquivos/2025/4/780EF67F464381_RR-1000565-50_2017_5_02_0072.pdf",
+    "https://conjur.com.br/2025-abr-29/empresa-aerea-deve-incluir-comissarios-de-bordo-no-calculo-da-cota-de-aprendizes/"
+   ]
+  },
+  {
+   "n": "Santander",
+   "what": "Order for Santander Brasil to pay R$274.4 million over abusive sales targets and harassment, first upheld in 2022. The court rejected the bank's objections in July 2025. Santander denies abusive practices",
+   "by": "Regional Labor Court of the 10th Region, Brazil",
+   "date": "2025-07",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.prt10.mpt.mp.br/comunicacao/noticias-do-mpt-df-to/2512-1-turma-do-trt-10-mantem-condenacao-do-banco-santander-recurso-nao-e-acolhido",
+    "https://mpt.mp.br/pgt/noticias/acp-342-2017-santander-sentenca.pdf"
+   ]
+  },
+  {
+   "n": "Delivery Hero",
+   "what": "Ruling that riders of Glovo, a Delivery Hero company, in Italy are owed employee protection and social contributions. The amount is to be recalculated. Glovo is appealing",
+   "by": "Court of Milan",
+   "date": "2025-04",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://ir.deliveryhero.com/media/document/51222150-5c1c-46db-977b-a078706cccdf/assets/DE000A2E4K43-JA-2025-EQ-E-00.pdf?disposition=inline",
+    "https://www.ilfattoquotidiano.it/2025/04/11/glovo-perde-il-ricorso-sulla-maxi-multa-da-65-milioni-il-giudice-sono-dipendnenti-pagare-i-contributi/7949704/"
+   ]
+  },
+  {
+   "n": "Delivery Hero",
+   "what": "Ruling that Glovo riders in Valencia were employees, with about 5 million euros in social contributions owed. A sanction of 10.7 million euros was annulled. Glovo says the ruling concerns a model it no longer uses",
+   "by": "National Court of Spain",
+   "date": "2025-07-16",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://www.eldiario.es/economia/seguridad-social-gana-glovo-audiencia-nacional-batalla-pago-cotizaciones-riders_1_12585529.html"
+   ]
+  },
+  {
+   "n": "Shell",
+   "what": "Fine of £560,000 for Shell UK, on a guilty plea, over an oil and gas release on the Brent Charlie platform in 2017. The safety regulator says 176 people were on board. No one was harmed. Shell says it has made sure this cannot happen again",
+   "by": "Aberdeen Sheriff Court",
+   "date": "2025-11-25",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://news.stv.tv/north/shell-fined-560000-after-offshore-incident-endangered-176-staff-and-leaked-tonne-of-crude-oil",
+    "https://www.johnogroat-journal.co.uk/news/national/shell-fined-after-major-hydrocarbon-release-on-rig-linked-to-corroded-pipework-145331/"
+   ]
+  },
+  {
+   "n": "Mitsubishi Materials",
+   "what": "Damages upheld for six relatives of people forced to work in coal mines in the 1940s. Mitsubishi Materials is liable as the successor of the mining company. It appealed to the Supreme Court of Korea",
+   "by": "Gwangju High Court, South Korea",
+   "date": "2026-07-23",
+   "status": "under appeal",
+   "caps": true,
+   "src": [
+    "https://www.khan.co.kr/article/202607231654001/",
+    "https://view.asiae.co.kr/article/2026072317071555797"
+   ]
+  },
+  {
+   "n": "Barry Callebaut",
+   "what": "Order for Barry Callebaut Brasil to pay R$800,000 after a worker died at its Itabuna plant in 2024. The ruling can be appealed. In court the company said the worker was at fault",
+   "by": "3rd Labor Court of Itabuna, Brazil",
+   "date": "2026-10",
+   "status": "decided",
+   "caps": true,
+   "src": [
+    "https://prt5.mpt.mp.br/informe-se/noticias-do-mpt-ba/2778-barry-callebaut-e-condenada-em-acao-do-mpt-apos-morte-de-trabalhador",
+    "https://ndmais.com.br/justica/fabricante-chocolates-barry-callebaut-condenada-800-mil-morte-trabalhador/"
    ]
   }
  ],
@@ -875,6 +994,18 @@
    [
     "Criminal investigation: a VINCI construction subsidiary is under formal investigation in France over alleged forced labor on building sites in Qatar. France's highest court rejected its appeal against that step in May 2025. The subsidiary disputes the evidence. An investigation without a decision does not change the grade.",
     "https://www.batiweb.com/actualites/justice/chantiers-au-qatar-mise-en-examen-confirmee-pour-une-filiale-du-groupe-vinci-46517"
+   ]
+  ],
+  "InterContinental Hotels": [
+   [
+    "Pending lawsuit: on November 19, 2026 the New York Attorney General sued the owner of a former Holiday Inn in Rochester, its contractor, and two InterContinental Hotels companies. The complaint alleges that at least 38 workers renovated the hotel largely without pay and under threat, and that the hotel group knowingly benefited. The group denies any knowledge of misconduct and says it did not own or run the hotel. A lawsuit without a decision does not change the grade.",
+    "https://ag.ny.gov/sites/default/files/court-filings/new-york-v-roman-m-petrik-et-al-summons-2026.pdf"
+   ]
+  ],
+  "Delivery Hero": [
+   [
+    "Investigation: since February 2026 Glovo's Italian company has been under judicial control in Milan on suspicion of labor exploitation of riders. Glovo says it has improved pay and protection for riders and is cooperating. An investigation without a decision does not change the grade.",
+    "https://www.milanotoday.it/cronaca/glovo-giudice-stop-assunzione-fattorini.html"
    ]
   ]
  },
