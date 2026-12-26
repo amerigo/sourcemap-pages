@@ -152,7 +152,7 @@ BODY = r"""
       </ul>
       <h3>Verticals, quartiles, and grades</h3>
       <ul>
-        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
+        <li>Companies and industries come from the <span id="list-name">Forbes Global 2000</span>. The page also has manufacturers and processors that are not on that list: makers of textiles, food ingredients, electronics, packaging, chemicals, and parts. They are scored by the same rules and ranked in the vertical closest to their main product. The eight dimensions are the same for every company, with one exception: supply chain traceability is scored only in verticals with physical supply chains. It is shown as "n/a" for finance and services verticals and does not count toward their averages.</li>
         <li>The company score is the average of the company's own dimension scores, from 0 to 4. The vertical average is the average company score in its vertical.</li>
         <li>The quartile is the company's position among the scored companies in its vertical, by company score. Companies with the same score share the higher quartile.</li>
         <li>The grade follows the quartile: A for the first quartile, B for the second, C for the third, and F for the fourth. The rules below can then raise or limit it.</li>

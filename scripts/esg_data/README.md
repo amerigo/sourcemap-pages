@@ -11,7 +11,7 @@ A JSON array with one object per company reviewed.
 | `n` | string | Company name as in the Forbes Global 2000. Unique. No `\|` character. |
 | `country` | string | As Forbes gives it. Not copied to the page. |
 | `vertical` | string | A key of `esg_verticals.json`. |
-| `rank` | integer or null | Forbes Global 2000 rank. Tied companies share a rank. |
+| `rank` | integer or null | Forbes Global 2000 rank. Tied companies share a rank. `null` for a company that is not on the list, such as the supplier companies added in December 2026. |
 | `reviewed` | string | Review date, `YYYY-MM-DD`. |
 | `sc` | array of 8 | Integer 0 to 4, or `null` when the pages on that dimension were not read. |
 | `notes` | array of 8 strings | One note per score, in the same order, with page numbers. |
