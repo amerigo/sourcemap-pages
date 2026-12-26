@@ -1,384 +1,3 @@
-UNION DEP ASSOCIATIONS FAMILIALES VIENNE		FR	N5
-UNION DEP ASSOCIATIONS FAMILLE		FR	N5
-UNION DEP DES ASSOCIATIONS FAMILIALES		FR	N5
-UNION DEP DES ASSOCIATIONS FAMILIALES		FR	N5
-UNION DEP DES ASSOCIATIONS FAMILIALES		FR	N5
-UNION DE PLANTAS FOTOVOLTAICAS, S.L.		ES	N1
-UNION DE PRODUCTORES WALL SPR DE RL DE CV		MX	N1
-UNION DE RECAMBISTAS DE VEHICULO INDUSTRIAL SL		ES	N1
-UNION DES ARTISANS DU BOIS		FR	N5
-UNION DES GROUPEMENTS D'ACHATS PUBLICS		FR	N5
-UNION DES INDEPENDANTS POUR UN FUNERAIRE ENGAGE		FR	N5
-UNION DES INDUSTRIES DE LOIRE ATLANTIQUE		FR	N5
-UNION DES INDUSTRIES ET DES METIERS DE LA METALLURGIE		FR	N5
-UNION DES INDUSTRIES ET DES METIERS DE LA METALLURGIE LOIRET TOURAINE		FR	N5
-UNION DES INDUSTRIES ET DES METIERS DE LA METALLURGIE SARTHE		FR	N5
-UNION DES INDUSTRIES ET METIERS DE LA METALLURGIE ALSACE		FR	N5
-UNION DES INDUSTRIES ET METIERS DE LA METALLURGIE DE MAINE ET LOIRE		FR	N5
-UNION DES INDUSTRIES ET METIERS DE LA METALLURGIE LITTORAL PAS-DE-CALAIS		FR	N5
-UNION DES INDUSTRIES TEXTILES SUD		FR	N5
-UNION DES METIERS ET DES INDUSTRIES DE L HOTELLERIE DE LA MOSELLE		FR	N5
-UNION DES MUTUELLES DE FRANCE MONT BLANC		FR	N5
-UNION DES PRODUCTEURS DU HAUT MINERVOIS		FR	N5
-UNION DES PRODUCTEURS LOCAUX D'ELECTRICITE		FR	N5
-UNION DES SERVICES DE SOINS A DOMICILE DE L INSTITUT ARNAULT TZANCK		FR	N5
-UNION DES SERVICES MUTUALISTES DE BRETAGNE		FR	N5
-UNION DES TRANSPORTEURS PRO		FR	N5
-UNION DES VIGNERONS DES COTEAUX DE L'ARDECHE		FR	N5
-UNION DES VIGNERONS DES COTES DU RHONE		FR	N5
-UNION DES VITICULTEURS PRODUCTEURS DE COGNAC-U.V.P.C.		FR	N5
-UNION D'EXPERTS		FR	N5
-UNIONDIGITAL BANK INC.		PH	N1
-Union Direct, Inc		US	N3
-UNION DISTILLERIES MEDITERRANEE		FR	N5
-UNION DISTRIBUIDORES ELECTRICIDAD SA		ES	N1
-Union Drawn Steel II LP		CA	N5
-Union Druckerei Dresden GmbH		DE	N1
-UNIONE AGRICOLA DI SOCCORSO		IT	N1
-UNIONE AGRICOLA GENOVESE SOCIETA' COOPERATIVA		IT	N1
-UNIONE AGRICOLTORI DI BERGAMO SRL		IT	N1
-UNIONE AS		NO	N1
-UNIONE DEGLI AGRICOLTORI DI FIRENZE		IT	N1
-UNIONE FARMACEUTICA NOVARESE ENUNCIABILE ANCHE UFN SOCIETA' COOPERATIVA PER AZIONI		IT	N1
-UNIONE FARMACISTI LIGURI SPA		IT	N1
-UNIONE FIDUCIARIA S.P.A. SOCIETA' FIDUCIARIA E DI SERVIZI DELLE BANCHE POPOLARI ITALIANE - IN BREVE UNIONE FIDUCIARIA S.P.A.		IT	N1
-UNI-ONE FOOD GROUP INC.		CA	N5
-Union EIG Market LLC		GE	N1
-UNIONE INDUSTRIALI NAPOLI-CONFINDUSTRIA NAPOLI		IT	N1
-UNIONE INTERPROVINCIALE DEGLI AGRICOLTORI DI VERCELLI E BIELLA		IT	N1
-UNIONE ITALIANA VINI SERVIZI SOCIETA' COOPERATIVA		IT	N1
-UNION ELEC STEEL CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000331784
-UNION ELECTRICA DE CANARIAS GENERACION SA		ES	N1
-UNION ELECTRIC COMPANY		US	N3
-Union Electric Contracting Company		US	N3
-Union Electricians, LLC		US	N3
-UNION ELECTRIC STEEL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000582977
-Union Electric Steel Corporation		US	N3
-UNION ELECTRIC STEEL UK LIMITED		GB	N5
-Unione Management Szolgáltató Korlátolt Felelősségű Társaság	Unione Management Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
-UNIONE MEDITERRANEA AUTOTRASPORTI S.R.L.		IT	N1
-UNION ENGINEERING A/S		DK	N1
-Unionen Medlemsförsäkring AB	Unionen Medlemsforsakring AB	SE	N1
-UNION ENTERPRISE PRIVATE LIMITED		IN	N1
-UNION ENTREPRISES CONSTRUCTION U E C		FR	N5
-UNIONE PRODUTTORI AGRICOLI LOCALI SOCIETA' COOPERATIVA AGRICOLA "IN SIGLA U.P.A.L."		IT	N1
-UNIONE PROVINCIALE AGRICOLTORI		IT	N1
-Unione Provinciale Agricoltori di Siena		IT	N1
-UNIONE PROVINCIALE DEGLI AGRICOLTORI DI SIRACUSA-CONFAGRICOLTURA SIRACUSA		IT	N1
-Union Erectors, LLC		US	N3
-UNIONES CARNICAS DEL BIERZO EN ANDALUCIA, S.L.		ES	N1
-UNIONES INDUSTRIALES SL		ES	N1
-UNIONE SPORTIVA TRIESTINA CALCIO 1918 S.R.L.		IT	N1
-協恒有限公司	Union Ever Limited	HK	N1
-UNION FACILITY SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
-UNION FINANCES GRAINS		FR	N5
-Union Financiar Tiranë	Union Financiar Tirane	AL	N1
-聯信企業有限公司	UNION FIRST ENTERPRISES LIMITED	HK	N1
-UNION FORAGE LTD.		CA	N5
-Union Force SA		CH	N1
-UNION FORESTS LIMITED		NZ	N1
-裕暉貿易有限公司	UNION FORTUNE TRADING LIMITED	HK	N1
-UNION FRANCAISE AGRICULTURE BIOLOGIQUE		FR	N5
-UNION FRANCAISE CENTRE VACANCES LOISIRS		FR	N5
-UNION FRANCAISE SAUVETAGE ENFANCE		FR	N5
-UNION FRUIT S.R.L.		IT	N1
-UNION FRUTERA EXPORTADORA, S.A.		ES	N1
-Union Ganadera Regional de Guanajuato		MX	N1
-UNION GANADERA REGIONAL DE PORCICULTORES DE GUANAJUATO		MX	N1
-UNION GANADERA REGIONAL DE PORCICULTORES DE SONORA		MX	N1
-UNION GAS PTE. LTD.		SG	N1
-UNION GENERALE DES PLACEMENTS		FR	N5
-UNION GEST ETS CAISSE ASSUR MALAD AQUITA		FR	N5
-UNION GESTION ETS ASSURANCE MALADIE		FR	N5
-UNION GESTION ETS CAISSES ASSUR MALADIE		FR	N5
-UNION GESTIONNAIRE CLINIQUE MUTUALISTE DE L'ESTUAIRE		FR	N5
-UNION GESTIONNAIRE VILLA NOTRE DAME		FR	N5
-Union Gin Co Inc		US	N3
-Union Glass Installations		US	N3
-Union Glory Limited		GB	N5
-Union Gospel Mission Twin Cities		US	N3
-Union Grating Limited		NZ	N1
-Union Grid s.r.o.		CZ	N1
-UNION GROUP PRODUCTS		FR	N5
-UNION HEMMER, SL		ES	N1
-Unionhilfswerk Sozialeinrichtungen gGmbH		DE	N1
-UNION HOTELIERE DU CAP		FR	N5
-Union Hotels Collection, hotelska dejavnost, d.d.		SI	N1
-UNION IMAGINATION TECHNOLOGY LIMITED		HK	N1
-UNION IND METIERS METAL GIRONDES LANDES		FR	N5
-Union Industrial Contractors		US	M3	OSHA: 3 final violations, penalty $18,271, inspection 346039852 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346039852
-UNIÓN INDUSTRIAL PAPELERA S.A.	UNION INDUSTRIAL PAPELERA S.A.	ES	N1
-UNION INDUSTRIAS DEL CAFE S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
-UNION INDUSTRIE METALLURGIE VENDEE UIMV		FR	N5
-UNION INDUSTRIE METIER METALLURGIE VIMEU		FR	N5
-UNION INDUSTRIES METIERS METALLURGIE		FR	N5
-UNION INDUSTRIES - S.P.A.		IT	N1
-UNION INDUSTRIES TEXTILES		FR	N5
-UNION INGEGNERIA SICUREZZA SISTEMI - SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
-شركة الاتحاد للتأمين	Union Insurance Co P.J.S.C.	AE	N1
-ЮНИОН ИНТЕРАКТИВ	UNION INTERAKTIV	BG	N1
-UNION INTERNATIONAL BITUMEN FACTORY CO		SA	N1
-Union Internationale de Banques		TN	N1
-Union International Limited Partnership		CA	N5
-UNION INTERNATIONAL TRADING PTE. LTD.		SG	N1
-UNION INTER REGION TECHN SOC ETUD MUTUAL		FR	N5
-UNION INVIVO		FR	N5
-UNION ITALIA SRL		IT	N1
-UNION LACTIC SA		CH	N1
-UNION LAITIERE VITTELLOISE		FR	N5
-UNION LEATHERS S.R.L. - SOCIETA' UNIPERSONALE		IT	N1
-UNION LESNÍ BRÁNA, a.s.	UNION LESNI BRANA, a.s.	CZ	N1
-合众人寿保险股份有限公司	Union Life Insurance Co., Ltd.	CN	N1
-UNION MADRILEÑA INDUSTRIAL LECHERA SL	UNION MADRILENA INDUSTRIAL LECHERA SL	ES	N1
-Union Maintnance Corporation		US	N3
-Union Management AS		NO	N1
-UNION MARINE MANAGEMENT SERVICES PTE. LTD.		SG	N1
-UNION MARITIMA ESPAÑOLA SA	UNION MARITIMA ESPANOLA SA	ES	N1
-UNION MARITIME LIMITED		GB	N5
-UNION MARITIME PORTUAIRE BORDEAUX		FR	N5
-UNION MARITIME SERVICES LIMITED		GB	N5
-UNION-MATERIAUX		FR	N5
-Union Mayar Support Services Company		SA	N1
-Union Metal Industries Corporation		US	M3	OSHA: 1 final violation, penalty $1,105, inspection 346892011 (2023); OSHA: 6 final violations, penalty $35,000, inspection 346882624 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346882624|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346892011
-Union Metall und Rohstoffe AG		CH	N1
-UNION METALLURGIQUE DE LA HAUTE SEINE		FR	N5
-UNION METAL SRL		IT	N1
-UNION MIDCO LIMITED		GB	N5
-Union Mill Supermarket LLC		US	N3
-Union Mission Inc		US	N3
-Union MK Limited		MY	N1
-Union MK LLC		VC	N1
-UNION MONTADORES ELECTRICOS DE NAVARRA SL		ES	N1
-יוניון מוטורס בע"מ	UNION MOTORS LIMITED	IL	N1
-UNION MUT.GESTION ETAB.DU GRAND LYON		FR	N5
-UNION MUT GESTION GROUPE HOSP MUTUALISTE DE GRENOBLE		FR	N5
-UNION MUTUALISTE D'INITIATIVE SANTE		FR	N5
-UNION MUTUALISTE LA ROSERAIE		FR	N5
-UNION MUTUALISTE PROPARA		FR	N5
-UNION MUTUALISTE RETRAITE		FR	N5
-UNION MUTUELLE AGRICOLE CHIRURGICALE		FR	N5
-UNION MUTUELLES ILE DE FRANCE		FR	N5
-UNION NATIONAL BANK - EGYPT		EG	N1
-UNION NATIONALE DES AVEUGLES ET DEFICIENTS VISUELS		FR	N5
-UNION NATIONALE DES ENTREPRISES DE COIFFURE DES PAYS DE LA LOIRE		FR	N5
-UNION NATIONALE DES MUTUALITES LIBRES		BE	N1
-Union nationale des mutualités neutres	Union nationale des mutualites neutres	BE	N1
-UNION NATIONALE DU SPORT SCOLAIRE		FR	N5
-UNION NATIONALE MUTUALISTE INTERPROFESS		FR	N5
-UNION NATIONAL INDUSTR MANUTENT PORTS		FR	N5
-UNION NATURE AROMA-PHYTO INC.		CA	N5
-UNION NET dioničko društvo za zastupanje inozemnih tvrtki	UNION NET d.d.	HR	N1
-UNION NET dioničko društvo za zastupanje inozemnih tvrtki	UNION NET d.d.	HR	N1
-UNION NINE A/S		DK	N1
-UNION NORMAND MARITIM TOURISTI		FR	N5
-UnionOcel, s.r.o.		CZ	N1
-union of diversity trading co		SA	N1
-UNION OFFICINE MECCANICHE S.P.A.		IT	N1
-Union of Inspectors Inspection and Industrial Services CoLtd.		SA	N1
-Union of OIC News Agencies		SA	N1
-UNIONOTEL SRL		RO	N1
-UNION OVINE TECHNIQUE		FR	N5
-UNION PACIFIC RAILROAD		US	M3	OSHA: 1 final violation, penalty $7,000, inspection 347251837 (2024); Wage and Hour: 1 violation, case 1984904 (2023); Wage and Hour: 1 violation, case 1987704 (2024); Wage and Hour: 1 violation, case 1989463 (2024); Wage and Hour: 5 violations, case 2000369 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000615503|https://echo.epa.gov/detailed-facility-report?fid=110065091153|https://echo.epa.gov/detailed-facility-report?fid=110010012137
-UNION PARK CHEMICALS BOMBAY PRIVATE LIMITED		IN	N1
-UNION PARK HEALTH, LLC		US	N3
-Union Partners		US	N3
-ЮНИЪН ПАРТНЕРС	UNION PARTNERS LTD	BG	N1
-Union Partners Oy		FI	N1
-Union Parts Spółka z ograniczoną odpowiedzialnością	Union Parts Spolka z ograniczona odpowiedzialnoscia	PL	N1
-Union Parts Spółka z ograniczoną odpowiedzialnością	Union Parts Spolka z ograniczona odpowiedzialnoscia	PL	N1
-聯合石化(香港)有限公司	UNION PETROCHEMICAL (HK) CO. LIMITED	HK	N1
-UNION PLASTIC		FR	N5
-UNION PLASTIC & ENGINEERING WORKS		IN	N1
-UNION PLASTICOS DEL CENTRO SA		ES	N1
-Union Plaza Care Center		US	N3
-UNIONPLUS WAREHOUSING LLP		IN	N1
-Union poisťovňa, a. s.	Union poistovna, a. s.	SK	N1
-Union Post Acute		US	N3
-Union Power Cooperative		US	N3
-UNION POWER METALS CORPORATION		CA	N5
-UNION POWER PTE. LTD.		SG	N1
-Union Processing Systems, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071286504
-UNION PRODUCTEURS LAIT VOSGES		FR	N5
-合晟航運有限公司	UNION PROS SHIPPING LIMITED	HK	N1
-UNION PUMP CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001830430
-UNION QUARRIES INC		US	N3
-UNION QUAY MARKETING LIMITED		IE	N1
-UNION QUIMICA SA		VE	N1
-UNION QUIMICO FARMACEUTICA S.A.		ES	N1
-UNION RADIO SCIENTIFIQUE INTERNATIONALE U.R.S.I.		BE	N1
-UNION REGIONALE COOP AGRICOLES DES P-O		FR	N5
-UNION REGIONALE DU TRANSPORT D ALSACE		FR	N5
-UNION REG SYNDICAT TRANSPORT ROUTIER PIC		FR	N5
-联合外经（香港）股份有限公司	UNION RESOURCES & ENGINEERING (HONGKONG) COMPANY LIMITED	HK	N1
-UNION REUNIONNAISE COOPERATIVE AGRICOLE		FR	N5
-UNION RICE MILL		IN	N1
-UNION ROAD ASSISTANCE ΟΔΙΚΗ ΒΟΗΘΕΙΑ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	UNION ROAD ASSISTANCE ROAD ASSISTANCE LIMITED LIABILITY COMPANY	GR	N1
-UNION ROAD ASSISTANCE ΟΔΙΚΗ ΒΟΗΘΕΙΑ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	UNION ROAD ASSISTANCE ROAD ASSISTANCE LIMITED LIABILITY COMPANY	GR	N1
-UNION ROLLER FLOUR MILLS PRIVATE LIMITED		IN	N1
-UNION ROOFING CO INC		US	N3
-Union Roofing & Sheet Metal Company		US	N3
-UNION RUBBER MILLS		IN	N1
-UNION SALAZONERA ISLEÑA SA	UNION SALAZONERA ISLENA SA	ES	N1
-UNION SANITAIRE ET SOCIALE POUR L'ACCOMPAGNEMENT ET LA PREVENTION		FR	N5
-Union Securities Switzerland SA		CH	N1
-Union Service Fém és Építőipari Korlátolt Felelősségű Társaság		HU	N1
-UNIONSERVICE SERVIZI PER L'AGRICOLTURA S.R.L.		IT	N1
-UNION SERVICES LANGUEDOC USL		FR	N5
-UNION SGR		AR	N1
-UNION SHANGHAI S.L.		ES	N1
-UNION SOFTWARE ApS		DK	N1
-UNION SOLAR PTY. LTD.		AU	N5
-UNION S.P.A.		IT	N1
-Union Special LLC		US	N3
-Union Specialties Inc		US	N3
-UNION SPORTS ENTERPRISE CO., LTD.		TW	N1
-Union Square Cafe II, LLC		US	N3
-Union Square Vintage Wood Inc.		CA	N5
-UNIONSTAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Unionstal SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-UNIONSTAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Unionstal SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Union Standard International Group Ltd		VU	N1
-UNION STAR INC.		AI	N1
-UNION STEEL PRODUCTS LIMITED		GB	N5
-Union Steel Pte. Ltd.		SG	N1
-UNIONSTEEL s.r.o.		CZ	N1
-UNION STOKHOLM APS		DK	N1
-Union Storage & Transfer Co		US	N3
-UNION STREET CAFE LIMITED		GB	N5
-眾承國際有限公司	UNION SUPPORT INTERNATIONAL LIMITED	HK	N1
-Union Tank		US	N3
-Union Tank Car Company		CA	N5
-Union Tank Car Company		US	M3	OSHA: 1 final violation, penalty $2,087, inspection 346733512 (2023); OSHA: 1 final violation, penalty $6,000, inspection 348143009 (2025); OSHA: 2 final violations, penalty $20,020, inspection 346173784 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000893757|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348143009|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346733512
-Union Tank Car Company		US	M3	OSHA: 2 final violations, penalty $8,400, inspection 347551335 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347551335
-Union Tank Car Company		US	M3	OSHA: 3 final violations, penalty $5,000, inspection 346151525 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346151525
-Union Tank Car Company - Evanston		US	N3
-Union Tech Co., KKC		US	N3
-UNION TECH INC. LIMITED		HK	N1
-UNION TECHNIQUE DU BATIMENT		FR	N5
-Union Telephone Company		US	N3
-UNION TEMPORARY SERVICES, INC		US	N3
-Uniontex Industries GmbH		DE	N1
-UNION TEXTILE DE TOURCOING		FR	N5
-UNION TEXTILE DE TOURCOING INDUSTRIES		FR	N5
-UNION TEXTILE EUROPEENNE		FR	N5
-UNION therapeutics A/S		DK	N1
-Union Tool Corp		US	N3
-UNION-TOOL (EUROPE) SA		CH	N1
-UNION TRACTOR LTD.		CA	N5
-Общество с ограниченной ответственностью "Единая торговля"	"Union trade" Limited Liability Company	RU	N1
-UNIONTRADE S.P.A.		IT	N1
-UNION TRADING COMERCIO, IMPORTACAO E EXPORTACAO LTDA.		BR	N1
-UNION TRADING COMPANY		IN	N1
-UNION TRANSPORT CO.		IN	N1
-UNION TRANSPORTEURS PAYS LOIRE		FR	N5
-UNION TRANSPORTISTAS CASTELLON COOP. V		ES	N1
-Union Transport Ltd. & Co. KG		DE	N1
-UNION TREASURY WORLDWIDE LIMITED		HK	N1
-UNION TUBE MILL LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071842012
-UNION U LONDON LTD		GB	N5
-Union Underwear Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002454193
-Unión Vegetal, Sociedad Anónima	Union Vegetal, Sociedad Anonima	GT	N1
-UNIÓN VIAL CAMINO DEL PACÍFICO S.A.S.	UNION VIAL CAMINO DEL PACIFICO S.A.S.	CO	N1
-UNION VIAL RIO PAMPLONITA S.A.S.		CO	N1
-UNION VIENNA INSURANCE GROUP BIZTOSÍTÓ ZRT.		HU	N1
-UNIONVILLE WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013187130
-UNION VINICOLA DE CARTAGENA S.A.		ES	N1
-UNION VINICOLA DEL ESTE SL		ES	N1
-UNIÓN VITIVINÍCOLA, S.A. VIÑEDOS EN CENICERO	UNION VITIVINICOLA SA VINEDOS EN CENICERO	ES	N1
-Union Volunteer Emergency Squad, Inc		US	N3
-UNION WAREHOUSING		IN	N1
-UNION WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012828137
-UNION Werkzeugmaschinen GmbH Chemnitz		DE	N1
-Union Wholesale Company		US	N3
-Union Wholesale Company Dover		US	N3
-Union Withdrawal Company		SA	N1
-Union zdravotná poisťovňa, a.s.	Union zdravotna poistovna, a.s.	SK	N1
-UNIO ORIGEN SCCL		ES	N1
-UNIÓ Pályázati és Tanácsadó Korlátolt Felelősségű Társaság		HU	N1
-UNIO PARTS I COMPONENTS S.A.		ES	N1
-UNIOR Kovaška industrija d.d.		SI	N1
-UNIOR VINKOVCI d.o.o. za proizvodnju otkivaka		HR	N1
-UNIOS AUSTRALIA PTY LTD		AU	N5
-UNIÓ SPED 2004. Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
-Uniotech Csomagolástechnika Korlátolt Felelősségű Társaság		HU	N1
-Uniotech Hungary Zártkörűen Működő Részvénytársaság		HU	N1
-יוניפאס פיימנטס טכנולוגיות בע"מ	UNIPAAS PAYMENTS TECHNOLOGIES LTD	IL	N1
-UNIPACK AD		BG	N1
-UNI PACKAGING UK LIMITED		GB	N5
-"Unipack" Beratung, Abpack- und Abfüllgesellschaft m.b.H.	"Unipack" Beratung, Abpack- und Abfullgesellschaft m.b.H.	AT	N1
-UNIPACK Handelsgesellschaft mbH		DE	N1
-UNIPACK INDUSTRIES		IN	N1
-UNI PACK MACHINES PVT LTD		IN	N1
-UNIPACK PACKAGING PVT. LTD.		IN	N1
-UNIPACO SPÓŁKA AKCYJNA	UNIPACO SPOLKA AKCYJNA	PL	N1
-UNIPACO SPÓŁKA AKCYJNA	UNIPACO SPOLKA AKCYJNA	PL	N1
-UNIPAC PACKAGING PRODUCTS LTD.		CA	N5
-Unipagos S de RL de CV		MX	N1
-UnipakAviation LLC		US	N3
-UNI PAK CORP		US	N3
-UNIPAK HELLAS CENTRAL Α.Ε.	UNIPAK HELLAS CENTRAL S.A.	GR	N1
-UNIPAK HELLAS CENTRAL Α.Ε.	UNIPAK HELLAS CENTRAL S.A.	GR	N1
-UNIPAK ΕΛΛΑΣ Α.Ε.	UNIPAK HELLAS S.A.	GR	N1
-UNIPAK SA DE CV		MX	N1
-"UNIPAK" SPÓŁKA JAWNA EWA I TOMASZ FIGWER, STANISŁAW HOJNY	"UNIPAK" SPOLKA JAWNA EWA I TOMASZ FIGWER, STANISLAW HOJNY	PL	N1
-"UNIPAK" SPÓŁKA JAWNA EWA I TOMASZ FIGWER, STANISŁAW HOJNY	"UNIPAK" SPOLKA JAWNA EWA I TOMASZ FIGWER, STANISLAW HOJNY	PL	N1
-UNIPAK S.R.L.		IT	N1
-UNIPAK ΕΛΛΑΣ Α.Ε.	UNIPAK HELLAS S.A.	GR	N1
-UNIPAMA SOCIEDAD LIMITADA		ES	N1
-UNIPAM S.R.L.		IT	N1
-UNIPAP Packaging a.s.		CZ	N1
-UNIPAR CARBOCLORO S.A		BR	N1
-UNIPARK AS		NO	N1
-UNIPARK LOGISTICS EOOD		BG	N1
-UNIPART GROUP LIMITED		GB	N5
-"UNIPARTNER" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"UNIPARTNER" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-"UNIPARTNER" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"UNIPARTNER" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-UNIPART RAIL LIMITED		GB	N5
-UNI-PARTS ApS		DK	N1
-Unipart Services America		US	N3
-Uniparts Olsen, Inc		US	N3
-Uniparts OÜ		EE	N1
-UNIPATH LIMITED		GB	N5
-UNIPEARL ALLOYS		IN	N1
-Unipec		US	N3
-聯合石化亞洲有限公司	UNIPEC ASIA COMPANY LIMITED	HK	N1
-UNIPEC CANADA LTD.		CA	N5
-UNIPEC SINGAPORE PTE. LTD.		SG	N1
-UNIPEC U.K. CO. LIMITED		GB	N5
-UNIPEG SOCIETA' COOPERATIVA AGRICOLA		IT	N1
-UNİPEL DERİ ÜRÜNLERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
-UNIPER ENERGY DMCC		AE	N1
-UNIPER ENERGY STORAGE GMBH		DE	N1
-UNIPER ENERGY TRADING UK STAFF COMPANY LIMITED		GB	N5
-UNIPER ENERJI ANONIM ŞIRKETI		TR	N1
-UNIPER GLOBAL COMMODITIES LONDON LIMITED		GB	N5
-UNIPER GLOBAL COMMODITIES NORTH AMERICA LLC		US	N3
-UNIPER GLOBAL COMMODITIES SE		DE	N1
-UNIPER GLOBAL COMMODITIES SE		GB	N5
-UNIPER GLOBAL COMMODITIES SE, UK BRANCH		GB	N5
-UNIPER GLOBAL COMMODITIES UK LIMITED		GB	N5
-UNIPER HR SERVICES HANNOVER GMBH		DE	N1
-UNIPER HYDROGEN UK LIMITED		GB	N5
-UNIPER KRAFTWERKE GMBH		DE	N1
-UNIPER POL REN 401 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
-UNIPER POL REN 404 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
-UNIPER TECHNOLOGIES LIMITED		GB	N5
-Uniper Trading Canada Ltd.		CA	N5
-UNIPER UK CONNAH'S QUAY LOW CARBON POWER LIMITED		GB	N5
-UNIPER UK CORBY LIMITED		GB	N5
-UNIPER UK COTTAM LIMITED		GB	N5
-UNIPER UK GAS LIMITED		GB	N5
-UNIPER UK IRONBRIDGE LIMITED		GB	N5
-UNIPER UK LIMITED		GB	N5
-UNIPER UK RENEWABLES 030 LIMITED		GB	N5
-UNIPER UK RENEWABLES 202 LIMITED		GB	N5
-UNIPER UK RENEWABLES 203 LIMITED		GB	N5
-UNIPER UK RENEWABLES 204 LIMITED		GB	N5
-UNIPER UK RENEWABLES 205 LIMITED		GB	N5
-UNIPER UK RENEWABLES 206 LIMITED		GB	N5
-UNIPER UK RENEWABLES 207 LIMITED		GB	N5
-UNIPER UK RENEWABLES 208 LIMITED		GB	N5
-UNIPER UK TRUSTEES LIMITED		GB	N5
-UNI-PEX PHARMACEUTICALS PRIVATE LIMITED		IN	N1
 Unipex Solutions Canada Inc.		CA	N5
 UNIPHAR COMMERCIAL UK LIMITED		GB	N5
 UNIPHARM		BG	N1
@@ -426,7 +45,7 @@ Unipres Southeast		US	N3
 U N I P R E S S spol. s r.o.		CZ	N1
 UNIPREST INSTAL SRL		RO	N1
 UNIPRES (UK) LIMITED		GB	N5
-Unipres USA Inc		US	M3	OSHA: 3 final violations, penalty $7,700, inspection 346485428 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070001680|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346485428
+Unipres USA Inc		US	M3	OSHA: 3 final violations, penalty $7,700, inspection 346485428 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070001680|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346485428	90
 UNIPREVOYANCE		FR	N5
 UNIPRIME GRAINTECH LLP		IN	N1
 UNIPRIME LOGISTICS LLP		IN	N1
@@ -513,7 +132,7 @@ UNIQUE AUTOMOBILES ( MAHARASHTRA) PRIVATE LIMITED		IN	N1
 UNIQUE BIMETALS		IN	N1
 Uniquebrands i Göteborg AB		SE	N1
 UNIQUE BUILDING GROUP, INC		US	N3
-Unique Building Supplies, LLC		US	M3	OSHA: 3 final violations, inspection 347042632 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347042632
+Unique Building Supplies, LLC		US	M3	OSHA: 3 final violations, inspection 347042632 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347042632	90
 UNIQUE CABCON INDUSTRIES PRIVATE LIMITED		IN	N1
 UNIQUE CARE HOMES SUPPORT LIMITED		GB	N5
 Unique Car Trading Est		SA	N1
@@ -540,7 +159,7 @@ UNIQUE EXPORT & IMPORT		IN	N1
 UNIQUE EXPORTS		IN	N1
 UNIQUE EXPORTS INTERNACIONAL,S.L		ES	N1
 Unique Fabricating de Mexico, SA de CV		MX	N1
-UNIQUE FABRICATIONS INC		US	M3	OSHA: 3 final violations, inspection 347966384 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347966384
+UNIQUE FABRICATIONS INC		US	M3	OSHA: 3 final violations, inspection 347966384 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347966384	90
 UNIQUE FABRICS LIMITED		NZ	N1
 UNIQUE FARMESTATE PRIVATE LIMITED		IN	N1
 UNIQUE FARMS		IN	N1
@@ -553,7 +172,7 @@ UNIQUE FOAM INDUSTRIES		IN	N1
 Unique Food Nordic Oy		FI	N1
 UNIQUE FORGE (GUJARAT) PVT LTD		IN	N1
 UNIQUE FORGINGS (INDIA) PRIVATE LIMITED		IN	N1
-Unique Freight Transport, Inc		US	M3	OSHA: 1 final violation, penalty $225, inspection 346946866 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346946866
+Unique Freight Transport, Inc		US	M3	OSHA: 1 final violation, penalty $225, inspection 346946866 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346946866	85
 UNIQUE FUR N FABRICS PRIVATE LIMITED		IN	N1
 UNIQUE GAMES FACTORY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 UNIQUE GAS SOLUTION PRIVATE LIMITED		SG	N1
@@ -577,8 +196,8 @@ UNIQUE INDUSTRIES		IN	N1
 UNIQUE INDUSTRIES, INC		US	N3
 Unique Industries, Inc		US	N3
 Unique Infra Industries		IN	N1
-Unique Instruments Inc		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 346402704 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346402704
-Unique IronWorks & Development		US	M3	OSHA: 7 final violations, penalty $2,550, inspection 348123647 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348123647
+Unique Instruments Inc		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 346402704 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346402704	90
+Unique IronWorks & Development		US	M3	OSHA: 7 final violations, penalty $2,550, inspection 348123647 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348123647	85
 unique land use GmbH		DE	N1
 UNIQUE LEASING, INC		US	N3
 Unique Lighting Controls Corp		CA	N5
@@ -588,7 +207,7 @@ UNIQUE LIQUOR PTY. LTD.		AU	N5
 UNIQUELITES FURNITURE PRIVATE LIMITED		IN	N1
 UNIQUE LOGISTICS AND ENGINEERING LLP		IN	N1
 UNIQUE LOGISTICS INTERNATIONAL INDIA PRIVATE LIMITED		IN	N1
-Unique Logistics International (NYC), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070670685
+Unique Logistics International (NYC), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070670685	90
 Unique Ltd.		CA	N5
 UNIQUE MACHINARY		IN	N1
 Unique Manufacturing and Marketing		US	N3
@@ -598,7 +217,7 @@ UNIQUE METAL		IN	N1
 Unique Metal Fabrication, LLC		US	N3
 Unique Metal Works, LLC		US	N3
 ΓΙΟΥΝΙΚΒΕΜ ΜΕΣΙΤΕΣ ΑΣΦΑΛΙΣΕΩΝ ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.	UNIQUEM INSURANCE BROKERS	GR	N1
-Unique Model, Inc		US	M3	OSHA: 1 final violation, penalty $400, inspection 345820120 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345820120
+Unique Model, Inc		US	M3	OSHA: 1 final violation, penalty $400, inspection 345820120 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345820120	90
 UNIQUEN LIMITED		IE	N1
 UNIQUE PACKAGING CORPORATION		IN	N1
 UNIQUE PACKAGING SOLUTIONS		IN	N1
@@ -606,7 +225,7 @@ UNIQUE PACKAGING SOLUTIONS		IN	N1
 UNIQUE PERCEPTIONS INC.		CA	N5
 UNIQUE PHARMA		IN	N1
 Unique Photo, Inc		US	N3
-UNIQUE PLATING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000841956
+UNIQUE PLATING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000841956	90
 Unique Plumbing LLC		US	N3
 UNIQUE POLYMER		IN	N1
 UNIQUE POLYMERZ		IN	N1
@@ -656,7 +275,7 @@ UNIQ VENTURES, SLU		AD	N1
 UNIRAC		US	N3
 UNIREA S0CIETATE COOPERATIVĂ MEȘTEȘUGĂREASCĂ	UNIREA S0CIETATE COOPERATIVA MESTESUGAREASCA	RO	N1
 UNIREA SA		RO	N1
-UNI-REF INCORPORATED		US	M3	OSHA: 3 final violations, penalty $4,225, inspection 348573668 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348573668
+UNI-REF INCORPORATED		US	M3	OSHA: 3 final violations, penalty $4,225, inspection 348573668 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348573668	85
 UNIRENTA ARRENDAMIENTOS SA DE CV		MX	N1
 Unirent GesmbH		AT	N1
 UNIREST HOTELE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Euro-Hotele Sp. z o.o.	PL	N1
@@ -674,18 +293,18 @@ UNIROSE FABRICS		IN	N1
 UNIROSE FABRICS PRIVATE LIMITED		IN	N1
 UNIROSE TEXTILE PROCESSORS PVT.LTD.		IN	N1
 Uniroyal Engineered Products, LLC		US	N3
-UNIROYAL GLOBAL ENGINEERED PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420045
+UNIROYAL GLOBAL ENGINEERED PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420045	90
 UNIROYAL INDUSTRIES LIMITED		IN	N1
 UNIROYAL MARINE EXPORTS LTD		IN	N1
 联益联润（青岛）贸易有限公司	UNIRUBBER(QING DAO) TRADING LIMITED	CN	N1
 UNIS		FR	N5
 UNISALES DISTRIBUTION SRL		RO	N1
-UNISAND		US	M3	OSHA: 3 final violations, penalty $6,775, inspection 347247371 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347247371
+UNISAND		US	M3	OSHA: 3 final violations, penalty $6,775, inspection 347247371 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347247371	85
 UNISAP		FR	N5
 UNIS, a.s.		CZ	N1
 UNIS COMPUTERS, a.s.		CZ	N1
-UniSea, Inc		US	M3	OSHA: 2 final violations, penalty $7,251, inspection 345888838 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071545307|https://echo.epa.gov/detailed-facility-report?fid=110000549602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345888838
-Uniseal		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003067261
+UniSea, Inc		US	M3	OSHA: 2 final violations, penalty $7,251, inspection 345888838 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071545307|https://echo.epa.gov/detailed-facility-report?fid=110000549602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345888838	90
+Uniseal		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003067261	90
 Unisea Shipping Ltd.		LR	N1
 UNISÉCULO - IMPORTAÇÃO E EXPORTAÇÃO LDA		PT	N1
 UNISECURITY AS		NO	N1
@@ -706,7 +325,7 @@ Uniserver B.V.		NL	N1
 UNI SERVICE DISTRIBUTION		FR	N5
 Uniservice SA		CH	N1
 UNISERVIZI S.P.A.		IT	N1
-Uniserv, LLC		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 348374745 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348374745
+Uniserv, LLC		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 348374745 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348374745	90
 UNISERV PLUSZ Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 UNISERV SPÓŁKA AKCYJNA	UNISERV SPOLKA AKCYJNA	PL	N1
 UNISERV SPÓŁKA AKCYJNA	UNISERV SPOLKA AKCYJNA	PL	N1
@@ -740,7 +359,7 @@ UNISOL COMMUNICATIONS PRIVATE LIMITED		IN	N1
 UNISOL FOOTWEAR PRIVATE LIMITED		IN	N1
 UNISON		GB	N5
 Unison Behavioral Health Group, Inc		US	N3
-UNISON ENGINE COMPONENTS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006178894|https://echo.epa.gov/detailed-facility-report?fid=110000404125
+UNISON ENGINE COMPONENTS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006178894|https://echo.epa.gov/detailed-facility-report?fid=110000404125	90
 Unison Engine Components Asheville		US	N3
 UNISON ENGINE COMPONENTS - BUCHAREST SA		RO	N1
 UNISON ENGINE COMPONENTS LIMITED		GB	N5
@@ -784,18 +403,18 @@ UNISTEEL		BE	N1
 Unisteel LLC		US	N3
 UNISTEEL PRIVATE LIMITED		IN	N1
 UniSTEEL s.r.o.		CZ	N1
-Unist, Inc		US	M3	OSHA: 5 final violations, penalty $750, inspection 348096645 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348096645
+Unist, Inc		US	M3	OSHA: 5 final violations, penalty $750, inspection 348096645 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348096645	90
 UNISTO		FR	N5
 UNISTONE PAVERS & BLOCKS PRIVATE LIMITED		IN	N1
 UNISTONE PRODUCTS INDIA PRIVATE LIMITED		IN	N1
 UNISTOR GLOBAL PTY LTD		AU	N5
 unistrap gmbh		AT	N1
-Unistress Corp		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 347810715 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347810715
+Unistress Corp		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 347810715 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347810715	90
 UNISTRING TECH SOLUTIONS PRIVATE LIMITED		IN	N1
 UNISTROJ s.r.o.		CZ	N1
 Uni-Structures, Inc		US	N3
 Unistrut		US	N3
-UNISTRUT INTERNATIONAL CORPORATION		US	M3	OSHA: 3 final violations, penalty $2,550, inspection 348000415 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045450025|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348000415
+UNISTRUT INTERNATIONAL CORPORATION		US	M3	OSHA: 3 final violations, penalty $2,550, inspection 348000415 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045450025|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348000415	90
 Unistrut International Corporation		CA	N5
 UNISUPER LIMITED		AU	N5
 UNISUPER MANAGEMENT PTY. LTD		AU	N5
@@ -864,7 +483,7 @@ UNITECH BUILDERS, CORP		US	N3
 UNITECH CABLES		IN	N1
 UNITECH CASTING LLP		IN	N1
 UNI-TECH CNC CENTRE PRIVATE LIMITED		IN	N1
-Unitech Composites, Inc		US	M3	OSHA: 9 final violations, penalty $20,620, inspection 348112137 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348112137
+Unitech Composites, Inc		US	M3	OSHA: 9 final violations, penalty $20,620, inspection 348112137 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348112137	90
 UNITECH CONCRETE		IN	N1
 UNITECH ELECTRICAL INDUSTRIES		IN	N1
 上海市闵行区中春路	UNITECHEM (SHANGHAI) CO.,LTD.	CN	N1
@@ -889,7 +508,7 @@ Unitech Power Systems AS		GB	N5
 Unitech Products Pty Ltd		AU	N5
 UNITECH PROJECTS LIMITED		GB	N5
 UNITECH PROPERTY SERVICES LTD		GB	N5
-UNITECH SERVICES GROUP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007762180
+UNITECH SERVICES GROUP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007762180	90
 UNITECH SHYRE LTD		GB	N5
 يونيتك سوفتوير سوليوشونز ش.م.ح	UNITECH SOFTWARE SOLUTION DMCC	AE	N1
 UNI - TECH, s. r. o.		SK	N1
@@ -904,11 +523,11 @@ UNITEC SRL		RO	N1
 UNITECTURE S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
 UNITED 18 CLOTHING CO		IN	N1
 UNITED ABC, DENMARK ApS		DK	N1
-United Abrasives		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000581647
+United Abrasives		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000581647	90
 UNITED ADVENTURES AS		NO	N1
 United Aeronautical Corporation		US	N3
 يونايتد ايرواسبيس دي دبليو سي ش.ذ.م.م	United Aerospace DWC-LLC	AE	N1
-United Against Poverty		US	M3	OSHA: 4 final violations, penalty $301, inspection 346594880 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346594880
+United Against Poverty		US	M3	OSHA: 4 final violations, penalty $301, inspection 346594880 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346594880	85
 UNITED AGE		IN	N1
 United Agencies Limited SA		CH	N1
 UNITED AG LABOR SERVICES, INC		US	N3
@@ -923,21 +542,21 @@ UNITED AGRO IMPEX PRIVATE LIMITED		IN	N1
 UNITED AGRO INDUSTRIES		IN	N1
 United Agronomy LLC		US	N3
 United Ag & Turf		US	N3
-United Ag & Turf NE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070863390
-UNITED AIRLINE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063617572
-UNITED AIRLINES INC		US	M7	OSHA: 1 final violation, penalty $10,000, inspection 348661745 (2026); OSHA: 1 final violation, penalty $225, inspection 348551862 (2026); OSHA: 1 final violation, penalty $5,000, inspection 346112840 (2022); OSHA: 2 final violations, penalty $4,685, inspection 346371974 (2023); Wage and Hour: 1 violation, case 1988725 (2024); Wage and Hour: 1 violation, case 2004904 (2025); Wage and Hour: 1 violation, case 5095084 (2026); Wage and Hour: 3 violations, case 5113483 (2026); Wage and Hour: 4 violations, case 2004901 (2025); EPA: violation in the past 3 years	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348661745|https://echo.epa.gov/detailed-facility-report?fid=110060483267
+United Ag & Turf NE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070863390	90
+UNITED AIRLINE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063617572	90
+UNITED AIRLINES INC		US	M7	OSHA: 1 final violation, penalty $10,000, inspection 348661745 (2026); OSHA: 1 final violation, penalty $225, inspection 348551862 (2026); OSHA: 1 final violation, penalty $5,000, inspection 346112840 (2022); OSHA: 2 final violations, penalty $4,685, inspection 346371974 (2023); Wage and Hour: 1 violation, case 1988725 (2024); Wage and Hour: 1 violation, case 2004904 (2025); Wage and Hour: 1 violation, case 5095084 (2026); Wage and Hour: 3 violations, case 5113483 (2026); Wage and Hour: 4 violations, case 2004901 (2025); EPA: violation in the past 3 years	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348661745|https://echo.epa.gov/detailed-facility-report?fid=110060483267	85
 UNITED AIR LINES INCORPORATED		US	N3
 UNITED ALLIED SERVICES, INC.		BZ	N1
 United Alloy		US	N3
-United Alloy Inc		US	M3	OSHA: 1 final violation, penalty $3,843, inspection 348170994 (2025); OSHA: 1 final violation, penalty $5,123, inspection 347073942 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348170994|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347073942
+United Alloy Inc		US	M3	OSHA: 1 final violation, penalty $3,843, inspection 348170994 (2025); OSHA: 1 final violation, penalty $5,123, inspection 347073942 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348170994|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347073942	90
 United Alloy Inc		US	N3
 United Alloy Inc		US	N3
 UNITED ALSAQER GROUP L L C		AE	N1
 UNITED ALUMINIUM LIMITED		GB	N5
-United Aluminum Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009068374
+United Aluminum Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009068374	90
 United American Energy		US	N3
 UNITED AMERICAN STEEL CO INC		US	N3
-United Ammunition Container		US	M3	OSHA: 5 final violations, penalty $4,000, inspection 347680381 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347680381
+United Ammunition Container		US	M3	OSHA: 5 final violations, penalty $4,000, inspection 347680381 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347680381	85
 United Andlin OÜ		EE	N1
 UNITED ANIMAL HEALTH INCORPORATED		US	N3
 United Aoun General Contracting Est		SA	N1
@@ -952,14 +571,14 @@ UNITED ARAB SHIPPING COMPANY LIMITED		AE	N1
 UNITED ARLINES INC		US	N3
 "ЮНАЙТЕД АРТС" ООД	UNITED ARTS PLTD	BG	N1
 UNITED ASIAN TRADERS LTD		IN	N1
-UNITED ASPHALT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070210977
+UNITED ASPHALT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070210977	90
 United Assets Services, Inc		US	N3
 UNITED ASSOCIATES		IN	N1
 UNITED ASSURANCE GROUP LIMITED		GB	N5
 UNITED AU PTY LIMITED		AU	N5
 UNITED AURORA LIMITED		BS	N1
 UNITED AUTOMOBILES		IN	N1
-United Auto Supply of Syracuse West, Inc		US	M3	OSHA: 3 final violations, penalty $9,944, inspection 346033749 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346033749
+United Auto Supply of Syracuse West, Inc		US	M3	OSHA: 3 final violations, penalty $9,944, inspection 346033749 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346033749	90
 United Aviation Accessories, Inc		US	N3
 UNITED AVIATION SERVICES S.L.		ES	N1
 United Aygaz LPG Ltd.		BD	N1
@@ -997,7 +616,7 @@ United Brands OÜ		EE	N1
 UNITED BRANDS,s.r.o.		CZ	N1
 UNITED BRASS INDUSTRIES		IN	N1
 UNITED BRASS MANUFACTURER		US	N3
-United Brass Works, Inc		US	M3	OSHA: 3 final violations, penalty $12,664, inspection 347771453 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347771453
+United Brass Works, Inc		US	M3	OSHA: 3 final violations, penalty $12,664, inspection 347771453 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347771453	90
 United Braves Contracting Company		SA	N1
 UNITED BREWERIES LIMITED		IN	N1
 UNITED BROKERS S.A. (AGENTE DE VALORES)		UY	N1
@@ -1013,18 +632,18 @@ United Building Services, Inc		US	N3
 UNITED BUILDING SUPPLY PTY LTD		AU	N5
 ОБЕДИНЕНА БЪЛГАРСКА БАНКА	UNITED BULGARIAN BANK	BG	N1
 UNITED BULK CARRIERS INTERNATIONAL, NAVEGAÇAO, SOCIEDADE UNIPESSOAL, LDA (ZONA FRANCA DA MADEIRA)		PT	N1
-UNITED BULK TERMINALS DAVANT LLC		US	M3	OSHA: 2 final violations, inspection 346295306 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006020162|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346295306
+UNITED BULK TERMINALS DAVANT LLC		US	M3	OSHA: 2 final violations, inspection 346295306 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006020162|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346295306	85
 United Bunkers		BE	N1
 United Business Care B.V.		NL	N1
 UNITED BUSINESS CENTER 0 TIMIȘOARA SRL	UNITED BUSINESS CENTER 0 TIMISOARA SRL	RO	N1
 UNITED BUSINESS CENTER 2 TIMIȘOARA SRL	UNITED BUSINESS CENTER 2 TIMISOARA SRL	RO	N1
 UNITED BUSINESS CENTER 5 SRL		RO	N1
 UNITED BUSINESS & INDUSTRY FEDERAL CREDIT UNION		US	N3
-United Cabinet Company LLC		US	M3	OSHA: 9 final violations, penalty $31,200, inspection 346426653 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001677132|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346426653
+United Cabinet Company LLC		US	M3	OSHA: 9 final violations, penalty $31,200, inspection 346426653 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001677132|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346426653	90
 United California Citrus		US	N3
 UNITED CALL CENTERS Tanácsadó Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 United Canada Trading Ltd.		CA	N5
-UNITED CANDLE COMPANY		US	M3	OSHA: 15 final violations, penalty $38,096, inspection 346868532 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346868532
+UNITED CANDLE COMPANY		US	M3	OSHA: 15 final violations, penalty $38,096, inspection 346868532 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346868532	85
 United Caps Duna Ipari Zártkörűen Működő Részvénytársaság		HU	N1
 UNITED CAPS GREYSTONES LIMITED		IE	N1
 UNITED CAPS MESSIA		FR	N5
@@ -1040,9 +659,9 @@ UNITED CEMENT ASSOCIATES		IN	N1
 United Cement Company Limited		IQ	N1
 United Cerebral Palsy of Central AZ		US	N3
 United Cerebral Palsy of Mobile and Central Alabama		US	N3
-United Cerebral Palsy of West Alabama		US	M3	OSHA: 9 final violations, penalty $9,480, inspection 345813034 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813034
+United Cerebral Palsy of West Alabama		US	M3	OSHA: 9 final violations, penalty $9,480, inspection 345813034 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813034	85
 UNITED CHEMICAL INDUSTRIES		IN	N1
-United Chemi-Con, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009858207
+United Chemi-Con, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009858207	90
 UNITED CHEMIE PRIVATE LIMITED		IN	N1
 United Chocolate I GmbH & Co. KG		DE	N1
 United Cinemas Australia Pty Limited		AU	N5
@@ -1051,19 +670,19 @@ United Civil, LLC		US	N3
 United Classifieds s.r.o.		SK	N1
 სს "გაერთიანებული კლირინგ ცენტრი"	United Clearing Center JSC	GE	N1
 UNITEDCOAL MINERALS INDIA PRIVATE LIMITED		IN	N1
-UNITED COCOA PROCESSOR, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070544118
+UNITED COCOA PROCESSOR, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070544118	90
 UNITED COFFEE HOUSE		IN	N1
 United Coin Machine Co LLC		US	N3
 UNITED COIR FACTORIES		IN	N1
 UNITED COLLEGES GROUP		GB	N5
 UNITED COLLIERIES PTY LTD		AU	N5
-UNITED COLOR MANUFACTURING INC		US	M3	OSHA: 1 final violation, penalty $2,581, inspection 347059776 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000987852|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347059776
+UNITED COLOR MANUFACTURING INC		US	M3	OSHA: 1 final violation, penalty $2,581, inspection 347059776 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000987852|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347059776	90
 ユナイテッド株式会社	United Co.,Ltd.	JP	N1
-United Comb & Novelty Corp		US	M3	OSHA: 1 final violation, penalty $1,808, inspection 348799263 (2026); OSHA: 1 final violation, penalty $3,830, inspection 348799271 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348799263|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348799271
+United Comb & Novelty Corp		US	M3	OSHA: 1 final violation, penalty $1,808, inspection 348799263 (2026); OSHA: 1 final violation, penalty $3,830, inspection 348799271 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348799263|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348799271	85
 United Commercial Assurance SAL		LB	N1
 UNITED COMMERCIAL BANK PLC.		BD	N1
 United Commercial, Inc		US	N3
-United Commercial Services		US	M3	OSHA: 4 final violations, penalty $2,500, inspection 348709346 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348709346
+United Commercial Services		US	M3	OSHA: 4 final violations, penalty $2,500, inspection 348709346 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348709346	90
 United Commercial Upholstery		US	N3
 United Communities LLC		US	N3
 United Community Action Partnership, Inc		US	N3
@@ -1073,9 +692,9 @@ United Company for Financial Services		SA	N1
 UNITED COMPONENTS AND TOOLS PRIVATE LIMITED		IN	N1
 UNITED CONCEPTS AND SOLUTIONS PVT LTD		IN	N1
 United Concrete of Montana, LLC		US	N3
-United Concrete Products Inc		US	M3	OSHA: 1 final violation, inspection 348922121 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348922121
+United Concrete Products Inc		US	M3	OSHA: 1 final violation, inspection 348922121 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348922121	90
 UNITED CONFECTIONERY DISTRIBUTORS LIMITED		NZ	N1
-United Construction Co Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072107266
+United Construction Co Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072107266	90
 United Construction Contracting Company is a one person company		SA	N1
 UNITED CONSTRUCTION CORP		US	N3
 UNITED CONSTRUCTION EQUIPMENT PTY LTD		AU	N5
@@ -1084,19 +703,19 @@ United Construction Group//High Power Electric		US	N3
 United Construction Products dba Bison Innovative Products		US	N3
 United Construction & Realty, Inc		US	N3
 United Construction Services Inc		US	N3
-United Constructors of Texas Inc		US	M3	OSHA: 2 final violations, penalty $15,000, inspection 348166430 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348166430
+United Constructors of Texas Inc		US	M3	OSHA: 2 final violations, penalty $15,000, inspection 348166430 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348166430	90
 UNITED CONSULT Zártkörűen Működő Részvénytársaság	UNITED CONSULT Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 United Container Company		US	N3
 United Contractor Services, LLC		US	N3
 UNITED CONTRACTORS INC		US	N3
 United Contractors, Inc		US	N3
-United Cooperative		US	M3	OSHA: 4 final violations, penalty $11,525, inspection 346602261 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346602261
+United Cooperative		US	M3	OSHA: 4 final violations, penalty $11,525, inspection 346602261 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346602261	90
 United Cooperative Assurance		SA	N1
 联合铜业（亚洲）有限公司	UNITED COPPER (ASIA) LIMITED	HK	N1
 UNITED COPPER INDUSTRIES		IN	N1
 UNITED CORES PVT LTD		IN	N1
-UNITED CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049883881
-United Corporation		US	M3	OSHA: 2 final violations, penalty $9,681, inspection 347948390 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948390
+UNITED CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049883881	90
+United Corporation		US	M3	OSHA: 2 final violations, penalty $9,681, inspection 347948390 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948390	90
 United Corporations Limited		CA	N5
 United Corporations of Canada Inc.		CA	N5
 United Cotton Grower Cooperative		US	N3
@@ -1106,27 +725,27 @@ United Crane & Rigging		US	N3
 UNITED CREATION PACKAGING SOLUTIONS (JH) SDN. BHD.		MY	N1
 联合信用评级有限公司	United Credit Ratings Co.,Ltd.	CN	N1
 UNITED CURRENCY EXCHANGE PTY LTD		AU	N5
-UNITED CUSTOM DISTRIBUTION, LLC		US	M3	OSHA: 11 final violations, penalty $2,950, inspection 348393539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348393539
+UNITED CUSTOM DISTRIBUTION, LLC		US	M3	OSHA: 11 final violations, penalty $2,950, inspection 348393539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348393539	90
 United Dairies Inc.		TC	N1
 United Dairies, L.L.P.		US	N3
-UNITED DAIRY FARMERS, INC		US	M3	OSHA: 1 final violation, inspection 346441686 (2023); OSHA: 2 final violations, penalty $5,912, inspection 348600131 (2025); Wage and Hour: penalty $134,694; 17 violations, case 1985418 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348600131|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346441686
-UNITED DAIRY INC		US	M3	OSHA: 1 final violation, penalty $8,816, inspection 347810459 (2024); OSHA: 4 final violations, penalty $9,000, inspection 345889463 (2022); OSHA: 5 final violations, penalty $25,000, inspection 346441892 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043673334|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347810459|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346441892
-United Dairymen of Arizona		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000471515
+UNITED DAIRY FARMERS, INC		US	M3	OSHA: 1 final violation, inspection 346441686 (2023); OSHA: 2 final violations, penalty $5,912, inspection 348600131 (2025); Wage and Hour: penalty $134,694; 17 violations, case 1985418 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348600131|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346441686	85
+UNITED DAIRY INC		US	M3	OSHA: 1 final violation, penalty $8,816, inspection 347810459 (2024); OSHA: 4 final violations, penalty $9,000, inspection 345889463 (2022); OSHA: 5 final violations, penalty $25,000, inspection 346441892 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043673334|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347810459|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346441892	90
+United Dairymen of Arizona		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000471515	90
 UNITED DELIVERY INCORPORATED		US	N3
 United Dental Labs		US	N3
 UNITED DHILLON TRUCK LINES INC.		CA	N5
 United Diagnostics Limitada		CR	N1
 united diamond contractors company		SA	N1
 United Diamond Metal Asset GmbH		DE	N1
-United Die Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006675570
+United Die Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006675570	90
 United Digital Contracting Est		SA	N1
 United Disability Services		US	N3
-United Disposal, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070875117
-UNITED DISPOSAL SERVICE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014184220
+United Disposal, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070875117	90
+UNITED DISPOSAL SERVICE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014184220	90
 UNITED DISTILLERS FRANCE LIMITED		GB	N5
 UNITED DISTILLERS PRODUCTION INC		US	N3
 UNITED DISTILLERS & VINTNERS (SJ) B.V		GB	N5
-United Distributors, Inc		US	M3	OSHA: 1 final violation, inspection 347945529 (2025); OSHA: 1 final violation, penalty $639, inspection 346254816 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945529|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346254816
+United Distributors, Inc		US	M3	OSHA: 1 final violation, inspection 347945529 (2025); OSHA: 1 final violation, penalty $639, inspection 346254816 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945529|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346254816	90
 UNITED DOMINIONS LEASING LIMITED		GB	N5
 UNITED DRAGON LEASING MSN61308 LIMITED		IE	N1
 UNITED DRAGON LEASING MSN61310 LIMITED		IE	N1
@@ -1151,14 +770,14 @@ UNITED ELECTRICAL INDUSTRIES LTD		IN	N1
 United Electrical Services, LLC		US	N3
 UNITED ELECTRICALS & TRANSFORMERS		IN	N1
 UNITED ELECTRIC CO DELHI PRIVATE LIMITED		IN	N1
-United Electric Controls		US	M3	OSHA: 1 final violation, penalty $8,000, inspection 347969495 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347969495
-United Electric Cooperative		US	M3	OSHA: 2 final violations, penalty $14,063, inspection 346386170 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346386170
+United Electric Controls		US	M3	OSHA: 1 final violation, penalty $8,000, inspection 347969495 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347969495	85
+United Electric Cooperative		US	M3	OSHA: 2 final violations, penalty $14,063, inspection 346386170 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346386170	90
 United Electric Cooperative, Inc		US	N3
 United Electric Cooperative Services		US	N3
 United Electric Co-op, Inc		US	N3
 United Electric of Wheeling, Inc		US	N3
 UNITED ELECTRIC STORE		IN	N1
-United Electric Supply		US	M3	OSHA: 6 final violations, penalty $1,770, inspection 347135303 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347135303
+United Electric Supply		US	M3	OSHA: 6 final violations, penalty $1,770, inspection 347135303 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347135303	85
 UNITED ELECTRONICS S.L.		ES	N1
 United Elevator Company, Inc		US	N3
 United Elevator Services, LLC		US	N3
@@ -1168,7 +787,7 @@ UNITED ENERGY ASIA COMPANY LIMITED		HK	N1
 "United Energy Baltic" SIA		LV	N1
 UNITED ENERGY DISTRIBUTION HOLDINGS PTY LIMITED		AU	N5
 UNITED ENERGY DISTRIBUTION PTY LIMITED		AU	N5
-UNITED ENERGY & EXPLORATION, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071813569
+UNITED ENERGY & EXPLORATION, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071813569	90
 UNITED ENERGY SERVICES PTY LTD		AU	N5
 UNITED ENERGY (SINGAPORE) RESOURCES PTE. LTD.		SG	N1
 UNITED ENERGY TRADING CANADA, ULC		CA	N5
@@ -1177,18 +796,18 @@ UNITED ENERGY TRADING, LLC		US	N3
 UNITED ENERGY WORKERS HEALTHCARE GROUP		US	N3
 United Enertech Cooperation		US	N3
 United Enertech Corp		US	N3
-United Engine and Machine Co		US	M3	OSHA: 1 final violation, penalty $1,608, inspection 348871278 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348871278
+United Engine and Machine Co		US	M3	OSHA: 1 final violation, penalty $1,608, inspection 348871278 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348871278	85
 United Engineering Co		US	N3
 UNITED ENGINEERING INDUSTRIES PRIVATE LIMITED		IN	N1
 UNITED ENGINEERS INDIA		IN	N1
 UNITED ENGINE EXPORT LIMITED		GB	N5
 United Engravers		US	N3
 United Enterprises, Inc		US	N3
-United Envelope		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 346442403 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346442403
+United Envelope		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 346442403 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346442403	90
 United Equipment Accessories, Inc		US	N3
 United Equipment Pty Limited		AU	N5
 UNITED ERECTING OF WISCONSIN, INC		US	N3
-UNITED-ERIE DIVISION OF ICC, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064194269
+UNITED-ERIE DIVISION OF ICC, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064194269	90
 UNITED EUROPEAN CAR CARRIERS, UNIPESSOAL LDA		PT	N1
 United European Gastroenterology GmbH		AT	N1
 UNITED EURO SPEDITION		RO	N1
@@ -1199,21 +818,21 @@ UNITED EXPORTS LTD		GB	N5
 United Exports Pty Ltd		AU	N5
 UNITED EXPORTS s. r. o.		SK	N1
 United Fabricare Supply, Inc		US	N3
-United Facilities, Inc		US	M3	OSHA: 1 final violation, penalty $425, inspection 347145682 (2024); OSHA: 2 final violations, penalty $11,636, inspection 347164071 (2024); OSHA: 2 final violations, penalty $465, inspection 348771288 (2026); OSHA: 7 final violations, penalty $10,000, inspection 348409236 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771288|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409236|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347164071
+United Facilities, Inc		US	M3	OSHA: 1 final violation, penalty $425, inspection 347145682 (2024); OSHA: 2 final violations, penalty $11,636, inspection 347164071 (2024); OSHA: 2 final violations, penalty $465, inspection 348771288 (2026); OSHA: 7 final violations, penalty $10,000, inspection 348409236 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771288|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409236|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347164071	90
 UNITED FACILITIES & LOGISTICS PRIVATE LIMITED		IN	N1
 UNITED FACILITY GROUP PTY LTD		AU	N5
 UNITED FACTORY FOR ELECTRICAL CO		SA	N1
 United Family Practice Health Center		US	N3
 United Farmers of Alberta Co-operative Limited		CA	N5
 United Farm & Home Co-op		US	N3
-UNITED FARMING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071502733
+UNITED FARMING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071502733	90
 UNITED FARM PRODUCT PRIVATE LIMITED		IN	N1
 UNITED FASHION APPARELS PRIVATE LIMITED		IN	N1
 ΕΝΩΜΕΝΑ ΣΗΜΑΤΑ ΜΟΔΑΣ Α.Ε. ΕΙΣΑΓΩΓΩΝ ΕΞΑΓΩΓΩΝ ΕΜΠΟΡΙΑΣ ΚΑΙ ΑΝΤΙΠΡΟΣΩΠΕΙΑΣ ΕΝΔΥΜΑΤΩΝ	UNITED FASHION BRANDS SA	GR	N1
 United Fastener		US	N3
 UNITED FASTENERS AUSTRALIA PTY LIMITED		AU	N5
 UNITED FEEDERS, LLC		US	N3
-United Felts		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072088202|https://echo.epa.gov/detailed-facility-report?fid=110004011202
+United Felts		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072088202|https://echo.epa.gov/detailed-facility-report?fid=110004011202	90
 United Fence & Construction Company, Inc		US	N3
 UNITED FIBERGLASS INC		US	N3
 United Fiberglass of America, Inc		US	N3
@@ -1222,7 +841,7 @@ UNITED FINGOLD		IN	N1
 UNITED FINISHERS INTERNATIONAL INC		US	N3
 United Fintech Denmark ApS		DK	N1
 United Fire Equipment Company		US	N3
-United Fishing Agency, Ltd		US	M3	OSHA: 1 final violation, inspection 348832130 (2026); OSHA: 5 final violations, penalty $19,698, inspection 348832163 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348832130|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348832163
+United Fishing Agency, Ltd		US	M3	OSHA: 1 final violation, inspection 348832130 (2026); OSHA: 5 final violations, penalty $19,698, inspection 348832163 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348832130|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348832163	90
 United Flea Markets		US	N3
 United Flooring, Inc		US	N3
 United Floral Distributors		CA	N5
@@ -1234,13 +853,13 @@ UNITED FOODBRANDS LIMITED		IN	N1
 UNITED FOOD BRANDS LTD		GB	N5
 UNITED FOODS		IN	N1
 UNITED FOODS INTERNATIONAL S.A.		CH	N1
-United Foods International USA Inc		US	M3	OSHA: 1 final violation, penalty $1,625, inspection 347181067 (2024); OSHA: 3 final violations, penalty $13,350, inspection 346805500 (2023); OSHA: 3 final violations, penalty $875, inspection 345881056 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347181067|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346805500|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345881056
+United Foods International USA Inc		US	M3	OSHA: 1 final violation, penalty $1,625, inspection 347181067 (2024); OSHA: 3 final violations, penalty $13,350, inspection 346805500 (2023); OSHA: 3 final violations, penalty $875, inspection 345881056 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347181067|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346805500|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345881056	90
 United For Actuarial Services co		SA	N1
 СДРУЖЕНИЕ "ОБЕДИНЕНИ ЗА МИЛОСЪРДИЕ"	UNITED FOR CHARITY	BG	N1
 United Forest Products, Inc		US	N3
 UNITED FORGE		IN	N1
 United for Manpower Solutions		QA	N1
-United Forming Inc		US	M3	OSHA: 3 final violations, penalty $11,823, inspection 347965139 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347965139
+United Forming Inc		US	M3	OSHA: 3 final violations, penalty $11,823, inspection 347965139 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347965139	90
 United Forms / Tennessee Scaffolding, Inc		US	N3
 联达液化天然气运输有限公司	United Fortune LNG Shipping Co., Limited	HK	N1
 UNITED FOUNDRIES PRIVATE LIMITED		IN	N1
@@ -1261,7 +880,7 @@ United Gas and General Trading (FZC) SPC		OM	N1
 United Gasket Corporation		US	N3
 UNITED GASKETS AND COMPONENTS PRIVATE LIMITED		IN	N1
 UNITED GAS & POWER LTD		GB	N5
-United Gear & Machine Company, Inc		US	M3	OSHA: 1 final violation, penalty $759, inspection 346837602 (2023); OSHA: 2 final violations, penalty $1,481, inspection 347256158 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347256158|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346837602
+United Gear & Machine Company, Inc		US	M3	OSHA: 1 final violation, penalty $759, inspection 346837602 (2023); OSHA: 2 final violations, penalty $1,481, inspection 347256158 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347256158|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346837602	85
 UNITED GEMS		IN	N1
 United General Contractors Inc.		CA	N5
 United Gilsonite Labs		US	N3
@@ -1282,7 +901,7 @@ United Global Services Co		SA	N1
 UNITED GOLD ARM L.L.C-FZ		AE	N1
 UNITED GOODS TRANSPORT CO		IN	N1
 UNITED GRAFIX, INC		US	N3
-UNITED GRAIN CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001916231
+UNITED GRAIN CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001916231	90
 UNITED GRAIN CORPORATION OF OREGON		US	N3
 UNITED GRAINS PRIVATE LIMITED		IN	N1
 UNITED GREEN WOODS		IN	N1
@@ -1293,7 +912,7 @@ United Group Alatau Joint Stock Company		KZ	N1
 UNITED GROUP FZE		AE	N1
 United Group Services		US	N3
 Юнайтед Груп Солар БГ	United Group Solar BG EOOD	BG	N1
-United Growers Berry Farms		US	M3	OSHA: 3 final violations, penalty $1,635, inspection 348672544 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348672544
+United Growers Berry Farms		US	M3	OSHA: 3 final violations, penalty $1,635, inspection 348672544 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348672544	85
 UNITED GROWERS, UNIPESSOAL LDA		PT	N1
 United-Guardian, Inc		US	N3
 UNITED GUARDING SERVICES LTD		GB	N5
@@ -1302,8 +921,8 @@ United Guide Car Rental Company		SA	N1
 شركة الخليج المتحدة للصرافة ذم م	UNITED GULF EXCHANGE COMPANY	KW	N1
 United Gulf Fishery Products LLC		OM	N1
 يونايتد جلف ش.م.ح	United gulf (F.Z.C.)	AE	N1
-UNITED HARD CHROME CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001630281
-United Hardware Distributing Co		US	M3	OSHA: 3 final violations, penalty $6,830, inspection 346435548 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346435548
+UNITED HARD CHROME CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001630281	90
+United Hardware Distributing Co		US	M3	OSHA: 3 final violations, penalty $6,830, inspection 346435548 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346435548	90
 United Hatzalah Australia Incorporated		AU	N5
 UNITED HEALTHCARE (BROMLEY) LIMITED		GB	N5
 UnitedHealth Group		US	N3
@@ -1319,7 +938,7 @@ United Hoist Equipment, Inc		US	N3
 United Horses Trading Company		SA	N1
 United Hospital District		US	N3
 United Hospital Services, LLC		US	N3
-UNITED HOSPITAL SUPPLY CORPORATION		US	M3	OSHA: final penalty USD 213,007, inspection 346343445 in NJ (2023-05-09)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346343445
+UNITED HOSPITAL SUPPLY CORPORATION		US	M3	OSHA: final penalty USD 213,007, inspection 346343445 in NJ (2023-05-09)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346343445	95
 United HVAC Company, Inc		US	N3
 UNITED IMAGING HEALTHCARE HONG KONG LIMITED		HK	N1
 United Inc		US	N3
@@ -1328,7 +947,7 @@ UNITED INDUSTRIAL ENTERPRISES (INDIA) PRIVATE LIMITED		IN	N1
 United Industrial Insulation		US	N3
 United Industrial Service, Inc		US	N3
 UNITED INDUSTRIES		IN	N1
-United Industries		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348214248 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003403521|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348214248
+United Industries		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348214248 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003403521|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348214248	90
 UNITED INDUSTRIES AUTOMOTIVE PLASTIC PRIVATE LIMITED		IN	N1
 UNITED INDUSTRIES AUTO PLASTIC PRIVATE LIMITED		IN	N1
 United Industries Corp		US	N3
@@ -1345,7 +964,7 @@ UNITED INFRASTRUCTURE POWER T&D LIMITED		GB	N5
 United Initiators Canada Ltd		CA	N5
 United Initiators GmbH		CA	N5
 United Initiators GmbH		DE	N1
-United Initiators, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032633942
+United Initiators, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032633942	90
 United Insurance Brokers Colombia SA Corredores de Reaseguros		GB	N5
 United Insurance Brokers (DIFC) Limited		GB	N5
 UNITED INSURANCE BROKERS LIMITED		GB	N5
@@ -1357,7 +976,7 @@ UNITED (INTERNATIONAL) MANUFACTURING PRIVATE LIMITED		IN	N1
 UNITED INTERNATIONAL PICTURES		GB	N5
 United International Transportation Co. (Budget)		SA	N1
 United Interstate Group		US	N3
-UNITED IRON AND METAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072196516
+UNITED IRON AND METAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072196516	90
 UNITED IRON & STEEL RE ROLLING MILLS		IN	N1
 United Israel Appeal of Canada Inc.		CA	N5
 United Jobs, j.s.a. v likvidácii	United Jobs, j.s.a. v likvidacii	SK	N1
@@ -1368,7 +987,7 @@ UNITED KINGDOM NATIONAL NUCLEAR LABORATORY LIMITED		GB	N5
 UNITED KING TRANSPORT LTD.		CA	N5
 UNITED KNITTING MILLS		IN	N1
 United Laboratories, Inc		US	N3
-United Laboratories Manufacturing LLC		US	M3	OSHA: 1 final violation, penalty $9,930, inspection 347657058 (2025); OSHA: 2 final violations, penalty $12,445, inspection 347048720 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347657058|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347048720
+United Laboratories Manufacturing LLC		US	M3	OSHA: 1 final violation, penalty $9,930, inspection 347657058 (2025); OSHA: 2 final violations, penalty $12,445, inspection 347048720 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347657058|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347048720	90
 UNITED LAND SERVICES		US	N3
 UNITED LANKA SERVICE S.R.L.		IT	N1
 United Lassem Company		SA	N1
@@ -1377,10 +996,10 @@ UNITED LAXMI POLYMERS PRIVATE LIMITED		IN	N1
 UNITED LEADOXIDE PRODUCTS PRIVATE LIMITED		IN	N1
 UNITED LEARNING LTD		GB	N5
 United Legwear & Apparel Co		CA	N5
-United Legwear & Apparel Co		US	M3	OSHA: 1 final violation, penalty $4,050, inspection 348706102 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348706102
+United Legwear & Apparel Co		US	M3	OSHA: 1 final violation, penalty $4,050, inspection 348706102 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348706102	90
 United Life Medical Company		SA	N1
 UNITED LINER SHIPPING SERVICES LLP		IN	N1
-United Liquid Waste Recycling Inc		US	M3	OSHA: 4 final violations, penalty $16,876, inspection 346513989 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346513989
+United Liquid Waste Recycling Inc		US	M3	OSHA: 4 final violations, penalty $16,876, inspection 346513989 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346513989	90
 United Living Community		US	N3
 UNITED LIVING PTY LTD		AU	N5
 UNITED LOGISTICS SRL		RO	N1
@@ -1389,10 +1008,10 @@ United Lumber And Building Supplies Company Limited		CA	N5
 United Lumber and Reman, LLC		US	N3
 UNITED LUMBER PRODUCTZ PRIVATE LIMITED		IN	N1
 United Lutheran Program for the Aging dba Luther Manor		US	N3
-United Machine Co.,Inc		US	M3	OSHA: 3 final violations, penalty $3,674, inspection 348715004 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348715004
+United Machine Co.,Inc		US	M3	OSHA: 3 final violations, penalty $3,674, inspection 348715004 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348715004	85
 United Machining AG		CH	N1
 United Machining Czech Republic s.r.o.		CZ	N1
-UNITED MACHINING INC		US	M3	OSHA: 3 final violations, penalty $500, inspection 347788994 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067635571|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347788994
+UNITED MACHINING INC		US	M3	OSHA: 3 final violations, penalty $500, inspection 347788994 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067635571|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347788994	90
 United Machining Mill AG		CH	N1
 UNITED MACHINING POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED MACHINING POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNITED MACHINING POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED MACHINING POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1411,7 +1030,7 @@ UNITED MANAGEMENT COMPANY LIMITED		HK	N1
 UNITED MANUFACTURERS		IN	N1
 UNITED MANUFACTURERS S.R.L.		IT	N1
 UNITED MANUFACTURING CO.		IN	N1
-UNITED MANUFACTURING INC		US	M3	OSHA: 7 final violations, penalty $10,129, inspection 348200049 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348200049
+UNITED MANUFACTURING INC		US	M3	OSHA: 7 final violations, penalty $10,129, inspection 348200049 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348200049	90
 UNITED MARINE PRODUCTS		IN	N1
 UNITED MARITIME LOGISTICS (SWITZERLAND) SA		CH	N1
 United Masonry Incorporated		US	N3
@@ -1435,7 +1054,7 @@ UNITED METALS AUSTRALIA PTY LTD		AU	N5
 United Metals B.V.		NL	N1
 المتحدة للمعادن السويدى	United Metals Company	EG	N1
 金懋企業股份有限公司	UNITED METALS ENTERPRISE CO., LTD.	TW	N1
-United Metals LLC		US	M3	OSHA: 2 final violations, penalty $6,564, inspection 346925654 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925654
+United Metals LLC		US	M3	OSHA: 2 final violations, penalty $6,564, inspection 346925654 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925654	90
 UNITED METAL SOLUTIONS GROUP INC.		US	N3
 UNITED METALTECH INDUSTRIES PRIVATE LIMITED		IN	N1
 United Meters, Inc		US	N3
@@ -1443,8 +1062,8 @@ United Methodist Communities		US	N3
 United Methodist Homes, Inc		US	N3
 United Methodist Retirement Communities		US	N3
 聯華電子股份有限公司	United Microelectronics Corporation	TW	N1
-UNITED MINERAL AND CHEMICAL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071842556
-UNITED MINERALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037274320
+UNITED MINERAL AND CHEMICAL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071842556	90
+UNITED MINERALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037274320	90
 UNITED MINERALS SPAIN SL		ES	N1
 UNITED MINES ENERGY LIMITED		GB	N5
 UNITED MINING SUPPLIERS INTERNATIONAL LTD		GB	N5
@@ -1458,9 +1077,9 @@ UNITED MOLASSES TRADING LIMITED		GB	N5
 UNITED MONOLITHIC SEMICONDUCTORS SAS		FR	N5
 United National Maintenance Inc		US	N3
 UNITED NATURAL FOOD INC		US	N3
-United Natural Foods, Inc		US	M7	OSHA: 1 final violation, inspection 346354780 (2023); OSHA: 1 final violation, penalty $10,000, inspection 347191983 (2024); OSHA: 1 final violation, penalty $4,700, inspection 347069460 (2024); OSHA: 1 final violation, penalty $5,357, inspection 346833809 (2023); OSHA: 1 final violation, penalty $800, inspection 346165277 (2023); OSHA: 2 final violations, penalty $3,450, inspection 347645236 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070032323|https://echo.epa.gov/detailed-facility-report?fid=110038184318|https://echo.epa.gov/detailed-facility-report?fid=110067218870
+United Natural Foods, Inc		US	M7	OSHA: 1 final violation, inspection 346354780 (2023); OSHA: 1 final violation, penalty $10,000, inspection 347191983 (2024); OSHA: 1 final violation, penalty $4,700, inspection 347069460 (2024); OSHA: 1 final violation, penalty $5,357, inspection 346833809 (2023); OSHA: 1 final violation, penalty $800, inspection 346165277 (2023); OSHA: 2 final violations, penalty $3,450, inspection 347645236 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070032323|https://echo.epa.gov/detailed-facility-report?fid=110038184318|https://echo.epa.gov/detailed-facility-report?fid=110067218870	90
 United Natural Foods, Inc. U		CA	N5
-UNITED NATURAL FOODS WEST, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110061355297
+UNITED NATURAL FOODS WEST, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110061355297	90
 United Natural Foods West, Inc		US	N3
 United NB Shipping Ltd.		VC	N1
 United Network for Organ Sharing		US	N3
@@ -1500,8 +1119,7 @@ UNITED PAPER (WA) PTY LTD		AU	N5
 United Parcel Service Belgium		BE	N1
 United Parcel Service Canada Ltd		CA	N5
 UNITED PARCEL SERVICE FRANCE SAS		FR	N5
-UNITED PARCEL SERVICE GROUND FREIGHT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004162432
-UNITED PARCEL SERVICE, INC		US	M3	OSHA: 1 final violation, inspection 345917660 (2022); OSHA: 1 final violation, inspection 346091606 (2023); OSHA: 1 final violation, inspection 346097975 (2022); OSHA: 1 final violation, inspection 346935356 (2023); OSHA: 1 final violation, inspection 347648404 (2024); OSHA: 1 final violation, inspection 347665325 (2024); OSHA: 1 final violation, inspection 347877094 (2025); OSHA: 1 final violation, inspection 348313743 (2025); OSHA: 1 final violation, inspection 348324492 (2025); OSHA: 1 final violation, inspection 348535394 (2025); OSHA: 1 final violation, penalty $1,841, inspection 346893092 (2023); OSHA: 1 final violation, penalty $10,360, inspection 345937189 (2022); OSHA: 1 final violation, penalty $10,578, inspection 347187742 (2024); OSHA: 1 final violation, penalty $12,278, inspection 346603012 (2023); OSHA: 1 final violation, penalty $14,502, inspection 345810063 (2022); OSHA: 	https://echo.epa.gov/detailed-facility-report?fid=110003243384|https://echo.epa.gov/detailed-facility-report?fid=110005013421|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348887662
+UNITED PARCEL SERVICE GROUND FREIGHT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004162432	90
 UNITED PARCEL SVC INC		US	N3
 United Parents, Inc		US	N3
 UNITED PARK CITY MINES CO		US	N3
@@ -1510,7 +1128,7 @@ United Partners Group OÜ	United Partners Group OU	EE	N1
 United Partners In Care LLC		US	N3
 UNITED PARTNERS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED PARTNERS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNITED PARTNERS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED PARTNERS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-UNITED PATERSON ENTERPRISES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006675124
+UNITED PATERSON ENTERPRISES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006675124	90
 United Payment Limited		HK	N1
 יונייטד פרפקטום בע"מ	United Perfectum LTD	IL	N1
 United Petfood Denmark A/S		DK	N1
@@ -1527,15 +1145,15 @@ United Petroleum Transports		US	N3
 UNITED PHARMACEUTICALS		FR	N5
 United Pharmaceuticals Co		SA	N1
 United Pharma GmbH		DE	N1
-United Pharma LLC		US	M3	OSHA: 1 final violation, penalty $375, inspection 346134117 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346134117
+United Pharma LLC		US	M3	OSHA: 1 final violation, penalty $375, inspection 346134117 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346134117	90
 UNITED PHOSPHATES AND MINERALS PRIVATE LIMITED		IN	N1
 UNITED PHOSPHORUS (INDIA) PRIVATE LIMITED		IN	N1
-UNITED PICKLE PRODUCTS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052689676
+UNITED PICKLE PRODUCTS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052689676	90
 United Pioneer Home, Inc		US	N3
 United Pipe and Steel		US	N3
 United Pipeline Systems Inc		US	N3
 United Pipe & Steel, Corp		US	N3
-United Piping, Inc		US	M3	Wage and Hour: 1 violation, case 1980266 (2023)	https://dataportal.dol.gov/
+United Piping, Inc		US	M3	Wage and Hour: 1 violation, case 1980266 (2023)	https://dataportal.dol.gov/	90
 UNITED PLANTATION AND BEVERAGES LIMITED		IN	N1
 UNITED PLASTIC COMPONENTS INC		CA	N5
 United Plastic Molders		US	N3
@@ -1545,14 +1163,14 @@ United Plastics Group, LLC		US	N3
 United Plate Glass Company		US	N3
 United Plate Glass Company (Butler)		US	N3
 United Plate Glass Company (Frederick)		US	N3
-United Plating, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000746925
+United Plating, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000746925	90
 UNITED PLATING WORKS INC		US	N3
 United Plumbing		US	N3
-UNITED PLYWOODS AND LUMBER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792729
+UNITED PLYWOODS AND LUMBER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792729	90
 UNITED POLYMER INDUSTRIES		IN	N1
 UNITED POLYMERS		IN	N1
 United Polymers Europe B.V.		NL	N1
-UNITED POLYMERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070090362
+UNITED POLYMERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070090362	90
 United Polymers, s.r.o.		CZ	N1
 United Poly Systems		US	N3
 UNITED POPULAR LIMITED		HK	N1
@@ -1560,15 +1178,15 @@ United Power and Control Systems		US	N3
 United Power and Control Systems		US	N3
 United Power, Inc		US	N3
 United Power Industries		US	N3
-UNITED POWER SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005007606
+UNITED POWER SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005007606	90
 United Powers General Contracting Est		SA	N1
 United Power Systems, L.L.C		US	N3
 UNITED PRECIOUS METAL REFINING INC		US	N3
-United Premium Foods		US	M3	OSHA: 1 final violation, penalty $1,562, inspection 346924616 (2023); OSHA: 8 final violations, penalty $44,000, inspection 346868888 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346868888|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346924616
-UNITED PRIDE DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071086783
+United Premium Foods		US	M3	OSHA: 1 final violation, penalty $1,562, inspection 346924616 (2023); OSHA: 8 final violations, penalty $44,000, inspection 346868888 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346868888|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346924616	85
+UNITED PRIDE DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071086783	90
 United Printing Inc		US	N3
 United Process Controls		US	N3
-UNITED PRODUCERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070767837
+UNITED PRODUCERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070767837	90
 UNITED PRODUCT CASTINGS		IN	N1
 United Production & Construction Services, Inc		US	N3
 United Products GmbH		DE	N1
@@ -1582,14 +1200,14 @@ UNITED PROJECTS ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚ
 United Protective Technologies, LLC		US	N3
 UNITED PULP & PAPER CO. INC.		PH	N1
 United Pulse Trading Inc		US	N3
-UNITED PUMPING SERVICE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002657054
-United Quality Cooperative		US	M3	OSHA: 2 final violations, penalty $19,063, inspection 346690100 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346690100
+UNITED PUMPING SERVICE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002657054	90
+United Quality Cooperative		US	M3	OSHA: 2 final violations, penalty $19,063, inspection 346690100 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346690100	90
 UNITED QUALITY FOODS SL		ES	N1
 UNITED QUARRIES KRISHNAGIRI PRIVATE LIMITED		IN	N1
 United Rail Service, LLc		US	N3
 UNITED READYMIX CONCRETE COMPANY		IN	N1
-UNITED RECYCLING OF CUMMING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070690056
-United Refining Company		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 347948457 (2025); OSHA: 1 final violation, penalty $8,228, inspection 347625089 (2024); OSHA: 2 final violations, inspection 346000771 (2022); OSHA: 2 final violations, penalty $13,000, inspection 347476095 (2024); OSHA: 6 final violations, penalty $14,810, inspection 347473035 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948457|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347476095|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347625089
+UNITED RECYCLING OF CUMMING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070690056	90
+United Refining Company		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 347948457 (2025); OSHA: 1 final violation, penalty $8,228, inspection 347625089 (2024); OSHA: 2 final violations, inspection 346000771 (2022); OSHA: 2 final violations, penalty $13,000, inspection 347476095 (2024); OSHA: 6 final violations, penalty $14,810, inspection 347473035 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948457|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347476095|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347625089	85
 United Refractories Co Inc		US	N3
 United Refrigeration Heating and Air LLC		US	N3
 United Refrigeration, Inc		US	N3
@@ -1606,7 +1224,7 @@ UNITED RENTALS ASIA PACIFIC HOLDINGS PTY LTD		AU	N5
 United Rentals Australia Pty Ltd		AU	N5
 United Rentals, Inc		CA	N5
 UNITED RENTALS NEW ZEALAND		NZ	N1
-UNITED RENTALS (NORTH AMERICA), INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037490729
+UNITED RENTALS (NORTH AMERICA), INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037490729	90
 UNITED RENTALS NORTHWEST, INC		US	N3
 UNITED RENTALS NW INC		US	N3
 United Rentals of Canada, Inc		CA	N5
@@ -1631,7 +1249,7 @@ United Rolls Inc		US	N3
 UNITED ROMANIAN BREWERIES BEREPROD SRL		RO	N1
 UNITED ROOFING MFG CO INC		US	N3
 United Roofing & Sheet Metal, INc		US	N3
-United Rotary Brush Corporation		US	M3	OSHA: 1 final violation, penalty $3,653, inspection 346674997 (2023); OSHA: 1 final violation, penalty $3,733, inspection 347673170 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347673170|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346674997
+United Rotary Brush Corporation		US	M3	OSHA: 1 final violation, penalty $3,653, inspection 346674997 (2023); OSHA: 1 final violation, penalty $3,733, inspection 347673170 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347673170|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346674997	90
 United Rotorcraft		US	N3
 UNITED RUBBER GRANULES		IN	N1
 UNITED RUBBER INDUSTRIES (INDIA) PRIVATE LIMITED		IN	N1
@@ -1642,13 +1260,13 @@ United Safety Ltd		CA	N5
 United Safetywear Limited		IE	N1
 United Salad Co		US	N3
 United Salad of Washington, Inc		US	N3
-United Salt Baytown, LLC		US	M3	OSHA: 1 final violation, penalty $14,068, inspection 348901182 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348901182
+United Salt Baytown, LLC		US	M3	OSHA: 1 final violation, penalty $14,068, inspection 348901182 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348901182	90
 UNITED SALT SALTVILLE LLC		US	N3
-UNITED SCRAP FORCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070113119
+UNITED SCRAP FORCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070113119	90
 UNITED SCRAP IRON & METAL CO		US	N3
-UNITED SCRAP METAL GA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072145517
+UNITED SCRAP METAL GA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072145517	90
 United Scrap Metal Holdings, Inc		US	N3
-UNITED SCRAP METAL INC		US	M3	Wage and Hour: penalty $15,629; 1 violation, case 1982125 (2023)	https://dataportal.dol.gov/
+UNITED SCRAP METAL INC		US	M3	Wage and Hour: penalty $15,629; 1 violation, case 1982125 (2023)	https://dataportal.dol.gov/	85
 United Scrap Metal IN, LLC		US	N3
 United Scrap Metal MO, LLC		US	N3
 United Scrap Metal NC, LLC		US	N3
@@ -1673,10 +1291,10 @@ UNITED SHIPPING COMPANY		IN	N1
 UNITED SHIPPING Group GmbH & Co. KG		DE	N1
 UNITED SHIPPING HUNGÁRIA Korlátolt Felelősségű Társaság	UNITED SHIPPING HUNGARIA Korlatolt Felelossegu Tarsasag	HU	N1
 United Shutdown Safety (Texas), Inc		US	N3
-UNITED SILK SCREENERS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070106806
+UNITED SILK SCREENERS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070106806	90
 張氏金業有限公司	UNITED SIMSEN PRECIOUS METALS LIMITED	HK	N1
-UNITED SITE SERVICES INC		US	M3	OSHA: 2 final violations, penalty $1,120, inspection 345766588 (2022); Wage and Hour: back wages $1,570; 6 violations, case 1975565 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069255371|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345766588|https://dataportal.dol.gov/
-UNITED SITE SERVICES OF NEVADA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070234821
+UNITED SITE SERVICES INC		US	M3	OSHA: 2 final violations, penalty $1,120, inspection 345766588 (2022); Wage and Hour: back wages $1,570; 6 violations, case 1975565 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069255371|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345766588|https://dataportal.dol.gov/	90
+UNITED SITE SERVICES OF NEVADA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070234821	90
 UNITED SKY CORPORATION LIMITED		HK	N1
 United Sky International Limited		WS	N1
 United Södlin OÜ	United Sodlin OU	EE	N1
@@ -1690,7 +1308,7 @@ UNITED SPIRITS (GREAT BRITAIN) LIMITED		GB	N5
 UNITED SPIRITS (UK) LIMITED		GB	N5
 United Spray LLC		US	N3
 UNITED SPRINGS		FR	N5
-UNITED STAINLESS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067430079
+UNITED STAINLESS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067430079	90
 UNITED STAR SEAFOODS INC.		CA	N5
 UNITED STAR TRADING, INC.		US	N3
 United Stated Cold Storage		US	N3
@@ -1698,34 +1316,33 @@ United State Recycling, Inc		US	N3
 United States		US	N3
 United States Alliance Fire Protection, Inc		US	N3
 United States Bakery Dba Franz Bakery Springfield Division		US	N3
-United States Building Supply Inc		US	M3	OSHA: 4 final violations, penalty $5,530, inspection 347600819 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347600819
+United States Building Supply Inc		US	M3	OSHA: 4 final violations, penalty $5,530, inspection 347600819 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347600819	90
 United States Bulletproofing, Inc		US	N3
 UNITED STATES COLD STORAGE		US	N3
-United States Cold Storage		US	M3	OSHA: 1 final violation, inspection 347496721 (2024); OSHA: 1 final violation, penalty $875, inspection 347213258 (2024); OSHA: 5 final violations, penalty $38,788, inspection 347121220 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347496721|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347121220|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347213258
-UNITED STATES ENVIRONMENTAL SERVICES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673635
+United States Cold Storage		US	M3	OSHA: 1 final violation, inspection 347496721 (2024); OSHA: 1 final violation, penalty $875, inspection 347213258 (2024); OSHA: 5 final violations, penalty $38,788, inspection 347121220 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347496721|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347121220|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347213258	85
+UNITED STATES ENVIRONMENTAL SERVICES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673635	90
 United States Environmental Services, L.L.C		US	N3
-United States Gypsum Company		US	M3	OSHA: 2 final violations, penalty $23,000, inspection 347809519 (2025); OSHA: 2 final violations, penalty $3,500, inspection 346293038 (2023); OSHA: 2 final violations, penalty $560, inspection 346915788 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007565928|https://echo.epa.gov/detailed-facility-report?fid=110072344774|https://echo.epa.gov/detailed-facility-report?fid=110001737014
+United States Gypsum Company		US	M3	OSHA: 2 final violations, penalty $23,000, inspection 347809519 (2025); OSHA: 2 final violations, penalty $3,500, inspection 346293038 (2023); OSHA: 2 final violations, penalty $560, inspection 346915788 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007565928|https://echo.epa.gov/detailed-facility-report?fid=110072344774|https://echo.epa.gov/detailed-facility-report?fid=110001737014	90
 United States Gypsum Corporation		CA	N5
 United States Liability Insurance Company - Canadian Branch		CA	N5
 United States Luggage Company, LLC		US	N3
-United States Marine Incorporated		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031000093
+United States Marine Incorporated		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031000093	90
 United States Olympic and Paralympic Committee		US	N3
 UNITED STATES PHARMACOPEIA - INDIA PRIVATE LIMITED		IN	N1
 UNITED STATES PHARMACOPEIAL CONVENTION INC		US	N3
 United States Pharmacopeia - USP		US	N3
-UNITED STATES PIPE & FOUNDRY CO LLC		US	M3	OSHA: 15 final violations, penalty $16,393, inspection 346024318 (2022); OSHA: 2 final violations, penalty $850, inspection 347945859 (2025); OSHA: 6 final violations, penalty $48,900, inspection 347199648 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000483619|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945859|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199648
+UNITED STATES PIPE & FOUNDRY CO LLC		US	M3	OSHA: 15 final violations, penalty $16,393, inspection 346024318 (2022); OSHA: 2 final violations, penalty $850, inspection 347945859 (2025); OSHA: 6 final violations, penalty $48,900, inspection 347199648 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000483619|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945859|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199648	85
 United States Plastic Corporation		US	N3
 United States Roller Works, Inc		US	N3
-United States Roofing Corporation		US	M3	OSHA: 5 final violations, penalty $52,235, inspection 346102734 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071715066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346102734
+United States Roofing Corporation		US	M3	OSHA: 5 final violations, penalty $52,235, inspection 346102734 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071715066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346102734	90
 UNITED STATES SPRAY FINISHING CO INC		US	N3
-United States Steel Corporation		US	M7	OSHA: 1 final violation, inspection 346694052 (2023); OSHA: 1 final violation, penalty $2,210, inspection 348884818 (2026); OSHA: 1 final violation, penalty $4,000, inspection 347893216 (2025); OSHA: 1 final violation, penalty $4,550, inspection 347382004 (2024); OSHA: 1 final violation, penalty $4,550, inspection 348247875 (2025); OSHA: 2 final violations, penalty $1,960, inspection 347893927 (2025); OSHA: 3 final violations, penalty $16,574, inspection 346102270 (2022); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348884818|https://echo.epa.gov/detailed-facility-report?fid=110056963282|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348247875
-UNITED STATES SUGAR CORPORATION		US	M3	OSHA: 2 final violations, penalty $15,625, inspection 346348816 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346348816
+UNITED STATES SUGAR CORPORATION		US	M3	OSHA: 2 final violations, penalty $15,625, inspection 346348816 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346348816	90
 United States Tape & Label Corp		US	N3
 UNITED STATES TRADING CO PTE LTD		SG	N1
-United States Welding Inc		US	M3	OSHA: 1 final violation, penalty $3,698, inspection 346275514 (2022); OSHA: 3 final violations, penalty $7,500, inspection 346279029 (2023); OSHA: 4 final violations, penalty $5,222, inspection 345751762 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279029|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346275514|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345751762
+United States Welding Inc		US	M3	OSHA: 1 final violation, penalty $3,698, inspection 346275514 (2022); OSHA: 3 final violations, penalty $7,500, inspection 346279029 (2023); OSHA: 4 final violations, penalty $5,222, inspection 345751762 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279029|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346275514|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345751762	90
 United States Whip, Inc		US	N3
 UNITED STEEL		IN	N1
-United Steel and Fasteners, Inc		US	M3	OSHA: 1 final violation, inspection 346697782 (2023); OSHA: 5 final violations, penalty $6,560, inspection 346655483 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346655483|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346697782
+United Steel and Fasteners, Inc		US	M3	OSHA: 1 final violation, inspection 346697782 (2023); OSHA: 5 final violations, penalty $6,560, inspection 346655483 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346655483|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346697782	85
 UNITED STEEL GROUP LIMITED		BS	N1
 UNITED STEEL LIMITED		NZ	N1
 UNITED STEEL PTY LTD		AU	N5
@@ -1735,18 +1352,18 @@ United Stone and Site, Inc		US	N3
 United Stores s.r.o.		SK	N1
 United Structural Consultants Inc		US	N3
 United Sugar Company		SA	N1
-United Supermarkets LLC		US	M3	Wage and Hour: back wages $9,283; penalty $4,247; 31 violations, case 1986206 (2024)	https://dataportal.dol.gov/
+United Supermarkets LLC		US	M3	Wage and Hour: back wages $9,283; penalty $4,247; 31 violations, case 1986206 (2024)	https://dataportal.dol.gov/	90
 UNITED SUPER PTY LTD		AU	N5
-UNITED SUPPLIES FOR AQUARIUMS AND PETS (PREVIOUSLY KNOWN AS WECO PRODUCTS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110038244316
+UNITED SUPPLIES FOR AQUARIUMS AND PETS (PREVIOUSLY KNOWN AS WECO PRODUCTS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110038244316	90
 United Supply Company		US	N3
-UNITED SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044895183
+UNITED SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044895183	90
 United Surface Finishing		US	N3
 UNITED SURGICAL INDUSTRIES		IN	N1
 United Surgical Partners International		US	N3
 United Surgical Partners Intl./Tenet Health		US	N3
 United Synthetics Inc		US	N3
 United Systems Mechanical, LLC		US	N3
-UNITED TACONITE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063101094
+UNITED TACONITE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063101094	90
 United Tankschifffahrt AG		CH	N1
 United Team Mechanical		US	N3
 UNITED TECHNOLOGIES AUTOMOTIVE INC		US	N3
@@ -1757,7 +1374,7 @@ United Technologies Services Inc		US	N3
 United Technology Alliance Fejlesztő és Megoldásszállító Korlátolt Felelősségű Társaság	United Technology Alliance Fejleszto es Megoldasszallito Korlatolt Felelossegu Tarsasag	HU	N1
 United Technology Construcation Co		SA	N1
 United Technology Contracting Company		SA	N1
-UNITED TECHS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741029
+UNITED TECHS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741029	90
 United Tech Solutions Hungary Építőipari Korlátolt Felelőssségű Társaság	United Tech Solutions Hungary Epitoipari Korlatolt Felelosssegu Tarsasag	HU	N1
 United Tectonics LLC		US	N3
 United Temps, Inc		US	N3
@@ -1769,14 +1386,14 @@ UNITED TEXTILE GROUP A/S		DK	N1
 UNITED TEXTILE MILLS PRIVATE LIMITED		IN	N1
 UNITED TEXTILE PRINTERS		IN	N1
 UNITED TEXTILES LIMITED		IN	N1
-UNITED THERAPEUTICS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070492078
+UNITED THERAPEUTICS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070492078	90
 UNITED TIMBER WORKS		IN	N1
 United Tissue Resources		US	N3
-United Titanium		US	M3	OSHA: 5 final violations, penalty $35,000, inspection 348021601 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348021601
+United Titanium		US	M3	OSHA: 5 final violations, penalty $35,000, inspection 348021601 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348021601	90
 United TN Holdings, Inc		US	N3
 UNITED TOBACCO PROCESSING DR UTP DR SRL		DO	N1
 United Tool and Mold, Inc		US	N3
-United Tool & Die Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000845051
+United Tool & Die Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000845051	90
 United Tool, LLC		US	N3
 United Tool & Machine Corporation		US	N3
 UNITED TOOL & STAMPING CO INCORPORATED		US	N3
@@ -1794,10 +1411,10 @@ UNITED TRADING		IN	N1
 UNITED TRADING CORPORATION LIMITED		GB	N5
 United Trading LLC		VC	N1
 United Traffic Control Solutions LLC		US	N3
-UNITED TRAILERS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051710608
+UNITED TRAILERS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051710608	90
 United Trainers Oy		FI	N1
 UNITED TRANSFER (2008) LTD		CA	N5
-UNITED TRANSPORT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006704316
+UNITED TRANSPORT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006704316	90
 UNITED TRANSPORT CORPORATION		IN	N1
 United Transport, Inc		US	N3
 United Transport Service Inc		US	N3
@@ -1823,25 +1440,25 @@ United Utility Services LLC		US	N3
 United Utility Services LLC		US	N3
 United Utility Services LLC		US	N3
 United Utility Services LLC		US	N3
-UNITED VENTURES CONSORTIUM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062919034
+UNITED VENTURES CONSORTIUM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062919034	90
 UNITED VENTURES SRL		RO	N1
 United Veterans Beacon House		US	N3
 UNITED VISA SERVICES PRIVATE LIMITED		IN	N1
 UNITED VISION SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED VISION SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNITED VISION SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITED VISION SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-United Visual Products Company, Inc		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347650806 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347650806
+United Visual Products Company, Inc		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347650806 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347650806	90
 United Warehouse Company		US	N3
 UNITED WAREHOUSING		IN	N1
 united waste haulers of tn llc		US	N3
 United Wateen Trading Company		SA	N1
 UNITED WATER CO		US	N3
-UNITED WATER CT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012886298
+UNITED WATER CT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012886298	90
 United Waterfalls Trading Company		SA	N1
 UNITED WATER RESTORATION GROUP, INC		US	N3
 UNITED WATER RESTORATION GROUP OF SOUTH FLORIDA, INC		US	N3
 United Water & Sewer Co		US	N3
 United Waters International AG		CH	N1
-UNITED WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070054474
+UNITED WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070054474	90
 United Way of the DOR		US	N3
 United Weavers of America, Inc		US	N3
 UNITED WEAVES PRIVATE LIMITED		IN	N1
@@ -1871,7 +1488,7 @@ Unité Gynéco Obstétricale P.L.		BE	N1
 UNITE HOSPITALITY		IN	N1
 UNITE INTEGRATED SOLUTIONS PLC		GB	N5
 UNITEK CHEMICALS ITALIA S.R.L.		IT	N1
-Unitek Contracting Group, LLC		US	M3	OSHA: 2 final violations, inspection 348403833 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348403833
+Unitek Contracting Group, LLC		US	M3	OSHA: 2 final violations, inspection 348403833 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348403833	90
 Unitek Engineering AG		CH	N1
 UNITEK Industrie Elektronik GmbH		DE	N1
 UNİTEK İNŞAAT SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
@@ -1880,9 +1497,9 @@ UNITEK Maschinenbau- und Handelsgesellschaft m.b.H.		AT	N1
 UNI TEKNIK ApS		DK	N1
 Unitek Restorative Services, LLC		US	N3
 Unitek Services Company LLC		US	N3
-UNITEK SOLVENT ENVIRONMENTAL SERVICES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022295657
-Unitek Solvent Services, Inc		US	M3	OSHA: 3 final violations, penalty $3,939, inspection 348556499 (2026); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064008602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348556499
-UNITEK SOLVENT SVCS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005730600
+UNITEK SOLVENT ENVIRONMENTAL SERVICES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022295657	90
+Unitek Solvent Services, Inc		US	M3	OSHA: 3 final violations, penalty $3,939, inspection 348556499 (2026); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064008602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348556499	90
+UNITEK SOLVENT SVCS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005730600	90
 UNITEK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITEK SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNITEK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNITEK SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNİTEKS TEKSTİL VE TEKSTİL MAKİNALARI TEMİZLİK HİZMETLERİ SANAYİ VE DIŞ TİCARET LİMİTED ŞİRKETİ		TR	N1
@@ -1915,7 +1532,7 @@ Unit-FV B.V.		NL	N1
 บริษัท ยูนิไทย ชิปยาร์ด แอนด์ เอ็นจิเนียริ่ง จำกัด	Unithai Shipyard and Engineering Ltd.	TH	N1
 UNITHER INDUSTRIES		FR	N5
 UNITHER LIQUID MANUFACTURING		FR	N5
-UNITHER MANUFACTURING LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000328084
+UNITHER MANUFACTURING LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000328084	90
 Unitherm, Inc		US	N3
 UNITHERM, s.r.o.		CZ	N1
 UNITHER PHARMACEUTICALS		FR	N5
@@ -1963,7 +1580,7 @@ UNITO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	UNITO SP
 UNITO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	UNITO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 Unitours Incoming Szolgáltató Korlátolt Felelősségű Társaság	Unitours Incoming Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
 Unit Pack Co., Inc		US	N3
-UNIT PETROLEUM CO / LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061079755
+UNIT PETROLEUM CO / LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061079755	90
 Unit Precast (Breslau) Ltd.		CA	N5
 Unit Process Company		US	N3
 ΓΙΟΥΝΙΤΡΑΚ ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΜΗΧΑΝΗΜΑΤΩΝ ΤΕΧΝΙΚΩΝ ΕΡΓΩΝ	UNITRACK A.E.E.	GR	N1
@@ -1996,7 +1613,7 @@ UNITRAS (H.K.) LIMITED		HK	N1
 UNITRAVEL Utazásszervezo Korlátolt Felelosségu Társaság		HU	N1
 UNI-TREGOR		FR	N5
 Unitreu GmbH Wirtschaftsprüfungs- und Steuerberatungsgesellschaft		AT	N1
-UNITREX LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070923916
+UNITREX LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070923916	90
 "UNI-TROL" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 Unitro Mfg. Inc		US	N3
 UNITRON A/S		DK	N1
@@ -2042,7 +1659,7 @@ UNITY EXPORTS		IN	N1
 UNITY FABTEXT INDUSTRIES PRIVATE LIMITED		IN	N1
 UNITY FISHING COMPANY LIMITED		GB	N5
 UNITY FISHING SERVICES (PETERHEAD) LTD		GB	N5
-Unity Forest Products		US	M3	OSHA: 1 final violation, penalty $375, inspection 345999148 (2022); OSHA: 2 final violations, penalty $19,200, inspection 347850992 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347850992|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345999148
+Unity Forest Products		US	M3	OSHA: 1 final violation, penalty $375, inspection 345999148 (2022); OSHA: 2 final violations, penalty $19,200, inspection 347850992 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347850992|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345999148	85
 UNITY FUN N FOOD		IN	N1
 UNITY GEMS		IN	N1
 يونيتي جلوبال - ش م ح	UNITY GLOBAL - FZCO	AE	N1
@@ -2087,7 +1704,6 @@ UnityPoint Health-Des Moines		US	N3
 UnityPoint Health-St Luke's Hospital		US	N3
 UnityPoint Health- Trinity		US	N3
 UNITY POLYFAB INDUSTRIES		IN	N1
-Unity Precision Manufacturing		US	M3	OSHA: 1 final violation, penalty $180, inspection 348608761 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348608761
 UNITY PRO SERVICE Korlátolt Felelősségű Társaság	UNITY PRO SERVICE Kft.	HU	N1
 UNITY PRO SERVICE Korlátolt Felelősségű Társaság	UNITY PRO SERVICE Kft.	HU	N1
 Unity Psychiatric Care Bridgeport		US	N3
@@ -2118,7 +1734,7 @@ UNITY TRUST BANK PLC		GB	N5
 UNITY VENTURES		IN	N1
 Unity Ventures B.V.		NL	N1
 Unity Ventures Pte. Ltd.		SG	N1
-UNITY WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013011490
+UNITY WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013011490	90
 UNITYWELL WAREHOUSING LLP		IN	N1
 UNITY WORKS LIGHTING, LLC		US	N3
 UNIUNEA AVOC. DIN ROMANIA - BARDUL BOTOSANI		RO	N1
@@ -2131,7 +1747,7 @@ UNIUNEA SINDICATELOR UNIVERSITARE DIN UNIVERSITATEA DIN CRAIOVA		RO	N1
 UniUni Logistics Inc		US	N3
 Uniuris, s.r.o.		CZ	N1
 Univac Precision Engineering PTE LTD		SG	N1
-UNIVAIR AIRCRAFT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002963810
+UNIVAIR AIRCRAFT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002963810	90
 UNIVAL		FR	N5
 UNIVALLEE COPERNIC		FR	N5
 UNIVALOR LIMITED		GI	N1
@@ -2154,7 +1770,7 @@ Univar Solutions CD&S UK Ltd.		GB	N5
 UNIVAR SOLUTIONS COLOMBIA S.A.S.		CO	N1
 Univar Solutions Denmark A/S		DK	N1
 Univar Solutions Inc		CA	N5
-Univar Solutions Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012702156
+Univar Solutions Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012702156	90
 Univar Solutions I&S Canada Ltd		CA	N5
 UNİVAR SOLUTİONS KİMYA SANAYİ LİMİTED ŞİRKETİ		TR	N1
 Univar Solutions Magyarország Értékesítő Korlátolt Felelősségű Társaság	Univar Solutions Magyarorszag Ertekesito Korlatolt Felelossegu Tarsasag	HU	N1
@@ -2164,13 +1780,13 @@ UNIVAR SOLUTIONS NETHERLANDS B.V.		NL	N1
 Univar Solutions Oy		FI	N1
 UNIVAR SOLUTIONS S.R.O.		CZ	N1
 UNIVAR SOLUTIONS UK LIMITED		GB	N5
-UNIVAR SOLUTIONS USA LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000352760|https://echo.epa.gov/detailed-facility-report?fid=110000618993|https://echo.epa.gov/detailed-facility-report?fid=110007909095
+UNIVAR SOLUTIONS USA LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000352760|https://echo.epa.gov/detailed-facility-report?fid=110000618993|https://echo.epa.gov/detailed-facility-report?fid=110007909095	90
 Univar Solutions USA LLC		CA	N5
 UNIVAR SOUTH-EAST EUROPE SRL		RO	N1
-UNIVAR USA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008322948|https://echo.epa.gov/detailed-facility-report?fid=110000913076|https://echo.epa.gov/detailed-facility-report?fid=110038177264
+UNIVAR USA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008322948|https://echo.epa.gov/detailed-facility-report?fid=110000913076|https://echo.epa.gov/detailed-facility-report?fid=110038177264	90
 UNIVASTU NETWORKS LIMITED		GB	N5
 UNIVA TECHNOLOGIES PTE. LIMITED		SG	N1
-UNIVATION TECHNOLOGIES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070226387
+UNIVATION TECHNOLOGIES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070226387	90
 UNIV CHEMICAL & ADHESIVES		IN	N1
 Univé Dichtbij Brandverzekeraar N.V.		NL	N1
 UNIVEG SEED TECHNOLOGIES PRIVATE LIMITED		IN	N1
@@ -2179,7 +1795,7 @@ Univelat Oy		FI	N1
 UNIVEL MANAGEMENT COMPANY S.R.L.		IT	N1
 UNIVENCOR AB		SE	N1
 Univé Noord-Nederland Organisatie B.V.		NL	N1
-Univenture, Inc		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 346654171 (2023); OSHA: 4 final violations, penalty $10,938, inspection 346607971 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346607971|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346654171
+Univenture, Inc		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 346654171 (2023); OSHA: 4 final violations, penalty $10,938, inspection 346607971 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346607971|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346654171	90
 UNIVER-AGRO Mezőgazdasági Termelő, Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	UNIVER-AGRO Mezogazdasagi Termelo, Szolgaltato es Kereskedelmi Korlatolt Felelossegu Tarsasag	HU	N1
 荣融有限公司	UNIVERAL HALY LIMITED	HK	N1
 UNIVERCO (1978) INC.		CA	N5
@@ -2225,7 +1841,7 @@ Universal Air Filter		US	N3
 Universal Air Products Company, LLC		US	N3
 UNIVERSAL AIR PRODUCTS PRIVATE LIMITED		IN	N1
 UNIVERSAL AIRWAYS PRIVATE LIMITED		IN	N1
-Universal Alloy Corporation		US	M3	OSHA: 1 final violation, penalty $8,839, inspection 346357304 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070550473|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346357304
+Universal Alloy Corporation		US	M3	OSHA: 1 final violation, penalty $8,839, inspection 346357304 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070550473|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346357304	90
 UNIVERSAL ALLOY CORPORATION EUROPE SRL		RO	N1
 UNIVERSAL Alpinista Korlátolt Felelősségű Társaság		HU	N1
 UNIVERSAL ALUMINIUM HOUSE		IN	N1
@@ -2237,7 +1853,7 @@ Universal Asphalt Co., Inc		US	N3
 Universal Atlantic Systems		US	N3
 UNIVERSAL AU PTY LTD		AU	N5
 UNIVERSAL AUTOMOTIVES PRIVATE LIMITED		IN	N1
-UNIVERSAL AUTO PARTS DISMANTLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088503
+UNIVERSAL AUTO PARTS DISMANTLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088503	90
 UNIVERSAL AUTO PRODUCTS		IN	N1
 Universal Avionics		US	N3
 UNIVERSAL AVIONICS SYSTEMS CORP		US	N3
@@ -2245,11 +1861,11 @@ Universal Avionics Systems International		FR	N5
 UNİVERSAL BAĞIMSIZ DENETİM ANONİM ŞİRKETİ		TR	N1
 Universal Bakery, Inc		US	N3
 UNIVERSAL BALANCE AS		NO	N1
-UNIVERSAL BEARING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000742082
-Universal Beauty Products, Inc		US	M3	OSHA: 2 final violations, penalty $7,700, inspection 346604341 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346604341
+UNIVERSAL BEARING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000742082	90
+Universal Beauty Products, Inc		US	M3	OSHA: 2 final violations, penalty $7,700, inspection 346604341 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346604341	85
 Universal Behavioral Health		US	N3
 Universal Blastco		US	N3
-Universal Bookbindery, Inc		US	M3	OSHA: 1 final violation, penalty $5,626, inspection 346942634 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346942634
+Universal Bookbindery, Inc		US	M3	OSHA: 1 final violation, penalty $5,626, inspection 346942634 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346942634	90
 UNIVERSAL BOTTLE TRADING CORPORATION PRIVATE LIMITED		IN	N1
 UNIVERSAL BRANDS AS		NO	N1
 UNIVERSAL BRIDGE SDN. BHD.		MY	N1
@@ -2282,14 +1898,14 @@ Universal Chain Inc		US	N3
 Universal Chain Inc		US	N3
 Universal Chain Inc		US	N3
 UNIVERSAL CHEMICALS AND INDUSTRIES PRIVATE LIMITED		IN	N1
-UNIVERSAL CHEMICALS & COATINGS INC		US	M3	OSHA: 8 final violations, penalty $5,200, inspection 348100579 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000428957|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348100579
-UNIVERSAL CHEMICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038260155
+UNIVERSAL CHEMICALS & COATINGS INC		US	M3	OSHA: 8 final violations, penalty $5,200, inspection 348100579 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000428957|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348100579	85
+UNIVERSAL CHEMICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038260155	90
 UNIVERSAL Chemical Trading GmbH		DE	N1
-Universal City Development Partners		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348209842 (2025); OSHA: 1 final violation, penalty $5,046, inspection 346662083 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209842|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346662083
+Universal City Development Partners		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348209842 (2025); OSHA: 1 final violation, penalty $5,046, inspection 346662083 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209842|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346662083	90
 Universal Civil Construction, LLC		US	N3
 Universal Climate Control, Inc		US	N3
 UNIVERSAL CLOTHING COMPANY		IN	N1
-UNIVERSAL COATING INC		US	M3	OSHA: 1 final violation, penalty $2,800, inspection 347373409 (2024); OSHA: 2 final violations, penalty $1,650, inspection 346834682 (2023); OSHA: 4 final violations, penalty $3,850, inspection 346768187 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020897886|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347373409|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346834682
+UNIVERSAL COATING INC		US	M3	OSHA: 1 final violation, penalty $2,800, inspection 347373409 (2024); OSHA: 2 final violations, penalty $1,650, inspection 346834682 (2023); OSHA: 4 final violations, penalty $3,850, inspection 346768187 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020897886|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347373409|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346834682	90
 UNIVERSAL COMMODITY EXCHANGE "HOUSE OF CONTRACTS UICE"		UA	N1
 UNIVERSAL COMMODITY SOLUTIONS KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	UNIVERSAL COMMODITY SOLUTIONS KFT.	HU	N1
 UNIVERSAL COMMODITY SOLUTIONS KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	UNIVERSAL COMMODITY SOLUTIONS KFT.	HU	N1
@@ -2300,12 +1916,12 @@ UNIVERSAL COMP PROD SRL		RO	N1
 Universal Compressed Air		US	N3
 UNIVERSAL COMPRESSION, INC		US	N3
 Universal Concrete Lifting Systems Pty Ltd		CA	N5
-UNIVERSAL CONCRETE PROD CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059937742
-Universal Concrete Products Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018937463
+UNIVERSAL CONCRETE PROD CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059937742	90
+Universal Concrete Products Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018937463	90
 UNIVERSAL CONFECTIONERY AND FOOD PRODUCTS PRIVATE LIMITED		IN	N1
 Universal Construction Company, Inc		US	N3
 Universal Constructors, Inc		US	N3
-Universal Container Corp		US	M3	OSHA: 3 final violations, penalty $2,750, inspection 345812663 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345812663
+Universal Container Corp		US	M3	OSHA: 3 final violations, penalty $2,750, inspection 345812663 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345812663	90
 Universal Contracting Corporation		US	N3
 UNIVERSAL COPPER LTD.		CA	N5
 Universal Courier, Ltd		US	N3
@@ -2338,8 +1954,8 @@ UNIVERSAL EMBALADORA S.L.		ES	N1
 UNIVERSAL ENGINEERING AND FABRICATORS		IN	N1
 Universal Engraving, Inc		US	N3
 株式会社ユニバーサルエンターテインメント	Universal Entertainment Corporation	JP	N1
-UNIVERSAL ENVIRONMENTAL SERVICES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245090|https://echo.epa.gov/detailed-facility-report?fid=110008368195|https://echo.epa.gov/detailed-facility-report?fid=110006836184
-UNIVERSAL ENVIRONMENTAL SVCS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071318870
+UNIVERSAL ENVIRONMENTAL SERVICES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245090|https://echo.epa.gov/detailed-facility-report?fid=110008368195|https://echo.epa.gov/detailed-facility-report?fid=110006836184	90
+UNIVERSAL ENVIRONMENTAL SVCS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071318870	90
 UNIVERSAL EVENT Vendéglátóipari, Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	UNIVERSAL EVENT Kft	HU	N1
 UNIVERSAL EVENT Vendéglátóipari, Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	UNIVERSAL EVENT Kft	HU	N1
 UNIVERSAL EXCHANGE AND TRAVEL LTD		GB	N5
@@ -2356,7 +1972,7 @@ UNIVERSAL FARMING SERVICES PTY LTD		AU	N5
 UNIVERSAL FEED CARE		IN	N1
 UNIVERSAL FEEDS (INDIA) PRIVATE LIMITED		IN	N1
 Universal Fence Company, Inc		US	N3
-UNIVERSAL FIBERS INC		US	M3	OSHA: 3 final violations, penalty $14,270, inspection 346146426 (2022); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000883376|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346146426
+UNIVERSAL FIBERS INC		US	M3	OSHA: 3 final violations, penalty $14,270, inspection 346146426 (2022); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000883376|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346146426	90
 Universal Field Supplies Inc		CA	N5
 Universal Fire & Security Service		US	N3
 Universal Fire Systems, Inc		US	N3
@@ -2366,7 +1982,7 @@ UNIVERSAL FOOD INC		IN	N1
 UNIVERSALFORCES INDUSTRIES PRIVATE LIMITED		IN	N1
 Universal Ford Lincoln Limited Partnership		CA	N5
 UNIVERSAL FOR ENGINEERING INDUSTRIES SPAIN, S.L.		ES	N1
-UNIVERSAL FOREST PROD EASTERN CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071659743
+UNIVERSAL FOREST PROD EASTERN CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071659743	90
 Universal Forest Products		US	N3
 Universal Forest Products		US	N3
 Universal Forest Products		US	N3
@@ -2385,7 +2001,7 @@ Universal Forestry Products		US	N3
 Universal Framing Product		US	N3
 UNIVERSAL FRUIT DISTRIBUCIONES SOCIEDAD LIMITADA		ES	N1
 天造股份有限公司	Universal Fruit Inc	TW	N1
-UNIVERSAL GALVANIZING INC		US	M3	OSHA: 1 final violation, penalty $21,875, inspection 346851884 (2023); OSHA: 1 final violation, penalty $634, inspection 346737026 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040106293|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346737026|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346851884
+UNIVERSAL GALVANIZING INC		US	M3	OSHA: 1 final violation, penalty $21,875, inspection 346851884 (2023); OSHA: 1 final violation, penalty $634, inspection 346737026 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040106293|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346737026|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346851884	90
 UNIVERSAL GARAGE LIMITED		GB	N5
 UNIVERSAL GARMENTS INTERNATIONAL LIMITED		GB	N5
 يونيفرسال جارمنتس مانيوفاكتورينج	UNIVERSAL GARMENTS MANUFACTURING	AE	N1
@@ -2397,7 +2013,7 @@ UNIVERSAL GLOBAL TECHNOLOGY CO., LIMITED		HK	N1
 环荣电子(惠州)有限公司	UNIVERSAL GLOBAL TECHNOLOGY(HUIZHOU) CO., LTD.	CN	N1
 UNIVERSAL GRAIN EXCHANGE		IN	N1
 Universal Group Traffic Ltd		CA	N5
-UNIVERSAL HANDLING EQUIPMENT CO INC		US	M3	OSHA: 2 final violations, penalty $1,050, inspection 348289992 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348289992
+UNIVERSAL HANDLING EQUIPMENT CO INC		US	M3	OSHA: 2 final violations, penalty $1,050, inspection 348289992 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348289992	85
 Universal Handling Equipment Co. Owosso LLC		US	N3
 UNIVERSAL HATCHERY PRIVATE LIMITED		IN	N1
 Universal Hauling LLC		US	N3
@@ -2405,7 +2021,7 @@ Universal HealthCare		US	N3
 Universal Healthcare		US	N3
 Universal Healthcare Associates LLC		US	N3
 Universal Health Care / Fletcher, Inc		US	N3
-UNIVERSAL HEALTHCARE HOLDINGS LLC		US	M3	OSHA: 1 final violation, inspection 347562779 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347562779
+UNIVERSAL HEALTHCARE HOLDINGS LLC		US	M3	OSHA: 1 final violation, inspection 347562779 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347562779	90
 UNIVERSAL HEALTH CARE/KING		US	N3
 Universal Health Care / Lillington, Inc		US	N3
 Universal Health Care / Ramseur, Inc		US	N3
@@ -2607,10 +2223,10 @@ UNIVERSAL IMPEX CORPORATION		CA	N5
 UNIVERSAL IMPEX SRL		RO	N1
 UNIVERSAL IMPORTADORA ALICANTINA SA		ES	N1
 Universal Impressions Inc		US	N3
-UNIVERSAL INDUSTRIAL GASES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070892072
+UNIVERSAL INDUSTRIAL GASES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070892072	90
 Universal Industrial Gases, LLC		US	N3
 UNIVERSAL INDUSTRIAL PRODUCTS		IN	N1
-Universal Industrial Sales Inc		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 346487226 (2023); OSHA: 2 final violations, penalty $2,800, inspection 347199614 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199614|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346487226
+Universal Industrial Sales Inc		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 346487226 (2023); OSHA: 2 final violations, penalty $2,800, inspection 347199614 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199614|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346487226	90
 UNIVERSAL INDUSTRIAL SALES & SERVICES		IN	N1
 UNIVERSAL INDUSTRIES		IN	N1
 Universal Industries		US	N3
@@ -2626,7 +2242,7 @@ UNIVERSALIS AS		NO	N1
 Universal Janitorial		US	N3
 UNIVERSAL JEANS LIMITED		BD	N1
 UNIVERSAL JEWELS		IN	N1
-Universal J & Z Machine		US	M3	OSHA: 6 final violations, penalty $10,500, inspection 348288853 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348288853
+Universal J & Z Machine		US	M3	OSHA: 6 final violations, penalty $10,500, inspection 348288853 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348288853	85
 UNIVERSAL KNITWEARS		IN	N1
 UNIVERSAL KRAFT CANADA RENEWABLES FINANCE LTD.		CA	N5
 Universal/Land Construction Co		US	N3
@@ -2647,7 +2263,7 @@ Universal Maintenance USA, LLC		US	N3
 UNIVERSAL maklérsky dom a.s.	UNIVERSAL MAKLERSKY DOM AS	SK	N1
 Universal Management & Maintenance		US	N3
 Universal Manufacturers		US	N3
-Universal Manufacturing Corp		US	M3	OSHA: 3 final violations, penalty $1,400, inspection 346339104 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346339104
+Universal Manufacturing Corp		US	M3	OSHA: 3 final violations, penalty $1,400, inspection 346339104 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346339104	85
 Universal Manufacturing Services, Inc		US	N3
 UNIVERSAL MARINE AS		NO	N1
 Universal Marketing Systems, Inc		US	N3
@@ -2666,23 +2282,23 @@ UNIVERSAL MERCHANTS DMCC		AE	N1
 UNIVERSAL METALCRAFT		US	N3
 Universal Metal Fabricators, Inc		US	N3
 Universal Metal Powder		IN	N1
-UNIVERSAL METAL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070673252
+UNIVERSAL METAL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070673252	90
 Universal Metal Products, Inc		US	N3
 UNIVERSAL METAL RECYCLING LTD.		CA	N5
 UNIVERSAL METAL SERVICE CORP		US	N3
 Universal Metals, Inc.		US	N3
-Universal Metal Works, LLC		US	M3	OSHA: 7 final violations, penalty $3,873, inspection 348236761 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348236761
-Universal Metrics, LLC		US	M3	OSHA: 3 final violations, penalty $22,200, inspection 348898958 (2026); OSHA: 6 final violations, penalty $29,262, inspection 346662612 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348898958|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346662612
+Universal Metal Works, LLC		US	M3	OSHA: 7 final violations, penalty $3,873, inspection 348236761 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348236761	90
+Universal Metrics, LLC		US	M3	OSHA: 3 final violations, penalty $22,200, inspection 348898958 (2026); OSHA: 6 final violations, penalty $29,262, inspection 346662612 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348898958|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346662612	90
 Universal Metro, Inc		US	N3
 UNIVERSAL MIND PROSTA SPÓŁKA AKCYJNA	UNIVERSAL MIND PROSTA SPOLKA AKCYJNA	PL	N1
 UNIVERSAL MIND PROSTA SPÓŁKA AKCYJNA	UNIVERSAL MIND PROSTA SPOLKA AKCYJNA	PL	N1
-UNIVERSAL MINERALS KENTUCKY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071399951
+UNIVERSAL MINERALS KENTUCKY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071399951	90
 Universal Mining Resources Ltd.		CA	N5
 UNIVERSAL MINING SOLUTIONS LLP		IN	N1
 Universal Mobile Games Technology Co., Limited		HK	N1
 Universal Mobile & Industrial Solutions Inc.		CA	N5
-Universal Molding Company Inc		US	M3	OSHA: 2 final violations, penalty $1,500, inspection 347465999 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055757685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347465999
-UNIVERSAL MOLDING EXTRUSION CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065829740
+Universal Molding Company Inc		US	M3	OSHA: 2 final violations, penalty $1,500, inspection 347465999 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055757685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347465999	90
+UNIVERSAL MOLDING EXTRUSION CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065829740	90
 Universal Monkeys ApS		DK	N1
 Universal Motion Components Co., LLC		US	N3
 UNIVERSAL MOTION SIMULATOR PTY LTD		AU	N5
@@ -2701,16 +2317,16 @@ UNIVERSAL MUSIC PUBLISHING INTERNATIONAL LIMITED		GB	N5
 UNIVERSAL MUSIC PUBLISHING LIMITED		GB	N5
 UNIVERSAL MUSIC PUBLISHING MGB LIMITED		GB	N5
 UNIVERSAL NAVIGATION PTE LTD		SG	N1
-Universal Oil Inc		US	M3	OSHA: 1 final violation, penalty $960, inspection 347478240 (2024); OSHA: 4 final violations, penalty $10,647, inspection 347462475 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347462475|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347478240
+Universal Oil Inc		US	M3	OSHA: 1 final violation, penalty $960, inspection 347478240 (2024); OSHA: 4 final violations, penalty $10,647, inspection 347462475 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347462475|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347478240	90
 UNIVERSAL PACKAGES		IN	N1
 UNIVERSAL PACKAGING CORPORATION		US	N3
 UNIVERSAL PACKAGING INC.		CA	N5
-UNIVERSAL PACKAGING SYSTEMS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072039456
-UNIVERSAL PACKING SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070096955
+UNIVERSAL PACKAGING SYSTEMS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072039456	90
+UNIVERSAL PACKING SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070096955	90
 UNIVERSAL PACKS		IN	N1
 UNIVERSAL PACK S.R.L.		IT	N1
 UNIVERSAL PACOCHE SL		ES	N1
-UNIVERSAL PALLET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211768
+UNIVERSAL PALLET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211768	90
 Universal Paper Export Company Ltd.		CA	N5
 UNIVERSAL PARFUMS & BEAUTY SL		ES	N1
 Universal P&C, Inc		US	N3
@@ -2724,7 +2340,7 @@ Universal Plant Services		US	N3
 Universal Plastic Mold, Inc		US	N3
 Universal Plastics		US	N3
 Universal Plastics		US	N3
-Universal Plastics Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017620083
+Universal Plastics Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017620083	90
 Universal Plastics Corporation		US	N3
 UNIVERSAL - PLUS s.r.o.		CZ	N1
 UNIVERSAL POLYBAGS INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -2736,8 +2352,8 @@ Universal Power & Control, Inc		US	N3
 UNIVERSAL POWER GROUP INC		US	N3
 Universal Power Group Inc		US	N3
 UNIVERSAL POWER SYSTEMS DMCC		AE	N1
-Universal Precast		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059331227
-Universal Presentation Concepts, Inc		US	M3	OSHA: 1 final violation, penalty $7,252, inspection 345713937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345713937
+Universal Precast		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059331227	90
+Universal Presentation Concepts, Inc		US	M3	OSHA: 1 final violation, penalty $7,252, inspection 345713937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345713937	90
 UNIVERSAL PRESENTKORT AS		NO	N1
 UNIVERSAL PRESSURE PUMPING INC		US	N3
 Universal Printing Company LLC		US	N3
@@ -2749,14 +2365,14 @@ UNIVERSAL PRODUCTION S.R.L.		IT	N1
 UNIVERSAL PRODUCTS		IN	N1
 Universal Products		US	N3
 UNIVERSAL PROMOTION & SERVICES SRL		RO	N1
-UNIVERSAL PROPULSION COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013286112
+UNIVERSAL PROPULSION COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013286112	90
 Universal Protection Service of Canada Corporation		CA	N5
 Universal Protective Packaging, Inc		US	N3
 UNIVERSAL PULTRUSTIONS, LLC		US	N3
-UNIVERSAL RACK CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008056717
+UNIVERSAL RACK CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008056717	90
 UNIVERSAL RACK & EQUIPMENT CO., INC		US	N3
 Universal Rail Systems Inc		CA	N5
-Universal Recycling Technologies, LLC		US	M3	OSHA: 10 final violations, penalty $75,140, inspection 346305956 (2023); OSHA: 14 final violations, penalty $129,048, inspection 347423758 (2024); OSHA: 2 final violations, penalty $24,556, inspection 346400492 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347423758|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346400492|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346305956
+Universal Recycling Technologies, LLC		US	M3	OSHA: 10 final violations, penalty $75,140, inspection 346305956 (2023); OSHA: 14 final violations, penalty $129,048, inspection 347423758 (2024); OSHA: 2 final violations, penalty $24,556, inspection 346400492 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347423758|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346400492|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346305956	90
 Universal Remote Control		US	N3
 Universal Renal Care		BE	N1
 UNIVERSAL RESIN COMPANY LIMITED		IE	N1
@@ -2766,28 +2382,28 @@ Universal Roofing Group, LLC		US	N3
 UNIVERSAL SA		RO	N1
 Universal Sales, Limited		CA	N5
 UNIVERSAL SANDBLASTING AND COATING INC		US	N3
-UNIVERSAL SANDBLASTING & PAINTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070641395
-UNIVERSAL SANITIZERS AND SUPPLIES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070681976
+UNIVERSAL SANDBLASTING & PAINTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070641395	90
+UNIVERSAL SANITIZERS AND SUPPLIES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070681976	90
 UNIVERSAL SAUR URJA PRIVATE LIMITED		IN	N1
 UNIVERSAL SCAFFOLD SYSTEMS INC		US	N3
 环旭电子股份有限公司	UNIVERSAL SCIENTIFIC INDUSTRIAL (SHANGHAI) CO., LTD.	CN	N1
 UNIVERSAL SCIENTIFIC INSTRUMENTS PTY. LIMITED		AU	N5
-Universal Scrap Metals, Inc		US	M3	OSHA: 1 final violation, penalty $6,500, inspection 348750803 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348750803
-UNIVERSAL SCRAP & RECYCLERS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030289
-UNIVERSAL SCRAP & RECYCLING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070742430
+Universal Scrap Metals, Inc		US	M3	OSHA: 1 final violation, penalty $6,500, inspection 348750803 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348750803	90
+UNIVERSAL SCRAP & RECYCLERS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030289	90
+UNIVERSAL SCRAP & RECYCLING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070742430	90
 Universal Screen Graphics Inc		US	N3
 Universal Screens		US	N3
 UNIVERSAL SEED LLC		US	N3
 UNIVERSAL SELECTA S.P.A.		IT	N1
-UNIVERSAL SERVICE RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057092248
-UNIVERSAL SERVICE RECYCLING MERCED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070090533
+UNIVERSAL SERVICE RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057092248	90
+UNIVERSAL SERVICE RECYCLING MERCED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070090533	90
 UNIVERSAL SERVICE RECYCLING NEVADA LLC		US	N3
 Universal Services Associates, Inc		US	N3
 Universal Services Company, LLC		US	N3
 UNIVERSAL SERVICES INDIA PRIVATE LIMITED		IN	N1
 Universal Services of America		US	N3
 Universal Services Telecommunications Technicians, LLC		US	N3
-Universal Site Services		US	M3	Wage and Hour: back wages $29; penalty $10,664; 4 violations, case 1969963 (2022)	https://dataportal.dol.gov/
+Universal Site Services		US	M3	Wage and Hour: back wages $29; penalty $10,664; 4 violations, case 1969963 (2022)	https://dataportal.dol.gov/	85
 Universal Skincare OÜ		EE	N1
 UNIVERSAL SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA		IT	N1
 UNIVERSAL SOLAR GROUP PTY LTD		AU	N5
@@ -2796,12 +2412,11 @@ Universal Solutions Zártkörűen Működő Részvénytársaság	Universal Solut
 UNIVERSAL SPACES		IN	N1
 UNIVERSAL SPECIALITIES LIMITED		NZ	N1
 UNIVERSAL SPECIALITY CHEMICALS PRIVATE LIMITED		IN	N1
-Universal Spiral Air LLC		US	M3	OSHA: 3 final violations, penalty $2,000, inspection 347188039 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347188039
-UNIVERSAL STAINLESS & ALLOY PRODUCTS INC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 348686007 (2026); OSHA: 1 final violation, penalty $9,000, inspection 346371347 (2023); OSHA: 2 final violations, penalty $8,228, inspection 347409633 (2024); OSHA: 4 final violations, penalty $12,000, inspection 346388556 (2022); OSHA: 5 final violations, penalty $6,600, inspection 348401944 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348686007|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348401944|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347409633
+UNIVERSAL STAINLESS & ALLOY PRODUCTS INC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 348686007 (2026); OSHA: 1 final violation, penalty $9,000, inspection 346371347 (2023); OSHA: 2 final violations, penalty $8,228, inspection 347409633 (2024); OSHA: 4 final violations, penalty $12,000, inspection 346388556 (2022); OSHA: 5 final violations, penalty $6,600, inspection 348401944 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348686007|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348401944|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347409633	85
 Universal Stainless & Alloy Products - Titusville		US	N3
 UNIVERSAL-STAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNIVERSAL-STAL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UNIVERSAL-STAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNIVERSAL-STAL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Universal Stamping, Inc		US	M3	OSHA: 1 final violation, penalty $7,500, inspection 348718669 (2026); OSHA: 12 final violations, penalty $12,200, inspection 346259294 (2022); OSHA: 30 final violations, penalty $22,850, inspection 346429947 (2023); OSHA: 4 final violations, penalty $4,200, inspection 346374341 (2023); OSHA: 6 final violations, penalty $14,700, inspection 346996622 (2024); OSHA: 6 final violations, penalty $5,550, inspection 346272164 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348718669|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346996622|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346374341
+Universal Stamping, Inc		US	M3	OSHA: 1 final violation, penalty $7,500, inspection 348718669 (2026); OSHA: 12 final violations, penalty $12,200, inspection 346259294 (2022); OSHA: 30 final violations, penalty $22,850, inspection 346429947 (2023); OSHA: 4 final violations, penalty $4,200, inspection 346374341 (2023); OSHA: 6 final violations, penalty $14,700, inspection 346996622 (2024); OSHA: 6 final violations, penalty $5,550, inspection 346272164 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348718669|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346996622|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346374341	90
 يونيفرسال ستار جنرال تريدنج ش.ذ.م.	UNIVERSAL STAR GENERAL TRADING LLC	AE	N1
 UNIVERSAL STATIONERY MANUFACTURING COMPANY		IN	N1
 UNIVERSAL STEEL AMERICA, INC		US	N3
@@ -2820,17 +2435,17 @@ Universal Studios Hollywood		US	N3
 UNIVERSAL STUDIOS INTERNATIONAL B.V.		NL	N1
 UNIVERSAL STUDIOS LIMITED		GB	N5
 Universal Supplements Corp		US	N3
-Universal Supply Company		US	M3	OSHA: 2 final violations, penalty $3,000, inspection 346927973 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346927973
+Universal Supply Company		US	M3	OSHA: 2 final violations, penalty $3,000, inspection 346927973 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346927973	85
 Universal Sweet Industries S. A.		EC	N1
 Universal Synergetics, Inc		US	N3
 UNIVERSAL TECHNIC		FR	N5
 UNIVERSAL TEXTILE MILLS		IN	N1
 UNIVERSAL TEXTILES UK LTD		GB	N5
 Universal Title & Financial Corportation		US	N3
-Universal Tool Equipment and Controls, Inc		US	M3	OSHA: 1 final violation, inspection 347720351 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347720351
+Universal Tool Equipment and Controls, Inc		US	M3	OSHA: 1 final violation, inspection 347720351 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347720351	90
 UNIVERSAL TOOLS ABRASIVES		IN	N1
 UNIVERSAL TOOLS INDUSTRIES		IN	N1
-UNIVERSAL TOOLS & MAUFACTURING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001537418
+UNIVERSAL TOOLS & MAUFACTURING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001537418	90
 UNIVERSAL TOOLS PTY LTD		AU	N5
 UNIVERSAL TOYS PRIVATE LIMITED		IN	N1
 UNIVERSAL TRADE LIMITED		NZ	N1
@@ -2854,7 +2469,7 @@ Universal Traveller Apparel Pte. Ltd.		SG	N1
 Universal Truck Equipment, Inc		US	N3
 UNIVERSAL TRUCKS ISRAEL LTD		IL	N1
 Universal Tube and Pipe Industries FZE		AE	N1
-Universal Urethane, Inc		US	M3	OSHA: 2 final violations, penalty $748, inspection 347205395 (2024); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000472747|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347205395
+Universal Urethane, Inc		US	M3	OSHA: 2 final violations, penalty $748, inspection 347205395 (2024); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000472747|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347205395	90
 UNIVERSAL VEIL PTY LTD		AU	N5
 UNIVERSAL WALLBOARD CORP		US	N3
 UNIVERSAL WALLET LTD		GB	N5
@@ -2864,8 +2479,8 @@ UNIVERSAL WAREHOUSING		IN	N1
 UNIVERSAL WAREHOUSING AND LOGISTICS		IN	N1
 UNIVERSAL WAREHOUSING, INC		US	N3
 UNIVERSAL WASTE MANAGEMENT LLC		US	N3
-UNIVERSAL WASTE OIL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070448970
-Universal Waste Systems Inc		US	M3	OSHA: 1 final violation, penalty $185, inspection 346940968 (2023); OSHA: 2 final violations, penalty $1,870, inspection 346225022 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070625595|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346940968|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346225022
+UNIVERSAL WASTE OIL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070448970	90
+Universal Waste Systems Inc		US	M3	OSHA: 1 final violation, penalty $185, inspection 346940968 (2023); OSHA: 2 final violations, penalty $1,870, inspection 346225022 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070625595|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346940968|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346225022	90
 Universal Weather and Aviation		US	N3
 Universal Welding & Engineering		US	N3
 UNIVERSAL WELL SERVICES, INC		US	N3
@@ -2885,7 +2500,7 @@ UNIVERS BOIS 2010		FR	N5
 UNIVERSE AGENCY spol.s r.o.		CZ	N1
 UNIVERSE ALLOYS PRIVATE LIMITED		IN	N1
 UNIVERSEAL (UK) LIMITED		GB	N5
-UNIVERSE AUTO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070258385
+UNIVERSE AUTO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070258385	90
 UNIVERSEBONUS LDA		PT	N1
 UNIVERSE DR ONE LIMITED		IE	N1
 UNIVERSE ENERGY PREMIUM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UNIVERSE ENERGY PREMIUM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2982,7 +2597,7 @@ UNİVERSUS PACK AMBALAJ SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 UNIVERSUS POLY & STEEL LIMITED		IN	N1
 UNIVERT		BE	N1
 UNIVERTIA S. L.		ES	N1
-UNIVERTICAL LLC		US	M3	OSHA: 1 final violation, penalty $4,095, inspection 346727142 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042036908|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346727142
+UNIVERTICAL LLC		US	M3	OSHA: 1 final violation, penalty $4,095, inspection 346727142 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042036908|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346727142	90
 UNIVERZÁL Kereskedelmi Zártkörűen Működő Részvénytársaság	UNIVERZAL Kereskedelmi Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 Univerzální stavební, a.s.	Univerzalni stavebni, a.s.	CZ	N1
 Univerzálszig Szigeteléstechnikai és Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
@@ -3042,7 +2657,7 @@ UNIWELL CZ s.r.o.		CZ	N1
 UNIWELL ELECTRONIC LIMITED		HK	N1
 Uniwell Hotel, Inc		US	N3
 UNIWELL INTERNATIONAL MACHINERY CO. LIMITED		HK	N1
-UNIWELL LABORATORIES, LLC		US	M3	OSHA: 2 final violations, penalty $3,733, inspection 347090052 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347090052
+UNIWELL LABORATORIES, LLC		US	M3	OSHA: 2 final violations, penalty $3,733, inspection 347090052 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347090052	85
 Uniwell LLC		US	N3
 UNIWERSYTET EKONOMICZNY W KATOWICACH		PL	N1
 Uniwersytet Ekonomiczny w Krakowie		PL	N1
@@ -3129,7 +2744,7 @@ UNLEASHED PRODUCTIONS INC.		CA	N5
 UNLEASHED SOFTWARE PTY. LTD		AU	N5
 ÜNLEM PLUS SİGORTA ARACILIK HİZMETLERİ LİMİTED ŞİRKETİ		TR	N1
 Unless OÜ		EE	N1
-UNLIMBITED TREE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070553959
+UNLIMBITED TREE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070553959	90
 UNLIMIT		BE	N1
 UNLIMITAIL		FR	N5
 Unlimit APAC Limited		HK	N1
@@ -3140,11 +2755,11 @@ UNLIMITED CLEANERS INCORPORATED		US	N3
 Unlimited Concrete & Asphalt LLC		US	N3
 Unlimited Construction Sevices, Inc		US	N3
 Unlimited Contracting Solutions, LLC		US	N3
-Unlimited Contract Services		US	M3	OSHA: 1 final violation, penalty $4,860, inspection 346739717 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346739717
+Unlimited Contract Services		US	M3	OSHA: 1 final violation, penalty $4,860, inspection 346739717 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346739717	85
 Unlimited Contract Services		US	N3
 Unlimited Development Inc		US	N3
 Unlimited Duct Work & HVAC Corp		US	N3
-UNLIMITED ENERGY SERVICES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071426962
+UNLIMITED ENERGY SERVICES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071426962	90
 Unlimited Enterprises, LLC		US	N3
 Unlimited Footwear Group B.V.		NL	N1
 UNLIMITED GROWTH PTE. LTD.		SG	N1
@@ -3153,13 +2768,13 @@ Unlimited Landscaping & Turf Management		US	N3
 Unlimited Logistics		US	N3
 Unlimited Machine and Tool LLC		US	N3
 Unlimited Opportunities Inc		US	N3
-UNLIMITED PLASTICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070086667
+UNLIMITED PLASTICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070086667	90
 UNLIMITED PROSPERITY PTY LTD		AU	N5
 UNLIMITED SCRAP METALS CORPORATION		US	N3
 Unlimited Service Group		US	N3
 Unlimited services of WI Inc		US	N3
 Unlimited System Builders Zártkörűen Működő Részvénytársaság		HU	N1
-Unlimited Telecom Inc		US	M3	Wage and Hour: back wages $21,425; penalty $5,488; 25 violations, case 1983489 (2023)	https://dataportal.dol.gov/
+Unlimited Telecom Inc		US	M3	Wage and Hour: back wages $21,425; penalty $5,488; 25 violations, case 1983489 (2023)	https://dataportal.dol.gov/	90
 Unlimited Trading GmbH		DE	N1
 Unlimited Travel Group UTG AB (publ)		SE	N1
 UNLIMITEDUP LTD		NG	N1
@@ -3336,7 +2951,7 @@ UNTHOUGHT GmbH		DE	N1
 Untied Electric Comapny		US	N3
 Untied landscape Resources, Inc		US	N3
 Untied Machining Inc		US	N3
-UNTIED PARCEL SERV INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024410895
+UNTIED PARCEL SERV INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024410895	90
 UNTIL PTY LTD		AU	N5
 UNTIL THE NIGHT PRODUCTIONS INC.		CA	N5
 Untis GmbH		AT	N1
@@ -3369,13 +2984,13 @@ UNUSUAL FOODS SOCIEDAD LIMITADA		ES	N1
 UNUSUAL PRODUCTIONS PTE LTD		SG	N1
 UNV Digital Technologies Company Limited		HK	N1
 UN VECCHIO FELICE PTY LTD		AU	N5
-Unverferth Manufacturing		US	M3	OSHA: 3 final violations, penalty $19,000, inspection 347795619 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000413829|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347795619
+Unverferth Manufacturing		US	M3	OSHA: 3 final violations, penalty $19,000, inspection 347795619 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000413829|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347795619	90
 ÜNVER TRAKTÖR VE OTO TİCARET ANONİM ŞİRKETİ		TR	N1
 UNVI AS		NO	N1
 UNWIND (ON) PRODUCTIONS INC.		CA	N5
 UNWINED LIQUOR PTY LTD		AU	N5
 UN WORLD GLOBAL VILLAGE LIMITED		HK	N1
-UNX-CHRISTEYNS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004055824
+UNX-CHRISTEYNS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004055824	90
 UNYC		FR	N5
 Unyeway Inc		US	N3
 UNYFI LTD		GB	N5
@@ -3383,7 +2998,7 @@ UNY GROUP		BE	N1
 UNYO		BE	N1
 UNYONSYS		FR	N5
 UNYTE SOUTHERN PTY LTD		AU	N5
-Unytite, Inc		US	M3	OSHA: 7 final violations, penalty $35,000, inspection 348624008 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348624008
+Unytite, Inc		US	M3	OSHA: 7 final violations, penalty $35,000, inspection 348624008 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348624008	90
 Unzer E-Com GmbH		DE	N1
 Unzipped Apparel Sales inc		US	N3
 UOB BULLION AND FUTURES LIMITED		SG	N1
@@ -3416,7 +3031,7 @@ UOP ACADEMIC SERVICES LIMITED		GB	N5
 UOP ASIA PACIFIC PTE. LTD.		SG	N1
 UOP CH SARL		CH	N1
 ユー・オー・ピー株式会社	UOP K.K.	JP	N1
-UOP LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010653257|https://echo.epa.gov/detailed-facility-report?fid=110000791091
+UOP LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010653257|https://echo.epa.gov/detailed-facility-report?fid=110000791091	90
 UOP MALAYSIA SDN. BHD.		MY	N1
 UOP OOO		RU	N1
 UOP PACIFIC LIMITED		HK	N1
@@ -3507,7 +3122,7 @@ UPDATES TRADING LLP		IN	N1
 UPDATE YOU		FR	N5
 Up Déjeuner, s. r. o.	Up Dejeuner, s. r. o.	SK	N1
 UP development s. r. o.		SK	N1
-UPDIKE DENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004932725
+UPDIKE DENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004932725	90
 Updike eCom GmbH		DE	N1
 UPD RETAIL DIVISION		FR	N5
 UPE GmbH		AT	N1
@@ -3515,7 +3130,7 @@ UPEKA		FR	N5
 Upene ApS		DK	N1
 UPENPAL IMPORT EXPORT SERVICES PRIVATE LIMITED		IN	N1
 U P ENTERPRISES (IMPORTS) LIMITED		GB	N5
-U P ENVIRONMENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002049088
+U P ENVIRONMENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002049088	90
 UPEPO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UPEPO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UPEPO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UPEPO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UPER ENERGY ROMANIA S.R.L.		RO	N1
@@ -3578,7 +3193,7 @@ UPI-AGRO EUROPE s.r.o.		CZ	N1
 Upignac Group		BE	N1
 UP INFINITY METALS LLP		IN	N1
 Upin Global Ltd		KM	N1
-UPI PLATTE		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067438302
+UPI PLATTE		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067438302	90
 UPI POLYMERS PRIVATE LIMITED		IN	N1
 UPIP World LLC		KN	N1
 UPIT		BE	N1
@@ -3601,8 +3216,8 @@ Upland Brewing		US	N3
 Upland Concrete		US	N3
 Upland Fab Inc		US	N3
 Upland Farm Management, LLC		US	N3
-UPLAND GRAVEL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071877708
-UPLAND HILLS FARM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070765342
+UPLAND GRAVEL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071877708	90
+UPLAND HILLS FARM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070765342	90
 Upland Hills Health		US	N3
 Upland Mechanical Inc		US	N3
 Upland Produce Company		US	N3
@@ -3634,7 +3249,7 @@ UPLINE S.R.L.		IT	N1
 UPLINK DATA TECHNOLOGIES PRIVATE LIMITED		IN	N1
 ユーピーエルジャパン合同会社	UPL Japan LLC	JP	N1
 UPL LIMITED.		GI	N1
-UPL NA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070864776
+UPL NA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070864776	90
 Upload@24 IT Consulting GmbH		DE	N1
 UPLOAN ASIA PTE. LTD.		SG	N1
 UPLOG DOURGES		FR	N5
@@ -3647,7 +3262,7 @@ UPL SUSTAINABLE AGRI SOLUTIONS LIMITED		IN	N1
 U plus U, spol. s r. o.		CZ	N1
 UPL VIETNAM CO. LIMITED		VN	N1
 UPL Ziraat ve Kimya Sanayi ve Ticaret Limited Şirketi		TR	N1
-U.P. MACHINE & ENGINEERING		US	M3	OSHA: 2 final violations, penalty $500, inspection 347725293 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347725293
+U.P. MACHINE & ENGINEERING		US	M3	OSHA: 2 final violations, penalty $500, inspection 347725293 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347725293	85
 UP Management, LLC		US	N3
 UPMANN GmbH & Co. KG		DE	N1
 UPMANYU FLOUR MILLS PRIVATE LIMITED		IN	N1
@@ -3657,17 +3272,17 @@ UPMC		US	N3
 UPMC Chautauqua Services, Inc		US	N3
 Upmeier zu Belzen GmbH		DE	N1
 UPMENTA NOMADIC S.A.		RO	N1
-UPM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002795468
+UPM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002795468	90
 UPM-Kymmene, Inc		CA	N5
 UPM-Kymmene Investment, Inc		CA	N5
 UPM-KYMMENE OYJ		FI	N1
 UPM-KYMMENE (UK) LIMITED		GB	N5
 UPM, Meßgeräte Vertriebsgesellschaft m.b.H.		AT	N1
 UpMotion OÜ		EE	N1
-UPM-Pharmaceuticals		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000372150
+UPM-Pharmaceuticals		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000372150	90
 UPM Pulp, Inc		CA	N5
 UPM RAFLATAC		FR	N5
-UPM Raflatac Inc		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024922235
+UPM Raflatac Inc		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024922235	90
 UPM RAFLATAC (UK) LIMITED		GB	N5
 UPM Umwelt-Projekt-Management GmbH		DE	N1
 UpNorth Distribution Inc		US	N3
@@ -3686,7 +3301,7 @@ Up Only s. r. o.		SK	N1
 UP ON ME IMPORTS INC.		CA	N5
 UPONOR CAPRICORN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UPONOR CAPRICORN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 UPONOR CAPRICORN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	UPONOR CAPRICORN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Uponor, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245687
+Uponor, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245687	90
 Uponor Infra Oy		FI	N1
 UPONOR INFRA SP. Z O.O.		PL	N1
 Uponor Ltd		CA	N5
@@ -3723,7 +3338,7 @@ Uppercross Enterprises Ltd		IE	N1
 Upper Crust		CA	N5
 UPPER CRUST FOODS PRIVATE LIMITED		IN	N1
 Upper Cumberland Electric Membership Corporation		US	N3
-Upper Darby Sign Company		US	M3	OSHA: 1 final violation, penalty $3,550, inspection 347363533 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347363533
+Upper Darby Sign Company		US	M3	OSHA: 1 final violation, penalty $3,550, inspection 347363533 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347363533	85
 UPPER DELTA, UNIPESSOAL LDA		PT	N1
 Upper Echelon Products, LLC		US	N3
 Upperfield AB		SE	N1
@@ -3739,32 +3354,32 @@ UPPER HUTT CAR SALES LIMITED		NZ	N1
 UPPER INDIA INORGANIC INDUSTRIES LIMITED		IN	N1
 UPPER INDIA STEEL MANUFACTURING & ENGINEERING COMPANY LIMITED		IN	N1
 UPPER INDIA TANNING INDUSTRIES		IN	N1
-Upper Iowa Beef LLC		US	M3	OSHA: 2 final violations, penalty $13,274, inspection 345867766 (2022); OSHA: 2 final violations, penalty $9,764, inspection 345905830 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345867766|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345905830
+Upper Iowa Beef LLC		US	M3	OSHA: 2 final violations, penalty $13,274, inspection 345867766 (2022); OSHA: 2 final violations, penalty $9,764, inspection 345905830 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345867766|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345905830	90
 Upper Lakes Foods INC		US	N3
-Upper Lakes Foods Janesville		US	M3	OSHA: 1 final violation, inspection 346111826 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346111826
+Upper Lakes Foods Janesville		US	M3	OSHA: 1 final violation, inspection 346111826 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346111826	85
 UPPER LINK		FR	N5
 Upper Marlboro Ford		US	N3
-Upper Midwest Sleep		US	M3	OSHA: 4 final violations, penalty $2,425, inspection 348755430 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348755430
-UPPER MILFORD WD FIRE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051789720
+Upper Midwest Sleep		US	M3	OSHA: 4 final violations, penalty $2,425, inspection 348755430 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348755430	85
+UPPER MILFORD WD FIRE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051789720	90
 Upper Montney Developments Ltd		CA	N5
 Upper Montney Limited Partnership		CA	N5
 UPPER MURRAY SEEDS PTY. LTD.		AU	N5
 UPPER Network GmbH		AT	N1
 UPPER OGMORE ENERGY LIMITED		GB	N5
-UPPER PENINSULA MACHINE & ENGINEERING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003688590
+UPPER PENINSULA MACHINE & ENGINEERING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003688590	90
 Upper Peninsula Power Company		US	N3
 UPPERPİK OYUN YAZILIM VE PAZARLAMA TİCARET ANONİM ŞİRKETİ		TR	N1
 UPPER PROJECT MANAGEMENT SOCIEDAD LIMITADA		ES	N1
-UPPER ROCK ENERGY PARTNERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005983481
+UPPER ROCK ENERGY PARTNERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005983481	90
 UPPER SKY, UNIPESSOAL LDA		PT	N1
 UPPER SONACHAN WIND PARK LIMITED		GB	N5
 UPPER STREET EVENTS LTD		GB	N5
 UPPERTON VENTURES LTD		BS	N1
-UPPER TWIN LAKES WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013215083
+UPPER TWIN LAKES WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013215083	90
 Upper Valley Logistics LLC		US	N3
 UPPER VALLEY PRESS, INC		US	N3
 Upper Valley Recycling, Inc		US	N3
-UPPER WHITTEMORE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052763292
+UPPER WHITTEMORE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052763292	90
 UP Petersen AB		SE	N1
 UPP FX STRATEGY LIMITED PARTNERSHIP		CA	N5
 Uppgjör og reikningsskil ehf.	Uppgjor og reikningsskil ehf.	IS	N1
@@ -3829,13 +3444,13 @@ UPROMEX Spółka z ograniczoną odpowiedzialnością	UPROMEX Spolka z ograniczon
 U PROXIMITE FRANCE		FR	N5
 UP RRT, s.r.o.		SK	N1
 UPRUC CTR SA		RO	N1
-UPS		US	M3	OSHA: 1 final violation, inspection 345761704 (2022); OSHA: 1 final violation, penalty $210, inspection 346156888 (2023); OSHA: 1 final violation, penalty $4,500, inspection 346341142 (2022); OSHA: 1 final violation, penalty $9,050, inspection 347548745 (2024); OSHA: 2 final violations, penalty $1,700, inspection 347937898 (2025); OSHA: 2 final violations, penalty $560, inspection 345808281 (2022); OSHA: 2 final violations, penalty $903, inspection 348107541 (2025); OSHA: 3 final violations, penalty $24,000, inspection 347727299 (2025); Wage and Hour: 1 violation, case 5100087 (2026); EPA: penalty; EPA: violation in the past 3 years	https://dataportal.dol.gov/|https://echo.epa.gov/detailed-facility-report?fid=110002571681|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348107541
+UPS		US	M3	OSHA: 1 final violation, inspection 345761704 (2022); OSHA: 1 final violation, penalty $210, inspection 346156888 (2023); OSHA: 1 final violation, penalty $4,500, inspection 346341142 (2022); OSHA: 1 final violation, penalty $9,050, inspection 347548745 (2024); OSHA: 2 final violations, penalty $1,700, inspection 347937898 (2025); OSHA: 2 final violations, penalty $560, inspection 345808281 (2022); OSHA: 2 final violations, penalty $903, inspection 348107541 (2025); OSHA: 3 final violations, penalty $24,000, inspection 347727299 (2025); Wage and Hour: 1 violation, case 5100087 (2026); EPA: penalty; EPA: violation in the past 3 years	https://dataportal.dol.gov/|https://echo.epa.gov/detailed-facility-report?fid=110002571681|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348107541	90
 UPSA SAS		FR	N5
 UPS ASIA GROUP PTE. LTD.		SG	N1
 Upscale Aktiebolag		SE	N1
 Upscale Construction, Inc		US	N3
 UPSCALE SEAFOODS PTY LIMITED		AU	N5
-UPS CARTAGE SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070212862
+UPS CARTAGE SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070212862	90
 UPSCIENCE		FR	N5
 UPSCO Inc		US	N3
 UPS CONCRETE EQUIPMENT		IN	N1
@@ -3844,7 +3459,7 @@ Upsell ehf.		IS	N1
 UPS EUROPE		BE	N1
 UPS GLOBAL TREASURY PLC		GB	N5
 UPSG PTE. LTD.		SG	N1
-UPS GROUND FREIGHT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031443356|https://echo.epa.gov/detailed-facility-report?fid=110039214864|https://echo.epa.gov/detailed-facility-report?fid=110040447629
+UPS GROUND FREIGHT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031443356|https://echo.epa.gov/detailed-facility-report?fid=110039214864|https://echo.epa.gov/detailed-facility-report?fid=110040447629	90
 Upsher-Smith Laboratories, LLC		US	N3
 Upshift Holdings LLC		US	N3
 UPS Holdings, LLC		US	N3
@@ -3860,7 +3475,7 @@ UPSILON		BE	N1
 UPSILON ADVISORY SERVICES INCORPORATED		AE	N1
 UPSILON AS		NO	N1
 UPSILON INFORMATIQUE		BE	N1
-UPS Industrial Services		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346693369 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693369
+UPS Industrial Services		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346693369 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693369	85
 Upsi Oy		FI	N1
 UpSkilling360 GmbH		DE	N1
 UPSLIDE		FR	N5
@@ -3877,7 +3492,7 @@ UPSS SA		RO	N1
 UPS store - DR		US	N3
 Upstage Acquisition, LLC		US	N3
 Upstage Acquisitions LLC		US	N3
-Upstage Center Inc		US	M3	OSHA: 1 final violation, penalty $13,240, inspection 348163833 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348163833
+Upstage Center Inc		US	M3	OSHA: 1 final violation, penalty $13,240, inspection 348163833 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348163833	90
 UPSTAIRS. SMART TØJ ApS		DK	N1
 UPSTAR COMUNICAÇÕES, S.A.		PT	N1
 UpStar Logistics		US	N3
@@ -3887,27 +3502,27 @@ Upstate Caring Partners Holding Company, Inc		US	N3
 Upstate Cerebral Palsy, Inc		US	N3
 Upstate Door, Inc		US	N3
 Upstate Farms Cultured Products LLC		US	N3
-Upstate Farms Dairy LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070675265
-Upstate Farms Logistics LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674071
+Upstate Farms Dairy LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070675265	90
+Upstate Farms Logistics LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674071	90
 Upstate Fulfillment LLC		US	N3
-Upstate Niagara Cooperative Inc		US	M3	OSHA: 1 final violation, penalty $4,300, inspection 348609843 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348609843
+Upstate Niagara Cooperative Inc		US	M3	OSHA: 1 final violation, penalty $4,300, inspection 348609843 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348609843	90
 Upstate NY Bottle & Can Retrieval Center, LLC		US	N3
 Upstate Paving, LLC		US	N3
 Upstate Precast LLC		US	N3
-Upstate Rebar LLC		US	M3	OSHA: 1 final violation, penalty $2,240, inspection 346623945 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346623945
+Upstate Rebar LLC		US	M3	OSHA: 1 final violation, penalty $2,240, inspection 346623945 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346623945	90
 Upstate Refractory Services, Inc		US	N3
 Upstate Roofing & Painting		US	N3
 Upstate SC Logistics LLC		US	N3
 Upstate Services Group		US	N3
-UPSTATE SHREDDING LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070262402
-Upstate Steel Inc		US	M3	Wage and Hour: 2 violations, case 2004060 (2025)	https://dataportal.dol.gov/
+UPSTATE SHREDDING LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070262402	90
+Upstate Steel Inc		US	M3	Wage and Hour: 2 violations, case 2004060 (2025)	https://dataportal.dol.gov/	90
 Upstate Systems Associates LLC		US	N3
 Upstate Systems, Inc		US	N3
 UPS Technology a.s.		CZ	N1
-Upstone Materials Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071445522
+Upstone Materials Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071445522	90
 UPSTOX PTY LTD		AU	N5
 UPSTREAM COFFEE IMPORTS PTY LTD		AU	N5
-UPSTREAM ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031317607
+UPSTREAM ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031317607	90
 Upstream Logistics LLC		US	N3
 UPSTREAM MOBILE COMMERCE LIMITED		GB	N5
 UPSTREAM PRODUCTION SOLUTIONS PTY LTD		AU	N5
@@ -3929,7 +3544,7 @@ UPTICK AS		NO	N1
 UPTICK GARMENT PRIVATE LIMITED		IN	N1
 株式会社アップティック	UPTICK, INC.	JP	N1
 UpTick Trading GmbH		DE	N1
-Uptime Cooling Systems LLC		US	M3	OSHA: 5 final violations, penalty $7,150, inspection 348436759 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348436759
+Uptime Cooling Systems LLC		US	M3	OSHA: 5 final violations, penalty $7,150, inspection 348436759 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348436759	90
 UpTime Electric		US	N3
 UPTIME INTERNATIONAL AS		NO	N1
 UPTIME OÜ		EE	N1
@@ -3946,7 +3561,7 @@ UPTON ENGINEERING PTY LTD		AU	N5
 UPTON FARM FROZEN FOODS LIMITED		GB	N5
 Uptons Inc		US	N3
 UPTONSTEEL HOLDINGS LIMITED		GB	N5
-UPTON & WOOD HOLDINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070258071
+UPTON & WOOD HOLDINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070258071	90
 UPTOO		FR	N5
 UPTOO EBIZ		FR	N5
 Uptown Bake & Brew LLC		US	N3
@@ -3955,7 +3570,7 @@ Uptown Fleet, Inc		US	N3
 Uptown Industries		US	N3
 Uptown Jeddah Company		SA	N1
 Uptown Lounge		US	N3
-UPTOWN RECYCLING INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027242776
+UPTOWN RECYCLING INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027242776	90
 Uptown Rehabilitation Center		US	N3
 Uptown Sports Management, Inc.		CA	N5
 Uptrack Hospitality Ltd.		CA	N5
@@ -3970,14 +3585,14 @@ UPTREE CONSULTING		FR	N5
 U.P. trend Handelsgesellschaft m.b.H.		DE	N1
 Uptrend s. r. o.		SK	N1
 Uptron (PTE) Ltd		SG	N1
-U.P. Truck Center Inc		US	M3	OSHA: 2 final violations, inspection 348269002 (2025); OSHA: 8 final violations, penalty $1,100, inspection 346301864 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348269002|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346301864
+U.P. Truck Center Inc		US	M3	OSHA: 2 final violations, inspection 348269002 (2025); OSHA: 8 final violations, penalty $1,100, inspection 346301864 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348269002|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346301864	90
 UPT SA		CH	N1
 upturn industries inc		US	N3
 Upturn Korlátolt Felelősségű Társaság		HU	N1
 UpTurn Management OÜ		EE	N1
 UPU Industries, Inc		US	N3
-U PULL IT AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071664924
-U-Pull-It, Inc		US	M3	OSHA: 1 final violation, inspection 347442543 (2024); OSHA: 2 final violations, penalty $8,684, inspection 348940396 (2026); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348940396|https://echo.epa.gov/detailed-facility-report?fid=110071869072|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347442543
+U PULL IT AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071664924	90
+U-Pull-It, Inc		US	M3	OSHA: 1 final violation, inspection 347442543 (2024); OSHA: 2 final violations, penalty $8,684, inspection 348940396 (2026); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348940396|https://echo.epa.gov/detailed-facility-report?fid=110071869072|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347442543	90
 U-PULL-&-PAY LLC		US	N3
 UP Unternehmensentwicklung GmbH in Liqu.		AT	N1
 UPUNU DSX CONSULTING LIMITED		IE	N1
@@ -3998,3 +3613,388 @@ UP WAY SYSTEMS, LDA		PT	N1
 Upwing Energy		US	N3
 Upwingers Marketing Kft.		HU	N1
 UpWise Coaching OÜ		EE	N1
+UQAB TRADING COMPANY		IN	N1
+UQG LTD.		CA	N5
+Uqpay Canada Ltd.		CA	N5
+UQPAY PTE. LTD.		SG	N1
+U R AGROFRESH PRIVATE LIMITED		IN	N1
+URAI-VÁMOSI MEDICIN STÚDIÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
+Urajärven Metalli Oy		FI	N1
+URALAN GmbH & Co. Kunststoffverarbeitung KG		DE	N1
+URALCHEM TRADING, SIA		LV	N1
+Ural Consulting Oy		FI	N1
+URAL ENERJİ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
+Общество с ограниченной ответственностью Коммерческий банк "Уралфинанс"	"Uralfinance" Commercial bank	RU	N1
+يورالكالي تريدينغ م.د.م.س	URALKALI TRADING DMCC	AE	N1
+Uralkali Trading SIA		LV	N1
+URÁNIA Ékszerház Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	URANIA Ekszerhaz Kereskedelmi es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
+URÁNIA MOZGÓKÉP Kereskedelmi és Szolgáltató Kft.	URANIA MOZGOKEP Kereskedelmi es Szolgaltato Kft.	HU	N1
+URANIA SERVICE SMBA		DK	N1
+URANIA - SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
+URANIENBORG TRADING AS		NO	N1
+Uranium Royalty Corp		CA	N5
+Uranium Royalty (USA) Corp		CA	N5
+UraniumX Discovery Corp.		CA	N5
+URANIUS MANAGEMENT LIMITED		AE	N1
+URANO ENERGY CORP.		CA	N5
+URANO INDUSTRIAS ELECTROMECANICAS SOCIEDAD LIMITADA		ES	N1
+URANUS' 2002 Mérnöki Iroda Korlátolt Felelősségű Társaság		HU	N1
+URANUS AXIS S.R.L.		RO	N1
+Úranus ehf.	Uranus ehf.	IS	N1
+URANUS SOFTECH PARK PRIVATE LIMITED		IN	N1
+URANUS STONE PRODUCTS LIMITED		IN	N1
+URAP-AUTOMATIZÁCIA, spol. s r.o.	URAP-AUTOMATIZACIA, SPOL S RO	SK	N1
+URAPEDA SUD		FR	N5
+URARA AG PTY LTD		AU	N5
+Urartu Logistics Inc		US	N3
+Uråsa Maskinaffär Aktiebolag		SE	N1
+URAS ASIA SG PTE. LTD.		SG	N1
+URAS KİMYA SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
+URA STOK SOCIEDAD LIMITADA		ES	N1
+Urata & Sons Concrete, LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 346172331 (2023); OSHA: 3 final violations, penalty $12,635, inspection 346069834 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346172331|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346069834	90
+URATOM SOLAR (INDIA) PRIVATE LIMITED		IN	N1
+UR Automation GmbH		DE	N1
+Uravia OÜ		EE	N1
+URAY GLOBAL DANIŞMANLIK BİLİŞİM VE SATIŞ TİCARET ANONİM ŞİRKETİ		TR	N1
+URBA 170		FR	N5
+URBA 194		FR	N5
+URBA 223		FR	N5
+URBA 245		FR	N5
+URBA 261		FR	N5
+URBA 274		FR	N5
+URBA 324		FR	N5
+URBA 343		FR	N5
+URBA 402		FR	N5
+URBA 446		FR	N5
+URBA 458		FR	N5
+URBA 484		FR	N5
+URBA 570		FR	N5
+URBA 71		FR	N5
+URBA 84		FR	N5
+URBA ASESORES DE GESTION URBANISTICA SLP		ES	N1
+URBACONSULTING		FR	N5
+URBACREA SOCIEDAD LIMITADA		ES	N1
+Urbagesta, S.A.		PT	N1
+URBAG PACKAGING SOLUTIONS S.L.		ES	N1
+URBAGRARIA SL		ES	N1
+URBAHOMES SL		ES	N1
+URBAINE DE TRAVAUX		FR	N5
+URBALAR 2002 SL		ES	N1
+URBALUX, S.A.		ES	N1
+URBAN2B		BE	N1
+URBAN 90 SRL		IT	N1
+Urbana AG Hägendorf		CH	N1
+Urban Accessories Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012560585	90
+URBANA CORPORATION		CA	N5
+URBANAC PROJECTS PRIVATE LIMITED		IN	N1
+URBAN ACT		FR	N5
+Urban Active Limited		IE	N1
+Urban Advisors SA		CH	N1
+Urban Agency Events AG		CH	N1
+Urban Ag Management		US	N3
+URBÁN-AGRO Korlátolt Felelősségű Társaság	URBAN-AGRO Korlatolt Felelossegu Tarsasag	HU	N1
+Urban Air		US	N3
+Urban Air Adventure Park		US	N3
+Urban Air Adventure Park		US	N3
+Urban Air Adventure Park		US	N3
+Urban Air Adventure Park		US	N3
+Urban Air Noblesville LLC		US	N3
+Urban Air Reynoldsburg LLC		US	N3
+Urban Air Robinson LLC		US	M3	Wage and Hour: penalty $149,781; 38 violations, case 1987795 (2024)	https://dataportal.dol.gov/	90
+Urbana - J. RETTENMAIER USA LP		US	N3
+Urban Alchemy		US	N3
+URBAN ALLIANCE LIMITED		HK	N1
+URBAN AMERICAN MANAGEMENT, LLC		US	N3
+URBAN AND PROVINCIAL OUTDOOR ADVERTISING LIMITED		GB	N5
+URBAN APARTMENTS PTY LTD		AU	N5
+URBANA PROVALCO SOCIEDAD LIMITADA		ES	N1
+URBAN AREA FARMS LTD.		CA	N5
+URBANARENA TRADING PRIVATE LIMITED		IN	N1
+URBANA SA		RO	N1
+URBANAS CRESCENDO SL		ES	N1
+URBANAS SEFO S.A.		ES	N1
+URBANA TECHNOPARK LLP		IN	N1
+URBANA TOWN PLANNING LIMITED		GB	N5
+URBAN AUTO HAVEN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
+Urban Avas Corp.		CA	N5
+Urban Barn Ltd		CA	N5
+Urban Barn (Quebec) Ltd		CA	N5
+Urban Barnwood Furniture LLC		US	N3
+URBAN BICYCLES PTY LTD		AU	N5
+UrbanBlu Apparel Inc.		CA	N5
+URBANBOLT S.R.L.		RO	N1
+URBAN BOURNEMOUTH LIMITED		GB	N5
+Urban Box Logistics LLC		US	N3
+URBANBRICK S.R.L.		IT	N1
+URBANBUBBLE LTD		GB	N5
+Urbanbuchner S. A.		UY	N1
+URBANBUS SA DE CV		MX	N1
+Urban Cargo LLC		US	N3
+Urban Casinos, Inc		US	N3
+Urban&Civic Alconbury Limited		GB	N5
+Urban&Civic Armadale No.1 Limited		GB	N5
+Urban&Civic Baldock North Limited		GB	N5
+Urban&Civic Bishop Auckland Limited		GB	N5
+Urban&Civic (Bradford) Limited		GB	N5
+URBAN&CIVIC BRIDGEND LIMITED		GB	N5
+Urban&Civic Buckingham Limited		GB	N5
+Urban&Civic Central Funding Limited		GB	N5
+Urban&Civic Central Scotland Limited		GB	N5
+Urban&Civic Corby Limited		GB	N5
+Urban&Civic Deansgate Limited		GB	N5
+Urban&Civic Developments Limited		GB	N5
+URBAN&CIVIC ELSTOW LIMITED		GB	N5
+URBAN&CIVIC ESTATES LAND LIMITED		GB	N5
+URBAN&CIVIC ESTATES LIMITED		GB	N5
+URBAN&CIVIC ESTATES PROJECTS LIMITED		GB	N5
+Urban&Civic Feethams Limited		GB	N5
+Urban&Civic Foodstores Company Limited		GB	N5
+Urban&Civic Galashiels No. 2 Limited		GB	N5
+URBAN&CIVIC GE ESTATES LIMITED		GB	N5
+URBAN&CIVIC GE LAND LIMITED		GB	N5
+URBAN&CIVIC GENR LIMITED		GB	N5
+Urban&Civic Group Limited		GB	N5
+Urban&Civic Hinxton Limited		GB	N5
+Urban&Civic Holdings Limited		GB	N5
+URBAN&CIVIC HOMES LIMITED		GB	N5
+Urban&Civic Howick Place Investments Limited		GB	N5
+URBAN&CIVIC HUNTINGDON LIMITED		GB	N5
+Urban&Civic Investments Limited		GB	N5
+URBAN&CIVIC JJGC LIMITED		GB	N5
+Urban&Civic Jobs and Skills Limited		GB	N5
+Urban&Civic KL Limited		GB	N5
+URBAN&CIVIC LIVING BTR LIMITED		GB	N5
+URBAN&CIVIC LIVING BTR OPERATIONS LIMITED		GB	N5
+URBAN&CIVIC LLANWERN LIMITED		GB	N5
+URBAN&CIVIC LONGSTANTON LIMITED		GB	N5
+Urban&Civic (Management) Limited		GB	N5
+Urban&Civic (Manchester New Square) Limited		GB	N5
+Urban&Civic Manydown Limited		GB	N5
+URBAN&CIVIC MIDDLEBECK LIMITED		GB	N5
+Urban&Civic Middlehaven Limited		GB	N5
+Urban&Civic Middlehaven Properties Limited		GB	N5
+Urban&Civic Miscellaneous Properties Limited		GB	N5
+Urban&Civic Northam Limited		GB	N5
+Urban&Civic North East Limited		GB	N5
+Urban&Civic Penzance Limited		GB	N5
+URBAN&CIVIC PLC		GB	N5
+Urban&Civic Princess Street Limited		GB	N5
+Urban&Civic Projects Limited		GB	N5
+Urban&Civic Property Developments Limited		GB	N5
+Urban&Civic Property Developments No. 1 Limited		GB	N5
+Urban&Civic Property Developments No. 2 Limited		GB	N5
+Urban&Civic (Property Investment No 1) Limited		GB	N5
+Urban&Civic (Property Investment No 2) Limited		GB	N5
+Urban&Civic (Property Investment No 3) Limited		GB	N5
+Urban&Civic Property Investments No. 4 Limited		GB	N5
+Urban&Civic Redcliff Street Limited		GB	N5
+Urban&Civic Resolution Limited		GB	N5
+Urban&Civic Rugby Limited		GB	N5
+Urban&Civic Rugby (Member) Limited		GB	N5
+Urban&Civic Sandy Limited		GB	N5
+Urban&Civic (Secretaries) Limited		GB	N5
+Urban&Civic St Neots Limited		GB	N5
+Urban&Civic Stokesley Limited		GB	N5
+Urban&Civic Tunbridge Wells Limited		GB	N5
+Urban&Civic Tyttenhanger Limited		GB	N5
+Urban&Civic UK Limited		GB	N5
+Urban&Civic Victoria Street Limited		GB	N5
+Urban&Civic Waterbeach Limited		GB	N5
+Urban&Civic Westview Investments Limited		GB	N5
+Urban&Civic Wolverhampton Limited		GB	N5
+Urban Concrete Contractors, Ltd		US	M3	OSHA: 1 final violation, penalty $3,830, inspection 349040204 (2026); OSHA: 1 final violation, penalty $8,125, inspection 346043763 (2022); OSHA: 5 final violations, penalty $22,000, inspection 347665176 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349040204|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347665176|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346043763	90
+Urban Contractors LLC		US	N3
+URBAN CORE ASSOCIATES, LLC		US	N3
+URBAN COTTAGE INDUSTRIES LTD		GB	N5
+URBAN COWBOY AS		NO	N1
+Urban Decisions lda		PT	N1
+URBAN DECOR WOOD FURNISHINGS PRIVATE LIMITED		IN	N1
+Urban Delta Pte. Ltd.		SG	N1
+Urbandendro OÜ	Urbandendro OU	EE	N1
+URBAN DENIM S.L.		ES	N1
+URBAN DESIGN & CONSTRUCT LIMITED		GB	N5
+URBAN DESIGN & CONSULT LIMITED		GB	N5
+URBAN DESIGN & MALEREI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN DESIGN & MALEREI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN DESIGN & MALEREI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN DESIGN & MALEREI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN DEVELOPMENT & MANAGEMENT SRL		RO	N1
+Urban Dietsche & Söhne AG		CH	N1
+URBAN DIFFUSION S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
+URBAN DIRECT WHOLESALE PTY LTD		AU	N5
+URBAN DONER LTD		GB	N5
+Urban DreamworX B.V.		NL	N1
+Urban Earth Landscaping		US	N3
+URBANEASE ApS		DK	N1
+URBANE CONSTRUCTIONS PTY LTD		AU	N5
+URBANE INTERNATIONAL CO.		LR	N1
+Urbanek & Rudolph Rechtsanwälte OG	Urbanek & Rudolph Rechtsanwalte OG	AT	N1
+URBAN ELECTRIC MOBILITY PRIVATE LIMITED		IN	N1
+URBAN ELECTRIC MOTORS SOCIEDAD LIMITADA		ES	N1
+URBAN ELEMENTS ApS		DK	N1
+URBAN ELEVATOR SERVICE, LLC		US	N3
+Urban Energy Energiakereskedő Zártkörűen Működő Részvénytársaság	Urban Energy Zrt.	HU	N1
+URBAN ENERGY INC		US	N3
+Urban Energy Slovakia s. r. o.		SK	N1
+Urban Energy Energiakereskedő Zártkörűen Működő Részvénytársaság	Urban Energy Zrt.	HU	N1
+Urbán Építőipari és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
+Urban Építők Korlátolt Felelősségű Társaság	Urban Epitok Korlatolt Felelossegu Tarsasag	HU	N1
+Urban E Recycling, Inc		US	N3
+URBANE STRATEGIES LIMITED		GB	N5
+URBÁN és URBÁN Mezőgazdasági és Kereskedelmi Korlátolt Felelősségű Társaság	URBAN es URBAN Mezogazdasagi es Kereskedelmi Korlatolt Felelossegu Tarsasag	HU	N1
+URBANET GESTION DE INMUEBLES SL		ES	N1
+URBAN EXPORTS PRIVATE LIMITED		IN	N1
+URBAN EXPORTS SA		KN	N1
+urban FAB gGmbH		DE	N1
+Urban Fabric B.V.		NL	N1
+URBAN FACTORY		FR	N5
+URBAN FAMILY		FR	N5
+Urban Farmer LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 347437105 (2024); OSHA: 2 final violations, penalty $10,000, inspection 346580756 (2023); OSHA: 2 final violations, penalty $4,900, inspection 348100694 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348100694|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347437105|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346580756	90
+URBAN FARM OÜ		EE	N1
+Urban Farms Developers		IN	N1
+URBAN FASHION FACTORY		IN	N1
+URBANFIRST LIMITED		GB	N5
+URBANFIRST NORTHAMPTON LIMITED		GB	N5
+Urbanfloor		US	N3
+Urban Food Initiative		US	N3
+URBAN FOODMART INDIA PRIVATE LIMITED		IN	N1
+Urban Forest Tree Care Inc		US	N3
+URBAN FOX ENTERPRISES LTD		GB	N5
+URBAN FRUIT FRONT		IN	N1
+Urban Garden Kft		HU	N1
+Urban Gardens Finland Oy		FI	N1
+URBAN GARMENTS		IN	N1
+URBANGES		BE	N1
+Urban Gesellschaft mit beschränkter Haftung & Co. Maschinenbau Kommanditgesellschaft	Urban Gesellschaft mit beschrankter Haftung & Co. Maschinenbau Kommanditgesellschaft	DE	N1
+Urban & Glatz Ziviltechnikergesellschaft m.b.H.		AT	N1
+Urban GmbH Maschinen- und Werkzeugbau		DE	N1
+URBAN GOURMET INDIA PRIVATE LIMITED		IN	N1
+URBAN GRAB CLOTHING PRIVATE LIMITED		IN	N1
+URBAN GREEN EXPORTS PRIVATE LIMITED		IN	N1
+URBAN GREEN PRIVATE LIMITED		IE	N1
+Urban Grid		US	N3
+Urban-Gro Inc		US	N3
+Urban-Gro Inc		US	N3
+URBAN GROOVE FURNITURE PRIVATE LIMITED		IN	N1
+URBAN HI-BREED FARM LTD		IN	N1
+URBAN HIVE INDIA PRIVATE LIMITED		IN	N1
+Urban Holmgren Åkeri Aktiebolag	Urban Holmgren Akeri AB	SE	N1
+Urban Holmgren Åkeri Aktiebolag	Urban Holmgren Akeri AB	SE	N1
+URBAN HOME Korlátolt Felelősségű Társaság	URBAN HOME Kft.	HU	N1
+URBAN HOME Korlátolt Felelősségű Társaság	URBAN HOME Kft.	HU	N1
+Urban Homes and Cookies GmbH		AT	N1
+URBAN HOME WARSZAWA OSTROBRAMSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WARSZAWA OSTROBRAMSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOME WARSZAWA OSTROBRAMSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WARSZAWA OSTROBRAMSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOME WARSZAWA RUBIKON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WARSZAWA RUBIKON SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOME WARSZAWA RUBIKON SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WARSZAWA RUBIKON SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOME WROCŁAW TRAUGUTTA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WROCLAW TRAUGUTTA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOME WROCŁAW TRAUGUTTA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN HOME WROCLAW TRAUGUTTA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN HOUSE		MA	N1
+Urbani-Apotheke Mag. pharm. Bernhard Prattes KG		AT	N1
+URBANIA RESI DEVELOPMENTS I, S.A.		ES	N1
+URBANICA Gesellschaft für Standortplanung und Projektentwicklung mbH		DE	N1
+Urbanic Hong Kong Limited		HK	N1
+URBANICO COMERCIAL S A P I DE CV		MX	N1
+URBANIK OÜ	URBANIK OU	EE	N1
+Urbanimmersive Inc.		CA	N5
+Urban Impact Recycling Ltd		CA	N5
+URBAN INDUSTRIAL INCOME LP		GB	N5
+URBAN INDUSTRIAL INCOME (SCOTLAND) LP		GB	N5
+Urban Industries AB		SE	N1
+Urban Industries of Ohio, Inc		US	N3
+URBAN INFRAA		IN	N1
+Urban Infraconstruction		US	N3
+URBAN INFRA SOLUTIONS		IN	N1
+URBAN INNOVATIONS poslovne storitve, inženiring in informacijske tehnologije d.o.o.	URBAN INNOVATIONS poslovne storitve, inzeniring in informacijske tehnologije d.o.o.	SI	N1
+Urban Innovations Zártkörűen Működő Részvénytársaság	Urban Innovations Zartkoruen Mukodo Reszvenytarsasag	HU	N1
+Urbanino GmbH		AT	N1
+URBANIS		FR	N5
+URBANISMUS, ARCHITEKTURA, DESIGN - STUDIO, spol. s r. o. v likvidaci		CZ	N1
+URBANIST		BE	N1
+Urbanistasdigitais - Unipessoal, Lda		PT	N1
+URBANISTI, arhitekturno projektiranje in prostorsko načrtovanje, d.o.o.		SI	N1
+URBANITY a.s.		CZ	N1
+Urbanity D&M Oy		FI	N1
+URBANITY Energy Tachov s.r.o.		CZ	N1
+URBANITY Korunní Dvůr s.r.o.	URBANITY Korunni Dvur s.r.o.	CZ	N1
+Urbanity Labs AB		SE	N1
+URBANITY Tachov Alfa s.r.o.		CZ	N1
+URBANITY Tachov Beta s.r.o.		CZ	N1
+URBANITY Tachov Gama s.r.o.		CZ	N1
+URBANIZACIONES INDUSTRIALES MALAGUEÑAS SL	URBANIZACIONES INDUSTRIALES MALAGUENAS SL	ES	N1
+URBANIZACIONES INDUSTRIALES TERCIARIAS CASTILLA LA MANCHA SL		ES	N1
+URBANIZACION ESPARTINILLAS SOCIEDAD ANONIMA		ES	N1
+URBANIZACIONES Y PROMOCIONES GOLPE SL		ES	N1
+URBANIZACION LA FLORIDA S.L.		ES	N1
+URBANIZACION PALM BEACH SA		ES	N1
+URBANIZADORA CARPETANA SL		ES	N1
+URBANIZADORA HERCULINA, S.L		ES	N1
+URBANIZADORA JARDIN S A		PE	N1
+URBANIZADORA LOS DOLCES SL		ES	N1
+URBANIZADORA LOS NOGALES SL		ES	N1
+URBAN KALA ENTERPRISE PRIVATE LIMITED		IN	N1
+URBANKISAAN FARMS PRIVATE LIMITED		IN	N1
+Urban Kitchen Group		US	N3
+Urban Kitchen Group		US	N3
+Urban Kitchen Group		US	N3
+Urban Kitchen Group		US	N3
+Urban Kitchen Group		US	N3
+Ν.ΣΙΩΚΗΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	URBAN K smart luxury	GR	N1
+Urban Lab Topaz SAPI de CV		MX	N1
+Urban Land Institute		US	N3
+URBAN LEATHER INC.		CA	N5
+URBAN LEISURE LIMITED		NZ	N1
+Urban Life		CA	N5
+Urban Life Solutions Inc		CA	N5
+URBAN LIVING FINANCE INDIA LIMITED		IN	N1
+Urban Logistics		US	N3
+URBAN LOGISTICS ACQUISITIONS 1 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 2 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 3 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 4 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 5 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 6 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 7 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 8 LIMITED		GB	N5
+URBAN LOGISTICS ACQUISITIONS 9 LIMITED		GB	N5
+URBAN LOGISTICS DUNDEE LIMITED		GB	N5
+URBAN LOGISTICS HOLDINGS LIMITED		GB	N5
+Urban Logistics L.L.C		US	N3
+urban logistics llc		US	N3
+URBAN LOGISTICS PROP CO 1 (AC) LIMITED		GB	N5
+URBAN LOGISTICS REIT LIMITED		GB	N5
+URBAN LOGISTIKK AS		NO	N1
+URBAN LOGISTIQUE SAS		FR	N5
+URBAN LOISIRS		FR	N5
+Urban Lundmark Data AB		SE	N1
+Urban Machinery Corporation		CA	N5
+URBAN MAINTENANCE SYSTEMS PTY LTD		AU	N5
+Urban Manufacturing		US	N3
+Urban Metallverarbeitung GmbH		DE	N1
+URBAN METAL & RECYCLING LIMITED		IN	N1
+URBANMINE INC.		CA	N5
+Urban Miners AB		SE	N1
+URBAN MOTO IMPORTS PTY LTD		AU	N5
+URBANNEST BUILDCON LLP		IN	N1
+Urban N Zink Contractor		US	N3
+URBANO DIVERTIA S.L.		ES	N1
+URBAN OIL & GAS GROUP, LLC		US	N3
+URBAN OIL & GAS GROUP, LLC		US	N3
+URBANOLOGY INC.		CA	N5
+URBANON a.s.		CZ	N1
+UrbanOne B.V.		NL	N1
+Urban Ore, Inc		US	N3
+URBAN ORGANIC RENEWALS LIMITED		IE	N1
+Urbanos ApS		DK	N1
+Urban Outfitters, Inc		US	M7	OSHA: 2 final violations, inspection 346985112 (2023); Wage and Hour: 1 violation, case 1972861 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346985112|https://dataportal.dol.gov/	90
+Urban Outfitters Wholesale, Inc		CA	N5
+URBAN PALLADIUM SL		ES	N1
+URBANPANTHER UNIPESSOAL LDA		PT	N1
+URBAN PARADISE PRIVATE LIMITED		IN	N1
+Urban Partner Logistics LLC		US	N3
+Urban Partners A/S		DK	N1
+URBAN PET PRODUCTS PTY LTD		AU	N5
+Urban Plaza Plus Nyilvánosan Működő Részvénytársaság	KEQI Korlatolt Felelossegu Tarsasag	HU	N1
+URBAN POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBAN POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	URBAN POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+URBANPREFERENCE LDA		PT	N1
+Urban Profound AB		SE	N1
+URBAN PUBS & BARS LIMITED		GB	N5

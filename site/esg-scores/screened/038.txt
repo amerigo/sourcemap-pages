@@ -1,70 +1,3 @@
-CAMP LYNGDAL AS		NO	N1
-CAMP MACHNEH NAARIM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000930164
-CAMP MAC INC		US	N3
-CAMPMANY LOGISTICA S.L.		ES	N1
-Camp Margaritaville Auburndale		US	N3
-CAMP MARINE SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070216824
-CAMP MYRVOLD AS		NO	N1
-CAMPO AGROMUTUA CORREDURIA DE SEGUROS SL		ES	N1
-Campoamor Hnos S.A.		AR	N1
-CAMPO ANIBAL BAKERY SOCIEDAD DE RESPONSABILIDAD LIMITADA		ES	N1
-Campoas S.A.		PT	N1
-Campo Aventura S.A.		PT	N1
-CAMPO BASE CONSULTING S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
-CAMPO BASE S.R.L.		IT	N1
-CAMPOBASSO & ASSOCIATI - SRL		IT	N1
-CAMPO BORJA MAQUINARIA SL		ES	N1
-CAMPO BO' SOCIETA' SEMPLICE AGRICOLA O IN FORMA ABBREVIATA CAMPO BO' S.S. AGRICOLA		IT	N1
-Camp Ocean Pines Inc		US	N3
-CAMPO CREEK VINEYARDS LLC		US	N3
-CAMPO DE GOLF LAS AMERICAS S.A.		ES	N1
-CAMPO DELLE FRAGOLE DI BRUNELLI NAZZARENO & C. SOCIETA' AGRICOLA SEMPLICE		IT	N1
-CAMPO DELLE NOCI SOCIETA' AGRICOLA S.R.L.		IT	N1
-CAMPO DEL VESCOVO CONSORZIO DI COOPERATIVE SOCIALI - SOCIETA' COO PERATIVA SOCIALE A R.L.		IT	N1
-Campo Dolce B.V.		NL	N1
-CAMPO E LIBROS SOCIETA' AGRICOLA A R.L.		IT	N1
-Campo Equipment Co. Ltd		CA	N5
-CAMPOFERT COMERCIO INDUSTRIA EXPORTACAO E IMPORTACAO LTDA		BR	N1
-CAMPO FORNER SL		ES	N1
-Campofrio Food Group-America Inc		US	N3
-CAMPOFRIO FOOD GROUP SA		ES	N1
-CAMPO GIOVANNI & ALDO SOC AGRICOLA		IT	N1
-Campo Harvesting Co		US	M3	Wage and Hour: back wages $2,842; penalty $16,160; 64 violations, case 1956657 (2022)	https://dataportal.dol.gov/
-Campo International B.V.		NL	N1
-Campo la Delia S.A.		AR	N1
-CAMPOLASIMA AGRICULTURA SL		ES	N1
-CAMPOLONGHI ITALIA S.P.A.		IT	N1
-CAMPOLO S.R.L. COSTRUZIONI E MONTAGGI INDUSTRIALI		IT	N1
-CAMPOMAR DAIMUS SOCIEDAD LIMITADA		ES	N1
-CAMPO-MAR DISTRIBUCIONES Y LOGISTICA, SL		ES	N1
-CAMPO MIO		BE	N1
-Campo Molinari GmbH		DE	N1
-Campona Center Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Campona Center Kereskedelmi es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
-CAMPO NUEVO ALIMENTACION ECO SA		ES	N1
-Campo Palude II B.V.		NL	N1
-CAMPO RAÇÕES LTDA		BR	N1
-CAMPORA MOBILI 1950 SNC DI LUCIO CAMPORA & C.		IT	N1
-CAMP ORCHARD HILL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051824754
-CAMPO RICO BRASIL COMERCIO DE FERTILIZANTES S.A.		BR	N1
-CAMPO ROJO SL		ES	N1
-CAMPORROSSO SL		ES	N1
-CAMPOS BROS. RECOVERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070206260
-CAMPOS & COSTA, LIMITADA		PT	N1
-CAMPOS DE CABIA, S.L.		ES	N1
-Campos D'Oliveira & Ca Lda		PT	N1
-Campos EPC, LLC		US	N3
-CAMPO SERENO - Alojamento e Turismo Rural, Lda.		PT	N1
-CAMPOS EUROCUP SOCIEDAD LIMITADA		ES	N1
-CAMPOS FAMILY FARMS, LLC		US	N3
-CAMPOS FOODS LLC		US	N3
-Campo Sheet Metal Works, Inc		US	M3	OSHA: 2 final violations, penalty $3,972, inspection 347859076 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347859076
-Campos Holding Company		US	N3
-Campos Management B.V.		NL	N1
-Campo Sobre B.V.		NL	N1
-CAMPOSOL S.A.		PE	N1
-Camposol Switzerland GmbH		CH	N1
-CAMPOSTECH IMPORT SL		ES	N1
-CAMPOS URBANOS SL		ES	N1
 CAMPOTEC - COMERCIALIZAÇÃO E CONSULTADORIA EM HORTO - FRUTICOLAS S.A.		PT	N1
 CAMPOTEC IN - CONSERVAÇÃO E TRANSFORMAÇÃO DE HORTOFRUTÍCOLAS S.A.		PT	N1
 CAMPOVERDE BIO SOCIETA' AGRICOLA SEMPLICE		IT	N1
@@ -76,28 +9,28 @@ Camp Peniel Inc		US	N3
 Camp Precast Concrete Products, Inc		US	N3
 CAMPRA MARMI SRL		IT	N1
 CAMPRECIOS FRUITS S.A.		ES	N1
-CAMP RIM ROCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052027659
+CAMP RIM ROCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052027659	90
 Camp Riverbend, Inc		US	N3
 Camp Rivercrest		US	N3
 CamProduce B.V.		NL	N1
-Camp Roofing, LTD		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347693202 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347693202
+Camp Roofing, LTD		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347693202 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347693202	90
 CAMPRUBI-CODINA S.L.		ES	N1
 Camps4you Sprachreisen GmbH		AT	N1
 CAMPS CORPORACIÓ S.L.	CAMPS CORPORACIO S.L.	ES	N1
 Camp Sequoia, LLC		US	N3
-CAMP SHAWNEE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051848532
+CAMP SHAWNEE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051848532	90
 CAMPS INTERNATIONAL GROUP LIMITED		GB	N5
-CAMP SIX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070221813
-CAMP SKULLBONES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071525318
+CAMP SIX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070221813	90
+CAMP SKULLBONES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071525318	90
 CAMP'S LP		CA	N5
 Camp's Lumber & Building Supply Inc		US	N3
 CAMP S.P.A. COSTRUZIONE ARTICOLI MONTAGNA - PREMANA		IT	N1
-CAMP STARLIGHT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010573708
+CAMP STARLIGHT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010573708	90
 CAMP TECH PRIVATE LIMITED		IN	N1
-CAMP TIMBER LAKE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071086776
-CAMPTI QUICK STOP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070885524
-CAMP TOWANDA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010224266
-CAMP TWENTY THREE TWELVE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050758079
+CAMP TIMBER LAKE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071086776	90
+CAMPTI QUICK STOP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070885524	90
+CAMP TOWANDA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010224266	90
+CAMP TWENTY THREE TWELVE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050758079	90
 CAMPUEBLA SOCIEDAD LIMITADA		ES	N1
 Camp Unalayee		US	N3
 CAMPUS		BE	N1
@@ -143,12 +76,12 @@ CAMPUS ΑΓΡΟΤΙΚΗ-ΚΤΗΝΟΤΡΟΦΙΚΗ-ΕΜΠΟΡΙΚΗ ΜΟΝΟΠΡΟ
 Camp Vega Corp		US	N3
 Camp Vermgin Oy		FI	N1
 CAMP WAYNE FOR BOYS INC		US	N3
-CAMP WELLVILLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051926207
+CAMP WELLVILLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051926207	90
 CampWest Service Aktiebolag		SE	N1
-CAMP WHITLEY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051744092
+CAMP WHITLEY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051744092	90
 CAMPYGO, S.L.		ES	N1
 Camp Young Judaea Inc		US	N3
-Camrett Logistics		US	M3	OSHA: 4 final violations, penalty $11,270, inspection 347781254 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347781254
+Camrett Logistics		US	M3	OSHA: 4 final violations, penalty $11,270, inspection 347781254 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347781254	90
 CAMROSE LIMITED PARTNERSHIP		CA	N5
 Camrose, s.r.o.		CZ	N1
 CAMRY SECURITIES LIMITED		NG	N1
@@ -157,14 +90,13 @@ Camsa Industria Y Comercio S.A.		BO	N1
 ÇAMSAN ENTEGRE AĞAÇ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 Camsan Inc		US	N3
 Camseng International Foods (Ireland) Limited		IE	N1
-Camshaft Acquisition, Inc		US	M3	OSHA: 2 final violations, penalty $450, inspection 346461148 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346461148
 Camsim AB		SE	N1
 CAMS Linden Gen		US	N3
 CAMSO DISTRIBUCION MEXICO SA DE CV		MX	N1
 Camso Distribution Canada Inc		CA	N5
 CAMSO FRANCE SAS		FR	N5
 Camso Inc		CA	N5
-CAMSO MANUFACTURING LTD		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070260478
+CAMSO MANUFACTURING LTD		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070260478	90
 CAMSON INDUSTRIES		IN	N1
 CAMS OPERATING GROUP PTY LTD		AU	N5
 CAMSO POLSKA SPÓŁKA AKCYJNA	CAMSO POLSKA SPOLKA AKCYJNA	PL	N1
@@ -215,7 +147,7 @@ CAN		FR	N5
 ÇAN2 TERMİK ANONİM ŞİRKETİ		TR	N1
 CANAAN DEVELOPMENTS LIMITED		GI	N1
 CANAAN HEALTHCARE GROUP LIMITED		GB	N5
-CANAAN HOSPITALITY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050861670
+CANAAN HOSPITALITY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050861670	90
 CANAAN LIFESCIENCE PHARMACEUTICALS LIMITED		IN	N1
 CANAAN MARINE PRODUCTS		IN	N1
 CANAAN Solutions株式会社	CANAAN Solutions Co. Ltd.	JP	N1
@@ -478,7 +410,7 @@ Canadian Orthodontic Partners		CA	N5
 CANADIAN OVERSEAS LOG & LUMBER LTD.		CA	N5
 CANADIAN OVERSEAS PETROLEUM LIMITED		CA	N5
 Canadian Pacific Kansas City Limited		CA	N5
-CANADIAN PACIFIC KANSAS CITY LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071706003
+CANADIAN PACIFIC KANSAS CITY LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071706003	90
 Canadian Pacific Railway Company		CA	N5
 Canadian Paper Connection Inc		CA	N5
 CANADIAN PHARMACEUTICAL MANUFACTURING GROUP PTY LTD		AU	N5
@@ -492,12 +424,12 @@ Canadian Premiere Automotive Ltd		CA	N5
 Canadian Premier Life Insurance Company		CA	N5
 Canadian Process Services Inc		CA	N5
 CANADIAN PRODUCTS ALLIANCE INC.		CA	N5
-CANADIAN RADIUM & URANIUM CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070058242
+CANADIAN RADIUM & URANIUM CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070058242	90
 CANADIAN REMARKETING GROUP INC.		CA	N5
 Canadian Resort Hotels Incorporated		CA	N5
 Canadian Resort Hotels Limited Partnership		CA	N5
 CANADIAN RESTAURANT SUPPLY LTD.		CA	N5
-CANADIAN RIVER MUNICIPAL WATER AUTHORITY-PLANT - ROBERTS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110048848841
+CANADIAN RIVER MUNICIPAL WATER AUTHORITY-PLANT - ROBERTS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110048848841	90
 Canadian Road Builders Inc		CA	N5
 CANADIAN ROCKY MOUNTAIN RESORTS LTD.		CA	N5
 Canadian Royalties Inc		CA	N5
@@ -579,19 +511,19 @@ CAN AGRI RYDZIŃSKI SPÓŁKA KOMANDYTOWA		PL	N1
 CanAgrocz, s.r.o.		CZ	N1
 Canagro Exports Inc.		CA	N5
 CANAIDIA INTERNATIONAL INC		CA	N5
-CANA INCORPORATED		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001235841
+CANA INCORPORATED		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001235841	90
 CANA INTERNATIONAL DISTRIBUTING INC.		CA	N5
 CANAIS DO GOLFE CONSTRUCOES E URBANIZACOES LDA		PT	N1
 ÇANAKÇI HES ELEKTRİK ÜRETİM ANONİM ŞİRKETİ		TR	N1
 CANA KIT CORPORATION		CA	N5
 ÇANAKKALE OTOYOL VE KÖPRÜSÜ İNŞAAT YATIRIM VE İŞLETME A.Ş.	CANAKKALE OTOYOL VE KOPRUSU INSAAT YATIRIM VE ISLETME A.S.	TR	N1
 ÇANAKKALE TİCARET VE SANAYİ ODASI		TR	N1
-CANAL AG RECYCLING LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071537958
+CANAL AG RECYCLING LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071537958	90
 CANAL+ ANTILLES		FR	N5
 CANALASKA URANIUM LTD.		CA	N5
 CANAL ASPHALT INC		US	N3
 CANAL B.A.B		FR	N5
-Canal Barge Company, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003318945
+Canal Barge Company, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003318945	90
 CANAL + CALEDONIE		NC	N1
 CANALDA FACTORY SL		ES	N1
 Canal Dover Furniture, LLC		US	N3
@@ -614,7 +546,7 @@ CANAL LOGISTICO SL		ES	N1
 CANALLY OPERATING PTY LIMITED		AU	N5
 Canally Orchards Pty Limited		AU	N5
 CANAL & ORTIZ MANAGEMENT SERVICES SL		ES	N1
-CANAL PLACE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004696419
+CANAL PLACE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004696419	90
 CANAL PLUS REUNION		FR	N5
 CANAL+ POLSKA SPÓŁKA AKCYJNA	CANAL+ POLSKA SPOLKA AKCYJNA	PL	N1
 CANAL+ POLSKA SPÓŁKA AKCYJNA	CANAL+ POLSKA SPOLKA AKCYJNA	PL	N1
@@ -630,7 +562,7 @@ CANAL S SRL		RO	N1
 CANALS TRANSPORT DE VIATGERS SL		ES	N1
 Canalta Controls Ltd		CA	N5
 CANAL + TELECOM		FR	N5
-CANAL TERMINAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054813528
+CANAL TERMINAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054813528	90
 CANAL TOYS		FR	N5
 CANALTRAVEL EXPORTS SOCIEDAD LIMITADA		ES	N1
 CAN ALÜMİNYUM SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
@@ -656,14 +588,14 @@ Canam Ponts		CA	N5
 Canam Ponts Canada inc		CA	N5
 Can-Am Produce & Trading Ltd.		CA	N5
 CAN-AM Recycling Inc.		CA	N5
-Canam Steel Corporation		US	M3	OSHA: 1 final violation, penalty $1,755, inspection 346613805 (2023); OSHA: 1 final violation, penalty $8,701, inspection 346328412 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000771816|https://echo.epa.gov/detailed-facility-report?fid=110001935568|https://echo.epa.gov/detailed-facility-report?fid=110035588432
+Canam Steel Corporation		US	M3	OSHA: 1 final violation, penalty $1,755, inspection 346613805 (2023); OSHA: 1 final violation, penalty $8,701, inspection 346328412 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000771816|https://echo.epa.gov/detailed-facility-report?fid=110001935568|https://echo.epa.gov/detailed-facility-report?fid=110035588432	90
 CANAM TOOLS (WINDSOR) LIMITED		CA	N5
 CanAm Transport Inc		US	N3
 Can-Am West Carriers Inc.		CA	N5
 CANANCA Ltd.		CH	N1
-Canandaigua Emergency Squad, Inc		US	M3	Wage and Hour: back wages $2,289; 35 violations, case 1956072 (2022)	https://dataportal.dol.gov/
+Canandaigua Emergency Squad, Inc		US	M3	Wage and Hour: back wages $2,289; 35 violations, case 1956072 (2022)	https://dataportal.dol.gov/	90
 Canandaigua Lodging Group, LLC		US	N3
-CANANDAIGUA WINE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001141951
+CANANDAIGUA WINE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001141951	90
 CANAN KOZMETIK SANAYI VE TICARET ANONIM ŞIRKETI		TR	N1
 CANAN TEKSTİL SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 Cana Operations GmbH		AT	N1
@@ -677,7 +609,7 @@ CANARA LIGHTING INDUSTRIES PRIVATE LIMITED		IN	N1
 CANARA PAPER CONTAINERS PRIVATE LIMITED		IN	N1
 CANARA PAPER MILLS PRIVATE LIMITED		IN	N1
 CANARA STEEL CORPORATION		IN	N1
-CANarchy Craft Brewery Collective, LLC		US	M3	OSHA: 6 final violations, penalty $6,697, inspection 346800568 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346800568
+CANarchy Craft Brewery Collective, LLC		US	M3	OSHA: 6 final violations, penalty $6,697, inspection 346800568 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346800568	90
 CANARD 88 SRL		IT	N1
 Canard Ab		FI	N1
 Canard ehf.		IS	N1
@@ -698,7 +630,7 @@ CANARIAS TECNOLOGICA Y SISTEMAS DE INFORMACION 2013 SL		ES	N1
 CANARIAS VENDING MACHINE SL		ES	N1
 Canaria Travel CZ s.r.o.		CZ	N1
 CANARIA TRAVEL, spol. s r.o.		CZ	N1
-CANARICO QUARRIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067436402
+CANARICO QUARRIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067436402	90
 CANARIERA I MALPAS SA		ES	N1
 CANARIMERCA SOCIEDAD LIMITADA		ES	N1
 Canarm Ltd		CA	N5
@@ -754,7 +686,7 @@ Canatu Oyj		FI	N1
 Canature N.A. Inc		CA	N5
 Canature Processing Ltd		CA	N5
 Canature WaterGroup Canada Inc		CA	N5
-CANATURE WATERGROUP USA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070824094
+CANATURE WATERGROUP USA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070824094	90
 CANAUBIS		FR	N5
 Canaudat OÜ		EE	N1
 CANAVAN DIGITAL LIMITED		IE	N1
@@ -774,7 +706,7 @@ CANBERRA AIRPORT HOLDINGS PTY LIMITED		AU	N5
 CANBERRA AIRPORT HOLDINGS PTY LIMITED, The Trustee for TMS Legacy Trust		AU	N5
 CANBERRA AIRPORT PTY LIMITED		AU	N5
 CANBERRA CHEMICAL PVT LTD		IN	N1
-Canberra Corporation		US	M3	OSHA: 1 final violation, penalty $1,406, inspection 348272980 (2025); OSHA: 1 final violation, penalty $4,256, inspection 348256884 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348256884|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348272980
+Canberra Corporation		US	M3	OSHA: 1 final violation, penalty $1,406, inspection 348272980 (2025); OSHA: 1 final violation, penalty $4,256, inspection 348256884 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348256884|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348272980	90
 Canberra Data Centres Proprietary Limited		AU	N5
 CANBERRA DISTRICT RUGBY LEAGUE FOOTBALL CLUB LIMITED		AU	N5
 CANBERRA-PACKARD KERESKEDELMI ÉS SZOLGÁLTATÓ KFT.		HU	N1
@@ -793,7 +725,7 @@ CANBRY CONSULTING LIMITED		GB	N5
 Canbuyon Films SL		ES	N1
 Canby Excavating, Inc		US	N3
 Canby Farmers Grain Company		US	N3
-CANBY SAND & GRAVEL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069561414
+CANBY SAND & GRAVEL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069561414	90
 Canby Transfer & Recycling, Inc		US	N3
 CAN CALO S.L.		ES	N1
 CANCAMBRIA ENERGY CORP.		CA	N5
@@ -827,7 +759,7 @@ TELEFÓNICA TECH UK LIMITED	CANCOM UK LIMITED	GB	N5
 Can Contracting Establishment		SA	N1
 Canco Petroleum Ltd		CA	N5
 CANCORE INDUSTRIES INC.		CA	N5
-Can Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000584902
+Can Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000584902	90
 Cancos Stones & Tile		US	N3
 CANCRETE EQUIPMENT LTD.		CA	N5
 CANCUN PRODUCCIONES S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
@@ -840,13 +772,13 @@ CANDAM TECHNOLOGIES S.L.		ES	N1
 Candarlar Tarım Ürünleri Madencilik Nakliyat İç ve Dış Ticaret Limited Şirketi		TR	N1
 Canda Six Fortune Enterprise Co. Ltd		CA	N5
 Candator Aktiebolag		SE	N1
-C AND A TRANSPORT LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072040607
-C AND B QUALITY PAINTING, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072081021
+C AND A TRANSPORT LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072040607	90
+C AND B QUALITY PAINTING, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072081021	90
 C and C Heating and Air Conditioning, Inc		US	N3
-C and C Lift Truck, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032560271
+C and C Lift Truck, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032560271	90
 C and C Myers		US	N3
 C and C Pumps		US	N3
-C AND D ZODIAC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490184
+C AND D ZODIAC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490184	90
 CANDEA INDUSTRIAS PLASTICAS SA		ES	N1
 CANDEAL GROUP INC.		CA	N5
 CANDEAL INNOVATIONS INC.		CA	N5
@@ -877,7 +809,7 @@ CANDEX EXPORT SL		ES	N1
 CANDEX KANADAI-MAGYAR KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	Candex Ltd.	HU	N1
 CANDEX KANADAI-MAGYAR KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	Candex Ltd.	HU	N1
 C and G Farms LLC		US	N3
-C AND H VETERAN ENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017868752
+C AND H VETERAN ENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017868752	90
 CANDIA		FR	N5
 CANDIA ΑΙΟΛΙΚΗ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΠΑΡΑΓΩΓΗΣ ΚΑΙ ΕΚΜΕΤΑΛΛΕΥΣΗΣ ΕΝΕΡΓΕΙΑΣ	CANDIA AIOLIKI MONOPROSOPE ANONYMI ETAIREIA PARAGOGIS KAI EKMETALLEFSIS ENERGEIAS	GR	N1
 CANDIABIO SOCIETA' AGRICOLA SEMPLICE		IT	N1
@@ -904,9 +836,9 @@ CANDISPRO CORPORATION		CA	N5
 Candit AB		SE	N1
 קנדיבור בע"מ	CANDIVORE LTD	IL	N1
 C AND JB FARMS LLC		US	N3
-CANDLE ARTISANS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004243220
+CANDLE ARTISANS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004243220	90
 Candle Bright Limited		HK	N1
-CANDLE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000752784
+CANDLE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000752784	90
 CANDLE COVE LIMITED		BS	N1
 Candlelight Christmas Productions Inc.		CA	N5
 Candlelight Cove		US	N3
@@ -919,19 +851,19 @@ CANDLE RIDGE PTY. LTD.		AU	N5
 קנדלר אוברסיז בע"מ	CANDLER OVERSEAS LTD	IL	N1
 CANDLE TRADING S.A.S.		CO	N1
 Candlewood Lansing Venture LLC		US	N3
-CANDLEWOOD LAUNDROMAT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044963625
+CANDLEWOOD LAUNDROMAT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044963625	90
 CANDOCK INC.		CA	N5
 CANDO COMBINED LTD		GB	N5
 CAN-DO DIGITAL MARKETING LTD		GB	N5
 Cando Holdings Ltd		CA	N5
-CAN DO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010970672
+CAN DO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010970672	90
 Cando Media Pty. Ltd.		AU	N5
 Candoo GmbH		CH	N1
 Can Do Packaging Services		US	N3
 C AND O Painting, Inc		US	N3
 CANDO PROJECTS LIMITED		GB	N5
 Cando Rail & Terminals Ltd		CA	N5
-CANDO RAIL & TERMINALS US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071885859
+CANDO RAIL & TERMINALS US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071885859	90
 CANDOR BUILDING CONTRACTING L.L.C		AE	N1
 CANDOR COPRO		FR	N5
 CANDOR DELTA		FR	N5
@@ -957,7 +889,7 @@ C AND R FAB MEDIA PRIVATE LIMITED		IN	N1
 CANDRIAM		FR	N5
 CANDRIAM FRANCE - INVESTORS GROUP		FR	N5
 C AND R LUMBER LLC		US	N3
-C AND R PLATING INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058251984
+C AND R PLATING INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058251984	90
 C and S Company, Inc		US	N3
 C AND S LOGISTICS SOLUTIONS LTD		CA	N5
 Canduct Industries Limited		CA	N5
@@ -984,7 +916,7 @@ CANE AIR INC		US	N3
 Caneast Foods Limited		CA	N5
 Canebrake Vineyards		US	N3
 Cane Creek Healthcare Inc		US	N3
-CANE CREEK QUARRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020840054
+CANE CREEK QUARRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020840054	90
 CANEFIELD LTD		GB	N5
 CANEIAS ANS		NO	N1
 CANEI BUSINESS SOLUTIONS PTY LTD		AU	N5
@@ -1010,7 +942,7 @@ Canephor OÜ	Canephor OU	EE	N1
 LES ENTREPRISES CANEPTA LTÉE	CANEPTA ENTERPRISES LTD.	CA	N5
 CANER DÖKÜM SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 Canerector Inc		CA	N5
-CANE RIVER COMMISSARY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067188652
+CANE RIVER COMMISSARY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067188652	90
 CANES AS		NO	N1
 CANESPA GmbH Systeme gegen Elektrostatik		DE	N1
 Canestra AB		SE	N1
@@ -1037,7 +969,7 @@ CANFER - PEÇAS E ACESSÓRIOS AUTO LDA		PT	N1
 CAN FERRERETA SL		ES	N1
 CANFIELD BAY PTY. LTD.		AU	N5
 Canfield Coating LLC		US	N3
-Canfield Machine & Tool LLC		US	M3	OSHA: 1 final violation, inspection 348844812 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348844812
+Canfield Machine & Tool LLC		US	M3	OSHA: 1 final violation, inspection 348844812 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348844812	90
 CANFIELD PATTERSON SUPER PTY LTD		AU	N5
 Canfield Plumbing & Heating, Inc		US	N3
 Canfield Ranch Holdings, LLC		US	N3
@@ -1047,7 +979,7 @@ Canfina AG		CH	N1
 CANFINANCES		FR	N5
 Canfisco Group		CA	N5
 CAN-FITE BIOPHARMA LTD.		IL	N1
-CANFLEX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072134014
+CANFLEX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072134014	90
 Canfor Corporation		CA	N5
 CANFOREIRA - COMPRA E VENDA DE PROPRIEDADES, S.A.		PT	N1
 Canfor Insurance Ltd.		BB	N1
@@ -1074,7 +1006,7 @@ CANIGOU SOLAR S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 ÇANİ GRUP ULUSLARARASI TAŞIMACILIK SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 Canija ApS		DK	N1
 CANIK EUROPE		FR	N5
-CANIK'S FEED & GROCERY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071824285
+CANIK'S FEED & GROCERY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071824285	90
 Canik USA LLC		US	N3
 CANIL İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 CANIMARA EXPORTS		IN	N1
@@ -1208,23 +1140,23 @@ CANNOBIO 8 S.R.L.		IT	N1
 Cannock Factoring B.V.		NL	N1
 CANNO MOTORS PTY LTD		AU	N5
 CANNON ASSET MANAGERS (PTY) LTD		ZA	N1
-Cannon Automotive Solutions - Bowling Green, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072110014
+Cannon Automotive Solutions - Bowling Green, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072110014	90
 CANNONBALL EXPRESS LINE INC		US	N3
 Cannon Boiler Works Inc		US	N3
 Cannon Building Services, Inc		US	N3
 Cannon Construction, LLC		US	N3
 Cannon Constructors North		US	N3
-Cannon Constructors South		US	M3	OSHA: 1 final violation, penalty $685, inspection 347051575 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347051575
+Cannon Constructors South		US	M3	OSHA: 1 final violation, penalty $685, inspection 347051575 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347051575	85
 CANNON CONTRACTING, INC		US	N3
 CANNON CUSTOMS LLC		US	N3
 CANNONEER group s.r.o.		CZ	N1
 CANNONE INDUSTRIE ALIMENTARI GLI ANTIPASTI S.P.A.		IT	N1
 Cannon Equipment		US	N3
 CANNONE S.R.L.		IT	N1
-Cannon Farms, LLC		US	M3	US Labor Department: child labor penalty USD 54,301 in 1 case(s), 5 minors (2024-05-30)	https://dataportal.dol.gov/
+Cannon Farms, LLC		US	M3	US Labor Department: child labor penalty USD 54,301 in 1 case(s), 5 minors (2024-05-30)	https://dataportal.dol.gov/	95
 Cannon Gasket, Inc		US	N3
-Cannon Industries Inc		US	M3	OSHA: 4 final violations, penalty $10,500, inspection 347745473 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347745473
-Cannon Instrument Company		US	M3	OSHA: 2 final violations, penalty $9,600, inspection 346107022 (2022); OSHA: 3 final violations, penalty $6,250, inspection 346108251 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346108251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346107022
+Cannon Industries Inc		US	M3	OSHA: 4 final violations, penalty $10,500, inspection 347745473 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347745473	90
+Cannon Instrument Company		US	M3	OSHA: 2 final violations, penalty $9,600, inspection 346107022 (2022); OSHA: 3 final violations, penalty $6,250, inspection 346108251 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346108251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346107022	90
 Cannon IV		US	N3
 CANNON LANDFILL, LLC		US	N3
 Cannon Logistics		US	N3
@@ -1232,7 +1164,7 @@ CANNON MANAGEMENT		US	N3
 Cannon-Muskegon Corporation		US	N3
 CANNON STREET JERSEY FABRICS LIMITED		GB	N5
 Cannon Structures, Inc		US	N3
-Cannonsville Lumber Inc		US	M3	OSHA: 2 final violations, penalty $1,844, inspection 347551830 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347551830
+Cannonsville Lumber Inc		US	M3	OSHA: 2 final violations, penalty $1,844, inspection 347551830 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347551830	90
 CANNONTEX S.R.L.		IT	N1
 Cannon Tube Fabrication		US	N3
 Cannon USA Inc		US	N3
@@ -1260,7 +1192,7 @@ Canoe Brook Duncan		US	N3
 CANOE ENERGY LTD.		CA	N5
 Canoe Financial LP		CA	N5
 Canoe Forest Products Ltd		CA	N5
-CANOE ISLAND LODGE LAKE GEORGE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049530496
+CANOE ISLAND LODGE LAKE GEORGE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049530496	90
 CANOE MEZZCO PTY LIMITED		AU	N5
 CANOE MIDCO PTY LIMITED		AU	N5
 CANOE TRADING INC		CA	N5
@@ -1280,13 +1212,13 @@ Canon Austria GmbH		AT	N1
 CANON BRETAGNE		FR	N5
 CANONBURY PRODUCTS LIMITED		GB	N5
 Canon Canada Inc		CA	N5
-CANON CITY MHP COMMUNITIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072128556
+CANON CITY MHP COMMUNITIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072128556	90
 CANON CONCRETE COMPANY		US	N3
 Canon Deutschland GmbH		DE	N1
 CANON ENVIRONMENTAL TECHNOLOGIES INC		US	N3
 Canon Europa N.V.		NL	N1
 CANON EUROPE LIMITED		GB	N5
-Can One USA		US	M3	OSHA: 3 final violations, penalty $8,296, inspection 347613267 (2024); OSHA: 4 final violations, penalty $17,631, inspection 347156325 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071319146|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347613267|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347156325
+Can One USA		US	M3	OSHA: 3 final violations, penalty $8,296, inspection 347613267 (2024); OSHA: 4 final violations, penalty $17,631, inspection 347156325 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071319146|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347613267|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347156325	90
 CANON FRANCE		FR	N5
 CANONICAL GROUP LIMITED		GB	N5
 CANONICAL TRADING LLP		IN	N1
@@ -1310,7 +1242,7 @@ CANON MEXICANA S DE RL DE CV		MX	N1
 Canon Nanotechnologies, Inc		US	N3
 CANON NORGE AS		NO	N1
 CANON PAPER INDUSTRIES PRIVATE LIMITED		IN	N1
-CANON POTATO COMPANY		US	M3	OSHA: 3 final violations, penalty $6,838, inspection 345721583 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009006752|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345721583
+CANON POTATO COMPANY		US	M3	OSHA: 3 final violations, penalty $6,838, inspection 345721583 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009006752|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345721583	85
 Canon Production Printing Germany GmbH & Co. KG.		DE	N1
 CANON RESEARCH CENTRE FRANCE		FR	N5
 Canon (Schweiz) AG		CH	N1
@@ -1318,8 +1250,8 @@ CANON SINGAPORE PTE. LTD.		SG	N1
 Canon Software America		US	N3
 Canon Solutions America		US	N3
 CANON (UK) LIMITED		GB	N5
-Canon USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055471065
-Canon Virginia Incorporated		US	M3	OSHA: 1 final violation, penalty $15,375, inspection 346922503 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346922503
+Canon USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055471065	90
+Canon Virginia Incorporated		US	M3	OSHA: 1 final violation, penalty $15,375, inspection 346922503 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346922503	90
 Canoochee EMC		US	N3
 CANOPEE		FR	N5
 CANOPEE INDUSTRIES		FR	N5
@@ -1339,7 +1271,7 @@ CANOPUS STAR SRL		RO	N1
 Canopy AG		CH	N1
 Canopy B.V.		NL	N1
 Canopy Farm Management		US	N3
-Canopy Foods Inc		US	M3	OSHA: 4 final violations, penalty $20,668, inspection 345746531 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345746531
+Canopy Foods Inc		US	M3	OSHA: 4 final violations, penalty $20,668, inspection 345746531 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345746531	90
 Canopy Group Asia Pte. Ltd.		SG	N1
 CANOPY GROWTH CORPORATION		US	N3
 Canopy Growth Corporation		CA	N5
@@ -1355,7 +1287,7 @@ CANOTEX TEXTIL SL		ES	N1
 Cano Truck Repair, LLC		US	N3
 CANOUAN LTD.		BS	N1
 CA-NOUVELLES EXPERTISES & OPERATIONS		FR	N5
-CANOVA ENTERPRISES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011175469
+CANOVA ENTERPRISES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011175469	90
 CANOVA ESPAÑA PRODUCTOS BIOLOGICOS, S.L.	CANOVA ESPANA PRODUCTOS BIOLOGICOS, S.L.	ES	N1
 CANPACK COLOMBIA S.A.S		CO	N1
 CANPACK Czech s.r.o.		CZ	N1
@@ -1368,7 +1300,7 @@ CAN-PACK Romania S.R.L		RO	N1
 CANPACK SPÓŁKA AKCYJNA	CANPACK SPOLKA AKCYJNA	PL	N1
 CANPACK SPÓŁKA AKCYJNA	CANPACK SPOLKA AKCYJNA	PL	N1
 CANPACK UK LIMITED		GB	N5
-Canpack US LLC		US	M3	Wage and Hour: back wages $50,193; 63 violations, case 1978734 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071949204|https://echo.epa.gov/detailed-facility-report?fid=110071531756|https://dataportal.dol.gov/
+Canpack US LLC		US	M3	Wage and Hour: back wages $50,193; 63 violations, case 1978734 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071949204|https://echo.epa.gov/detailed-facility-report?fid=110071531756|https://dataportal.dol.gov/	90
 CA'N PALMER SL		ES	N1
 Canpar Holdings Ltd		CA	N5
 CANP CONSULTORES SOCIEDAD LIMITADA		ES	N1
@@ -1445,7 +1377,7 @@ CANTARELLA BROS PTY LTD		AU	N5
 CANTARELLA HOLDINGS PTY LTD		AU	N5
 Cantarell OÜ		EE	N1
 CANTARERO COCA, S.L.		ES	N1
-Cantarero Pallets Inc		US	M3	OSHA: 2 final violations, penalty $11,292, inspection 347138786 (2024); OSHA: 2 final violations, penalty $7,000, inspection 347177180 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347138786|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347177180
+Cantarero Pallets Inc		US	M3	OSHA: 2 final violations, penalty $11,292, inspection 347138786 (2024); OSHA: 2 final violations, penalty $7,000, inspection 347177180 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347138786|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347177180	90
 CANTAŞ İÇ VE DIŞ TİCARET SOĞUTMA SİSTEMLERİ SANAYİ ANONİM ŞİRKETİ		TR	N1
 Cantata Management Consultants Limited		IE	N1
 CAN TAUET, S. L.		ES	N1
@@ -1469,17 +1401,17 @@ Cantera ApS		DK	N1
 CANTERA AVILA, SL		ES	N1
 CANTERA BASE 1939 CANARIAS SAD		ES	N1
 CANTERA CANAL D'EN CAPITA SL		ES	N1
-CANTERA CARRAIZO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066909689
-Cantera Concrete Company		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346618762 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346618762
+CANTERA CARRAIZO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066909689	90
+Cantera Concrete Company		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346618762 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346618762	85
 CANTERA FERRAN, S.L.		ES	N1
-CANTERA HR, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071254417
+CANTERA HR, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071254417	90
 CANTERA INFRA TECH PRIVATE LIMITED		IN	N1
 cantera IT-Partner AB		SE	N1
 CANTERA LA CURVA S.L		ES	N1
 CANTERA LAS PILETAS S.L		ES	N1
 CANTERA LA TORRETA SOCIEDAD ANONIMA		ES	N1
 CANTERA LL, LLC		US	N3
-CANTERA ROBLES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067026890
+CANTERA ROBLES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067026890	90
 CANTERA ROCA S.L.		ES	N1
 CANTERAS ALDOYAR S.L.		ES	N1
 CANTERA SALI SL		ES	N1
@@ -1542,7 +1474,7 @@ Canterbury Rehabilitation and Healthcare Center		US	N3
 CANTERBURY RESOURCES LIMITED		AU	N5
 Canterbury Woods		US	N3
 CANTERBY S.A.		UY	N1
-CANTER CONSTRUCTION, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071498032
+CANTER CONSTRUCTION, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071498032	90
 Canterfield of Ocala LLC		US	N3
 キャンターフィッツジェラルド証券株式会社	Canter Fitzgerald Securities	JP	N1
 Canter International Trading Company		SA	N1
@@ -1559,11 +1491,11 @@ Cantesta AB		SE	N1
 CAN'T EVEN PTY LTD		AU	N5
 CANTEX DISTRIBUTION INC.		CA	N5
 CanTex Feeders LP		US	N3
-CANTEX INC		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347673014 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347673014
+CANTEX INC		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347673014 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347673014	90
 Cantex Mine Development Corp.		CA	N5
 CANTHARUS INC.		MY	N1
 CANTHO		FR	N5
-C. Anthony Painting, Inc		US	M3	OSHA: 4 final violations, penalty $4,086, inspection 348451709 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348451709
+C. Anthony Painting, Inc		US	M3	OSHA: 4 final violations, penalty $4,086, inspection 348451709 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348451709	90
 CANTHYSSE		FR	N5
 CANTIA SA DE CV		MX	N1
 CANTIE PROCESS INDUSTRIELS SAS		FR	N5
@@ -1803,7 +1735,7 @@ Cantiro Owl's Nest LP		CA	N5
 Cantiro Pioneer Wellness Centre Ltd		CA	N5
 CANTIS GRUP SRL		RO	N1
 CANTIUM BUSINESS SOLUTIONS LIMITED		GB	N5
-CANTIUM, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070099020
+CANTIUM, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070099020	90
 CANTO BERENGUER SL		ES	N1
 CANTOCAR ZAMORANA SOCIEDAD LIMITADA		ES	N1
 CANTO DEL JABLE SOCIEDAD LIMITADA		ES	N1
@@ -1811,10 +1743,10 @@ Canto Merlié B.V.		NL	N1
 CANTONA AS		NO	N1
 Cantona Group A/S		DK	N1
 CANTON AS		NO	N1
-CANTON CONSTRUCTION & REMODELING, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071537778
-CANTON CROP SERVICE, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110067098241
+CANTON CONSTRUCTION & REMODELING, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071537778	90
+CANTON CROP SERVICE, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110067098241	90
 Canton Distributors CML		US	N3
-Canton Drop Forge		US	M3	OSHA: 1 final violation, penalty $10,427, inspection 348358896 (2025); OSHA: 2 final violations, penalty $7,831, inspection 345965388 (2022); OSHA: 9 final violations, penalty $44,664, inspection 348055302 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348358896|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348055302|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345965388
+Canton Drop Forge		US	M3	OSHA: 1 final violation, penalty $10,427, inspection 348358896 (2025); OSHA: 2 final violations, penalty $7,831, inspection 345965388 (2022); OSHA: 9 final violations, penalty $44,664, inspection 348055302 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348358896|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348055302|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345965388	85
 Canton East Market Inc		US	N3
 Canton Elektronik GmbH + Co. KG		DE	N1
 CANTONET PORCHE SL		ES	N1
@@ -1834,11 +1766,11 @@ Canton Port Services, LLC		US	N3
 Canton Port Services of California, LLC		US	N3
 CANTON RE 2 PTE. LTD.		SG	N1
 CANTON REFINING LOGISTICS, LLC		US	N3
-CANTON RENEWABLES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055448993
+CANTON RENEWABLES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055448993	90
 Canton Senior Housing OPCO, KP6, LLC		US	N3
 Canton Senior Living		US	N3
-Canton Stark County Sewer Cleaning INC		US	M3	OSHA: 1 final violation, penalty $3,405, inspection 348666397 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348666397
-Canton Wood Products Company, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031145197
+Canton Stark County Sewer Cleaning INC		US	M3	OSHA: 1 final violation, penalty $3,405, inspection 348666397 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348666397	90
+Canton Wood Products Company, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031145197	90
 CANTOR FINANCIAL GROUP LTD.		BS	N1
 CANTOR FITZGERALD CANADA CORPORATION		CA	N5
 CANTOR FITZGERALD EUROPE		GB	N5
@@ -1905,7 +1837,7 @@ CanWel Building Materials Ltd		CA	N5
 CanWel Fibre Corp		CA	N5
 CANWELL COMMERCE PTE. LTD.		SG	N1
 Can-West Corporate Air Charters Ltd		CA	N5
-Canworks Inc		US	M3	OSHA: 1 final violation, penalty $2,979, inspection 347943805 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347943805
+Canworks Inc		US	M3	OSHA: 1 final violation, penalty $2,979, inspection 347943805 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347943805	90
 Canworld Foods Ltd.		CA	N5
 CANXCHANGE LTD		GB	N5
 CAN XIOL S.L.		ES	N1
@@ -1929,7 +1861,7 @@ Canyon Construction Co		US	N3
 Canyon Construction Company		US	N3
 Canyon Construction & Restoration		US	N3
 Canyon Contracting, Inc		US	N3
-Canyon Creek Cabinet Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490200
+Canyon Creek Cabinet Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490200	90
 Canyon Creek Kitchen & Bath, Inc		US	N3
 CANYON CREEK MANAGEMENT INC.		CA	N5
 Canyon Creek Memory Care		US	N3
@@ -1937,34 +1869,34 @@ Canyon Creek Post Acute		US	N3
 CANYON CROSSING LLC		US	N3
 CANYON FINANCE INC.		SG	N1
 Canyon Finance Ireland Limited		IE	N1
-CANYON FUEL CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009769116
+CANYON FUEL CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009769116	90
 Canyon Hills Animal Hospital & Specialty Center		US	N3
 كانيون الأسم انترناشونال - م.م.ح التجاري	CANYON INTERNATIONAL F.Z.E	AE	N1
-CANYON LAKE SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051637724
+CANYON LAKE SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051637724	90
 Canyonlands Services B.V.		NL	N1
-CANYON LUMBER CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015425690
+CANYON LUMBER CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015425690	90
 CANYON LUMBER COMPANY LTD.		CA	N5
 Canyon Plumbing LLC		US	N3
 CANYON RESOURCES LIMITED		AU	N5
 CANYON RIGGING INC.		CA	N5
 Canyon Rim Assisted Living		US	N3
 Canyon River Electric		US	N3
-Canyon Rock Co., Inc		US	M3	OSHA: 2 final violations, penalty $15,125, inspection 347097982 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002437051|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347097982
+Canyon Rock Co., Inc		US	M3	OSHA: 2 final violations, penalty $15,125, inspection 347097982 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002437051|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347097982	90
 Canyon Springs Enterprises		US	N3
 Canyon Springs Post Acute Care		US	N3
 Canyon State Electric Inc		US	N3
 Canyon State Enterprises, LLC		US	N3
-CANYON STATE OIL CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003002376
+CANYON STATE OIL CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003002376	90
 Canyon Steel Fabricators, Inc		US	N3
 CANYON STONE CANADA INC.		CA	N5
 Canyon Trail Logistics inc		US	N3
 Canyon Transitional Rehab Center		US	N3
 Canyon Valley Memory Care		US	N3
 Canyon View Care Center LLC		US	N3
-CANYON VILLAGE WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012823463
+CANYON VILLAGE WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012823463	90
 Canyon Vista Recovery Center		US	N3
 Canyon West of Cascadia, LLC		US	N3
-CANYON WEST RV PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051020630
+CANYON WEST RV PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051020630	90
 Canyon Winds Senior Living		US	N3
 Can You Dig It AB		SE	N1
 CANZIAN S.R.L. COSTRUZIONI MECCANICHE		IT	N1
@@ -2010,7 +1942,7 @@ Capacitar Oy		FI	N1
 CAPACITES		FR	N5
 CAPACITOR TECHNOLOGIES PTY LTD		AU	N5
 Capacity Group ApS		DK	N1
-Capacity LLC		US	M3	OSHA: 1 final violation, penalty $4,667, inspection 347193930 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347193930
+Capacity LLC		US	M3	OSHA: 1 final violation, penalty $4,667, inspection 347193930 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347193930	90
 CAPACITY LOGISTICS S.L.		ES	N1
 Capacity Management International Consulting Sweden AB		SE	N1
 CapacityMidwest LLC		US	N3
@@ -2051,7 +1983,7 @@ C & A PARTNERSHIP LTD		GB	N5
 CAPA -S.R.L.		IT	N1
 "CAPASSI MECCANICA INDUSTRIALE S.R.L."		IT	N1
 CAP & Associates		US	N3
-Capasso Enterprises, Inc		US	M3	OSHA: 1 final violation, penalty $100, inspection 347859746 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347859746
+Capasso Enterprises, Inc		US	M3	OSHA: 1 final violation, penalty $100, inspection 347859746 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347859746	90
 CAPASSO METALLI S.A.S. DI FRAIEGARI ALESSANDRO & C.		IT	N1
 Capasso Restoration, Inc		US	N3
 CAPAST CONSULTING		FR	N5
@@ -2061,7 +1993,7 @@ CAP ATLANTIC		FR	N5
 CAPATO ANGELINO MARIO BRUNO E FIGLI SOCIETA' AGRICOLA S.S.		IT	N1
 CAPAUTO PTY LTD		AU	N5
 CAPA WOOD INDUSTRY S.L.		ES	N1
-Capay Farms		US	M3	OSHA: 1 final violation, penalty $205, inspection 348135906 (2025); OSHA: 1 final violation, penalty $935, inspection 349003046 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349003046|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348135906
+Capay Farms		US	M3	OSHA: 1 final violation, penalty $205, inspection 348135906 (2025); OSHA: 1 final violation, penalty $935, inspection 349003046 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349003046|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348135906	85
 CAPAZ INDUSTRIES PRIVATE LIMITED		IN	N1
 CAPAZ WORKFORCE		US	N3
 Cap Barbell		US	N3
@@ -2083,13 +2015,13 @@ CAPCHEM ELECTRICALS LIMITED		IN	N1
 CAPCITY EXPORT INC.		CA	N5
 CapCo ApS		DK	N1
 Capco Contractors, Inc		US	N3
-CAPCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001728275
+CAPCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001728275	90
 CAPCO INDUSTRIES PRIVATE LIMITED		IN	N1
 株式会社カプコン	Capcom Co., Ltd.	JP	N1
 CAP COMPETENCES - ACTIVATEUR DE TALENTS		FR	N5
 CAP CONSEILS		FR	N5
 CAP CONSEILS OCEAN INDIEN		RE	N1
-Capco Steel Erection Company		US	M3	OSHA: 4 final violations, penalty $2,242, inspection 347548554 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347548554
+Capco Steel Erection Company		US	M3	OSHA: 4 final violations, penalty $2,242, inspection 347548554 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347548554	90
 Capco Steel, Inc		US	N3
 CAPC - SICAFI, S.A.		PT	N1
 Cap D'Arno B.V.		NL	N1
@@ -2144,8 +2076,8 @@ CAPE FISH SALES AS		NO	N1
 CAPE FLATTERY SILICA MINES PTY LTD		AU	N5
 CAPE FLOUR MILLS PRIVATE LIMITED		IN	N1
 Capefox		US	N3
-CAPE GEORGE COLONY CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015484055
-Cape Girardeau Community Sheltered Workshop, Inc		US	M3	Wage and Hour: back wages $3,107; 3 violations, case 1957266 (2022)	https://dataportal.dol.gov/
+CAPE GEORGE COLONY CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015484055	90
+Cape Girardeau Community Sheltered Workshop, Inc		US	M3	Wage and Hour: back wages $3,107; 3 violations, case 1957266 (2022)	https://dataportal.dol.gov/	85
 Cape GmbH		DE	N1
 CAPEGRAPH LIMITED		GB	N5
 Cape Hatteras Electric Cooperative		US	N3
@@ -2195,7 +2127,7 @@ CAPEL VINOS S.A.		ES	N1
 CAPE MARITIME CORPORATION S.A.		LR	N1
 Capemaster Group Ltd		BZ	N1
 Cape May Brewing Company		US	N3
-Cape May Foods, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211696
+Cape May Foods, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211696	90
 Cape May Wicker		US	N3
 CAP EMPLOI LILLE METROPOLE DOUAISIS		FR	N5
 CAPEM SA		CH	N1
@@ -2222,7 +2154,7 @@ Cape Solutions Oy		FI	N1
 Capesox AB		SE	N1
 Capespan North America Inc.		CA	N5
 Capesso Aktiebolag		SE	N1
-CAPE ST. MARY'S MARINA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019887602
+CAPE ST. MARY'S MARINA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019887602	90
 CAPESTONE ORNAMENTS MANUFACTURERS LLP		IN	N1
 CAPE TRADING LLP		IN	N1
 CAPETTA GROUP S.R.L.		IT	N1
@@ -2230,7 +2162,7 @@ CAPETTA I.VI.P. S.P.A. - INDUSTRIA VINICOLA PIEMONTESE		IT	N1
 CAP EVENEMENTS		FR	N5
 Cape Warehouse Inc		US	N3
 Capewater C.V.		NL	N1
-Capeway Roofing Systems, Inc		US	M3	OSHA: 1 final violation, penalty $3,549, inspection 347615692 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347615692
+Capeway Roofing Systems, Inc		US	M3	OSHA: 1 final violation, penalty $3,549, inspection 347615692 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347615692	90
 Capewell Aerial Systems LLC		US	N3
 CAPEWELL COMPONENTS/ RIPLEY CO		US	N3
 CAPE WEST INTERNATIONAL AS		NO	N1
@@ -2300,7 +2232,7 @@ CAP GLOBAL LIMITED		GI	N1
 C.A.P. GmbH		AT	N1
 CAP GmbH		DE	N1
 CAP GRAND LARGE		FR	N5
-Cap Group LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071655051
+Cap Group LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071655051	90
 CAP-Group Oy		FI	N1
 CapHan Oy		FI	N1
 CA. Pharma, Inc.		BZ	N1
@@ -2384,7 +2316,7 @@ Capital Arborists, Inc		US	N3
 CAPITAL ARCHES GROUP LIMITED		GB	N5
 Capital Area Auto Accessory		US	N3
 Capital Area Transportation Authority		US	N3
-CAPITAL ASPHALT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071064696
+CAPITAL ASPHALT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071064696	90
 Capital Automotive Group Inc		CA	N5
 CAPITAL BANKING SOLUTIONS		FR	N5
 Capital Bedding, Inc		US	N3
@@ -2406,7 +2338,7 @@ Capital Cities Leasing Company		US	N3
 CAPITAL CITY AMBULANCE OF GEORGIA LTD		US	N3
 Capital City Auto Auction InC		US	N3
 Capital City Beverages		US	N3
-Capital City Construction, Inc		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 347571317 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347571317
+Capital City Construction, Inc		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 347571317 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347571317	90
 Capital City Drywall Inc		US	N3
 CAPITAL CITY DUMPSITE LLC		US	N3
 Capital City Electric		US	N3
@@ -2442,7 +2374,7 @@ CAPITAL & COUNTIES CGP		GB	N5
 Capital & Counties CGP (LP011496)		GB	N5
 Capital Couriers, Inc		US	N3
 Capital Distributing LLC		US	N3
-CAPITAL DISTRICT BATCHING CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030897607
+CAPITAL DISTRICT BATCHING CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030897607	90
 CAPITALEAD PTE. LTD.		SG	N1
 Capital Electric Inc		US	N3
 Capital Electric Line Builders		US	N3
@@ -2466,10 +2398,10 @@ CAPITAL FUND MANAGEMENT		FR	N5
 Capital GMC Buick Inc. (Edmonton) 102150880 SK Ltd. (o/a Mercedes-Benz Regina) 102150879 SK Ltd. (o/a Crestview Chrysler) Capital GMC Buick Cadillac Ltd. (Regina) Capital Ford Lincoln Inc. (Regina) Capital Automotive Group US Inc. (CDN Co.)		CA	N5
 Capitalgo Limited		GI	N1
 Capitalgrade OÜ		EE	N1
-Capital Granite		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 345782957 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071321659|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345782957
+Capital Granite		US	M3	OSHA: 1 final violation, penalty $1,750, inspection 345782957 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071321659|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345782957	90
 CAPITAL GRANITE & MARBLE, INC		US	N3
 CAPITAL (HAIR AND BEAUTY) LIMITED		GB	N5
-Capital Hardware Supply, LLC		US	M3	OSHA: 2 final violations, penalty $9,680, inspection 347275133 (2024); OSHA: 3 final violations, penalty $15,938, inspection 346906118 (2023); OSHA: 5 final violations, penalty $12,639, inspection 347930778 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930778|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347275133|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346906118
+Capital Hardware Supply, LLC		US	M3	OSHA: 2 final violations, penalty $9,680, inspection 347275133 (2024); OSHA: 3 final violations, penalty $15,938, inspection 346906118 (2023); OSHA: 5 final violations, penalty $12,639, inspection 347930778 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930778|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347275133|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346906118	85
 Capital Health Holdings Inc		CA	N5
 CAPITAL HEALTH MEDICAL CENTER HOPEWELL		US	N3
 Capital Health Partners Inc		CA	N5
@@ -2511,19 +2443,19 @@ Capitalize GmbH		DE	N1
 CAPITAL LEASE AVIATION LIMITED		GB	N5
 Capitall GmbH		CH	N1
 Capital Logistics, LLC		US	N3
-Capital Lumber		US	M3	OSHA: 3 final violations, penalty $17,825, inspection 347986747 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347986747
+Capital Lumber		US	M3	OSHA: 3 final violations, penalty $17,825, inspection 347986747 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347986747	90
 Capital Machine Technologies, LLC		US	N3
 Capital Manor		US	N3
-CAPITAL MARINE GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070862427
+CAPITAL MARINE GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070862427	90
 CAPITAL MATERIALS, LLC		US	N3
 CAPITAL MECHANICAL, LLC		US	N3
-Capital Motor Lines Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006791310
+Capital Motor Lines Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006791310	90
 Capital Motors LP		CA	N5
 Capital Newspapers, Division, The Hearst Corporation		US	N3
 Capital Oaks Nursing and Rehabilitation Center, LLC		US	N3
-CAPITAL OIL & GAS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007025888
+CAPITAL OIL & GAS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007025888	90
 CapitalOne a.d. Beograd		RS	N1
-CAPITAL ONE AUTO DISMANTLERNA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065851037
+CAPITAL ONE AUTO DISMANTLERNA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065851037	90
 CAPITAL ONE (EUROPE) PLC		GB	N5
 CAPITAL ONE SERVICES INC		US	N3
 CAPITAL ONE SERVICES INCORPORATED		US	N3
@@ -2532,7 +2464,7 @@ CAPITAL OUTSOURCING GROUP LIMITED		GB	N5
 Capital Pacific Advisory		US	N3
 Capital Paving. LLC		US	N3
 Capital Pest Services		US	N3
-CAPITAL PLAZA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051881139
+CAPITAL PLAZA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051881139	90
 Capitalpoint OÜ	Capitalpoint OU	EE	N1
 Capital Post Acute LLC		US	N3
 Capital Power		US	N3
@@ -2558,11 +2490,11 @@ Capital Printing Corporation		US	N3
 Capital Provisions LAX LLC		US	N3
 Capital Pump & Equipment LLC		US	N3
 CAPITALPY SDN. BHD.		MY	N1
-CAPITAL QUARRIES CO., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072348095
+CAPITAL QUARRIES CO., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072348095	90
 CAPITAL RADIOLOGY PTY LTD		AU	N5
 Capital Railroad Contracting, Inc		US	N3
 Capital Ready Mix Concrete, LLC		US	N3
-CAPITAL RECYCLING INC		US	M3	OSHA: 2 final violations, inspection 347862526 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017860689|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347862526
+CAPITAL RECYCLING INC		US	M3	OSHA: 2 final violations, inspection 347862526 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017860689|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347862526	90
 CAPITAL & REGIONAL EARNINGS LIMITED		GB	N5
 Capital régional et coopératif Desjardins	DESJARDINS REGIONAL AND COOPERATIVE CAPITAL	CA	N5
 CAPITAL & REGIONAL HOLDINGS LIMITED		GB	N5
@@ -2576,22 +2508,22 @@ Capital Region Health Care		US	N3
 Capital Region Medical Center		US	N3
 Capital Region Orthopaedics (The Bone and Joint Center)		US	N3
 Capital Repair and Maintenance		US	N3
-Capital Resin Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071423998|https://echo.epa.gov/detailed-facility-report?fid=110000382309
+Capital Resin Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071423998|https://echo.epa.gov/detailed-facility-report?fid=110000382309	90
 Capital Restoration, LLC		US	N3
 Capital Reyes Distributing LLC		US	N3
 Capital Rock		US	N3
 Capital Rubber & Gasket		US	N3
 Capital Sales Company		US	N3
-CAPITAL SAND COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064202198
+CAPITAL SAND COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064202198	90
 CAPITAL SAND COMPANY, INC		US	N3
-CAPITAL SAND PROPPANTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056411253|https://echo.epa.gov/detailed-facility-report?fid=110070529280
+CAPITAL SAND PROPPANTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056411253|https://echo.epa.gov/detailed-facility-report?fid=110070529280	90
 Capital Sanitary Supply		US	N3
 Capital Scrap Metals, Inc		US	N3
 CAPITAL SECURITE		FR	N5
 CAPITALSEED LTD		GB	N5
 Capital Shipping LLC		US	N3
 Capitalside OÜ		EE	N1
-Capital Signs & Awnings, LLC		US	M3	OSHA: 2 final violations, penalty $14,063, inspection 346238371 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346238371
+Capital Signs & Awnings, LLC		US	M3	OSHA: 2 final violations, penalty $14,063, inspection 346238371 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346238371	90
 CAPITAL SMART GROUP HOLDINGS PTY LTD		AU	N5
 CAPITAL S.M.A.R.T. REPAIRS AUSTRALIA PTY LTD		AU	N5
 Capital Sports & Entertainment Inc		CA	N5
@@ -2611,16 +2543,16 @@ CAPITALTECH FINANCIAL SAPI DE CV SOFOM ENR		MX	N1
 Capital Technologies LLC		US	N3
 Capital Technologies, LLC		US	N3
 Capital Telecom Services		US	N3
-Capital Tire, Inc		US	M3	OSHA: 1 final violation, penalty $7,032, inspection 346415300 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346415300
+Capital Tire, Inc		US	M3	OSHA: 1 final violation, penalty $7,032, inspection 346415300 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346415300	90
 Capital Traiteur Gatineau Inc		CA	N5
 Capital Traiteur Montreal Inc		CA	N5
 Capital Trucking, LLC		US	N3
 CapitalTrust KG		DE	N1
 Capital USA		US	N3
 Capital Vacations Employee Group LLC		US	N3
-CAPITAL VENEER WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037241151
+CAPITAL VENEER WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037241151	90
 CAPITALVISION MARKETS S.R.L.		RO	N1
-CAPITAL WAREHOUSE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069593531
+CAPITAL WAREHOUSE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069593531	90
 Capitalware Inc.		CA	N5
 Capital well services		US	N3
 CapitalWizard Zrt.		HU	N1
@@ -2685,14 +2617,14 @@ Capitol Care, Inc		US	N3
 CAPITOL CHILLED FOODS (AUSTRALIA) PTY. LIMITED		AU	N5
 CAPITOL CITY BODY WORKS		US	N3
 Capitol City Electric		US	N3
-CAPITOL CITY PRODUCE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070001486
+CAPITOL CITY PRODUCE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070001486	90
 Capitol City Trailers, Inc		US	N3
 Capitol Commercial Glazing, LLC		US	N3
 Capitol Construction of the Carolina's, LLC		US	N3
 Capitol Construction Services, Inc		US	N3
 Capitol Construction Solutions, Inc		US	N3
-CAPITOL DEVELOPMENT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071348426
-Capitol Distributing		US	M3	OSHA: 1 final violation, inspection 348539792 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348539792
+CAPITOL DEVELOPMENT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071348426	90
+Capitol Distributing		US	M3	OSHA: 1 final violation, inspection 348539792 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348539792	90
 CAPITOL DISTRIBUTION COMPANY LLC		US	N3
 Capitol Door & Hardware Co., Inc		US	N3
 Capitol Drywall, LLC		US	N3
@@ -2702,16 +2634,16 @@ Capitol Electric Co., Inc		US	N3
 Capitol Engineering Co		US	N3
 Capitol Exhibit Services, Inc		US	N3
 Capitol Farms, Inc		US	N3
-Capitol Finishes, Inc		US	M3	OSHA: 4 final violations, penalty $4,467, inspection 345722854 (2022); OSHA: 5 final violations, penalty $8,692, inspection 345753701 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345753701|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345722854
+Capitol Finishes, Inc		US	M3	OSHA: 4 final violations, penalty $4,467, inspection 345722854 (2022); OSHA: 5 final violations, penalty $8,692, inspection 345753701 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345753701|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345722854	90
 CAPITOL FLOOR INDUSTRIES NV		BE	N1
 Capitol Food Co		US	N3
 Capitol Foods LLC		US	N3
 CAPITOL FORD		US	N3
-CAPITOL GRANITE LLC		US	M3	OSHA: 4 final violations, penalty $420, inspection 347130023 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347130023
+CAPITOL GRANITE LLC		US	M3	OSHA: 4 final violations, penalty $420, inspection 347130023 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347130023	90
 Capitol Hardware Company, Inc		US	N3
 Capitol Health Limited		AU	N5
 Capitol Heating & Air Conditioning, Inc		US	N3
-CAPITOL HEIGHTS SCRAP METAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071817498
+CAPITOL HEIGHTS SCRAP METAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071817498	90
 Capitol Helicopters Inc		US	N3
 Capitol Hill Healthcare		US	N3
 Capitol Hill Nursing Center, LLC		US	N3
@@ -2730,7 +2662,7 @@ CAPITOL MACHINE TOOLS PRIVATE LIMITED		IN	N1
 Capitol Materials Incorporated		US	N3
 Capitol Mechanical, Inc		US	N3
 Capitol Operator LLC		US	N3
-CAPITOL PAINT MANUFACTURING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004745713
+CAPITOL PAINT MANUFACTURING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004745713	90
 Capitol Pool Service, Inc		US	N3
 Capitol Projects, Inc		US	N3
 Capitol Ready Mix, Inc		US	N3
@@ -2741,18 +2673,18 @@ Capitol Roofing Solutions LLC		US	N3
 Capitol Sand & Gravel		US	N3
 Capitol Scientific, Inc		US	N3
 CAPITOL SECURITIES PTY LIMITED		AU	N5
-CAPITOL SHINE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005286788
+CAPITOL SHINE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005286788	90
 Capitol Square Hotel LLC		US	N3
 CAPITOL STAFFING LLC		US	N3
 Capitol Steel Corporation		CA	N5
-Capitol Steel Fabricators, Inc		US	M3	OSHA: 1 final violation, penalty $14,400, inspection 346479942 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346479942
+Capitol Steel Fabricators, Inc		US	M3	OSHA: 1 final violation, penalty $14,400, inspection 346479942 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346479942	90
 Capitol Tool & Machine Acquisition LLC		US	N3
 CAPITOL TRADING L.P.		GB	N5
-Capitol Tunneling		US	M3	OSHA: 3 final violations, penalty $12,500, inspection 346368756 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346368756
+Capitol Tunneling		US	M3	OSHA: 3 final violations, penalty $12,500, inspection 346368756 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346368756	85
 Capitol Underground, Inc		US	N3
 Capitol Vacuum		US	N3
-Capitol Valley Electric LLC		US	M3	OSHA: 2 final violations, penalty $5,850, inspection 347051047 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347051047
-CAPITOL WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013073404
+Capitol Valley Electric LLC		US	M3	OSHA: 2 final violations, penalty $5,850, inspection 347051047 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347051047	85
+CAPITOL WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013073404	90
 CAPITOL WHOLESALE FENCE COMPANY, INC		US	N3
 Capitol Wholesale/Fencing Supply Group		US	N3
 Capitol Woodworks LLC		US	N3
@@ -2839,7 +2771,7 @@ CAPORALPLANT SOCIETA' SEMPLICE AGRICOLA		IT	N1
 Caporaso AG		CH	N1
 Caporex Oy		FI	N1
 CAPORN FOUNDATIONS PTY LTD		AU	N5
-CA PORTLAND CEMENT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017431233
+CA PORTLAND CEMENT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017431233	90
 CAPOTERRA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CAPOTERRA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 CAPOTERRA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CAPOTERRA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 CAP OU PAS CAP		FR	N5
@@ -2864,7 +2796,7 @@ CAPPELLE OPTICIEN		BE	N1
 CAPPELLI BRUCE S.R.L.		IT	N1
 CAPPELLI IDENTITY DESIGN S.R.L. UNIPERSONALE		IT	N1
 Cappellini SA		CH	N1
-Cappelli Property Services, LLC		US	M3	OSHA: 3 final violations, penalty $12,745, inspection 348610122 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348610122
+Cappelli Property Services, LLC		US	M3	OSHA: 3 final violations, penalty $12,745, inspection 348610122 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348610122	90
 CAPPELLO ENERGY S.R.L.		IT	N1
 CAPPELLO MOBILI S.R.L.		IT	N1
 CAPPES AS		NO	N1
@@ -2878,7 +2810,7 @@ CAPP Management LLC		US	N3
 Cappo Management LII LLC		US	N3
 Cappo Management LXII LLC		US	N3
 Cappo Management XL VII LLC		US	N3
-CAPPO MANAGEMENT XXX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020576278
+CAPPO MANAGEMENT XXX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020576278	90
 CAP PREVENTION		FR	N5
 CAP PREVOYANCE		FR	N5
 CAP PRODUCTS AUSTRALIA PTY LTD		AU	N5
@@ -2886,13 +2818,13 @@ CAPPS -CAPCO CONSTRUCTION INC		US	N3
 Capps Construction & Plumbing, Inc		US	N3
 Capps Land Management & Materials		US	N3
 Capps Manufacturing		US	N3
-Capps Plumbing and Sewer, Inc		US	M3	OSHA: 2 final violations, penalty $46,001, inspection 345807275 (2022); OSHA: 2 final violations, penalty $7,976, inspection 346295934 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346295934|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345807275
-Capps Shoe Company		US	M3	OSHA: 5 final violations, penalty $19,015, inspection 348976812 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348976812
+Capps Plumbing and Sewer, Inc		US	M3	OSHA: 2 final violations, penalty $46,001, inspection 345807275 (2022); OSHA: 2 final violations, penalty $7,976, inspection 346295934 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346295934|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345807275	90
+Capps Shoe Company		US	M3	OSHA: 5 final violations, penalty $19,015, inspection 348976812 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348976812	85
 CAPPS TAVERN INC		US	N3
 CAPPWORLD ApS		DK	N1
 Cappy AB		SE	N1
-Cappy Heating and Air Conditioning, Inc		US	M3	OSHA: 2 final violations, inspection 346723570 (2023); OSHA: 4 final violations, penalty $300, inspection 346721707 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346721707|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346723570
-Cappy Inc		US	M3	OSHA: 4 final violations, inspection 346281330 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346281330
+Cappy Heating and Air Conditioning, Inc		US	M3	OSHA: 2 final violations, inspection 346723570 (2023); OSHA: 4 final violations, penalty $300, inspection 346721707 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346721707|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346723570	85
+Cappy Inc		US	M3	OSHA: 4 final violations, inspection 346281330 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346281330	90
 capQon AG		CH	N1
 CAPQUARTZ		FR	N5
 CAPQUEST DEBT RECOVERY LIMITED		GB	N5
@@ -2913,11 +2845,11 @@ Caprera AG		CH	N1
 Caprera Korlátolt Felelősségű Társaság	Caprera Korlatolt Felelossegu Tarsasag	HU	N1
 CAPRET (SG) PTE. LTD.		SG	N1
 Capretto LLC		US	N3
-Capriati Construction Corp		US	M3	OSHA: 1 final violation, penalty $7,052, inspection 347228884 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347228884
+Capriati Construction Corp		US	M3	OSHA: 1 final violation, penalty $7,052, inspection 347228884 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347228884	85
 CAPRICA ASSOCIATES LTD		GB	N5
 Caprica Consulting Korlátolt Felelősségű Társaság	Caprica Consulting Korlatolt Felelossegu Tarsasag	HU	N1
 CAPRICA LIMITED		GI	N1
-CAPRICE ENGINEERING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064946135
+CAPRICE ENGINEERING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064946135	90
 CAPRICES		BE	N1
 CAPRICES DE FEMME		FR	N5
 CAPRICHO TEXTIL S.L.		ES	N1
@@ -2985,12 +2917,12 @@ CAP ROCAT HOTEL SL		ES	N1
 CAPROCK AS		NO	N1
 Caprock Brick, LLC		US	N3
 Caprock Gin Inc		US	N3
-Caprock Home Health Services, Inc		US	M3	Wage and Hour: back wages $1,268; 15 violations, case 1993632 (2024)	https://dataportal.dol.gov/
+Caprock Home Health Services, Inc		US	M3	Wage and Hour: back wages $1,268; 15 violations, case 1993632 (2024)	https://dataportal.dol.gov/	90
 CAPROCK INFRASTRUCTURE LP		CA	N5
 Caprock Metal Works Inc		US	N3
 CAPROCK MINING CORP.		CA	N5
 CAPROCK PTY LIMITED		AU	N5
-CAPROCK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016809827
+CAPROCK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016809827	90
 Caproens Fruit		BE	N1
 Cap Roig B.V.		NL	N1
 CAPRON GROUP INC.		CA	N5
@@ -3009,7 +2941,7 @@ CAPSBURY LIMITED		GB	N5
 CapsCanada® Corporation		CA	N5
 CAP SCIENCES CCSTI BORDEAUX - NOUVELLE AQUITAINE		FR	N5
 Caps & Closures Pty. Ltd.		AU	N5
-CAPSCO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000354214
+CAPSCO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000354214	90
 CAPS CUIDADORES SOCIEDAD LIMITADA		ES	N1
 CAP SEAFOODS PRIVATE LIMITED		IN	N1
 CAP SEALING PRODUCTS S.L.		ES	N1
@@ -3076,7 +3008,7 @@ CAPSTONE INFRASTRUCTURE CORPORATION		CA	N5
 Capstone LLC		US	N3
 Capstone LLC		US	N3
 Capstone Logistic Services Canada Inc		CA	N5
-CAPSTONE LOGISTICS, LLC		US	M3	OSHA: 1 final violation, penalty $260, inspection 346947005 (2023); OSHA: 1 final violation, penalty $450, inspection 345714299 (2022); OSHA: 1 final violation, penalty $550, inspection 346430903 (2023); OSHA: 2 final violations, penalty $850, inspection 346209778 (2022); OSHA: 3 final violations, penalty $5,500, inspection 348592924 (2026); Wage and Hour: back wages $36,392; 114 violations, case 1957100 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348592924|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346947005|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346430903
+CAPSTONE LOGISTICS, LLC		US	M3	OSHA: 1 final violation, penalty $260, inspection 346947005 (2023); OSHA: 1 final violation, penalty $450, inspection 345714299 (2022); OSHA: 1 final violation, penalty $550, inspection 346430903 (2023); OSHA: 2 final violations, penalty $850, inspection 346209778 (2022); OSHA: 3 final violations, penalty $5,500, inspection 348592924 (2026); Wage and Hour: back wages $36,392; 114 violations, case 1957100 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348592924|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346947005|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346430903	85
 Capstone Mechanical		US	N3
 Capstone Mining Corp		CA	N5
 Capstone Partners		BE	N1
@@ -3131,10 +3063,10 @@ Captain Green Pty Ltd		AU	N5
 Captain Haskell OÜ		EE	N1
 CAPTAIN INDUSTRIES		IN	N1
 CAPTAIN JORG'S SUPER PTY LTD		AU	N5
-CAPTAIN KENS FOODS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003728707
+CAPTAIN KENS FOODS		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003728707	90
 Captain Lawrence Brewing LLC		US	N3
 CAPTAIN LITTLE SEAFOOD LTD.		CA	N5
-Captain Marden's Seafoods		US	M3	OSHA: 5 final violations, penalty $8,875, inspection 347533952 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347533952
+Captain Marden's Seafoods		US	M3	OSHA: 5 final violations, penalty $8,875, inspection 347533952 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347533952	85
 CAPTAIN PIERRE LIMITED		GI	N1
 Captain Power, LLC		US	N3
 CAPTAIN RAMESH RICE MILLS PRIVATE LIMITED		IN	N1
@@ -3153,7 +3085,7 @@ CAPTECH AB		SE	N1
 Captech Logistics LLC		US	N3
 Captee Oy		FI	N1
 Captegma GmbH		DE	N1
-Captek Softgel International		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055704894
+Captek Softgel International		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055704894	90
 CAP TELECOM		FR	N5
 CAPTEN		FR	N5
 CAPTEN CONSULTING LTD		GB	N5
@@ -3172,19 +3104,19 @@ Captiva Containers		US	N3
 Captiva Solutions GmbH		AT	N1
 CAPTIVATE AV PTY LTD		AU	N5
 Captivate, Inc		US	N3
-CAPTIVEAIRE SYSTEMS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110009363982
+CAPTIVEAIRE SYSTEMS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110009363982	90
 CAPTIVE COMMERCE PVT LTD		IN	N1
 Captive Fastener Corporation		US	N3
 Captive Mind AB		SE	N1
 Captivo AB		SE	N1
-CAPT. JOSEPH J. OCONNELL CO. INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064870965
+CAPT. JOSEPH J. OCONNELL CO. INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064870965	90
 CAPTN PETES SEAFOOD.INC		US	N3
 Captor Corporation		US	N3
 "CAPTOR THERAPEUTICS" SPÓŁKA AKCYJNA	"CAPTOR THERAPEUTICS" SPOLKA AKCYJNA	PL	N1
 "CAPTOR THERAPEUTICS" SPÓŁKA AKCYJNA	"CAPTOR THERAPEUTICS" SPOLKA AKCYJNA	PL	N1
 CAPTRAIN FRANCE		FR	N5
 CAP TRAITEUR		FR	N5
-CAP TRANSFERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071541667
+CAP TRANSFERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071541667	90
 ČÁP TRANS s.r.o.	CAP TRANS s.r.o.	CZ	N1
 CAPTRON Electronic GmbH		DE	N1
 CAPT Technologies Ltd.		IL	N1
@@ -3201,7 +3133,7 @@ CaptureInnovation AB		SE	N1
 Capture It A/S		DK	N1
 CAPTURE MAJAD OÜ	CAPTURE MAJAD OU	EE	N1
 CAPTURE MARKETING LTD		GB	N5
-CAPTUREPOINT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072346915
+CAPTUREPOINT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072346915	90
 CAPTURE SOLAR ENERGY PTE. LTD.		SG	N1
 CaptureTech Products B.V.		NL	N1
 Capture Zrt.		HU	N1
@@ -3370,7 +3302,7 @@ CARATX JEWELLERY LLP		IN	N1
 CAR AUDIO TEAM DI MASSIMO GALEAZZI E C. S.N.C.		IT	N1
 Caraustar		US	N3
 Caraustar Industrail and Consumer Products Group		US	N3
-CARAUSTAR MILL GROUP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010557628|https://echo.epa.gov/detailed-facility-report?fid=110002100896
+CARAUSTAR MILL GROUP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010557628|https://echo.epa.gov/detailed-facility-report?fid=110002100896	90
 C.A.R. "AUTOMOBILE DACIA - ASOCIATIE"		RO	N1
 C.A.R. AUTOMOTIVE INC.		CA	N5
 CAR AUTOMOTIVE LLP		IN	N1
@@ -3382,19 +3314,19 @@ CARAVAN ENERGO, s.r.o.		SK	N1
 CARAVAN ENGINEERS		IN	N1
 CARAVAN EXPORTS		IN	N1
 CARAVAN EXPRESS LOGISTICS		IN	N1
-Caravan Facilities Management LLC		US	M3	OSHA: 1 final violation, inspection 348863481 (2026); OSHA: 1 final violation, penalty $3,500, inspection 346198443 (2023); OSHA: 3 final violations, penalty $4,000, inspection 348994245 (2026); OSHA: 3 final violations, penalty $4,821, inspection 347036493 (2023); Wage and Hour: back wages $7,208; 5 violations, case 1990909 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348994245|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348863481|https://dataportal.dol.gov/
-Caravan Foods II, Inc		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 347922726 (2025); OSHA: 1 final violation, penalty $935, inspection 347201139 (2024); OSHA: 2 final violations, penalty $21,000, inspection 346451172 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347922726|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347201139|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346451172
+Caravan Facilities Management LLC		US	M3	OSHA: 1 final violation, inspection 348863481 (2026); OSHA: 1 final violation, penalty $3,500, inspection 346198443 (2023); OSHA: 3 final violations, penalty $4,000, inspection 348994245 (2026); OSHA: 3 final violations, penalty $4,821, inspection 347036493 (2023); Wage and Hour: back wages $7,208; 5 violations, case 1990909 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348994245|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348863481|https://dataportal.dol.gov/	85
+Caravan Foods II, Inc		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 347922726 (2025); OSHA: 1 final violation, penalty $935, inspection 347201139 (2024); OSHA: 2 final violations, penalty $21,000, inspection 346451172 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347922726|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347201139|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346451172	90
 Caravan Inc		US	N3
 CARAVANING PENEDES S.L.		ES	N1
 Caravanlandia Oy		FI	N1
 Caravan Logistics Inc.		CA	N5
 CARAVAN METROPOL, spol. s r.o.		CZ	N1
 CARAVAN OIL SUPPLIERS		IN	N1
-Caravan packaging, Inc		US	M3	OSHA: 3 final violations, penalty $4,000, inspection 347938888 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347938888
+Caravan packaging, Inc		US	M3	OSHA: 3 final violations, penalty $4,000, inspection 347938888 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347938888	90
 CARAVAN PRODUCTS CO INC		US	N3
 Caravan & Reisemobile Asia Export GmbH		DE	N1
 CARAVAN SUPPLY AS		NO	N1
-CARAVAN VILLAGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006283752
+CARAVAN VILLAGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006283752	90
 CARAVAN VINIMAY PRIVATE LIMITED		IN	N1
 CARAVEL 2 SERVICES PTY LTD		AU	N5
 CARAVELA ADMIRÁVEL - UNIPESSOAL LDA		PT	N1
@@ -3429,23 +3361,23 @@ CARBALLUDE Y TABOADA SL		ES	N1
 Carba-Tec Pty. Ltd.		AU	N5
 CAR BAYONNE		FR	N5
 Carbell Consulting AB		SE	N1
-Carbel LLC		US	M3	OSHA: 1 final violation, penalty $446, inspection 346203920 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346203920
-CARBEN ASPHALT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056424962
+Carbel LLC		US	M3	OSHA: 1 final violation, penalty $446, inspection 346203920 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346203920	90
+CARBEN ASPHALT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056424962	90
 Carbery Food Ingredients Limited		IE	N1
 Carbes Gurmee OÜ		EE	N1
 คาร์ไบด์ เคมีคอล (ประเทศไทย) จำกัด	CARBIDE CHEMICAL (THAILAND) LIMITED	TH	N1
 CARBIDE CUTTING TOOLS PRIVATE LIMITED		IN	N1
 Carbide Grinding Co., Inc		US	N3
-Carbide Industries, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056964637
+Carbide Industries, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056964637	90
 Carbide Tool Services, Inc		US	N3
 CARBIDE-TOOLS Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	CARBIDE-TOOLS Kft.	HU	N1
 CARBIDE-TOOLS Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	CARBIDE-TOOLS Kft.	HU	N1
 CAR & BIKE FACTORY SAS		FR	N5
 CARBINE CONSTRUCTION COMPANY INC		US	N3
 CARBIOS		FR	N5
-CARBIT PAINT CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071192538
-CARBO CERAMIC INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063374619
-CARBO Ceramics Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001426617|https://echo.epa.gov/detailed-facility-report?fid=110043992702
+CARBIT PAINT CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071192538	90
+CARBO CERAMIC INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063374619	90
+CARBO Ceramics Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001426617|https://echo.epa.gov/detailed-facility-report?fid=110043992702	90
 CARBOCHIM SA		RO	N1
 CARBOCLASS LIMITED		GB	N5
 CARBOCODE S.A.		PT	N1
@@ -3462,8 +3394,8 @@ CARBOGNANI CESARE METALLI S.P.A		IT	N1
 Carboil Trade AG		CH	N1
 carboJect GmbH		DE	N1
 ΚΑΡΜΠΟΚΑΛ ΑΝΩΝΥΜH ΕΤΑΙΡΕΙΑ ΕΞΟΡΥΞΕΩΣ ΟΡΥΚΤΩΝ ΚΑΙ ΓΑΙΩΔΩΝ ΠΡΟΪΟΝΤΩΝ	CARBOKAL S.A.	GR	N1
-Carboline		US	M3	OSHA: 1 final violation, inspection 345993471 (2022); OSHA: 2 final violations, penalty $768, inspection 345993307 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064466545|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345993307|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345993471
-Carboline Global Inc		US	M3	OSHA: 2 final violations, penalty $10,354, inspection 347178931 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347178931|https://echo.epa.gov/detailed-facility-report?fid=110070524030
+Carboline		US	M3	OSHA: 1 final violation, inspection 345993471 (2022); OSHA: 2 final violations, penalty $768, inspection 345993307 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064466545|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345993307|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345993471	90
+Carboline Global Inc		US	M3	OSHA: 2 final violations, penalty $10,354, inspection 347178931 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347178931|https://echo.epa.gov/detailed-facility-report?fid=110070524030	90
 "CARBOLINE POLSKA"SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARBOLINE POLSKA"SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "CARBOLINE POLSKA"SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARBOLINE POLSKA"SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 CARBOLINE TOOLINGS (INDIA) PRIVATE LIMITED		IN	N1
@@ -3477,7 +3409,7 @@ CARBOMIX - S.R.L.		IT	N1
 Carbon 12.011		BE	N1
 CARBON60 LIMITED		GB	N5
 CARBON8 PTY LTD		AU	N5
-Carbon Activated Corporation		US	M3	OSHA: 3 final violations, penalty $13,000, inspection 347551269 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347551269|https://echo.epa.gov/detailed-facility-report?fid=110015849992
+Carbon Activated Corporation		US	M3	OSHA: 3 final violations, penalty $13,000, inspection 347551269 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347551269|https://echo.epa.gov/detailed-facility-report?fid=110015849992	90
 CARBONACT LIMITED		IE	N1
 CARBONAI DATA ANALYTICS LIMITED		IE	N1
 CARBONAID LTD		GB	N5
@@ -3487,7 +3419,7 @@ Carbonaut Baking Inc		CA	N5
 CARBONAUTICA nepremičnine, nepremičninska dejavnost, d.o.o.		SI	N1
 CARBON BANK LTD		GB	N5
 CARBONBIKE		BE	N1
-CARBON BLACK GLOBAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070551503
+CARBON BLACK GLOBAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070551503	90
 CARBON BLACK Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	CARBON BLACK Kft.	HU	N1
 CARBON BLACK Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	CARBON BLACK Kft.	HU	N1
 Carbon Block Technology, Inc		US	N3
@@ -3497,7 +3429,7 @@ CarbonCapture, Inc		US	N3
 Carbon Carbon Advanced Technologies		US	N3
 CarbonClear društvo s ograničenom odgovornošću za savjetovanje	CarbonClear d.o.o.	HR	N1
 CarbonClear društvo s ograničenom odgovornošću za savjetovanje	CarbonClear d.o.o.	HR	N1
-Carbon Composites Inc		US	M3	OSHA: 8 final violations, penalty $5,802, inspection 346086572 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024308667|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346086572
+Carbon Composites Inc		US	M3	OSHA: 8 final violations, penalty $5,802, inspection 346086572 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024308667|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346086572	90
 carbon-connect AG		CH	N1
 Carbon Connect Enterprise Strategies Inc.		CA	N5
 CARBON.CRANE Zártkörűen Működő Részvénytársaság	CARBON.CRANE Zrt.	HU	N1
@@ -3521,19 +3453,19 @@ CARBONE INTERNATIONAL PTY LTD		AU	N5
 CARBONELL BORIA PLASTICA SOCIEDAD LIMITADA		ES	N1
 CARBONELL MUÑOZ PLASTIC SURGEONS S.L.		ES	N1
 CARBONE MOTORS S.R.L.		IT	N1
-CARBON ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071849419
+CARBON ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071849419	90
 CARBON ENERGY SRL		RO	N1
 CARBONE PACKAGING S.R.L.		IT	N1
 Carbone Plumbing Inc		US	N3
 CARBONES ANDINOS S A S		CO	N1
 CARBONES, COMERCIO Y CONSIGNACIONES, S.A.		ES	N1
-CARBONES RESTAURANT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051941351
+CARBONES RESTAURANT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051941351	90
 CARBONE S.R.L.		IT	N1
 CARBONES Y TRANSPORTES GARCIA S.L.		ES	N1
-Carbone Technology Inc		US	M3	OSHA: 4 final violations, penalty $3,475, inspection 348064015 (2025); OSHA: 5 final violations, penalty $15,476, inspection 347945321 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945321|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348064015
+Carbone Technology Inc		US	M3	OSHA: 4 final violations, penalty $3,475, inspection 348064015 (2025); OSHA: 5 final violations, penalty $15,476, inspection 347945321 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945321|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348064015	90
 CARBONETTI TRASPORTI S.R.L.		IT	N1
 Carbonex Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Carbonex Kereskedelmi es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
-CARBON EXPRESS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070221875
+CARBON EXPRESS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070221875	90
 Carbonex Sàrl		CH	N1
 "CARBONEX" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARBONEX" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "CARBONEX" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARBONEX" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3547,22 +3479,22 @@ CARBON FOREST SERVICES LIMITED		NZ	N1
 CarbonFree Chile SpA		CL	N1
 Carbonfuse B.V.		NL	N1
 Carbon Global OÜ		EE	N1
-Carbon Graphite Materials Inc		US	M3	OSHA: 2 final violations, penalty $4,554, inspection 346396930 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346396930
+Carbon Graphite Materials Inc		US	M3	OSHA: 2 final violations, penalty $4,554, inspection 346396930 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346396930	90
 CARBON GRAPHITE PTE. LTD.		SG	N1
-Carbon Green BioEnergy, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025336580
+Carbon Green BioEnergy, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025336580	90
 CARBON GROWTH PARTNERS (AUSTRALIA) PTY LTD		AU	N5
 CARBONICAS EL TREBOL S.A.		ES	N1
 Carbonic Tools GmbH		DE	N1
 Carbon-ID LP		CA	N5
 CARBONI MARMI DI CARBONI FABIO & C. - S.N.C.		IT	N1
-CARBON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069998624
+CARBON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069998624	90
 CARBON INFRASTRUCTURE PARTNERS CORP.		CA	N5
 CARBON INTERNATIONAL LIMITED		GB	N5
 CARBON IT		FR	N5
 CARBONITE GMBH		CH	N1
 Carbonless On Demand		US	N3
 Carbon Limestone Landfill		US	N3
-CARBONLITE P LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000338331
+CARBONLITE P LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000338331	90
 CARBON LOGISTIC S.A.		RO	N1
 CARBONMALL COAL TRADING L.L.C		AE	N1
 CARBON MARKET PTY LTD		AU	N5
@@ -3582,11 +3514,11 @@ CARBON PROJECTS CO PTY LTD		AU	N5
 Carbon Resources HK Limited		HK	N1
 CARBON RESOURCES PVT LTD		IN	N1
 Carbon Revolution Operations Pty Ltd		AU	N5
-CARBON RIVERS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071528499
+CARBON RIVERS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071528499	90
 Carbon Rooster B.V.		NL	N1
 Carbon RX Inc		CA	N5
 CARBONSEC, svetovanje s področja kibernetske varnosti, d.o.o.		SI	N1
-CARBON SILICA SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063213400
+CARBON SILICA SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063213400	90
 CarbonSix Construction		US	N3
 CARBONS LOW ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	CARBONS LOW S.M.P.C.	GR	N1
 CARBONS LOW ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	CARBONS LOW S.M.P.C.	GR	N1
@@ -3604,7 +3536,7 @@ CARBONTREE INDUSTRIES PRIVATE LIMITED		IN	N1
 Carbon Upcycling Technologies Inc.		CA	N5
 Carbon Valley		US	N3
 CARBONVENETA NESTECH SRL - ABBREVIATO IN CARBONVENETA SRL - ABBREVIATO IN NESTECH SRL		IT	N1
-CARBON WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013040636
+CARBON WATER CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013040636	90
 CARBON WATERS		FR	N5
 CARBONXT GROUP LIMITED		AU	N5
 CARBON X TONS SA		CH	N1
@@ -3613,8 +3545,8 @@ CARBONYX LIMITED		NZ	N1
 CARBON ZORRO LTD		GB	N5
 CARBOPLAK S.R.L.		RO	N1
 CARBOQUIM SL		ES	N1
-CARBORUNDUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000327370
-Carborundum Grinding Wheel Company		US	M3	OSHA: 1 final violation, penalty $6,452, inspection 347595316 (2024); OSHA: 1 final violation, penalty $922, inspection 347608432 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004720357|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347595316|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347608432
+CARBORUNDUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000327370	90
+Carborundum Grinding Wheel Company		US	M3	OSHA: 1 final violation, penalty $6,452, inspection 347595316 (2024); OSHA: 1 final violation, penalty $922, inspection 347608432 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004720357|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347595316|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347608432	90
 CARBOSINT S.P.A.		IT	N1
 CARBOSPEC Spółka z ograniczoną odpowiedzialnością	CARBOSPEC Spolka z ograniczona odpowiedzialnoscia	PL	N1
 CARBOSPEC Spółka z ograniczoną odpowiedzialnością	CARBOSPEC Spolka z ograniczona odpowiedzialnoscia	PL	N1
@@ -3631,7 +3563,7 @@ CAR BOX SRL		IT	N1
 CARBO - Z. KRUPSKI, M. WRÓBLEWSKI SPÓŁKA JAWNA	CARBO - Z. KRUPSKI, M. WROBLEWSKI SPOLKA JAWNA	PL	N1
 CARBO - Z. KRUPSKI, M. WRÓBLEWSKI SPÓŁKA JAWNA	CARBO - Z. KRUPSKI, M. WROBLEWSKI SPOLKA JAWNA	PL	N1
 CARBRIMO SOCIEDAD LIMITADA		ES	N1
-CARB-RITE COMPANY, INC		US	M3	OSHA: 1 final violation, penalty $1,560, inspection 348873753 (2026); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070063381|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348873753|https://echo.epa.gov/detailed-facility-report?fid=110001234753
+CARB-RITE COMPANY, INC		US	M3	OSHA: 1 final violation, penalty $1,560, inspection 348873753 (2026); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070063381|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348873753|https://echo.epa.gov/detailed-facility-report?fid=110001234753	90
 Carbro Constructors Corp		US	N3
 CARB TOOLS		IN	N1
 CARBU ApS		DK	N1
@@ -3668,7 +3600,7 @@ CARCED		FR	N5
 Carcel & G Construction, LLC		US	N3
 CARCEMAL - MALHAS E CONFECÇÕES LDA		PT	N1
 CARCEPT		FR	N5
-CARC, INC		US	M3	Wage and Hour: back wages $8,213; 64 violations, case 1957749 (2022)	https://dataportal.dol.gov/
+CARC, INC		US	M3	Wage and Hour: back wages $8,213; 64 violations, case 1957749 (2022)	https://dataportal.dol.gov/	90
 CARCINCO SOCIEDAD LIMITADA		ES	N1
 Carciofini Company		US	N3
 CarcleSpey		US	N3
@@ -3680,7 +3612,7 @@ CARCLO TECHNICAL PLASTICS PRIVATE LIMITED		IN	N1
 CAR CLOUD SISTEM S.R.L.		RO	N1
 CAR CLUB EXOTIC MACHINES		IN	N1
 CARCO GRUP AGRITRADE S.R.L.		RO	N1
-CARCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003600862
+CARCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003600862	90
 CAR COLOUR SERVICES LIMITED		GB	N5
 "CARCOMMERCE" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARCOMMERCE" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "CARCOMMERCE" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"CARCOMMERCE" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3693,7 +3625,7 @@ CARCO - PRECISION RUBBER PRODUCTS S.R.L.		IT	N1
 CARCOR AUTOMOCION SL		ES	N1
 CARC PTY. LTD.		AU	N5
 CAR CRAFT COLLISION CENTER INC		US	N3
-CAR CRAFT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037488812
+CAR CRAFT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037488812	90
 CAR CRAM PTY LTD		AU	N5
 CARC S.R.L.		IT	N1
 Carcus Aktiebolag		SE	N1
@@ -3727,7 +3659,7 @@ Card ehf.		IS	N1
 CARDEIRO CALDAS - CONSULTORIA, UNIPESSOAL LDA		PT	N1
 Cardel Homes Inc		CA	N5
 CARDELL EXPORT		FR	N5
-CARDENAS MARKETS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070092399
+CARDENAS MARKETS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070092399	90
 CARDENAS TRUKING LLC		US	N3
 CARDEN HEALTHCARE SERVICES LIMITED		GB	N5
 CARDEN MEDICAL INVESTMENTS LIMITED		GB	N5
@@ -3745,7 +3677,7 @@ Card Group International AB		SE	N1
 CARDHEMAG, S.A.		PT	N1
 Cardh Utveckling AB		SE	N1
 CARDIAC ELECTROPHYSIOLOGY INSTITUTE OF AUSTRALASIA PTY LTD		AU	N5
-CARDIAC PACEMAKERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000424309
+CARDIAC PACEMAKERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000424309	90
 CARDIAC SURGERY GK LTD		GB	N5
 CARDIA LIMITED		GB	N5
 CardicLife B.V.		NL	N1
@@ -3794,12 +3726,12 @@ Cardin		US	N3
 Cardinal Aggregate, Inc		US	N3
 CARDINAL AGGREGATES, INC		US	N3
 Cardinal Aktiengesellschaft		CH	N1
-CARDINAL ALUMINUM CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056402101
+CARDINAL ALUMINUM CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056402101	90
 CARDINAL ARKOMA INC		US	N3
 CARDINAL ARKOMA MIDSTREAM LLC		US	N3
 Cardinalasia Consulting Limited		HK	N1
 CARDINAL AUSTERO - LDA		PT	N1
-Cardinal Bay, Inc		US	M3	Wage and Hour: 1 violation, case 2002742 (2025)	https://dataportal.dol.gov/
+Cardinal Bay, Inc		US	M3	Wage and Hour: 1 violation, case 2002742 (2025)	https://dataportal.dol.gov/	90
 Cardinal Blackfly Productions Inc.		CA	N5
 CARDINAL BUS SALES		US	N3
 Cardinal Carryor, Inc		US	N3
@@ -3809,14 +3741,14 @@ Cardinal Civil Contracting Charlotte, LLC		US	N3
 Cardinal Civil Contracting, LLC		US	N3
 Cardinal Civil Contracting NC, LLC		US	N3
 Cardinal Civil Contracting Triad, LLC		US	N3
-CARDINAL COLOR INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011934522
-CARDINAL COLWICH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070567657
+CARDINAL COLOR INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011934522	90
+CARDINAL COLWICH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070567657	90
 Cardinal Compliance Consultants, LLC		US	N3
 Cardinal Components Inc		US	N3
 Cardinal Concrete Corporation		US	N3
 Cardinal Construction		US	N3
 Cardinal Container Corporation		US	N3
-CARDINAL CONTAINER SERVICES INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001485606
+CARDINAL CONTAINER SERVICES INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001485606	90
 CARDINAL CT COMPANY		US	N3
 Cardinal CT Company		CA	N5
 CARDINAL DESIGNS LIMITED		IE	N1
@@ -3828,7 +3760,7 @@ CARDINAL ENERGY CORPORATION		US	N3
 Cardinal Energy Ltd		CA	N5
 Cardinal Ethanol, LLC		US	N3
 CARDINALE WEST		FR	N5
-Cardinal Fabricating, Inc		US	M3	OSHA: 8 final violations, penalty $450, inspection 349067769 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349067769
+Cardinal Fabricating, Inc		US	M3	OSHA: 8 final violations, penalty $450, inspection 349067769 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349067769	90
 Cardinal FG Company		CA	N5
 Cardinal GG Company		CA	N5
 Cardinal Glass Corporation		US	N3
@@ -3840,12 +3772,12 @@ Cardinal Group Inc		US	N3
 Cardinal Group, Inc		US	N3
 Cardinal Group, Inc		US	N3
 Cardinal Hayes Home for Children		US	N3
-Cardinal Health		US	M3	OSHA: 1 final violation, inspection 348355066 (2025); OSHA: 1 final violation, penalty $1,328, inspection 346726508 (2023); OSHA: 1 final violation, penalty $4,018, inspection 346706450 (2023); OSHA: 1 final violation, penalty $935, inspection 346379803 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348355066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346706450|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346726508
-CARDINAL HEALTH 105 LLC		US	M3	Wage and Hour: 3 violations, case 1972186 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005008552|https://dataportal.dol.gov/
-CARDINAL HEALTH 108 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070633504
-CARDINAL HEALTH 110 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004461895
+Cardinal Health		US	M3	OSHA: 1 final violation, inspection 348355066 (2025); OSHA: 1 final violation, penalty $1,328, inspection 346726508 (2023); OSHA: 1 final violation, penalty $4,018, inspection 346706450 (2023); OSHA: 1 final violation, penalty $935, inspection 346379803 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348355066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346706450|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346726508	90
+CARDINAL HEALTH 105 LLC		US	M3	Wage and Hour: 3 violations, case 1972186 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005008552|https://dataportal.dol.gov/	85
+CARDINAL HEALTH 108 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070633504	90
+CARDINAL HEALTH 110 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004461895	90
 Cardinal Health 110, LLC		US	N3
-CARDINAL HEALTH 200 LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031397361|https://echo.epa.gov/detailed-facility-report?fid=110003356966
+CARDINAL HEALTH 200 LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031397361|https://echo.epa.gov/detailed-facility-report?fid=110003356966	90
 Cardinal Health 414, LLC		US	N3
 Cardinal Health Canada Inc		CA	N5
 CARDINAL HEALTH IRELAND UNLIMITED COMPANY		IE	N1
@@ -3853,17 +3785,17 @@ Cardinal Health - KPR-US, LLC		US	N3
 Cardinal Health PR 120, Inc		US	N3
 CARDINAL HEALTH SWITZERLAND 515 GMBH		CH	N1
 Cardinal Heating & Air		US	N3
-CARDINAL HILLS GOLF COURSE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051626228
-CARDINAL HOMES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020681421
+CARDINAL HILLS GOLF COURSE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051626228	90
+CARDINAL HOMES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020681421	90
 Cardinal Hotel Partners, LLC		US	N3
 CARDINALIA TRANSFINITA PTY LTD		AU	N5
-Cardinal IG		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 347238446 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070556563|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347238446
+Cardinal IG		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 347238446 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070556563|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347238446	90
 Cardinal IG Company		CA	N5
-CARDINAL INDUSTRIAL FINISHES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000477715
+CARDINAL INDUSTRIAL FINISHES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000477715	90
 CARDINAL INDUSTRIES INC		US	N3
 Cardinal International Grooving and Grinding LLC		US	N3
 Cardinali Painting & Wallcovering, Inc		US	N3
-CARDINAL LAND CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013402656
+CARDINAL LAND CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013402656	90
 Cardinal LG Company		CA	N5
 Cardinal Logistics Management Corp		US	N3
 Cardinal Machine Company		US	N3
@@ -3875,7 +3807,7 @@ Cardinal Millwork & Supply Inc		US	N3
 CARDINAL MINING EQUIPMENT & SUPPLY LTD.		CA	N5
 Cardinal of Minnesota Ltd		US	N3
 קרדינלאופס בע"מ	CARDINALOPS LTD	IL	N1
-Cardinal Pallet Co Inc		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 346474422 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346474422
+Cardinal Pallet Co Inc		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 346474422 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346474422	85
 CARDINAL PARTICULAR UNIPESSOAL LDA		PT	N1
 Cardinal Parts and Equipment, LLC		US	N3
 CARDINAL PIPELINE COMPANY, LLC		US	N3
@@ -3885,13 +3817,13 @@ CARDINAL POWER OF CANADA, L.P.		CA	N5
 Cardinal Professional Products		US	N3
 CARDINAL QUARRIES, LLC		US	N3
 CARDINAL REALTY VA LLC		US	N3
-CARDINAL RECLAMATION CO LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071220638
+CARDINAL RECLAMATION CO LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071220638	90
 Cardinal Ritter Senior Services		US	N3
-CARDINAL ROOFING, INC		US	M3	Wage and Hour: back wages $21,664; 49 violations, case 1975836 (2023)	https://dataportal.dol.gov/
+CARDINAL ROOFING, INC		US	M3	Wage and Hour: back wages $21,664; 49 violations, case 1975836 (2023)	https://dataportal.dol.gov/	90
 Cardinal Roofing, Inc		US	N3
-Cardinal Roofing & Siding Company Inc		US	M3	OSHA: 1 final violation, penalty $1,989, inspection 346192289 (2022); OSHA: 1 final violation, penalty $11,602, inspection 345734206 (2022); OSHA: 1 final violation, penalty $17,023, inspection 348666579 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348666579|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346192289|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345734206
+Cardinal Roofing & Siding Company Inc		US	M3	OSHA: 1 final violation, penalty $1,989, inspection 346192289 (2022); OSHA: 1 final violation, penalty $11,602, inspection 345734206 (2022); OSHA: 1 final violation, penalty $17,023, inspection 348666579 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348666579|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346192289|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345734206	90
 CARDINAL SCALE / DETECTO		US	N3
-CARDINAL SCALE MANUFACTURING COMPANY		US	M3	OSHA: 1 final violation, penalty $5,531, inspection 347340754 (2024); OSHA: 3 final violations, penalty $26,482, inspection 347819641 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001450037|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347819641|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347340754
+CARDINAL SCALE MANUFACTURING COMPANY		US	M3	OSHA: 1 final violation, penalty $5,531, inspection 347340754 (2024); OSHA: 3 final violations, penalty $26,482, inspection 347819641 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001450037|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347819641|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347340754	90
 Cardinal Senior Living		US	N3
 Cardinal Senior Living		US	N3
 Cardinal Senior Living LLC		US	N3
@@ -3914,22 +3846,22 @@ Cardinal Senior Management LLC		US	N3
 Cardinal Senior Management LLC		US	N3
 Cardinal Services Group Inc.		CA	N5
 Cardinal Services Inc		US	N3
-CARDINAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070117471
+CARDINAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070117471	90
 CARDINAL SRL		RO	N1
 CARDINAL STATES GATHERING CO LLC		US	N3
 CARDINALSTONE PARTNERS LIMITED		NG	N1
 CARDINALSTONE SECURITIES LIMITED		NG	N1
 Cardinal Sud S.E.C.		CA	N5
 CARDINAL SYS INC		US	N3
-Cardinal Systems, Inc		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 345761746 (2022); OSHA: 1 final violation, penalty $8,000, inspection 347208159 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347208159|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345761746
+Cardinal Systems, Inc		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 345761746 (2022); OSHA: 1 final violation, penalty $8,000, inspection 347208159 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347208159|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345761746	90
 Cardinal Technologies Company, Inc		US	N3
 Cardinal Tissue LLC		US	N3
 Cardinal Titan Holdings LLC		US	N3
 Cardinal Torch Company Ltd		NG	N1
 Cardinal Trucking		US	N3
-CARDINAL USED AUTO PARTS, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094219
+CARDINAL USED AUTO PARTS, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094219	90
 Cardinal View Senior Living		US	N3
-CARDINAL YACHT SALES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029367272
+CARDINAL YACHT SALES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029367272	90
 CARDINA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARDINA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 CARDINA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARDINA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 卡友支付服务有限公司	CARDINFO PAYMENTS Co.,LTD	CN	N1
@@ -3998,3 +3930,71 @@ CARDIVAIS SA		ES	N1
 CARDIVA PORTUGAL, UNIPESSOAL LDA		PT	N1
 CARDKEM PHARMA PRIVATE LIMITED		IN	N1
 Cardlay A/S		DK	N1
+CARD MARKET LIMITED		GB	N5
+CardMaster On-line Zártkörűen Működő Részvénytársaság	CardMaster On-line Zrt.	HU	N1
+CardMaster On-line Zártkörűen Működő Részvénytársaság	CardMaster On-line Zrt.	HU	N1
+CARD-MONROE CORP		US	N3
+Cardmoore Trucking, LLP		US	N3
+CARDNET Kártyarendszerek és -szolgáltatások Zártkörűen Működő Részvénytársaság		HU	N1
+Cardno Limited		AU	N5
+Cardo		BE	N1
+Cardo B.V.		NL	N1
+CARDOEN		BE	N1
+CARDOEN PHARMA		BE	N1
+Cardo Facility and Logistic Services GmBH		DE	N1
+CARDOLITE CORP		US	N3
+CARDOLITE SPECIALTY CHEMICALS INDIA LLP		IN	N1
+CARDOMORE,S.A.		ES	N1
+CARDONASORO SOCIEDAD LIMITADA		ES	N1
+CARDONE VINI CLASSICI S.R.L.		IT	N1
+CARDONILLO EMPRESA AGROAVICOLA DE TEJINA SA		ES	N1
+Cardon & Partners		BE	N1
+CARDON REHABILITATION AND MEDICAL EQUIPMENT LTD.		CA	N5
+CARDORAMA SYSTEMS HANDELSBOLAG		SE	N1
+Cardoso de Oliveira Lda		PT	N1
+CARDOSO & GUIMARÃES, LDA		PT	N1
+Cardoso & Martins, Lda.		PT	N1
+CARDOSO OLIVEIRA E VASCONCELOS OLIVEIRA, LDA		PT	N1
+CARDO (SOUTH) LIMITED		GB	N5
+CARDOT TECHNOLOGIE BROSSERIE INDUSTRIELL		FR	N5
+Cardous Roeland BV		BE	N1
+CARDO (WALES & WEST) LIMITED		GB	N5
+CARDO WINDOWS, INC		US	N3
+Cardoye, INC		US	N3
+CARDOZA PLUMBING CORP		US	N3
+CARDOZA VILLA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013165939	90
+Cardozo Hotel		US	N3
+CARDPASS S.R.L.		RO	N1
+CARD PLUS FINANCE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARD PLUS FINANCE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+CARD PLUS FINANCE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARD PLUS FINANCE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+CARD PLUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARD PLUS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+CARD PLUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CARD PLUS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+CARDSERV ID PTY LTD		AU	N5
+Cardseven GmbH		AT	N1
+CARDS HOLDCO LIMITED		GB	N5
+CARDS Holdings, INC		US	N3
+Card Shop Management, Inc		US	N3
+Card Shop Management of Durham, Inc		US	N3
+CARDS & MORE (PRIVATE) LIMITED		ZW	N1
+CARDS NEO LLC		US	M3	OSHA: 1 final violation, penalty $4,256, inspection 348799644 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348799644	90
+CARDS & PAPER Handelsgesellschaft m.b.H.		AT	N1
+Cards Recycling		US	N3
+CARDSTON FARM SERVICE LTD.		CA	N5
+CARDSTON SPRING COULEE SOLAR LIMITED PARTNERSHIP		CA	N5
+Cards Unlimited B.V.		NL	N1
+CardSystems Middle East FZ-LLC		AE	N1
+CARDTRONICS ATM PTY LTD		AU	N5
+CARDTRONICS AUSTRALASIA PTY LTD		AU	N5
+CARDTRONICS AUSTRALIA PTY LTD		AU	N5
+Cardtronics Canada ATM Management Partnership		CA	N5
+Cardtronics Canada ATM Processing Partnership		CA	N5
+Cardtronics Canada Holdings Inc		CA	N5
+Cardtronics Canada Limited Partnership		CA	N5
+Cardtronics Canada, Ltd		CA	N5
+Cardtronics Canada Operations Inc		CA	N5
+Cardtronics Canda ATM Processing Partnership		CA	N5
+CARDTRONICS UK LIMITED		GB	N5
+CARDUMEN DEEPTECH II A SCR-PYME SA		ES	N1
+CARDUMEN DEEPTECH II ILS SCR-PYME SA		ES	N1
+CARDUMES D'AVENIDA - LDA		PT	N1
+Cardun Limited		IE	N1

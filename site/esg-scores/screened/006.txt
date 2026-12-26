@@ -1,20 +1,3 @@
-AGD Mérnöki Iroda Korlátolt Felelősségű Társaság	AGD Mernoki Iroda Korlatolt Felelossegu Tarsasag	HU	N1
-AG DOORS LTD.		CA	N5
-Ag Dryer Services, Inc		US	N3
-AGD Steuerberatungs GmbH		AT	N1
-AGD Trade SRL		UY	N1
-AGDUC		FR	N5
-AGDV DIFFUSION		FR	N5
-AGEA		BE	N1
-AGEA		FR	N5
-AGEAN MARBLE MFG. INC		US	N3
-ÆGE AS	AGE AS	NO	N1
-Ageas Insurance International NV		BE	N1
-AGEAS INSURANCE LIMITED		GB	N5
-AGEAS PORTUGAL - COMPANHIA DE SEGUROS DE VIDA S.A.		PT	N1
-Ageas Portugal - Companhia De Seguros, S.A.		PT	N1
-Ageas Portugal Services, ACE		PT	N1
-AGEA S.R.L.		IT	N1
 Ageas - Sociedade Gestora De Fundos De Pensões, S.A.	Ageas - Sociedade Gestora De Fundos De Pensoes, S.A.	PT	N1
 AGEBAKKEN AS		NO	N1
 ÅGE BØRRESEN STEMPELFABRIKK AS		NO	N1
@@ -38,7 +21,7 @@ A GEERI PAI		IN	N1
 A.GEERI PAI GOLD & DIAMONDS		IN	N1
 AGEF DE NUITS-SAINT-GEORGES		FR	N5
 AGE FOODS LLP		IN	N1
-AGE Industries LTD		US	M3	OSHA: 4 final violations, penalty $5,465, inspection 346693393 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693393
+AGE Industries LTD		US	M3	OSHA: 4 final violations, penalty $5,465, inspection 346693393 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693393	90
 AGE INDUSTRIES PRIVATE LIMITED		IN	N1
 AGE İNŞAAT VE TİCARET ANONİM ŞİRKETİ		TR	N1
 AGEL a.s.		CZ	N1
@@ -261,7 +244,7 @@ AG-ENDO SOCIETA' TRA PROFESSIONISTI S.R.L. UNIPERSONALE		IT	N1
 Agendum Oy		FI	N1
 Agén El Aktiebolag	Agen El Aktiebolag	SE	N1
 Ag Energy Co-operative Ltd.		CA	N5
-AG ENERGY LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072068264
+AG ENERGY LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072068264	90
 AG ENERGY PRIVATE LIMITED		IN	N1
 AGENET		FR	N5
 A & G ENGINEERING PTY LTD		AU	N5
@@ -415,7 +398,7 @@ AGERAUSTRAL S.A.		AR	N1
 AGERA zastupanje u osiguranju, društvo s ograničenom odgovornošću	AGERA d.o.o.	HR	N1
 AgerChem Zártkörűen Működő Részvénytársaság	AgerChem Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 AGERCO SERVICE S.R.L.		IT	N1
-AGE REFINING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000464854
+AGE REFINING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000464854	90
 Agereh Technologies Inc.		CA	N5
 AGERE INFRASTRUCTURE PARTNERS SL		ES	N1
 AGERE PRESTACION DE SERVICIOS SL EN LIQUIDACION		ES	N1
@@ -482,7 +465,7 @@ Ag Express Inc		US	N3
 ΑΓΕΧ ΑΝΩΝΥΜΟΣ ΒΙΟΤΕΧΝΙΚΗ & ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΞΥΛΙΝΩΝ & ΜΕΤΑΛΛΙΚΩΝ ΕΙΔΩΝ	AGEX SA WOOD AND METAL ARTICLES	GR	N1
 AGEZ Grupa društvo s ograničenom odgovornošću za trgovinu i usluge	AGEZ Grupa d.o.o.	HR	N1
 AGEZ Grupa društvo s ograničenom odgovornošću za trgovinu i usluge	AGEZ Grupa d.o.o.	HR	N1
-Agfa Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000867152
+Agfa Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000867152	90
 AGFA FINANCE		BE	N1
 AGFA HealthCare Inc		CA	N5
 AGFA HealthCare N.V		CA	N5
@@ -603,7 +586,7 @@ Aggershvile Gruppen 2 P ApS		DK	N1
 Aggershvile Gruppen 3 P ApS		DK	N1
 Aggershvile Gruppen 4 P ApS		DK	N1
 Aggerud Maskinteknik AB		SE	N1
-AG/GFI WINSTON-SALEM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015328466
+AG/GFI WINSTON-SALEM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015328466	90
 AGGHÁZY-BAU Épitőipari, Kereskedelmi és Szolgáltató Korlátolt Felelősségü Társaság		HU	N1
 AGG HOSPITALITY PRIVATE LIMITED		IN	N1
 Aggieland Parks Inc		US	N3
@@ -622,21 +605,21 @@ Aggravia GmbH		CH	N1
 AGGRAWAL SHOPPING MALL PRIVATE LIMITED		IN	N1
 AGGRECO, UNIPESSOAL LDA		PT	N1
 Aggreg8 Korlátolt Felelősségű Társaság		HU	N1
-AGGREGATE CONSTRUCTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070052877
+AGGREGATE CONSTRUCTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070052877	90
 Aggregate Danmark ApS		DK	N1
 AGGREGATED MICRO POWER HOLDINGS LIMITED		GB	N5
 AGGREGATE ENGINEERING		IN	N1
 Aggregate Equipment (Atlantic) Ltd.		CA	N5
-AGGREGATE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063720629
+AGGREGATE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063720629	90
 AGGREGATE INDS NORTHEAST REGION INC		US	N3
-AGGREGATE INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008823951
-AGGREGATE INDUSTRIES - WCR INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001432049
-AGGREGATE MATERIALS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001803157
+AGGREGATE INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008823951	90
+AGGREGATE INDUSTRIES - WCR INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001432049	90
+AGGREGATE MATERIALS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001803157	90
 AGGREGATE PROCESSING AND RECYCLING LIMITED		GB	N5
-AGGREGATES EQUIP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004834742
+AGGREGATES EQUIP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004834742	90
 Aggregates Equipment Inc		US	N3
 AGGREGATES USA, LLC		US	N3
-AGGREGATES USA (MACON), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001422719
+AGGREGATES USA (MACON), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001422719	90
 AGGREGATE TECHNOLOGIES, LLC		US	N3
 AGGREKO AMERICAS HOLDINGS B.V		GB	N5
 AGGREKO AUSTRALIA FINANCE LIMITED		GB	N5
@@ -710,7 +693,7 @@ AGH Metall & Consulting GmbH		AT	N1
 AGHOCO 1438 LIMITED		GB	N5
 AGHOCO 2083 LIMITED		GB	N5
 Agholme Health AB		SE	N1
-Aghorn Operating Inc		US	M3	US Justice Department: Oilfield Company, Its Executive, and a Support Services Company Plead Guilty and Are Sentenced for Worker Safety, Clean Air Act, and Safe Drinking Water Act Violations Re (2025-04-16)	https://www.justice.gov/opa/pr/oilfield-company-its-executive-and-support-services-company-plead-guilty-and-are-sentenced
+Aghorn Operating Inc		US	M3	US Justice Department: Oilfield Company, Its Executive, and a Support Services Company Plead Guilty and Are Sentenced for Worker Safety, Clean Air Act, and Safe Drinking Water Act Violations Re (2025-04-16)	https://www.justice.gov/opa/pr/oilfield-company-its-executive-and-support-services-company-plead-guilty-and-are-sentenced	95
 Aghsan Al Baraka Trading Company		SA	N1
 AGH SOLUTIONS LIMITED		GB	N5
 A.G.H. Trading Company Pty Ltd		AU	N5
@@ -770,7 +753,7 @@ AGI GLOBAL LOGISTICS (NCL) LIMITED		GB	N5
 AGI GLOBAL LOGISTICS (STN) LIMITED		GB	N5
 AGI GLOBAL LOGISTICS (SW) LIMITED		GB	N5
 AGI GLOBAL LOGISTICS (WA) LIMITED		GB	N5
-AGI Ground		US	M3	OSHA: 2 final violations, inspection 348527391 (2025); OSHA: 3 final violations, inspection 348525924 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348525924|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348527391
+AGI Ground		US	M3	OSHA: 2 final violations, inspection 348527391 (2025); OSHA: 3 final violations, inspection 348525924 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348525924|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348527391	85
 AGI Group Holdings LP		US	N3
 AGI Group , LLC		US	N3
 AGIH B.V.		NL	N1
@@ -827,7 +810,7 @@ Agile Meesterschap B.V.		NL	N1
 AGILE MV INC.		CA	N5
 AGILE NOMAD SL		ES	N1
 Agilentia AG		CH	N1
-Agilent Technologies		US	M7	OSHA: 1 final violation, penalty $10,000, inspection 348053182 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000615718|https://echo.epa.gov/detailed-facility-report?fid=110000484379|https://echo.epa.gov/detailed-facility-report?fid=110070205906
+Agilent Technologies		US	M7	OSHA: 1 final violation, penalty $10,000, inspection 348053182 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000615718|https://echo.epa.gov/detailed-facility-report?fid=110000484379|https://echo.epa.gov/detailed-facility-report?fid=110070205906	90
 AGILENT TECHNOLOGIES AUSTRALIA PTY LTD		AU	N5
 Agilent Technologies Australia Pty Ltd		AU	N5
 Agilent Technologies Canada, Inc		CA	N5
@@ -840,8 +823,8 @@ Agilent Technologies Österreich GmbH	Agilent Technologies Osterreich GmbH	AT	N1
 AGILENT TECHNOLOGIES SALES (MALAYSIA) SDN. BHD.		MY	N1
 บริษัท เอจิเลนต์ เทคโนโลยีส์ (ประเทศไทย) จำกัด	AGILENT TECHNOLOGIES (THAILAND) CO., LTD.	TH	N1
 安捷伦科技贸易（上海）有限公司	AGILENT TECHNOLOGIES TRADING (SHANGHAI) CO., LTD.	CN	N1
-AGILENT TECHNOLOGIES US, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069446344
-AGILENT TECHS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000338803
+AGILENT TECHNOLOGIES US, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069446344	90
+AGILENT TECHS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000338803	90
 AGILE - OC Kutná Hora s.r.o.	AGILE - OC Kutna Hora s.r.o.	CZ	N1
 Agile Ofis Solutions, L.P		US	N3
 AGILE PLATFORM PTY. LTD.		AU	N5
@@ -902,7 +885,7 @@ agilitas.mobi Software and Information Services GmbH		AT	N1
 AGILITAS, trgovina, inženiring in zastopanje, d.o.o., Ljubljana		SI	N1
 AGILITEK SOLUTIONS LTD.		CA	N5
 AGILITY		FR	N5
-Agility Cylinders		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032640532
+Agility Cylinders		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032640532	90
 AGILITY ELEKTROTEKNIKS PRIVATE LIMITED		IN	N1
 Agility Fanar General Trading FZE		AE	N1
 AGILITY FOREX LTD.		CA	N5
@@ -920,7 +903,7 @@ AGILITY TRADING LLC		US	N3
 AGILITY TRAINS WEST LIMITED		GB	N5
 AGILIUM WORLDWIDE ITALY S.R.L.		IT	N1
 AGILIX LIMITED		GB	N5
-Agilix Solutions LLC		US	M3	OSHA: 1 final violation, penalty $8,438, inspection 346892276 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346892276
+Agilix Solutions LLC		US	M3	OSHA: 1 final violation, penalty $8,438, inspection 346892276 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346892276	85
 Agillon Oy		FI	N1
 AGILON CABLES INDIA PRIVATE LIMITED		IN	N1
 Agilon GmbH		DE	N1
@@ -971,7 +954,7 @@ AGIOS FANOURIOS MARITIME INC.		LR	N1
 AGIOS NIKOLAOS MARITIME LTD		LR	N1
 ΑΓΙΩΤΗΣ ΑΕ ΤΟΥΡΙΣΤΙΚΩΝ ΕΠΙΧΕΙΡΗΣΕΩΝ	AGIOTIS SA	GR	N1
 AGIPL INTERNATIONAL TRADING PRIVATE LIMITED		IN	N1
-AGI Polymatrix, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009573782
+AGI Polymatrix, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009573782	90
 AGIPRES DI GHIDINI MASSIMO & C. S.A.S.		IT	N1
 AGIPROTECT		FR	N5
 AGIPS FARMACEUTICI S.R.L.		IT	N1
@@ -983,7 +966,7 @@ A. Girardin Inc.		CA	N5
 AGIR AS		NO	N1
 AGIR AVEC AMIS PARENTS ET PROFESSIONNELS POUR LES PERSONNES EN SITUATION DE HANDICAP		FR	N5
 AGIR AVEC VINCENT DE PAUL		FR	N5
-AGIR ELECTRICAL, LTD		US	M3	Wage and Hour: back wages $288; 2 violations, case 1999467 (2024); Wage and Hour: back wages $5,717; 5 violations, case 2003819 (2024)	https://dataportal.dol.gov/
+AGIR ELECTRICAL, LTD		US	M3	Wage and Hour: back wages $288; 2 violations, case 1999467 (2024); Wage and Hour: back wages $5,717; 5 violations, case 2003819 (2024)	https://dataportal.dol.gov/	90
 AGI RENEWABLES PTY LIMITED		AU	N5
 AGIR ET VIVRE L AUTISME		FR	N5
 AĞIR HADDECİLİK ANONİM ŞİRKETİ		TR	N1
@@ -1050,12 +1033,12 @@ AGLA		FR	N5
 Agla ehf		IS	N1
 Aglaia GmbH		AT	N1
 Agland Coop		US	N3
-AGLAND CO-OP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000814254
+AGLAND CO-OP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000814254	90
 ag land inc		US	N3
 Ag Land Services LP		US	N3
 "AGLÁRIA" Mezőgazdasági Korlátolt Felelősségű Társaság		HU	N1
 AGLAS GmbH		DE	N1
-AGL ASSOCIATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038180330
+AGL ASSOCIATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038180330	90
 A-GLASS SRL		IT	N1
 AGL Australia Markets Pty Limited		AU	N5
 AGL CABLES INDIA PRIVATE LIMITED		IN	N1
@@ -1089,7 +1072,7 @@ AGlobe Logistics Inc		US	N3
 AGLOBE SERVICES LLC		VC	N1
 AGLO Consulting AB		SE	N1
 AGLO EXPORTS PRIVATE LIMITED		IN	N1
-AGLOGIC Chemical		US	M3	OSHA: 2 final violations, penalty $11,585, inspection 347980583 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347980583|https://echo.epa.gov/detailed-facility-report?fid=110067078879|https://echo.epa.gov/detailed-facility-report?fid=110070101251
+AGLOGIC Chemical		US	M3	OSHA: 2 final violations, penalty $11,585, inspection 347980583 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347980583|https://echo.epa.gov/detailed-facility-report?fid=110067078879|https://echo.epa.gov/detailed-facility-report?fid=110070101251	90
 A G LOGISTICS		IN	N1
 A G LOGISTIC S.R.L.		IT	N1
 AGLOMERADOS, OBRAS Y CANTERAS DELTA SL		ES	N1
@@ -1134,7 +1117,7 @@ AGMAMITO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGMAMITO SPOLKA Z OGRANICZ
 AGMAN		FR	N5
 AG Management Group, LLC		US	N3
 AGMAN HOLDINGS LIMITED		GB	N5
-AG Manufacturing Inc		US	M3	OSHA: 1 final violation, penalty $4,200, inspection 345922611 (2022); OSHA: 2 final violations, inspection 345922629 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345922611|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345922629
+AG Manufacturing Inc		US	M3	OSHA: 1 final violation, penalty $4,200, inspection 345922611 (2022); OSHA: 2 final violations, inspection 345922629 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345922611|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345922629	90
 AG Manufacturing, LLC		US	N3
 A G MARBLE & GRANITES		IN	N1
 AGMAR DI POGGIALI FRANCO E C. S.N.C.		IT	N1
@@ -1156,7 +1139,7 @@ AGM ENTERPRISES SA DE CV		MX	N1
 Agmentor Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 AGMENTUM MARITIME AS		NO	N1
 AG METAL S.R.L		IT	N1
-AGMET LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006254908
+AGMET LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006254908	90
 Ag Metrics group		US	N3
 "AGMET" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AGMET" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "AGMET" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AGMET" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1358,7 +1341,7 @@ AGORA TRADING SYSTEM LIMITED		GB	N5
 Agóra-Trafik Dohányáru Kiskereskedelmi Betéti Társaság		HU	N1
 AGORA VFX INC.		CA	N5
 AGORA VISION		FR	N5
-AGORA VISUALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071292348
+AGORA VISUALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071292348	90
 AGORA VITA		FR	N5
 AGORIL PTE. LTD.		SG	N1
 Runstjärnan AB	Agoris Aktiebolag	SE	N1
@@ -1432,7 +1415,7 @@ AG - PRIDE AUSTRALIA PTY LTD		AU	N5
 AG PRIMA, s.r.o.		SK	N1
 Ag-Pro		US	N3
 Ag-Pro		US	N3
-Ag Processing Inc		US	M3	OSHA: 1 final violation, penalty $6,700, inspection 348262577 (2025); OSHA: 1 final violation, penalty $7,143, inspection 346556558 (2023); OSHA: 1 final violation, penalty $8,290, inspection 345798904 (2022); OSHA: 1 final violation, penalty $8,930, inspection 346915077 (2024); OSHA: 1 final violation, penalty $9,930, inspection 348416744 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344603|https://echo.epa.gov/detailed-facility-report?fid=110000414061|https://echo.epa.gov/detailed-facility-report?fid=110070675425
+Ag Processing Inc		US	M3	OSHA: 1 final violation, penalty $6,700, inspection 348262577 (2025); OSHA: 1 final violation, penalty $7,143, inspection 346556558 (2023); OSHA: 1 final violation, penalty $8,290, inspection 345798904 (2022); OSHA: 1 final violation, penalty $8,930, inspection 346915077 (2024); OSHA: 1 final violation, penalty $9,930, inspection 348416744 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344603|https://echo.epa.gov/detailed-facility-report?fid=110000414061|https://echo.epa.gov/detailed-facility-report?fid=110070675425	90
 AG PROCESSING-MAGYARORSZÁG MEZŐGAZSASÁGI TERMELŐ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
 AG Productions ULC		CA	N5
 A.G. Professional Hair Care Products, Ltd.		CA	N5
@@ -1519,7 +1502,7 @@ AGRAM LEASING d.o.o. za prodaju vozila		HR	N1
 AGRAM LIFE osiguranje, dioničko društvo	AGRAM LIFE osiguranje d.d.	HR	N1
 AGRAM LIFE osiguranje, dioničko društvo	AGRAM LIFE osiguranje d.d.	HR	N1
 Agramont Transport Inc		US	N3
-Agramont Worldwide Logistics Inc		US	M3	OSHA: 3 final violations, penalty $12,795, inspection 348589656 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348589656
+Agramont Worldwide Logistics Inc		US	M3	OSHA: 3 final violations, penalty $12,795, inspection 348589656 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348589656	90
 AGRAM SPÓŁKA AKCYJNA	AGRAM SPOLKA AKCYJNA	PL	N1
 AGRAM SPÓŁKA AKCYJNA	AGRAM SPOLKA AKCYJNA	PL	N1
 AGRAM TIS društvo s ograničenom odgovornošću za tehnički pregled i promet vozila	AGRAM TIS d.o.o.	HR	N1
@@ -1887,7 +1870,7 @@ Agrati Inc		US	N3
 AGRATI VAL GUIERS		FR	N5
 AGRATI VIEUX CONDE S.A.S		FR	N5
 AGRATO FRUITS S.L.		ES	N1
-AGRA TURF, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006786969
+AGRA TURF, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006786969	90
 AGRAUXINE		FR	N5
 AGRAVANSHI MINERALS		IN	N1
 AGRAVANSHI MINING PRIVATE LIMITED		IN	N1
@@ -1972,7 +1955,7 @@ AGRÉGATEUR KKR TEEMO S.E.C.	KKR TEEMO AGGREGATOR L.P.	CA	N5
 AGREGIO SOLUTIONS		FR	N5
 A Greg Orick Marine Construction Inc		US	N3
 AGREITER CHRISTIAN S.R.L.		IT	N1
-AgReliant Genetics		US	M3	OSHA: 1 final violation, penalty $4,662, inspection 346249659 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051673863|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346249659
+AgReliant Genetics		US	M3	OSHA: 1 final violation, penalty $4,662, inspection 346249659 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051673863|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346249659	90
 Agrello OÜ		EE	N1
 AGREMARCO - CONSTRUÇÃO CIVIL LDA	AGREMARCO - CIVIL CONSTRUCTION LTD	PT	N1
 AGREMARCO - CONSTRUÇÃO CIVIL LDA	AGREMARCO - CIVIL CONSTRUCTION LTD	PT	N1
@@ -1998,7 +1981,7 @@ AG RESTAURANTS LTD		GB	N5
 AGRESTIS SOCIETA' COOPERATIVA AGRICOLA		IT	N1
 Agrestis, spol. s r.o.		CZ	N1
 AGRESTI VINI S.R.L.		IT	N1
-A&G RESTORATION LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071893807
+A&G RESTORATION LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071893807	90
 AGRETO Instruments Korlátolt Felelősségű Társaság	AGRETO Instruments Kft.	HU	N1
 AGRETO Instruments Korlátolt Felelősségű Társaság	AGRETO Instruments Kft.	HU	N1
 AGRev-Mayfield		US	N3
@@ -2006,7 +1989,7 @@ AGREX Agrar-Export GmbH		DE	N1
 AGREX DO BRASIL LTDA.		BR	N1
 Agrex-Eco Spółka z ograniczoną odpowiedzialnością	Agrex-Eco Spolka z ograniczona odpowiedzialnoscia	PL	N1
 Agrex-Eco Spółka z ograniczoną odpowiedzialnością	Agrex-Eco Spolka z ograniczona odpowiedzialnoscia	PL	N1
-AGR Fabricators, Inc		US	M3	OSHA: 2 final violations, penalty $553, inspection 347478406 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347478406
+AGR Fabricators, Inc		US	M3	OSHA: 2 final violations, penalty $553, inspection 347478406 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347478406	90
 AGR FT PTY LTD		AU	N5
 AGR GESTION Y ASESORAMIENTO 2030 SL		ES	N1
 AGR GmbH Steuerberatung		DE	N1
@@ -2144,7 +2127,7 @@ AGRI-CAR S.R.L. SOCIETA' AGRICOLA		IT	N1
 AGRICASCINAZZA S.R.L. SOCIETA' AGRICOLA		IT	N1
 اجريكاس جلوبال م.م.ح	AGRICAS GLOBAL FZE	AE	N1
 AGRICASTELLO S.R.L.		IT	N1
-AGRIC COMMODITIES INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070226462
+AGRIC COMMODITIES INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070226462	90
 AGRICEA SRL		IT	N1
 AG RICE MILLS		IN	N1
 AGRI-CENTER COMMODITIES, L.P.		US	N3
@@ -2230,7 +2213,7 @@ AGRICOLA BESI SL		ES	N1
 AGRICOLA BIOMAR SOCIEDAD LIMITADA		ES	N1
 AGRICOLA BONNY,S.L.		ES	N1
 AGRICOLA BONO Y CRISOLS,S.L.		ES	N1
-Agrico Labor LLC		US	M3	Wage and Hour: back wages $5,799; penalty $18,601; 32 violations, case 1978955 (2023)	https://dataportal.dol.gov/
+Agrico Labor LLC		US	M3	Wage and Hour: back wages $5,799; penalty $18,601; 32 violations, case 1978955 (2023)	https://dataportal.dol.gov/	90
 AGRICOLA BORRERO VILLALON CB		ES	N1
 AGRICOLA BOSCO DI STEFANO E MARINA SOCIETA' AGRICOLA		IT	N1
 AGRICOLA BOTTEGHI DINO - S.S.		IT	N1
@@ -2810,7 +2793,7 @@ AGRICORE BIOENERGY PRIVATE LIMITED		IN	N1
 АГРИКОР	Agricore EOOD	BG	N1
 AGRICORE INFRA LLP		IN	N1
 AGRICORE RICE MILLS LLP		IN	N1
-AGRICOR, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012142706
+AGRICOR, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012142706	90
 AGRI-CORN MALOMIPARI ÉS GABONAFORGALMAZÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	AGRI-CORN MALOMIPARI ES GABONAFORGALMAZO KORLATOLT FELELOSSEGU TARSASAG	HU	N1
 AGRICOR SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 AGRICORTE SOCIETA' AGRICOLA		IT	N1
@@ -2860,7 +2843,7 @@ AGRICULTURAL PRODUCE MARKET COMMITTEE		IN	N1
 Agricultural Production & Handling B.V.		NL	N1
 AGRICULTURAL PRODUCT SERVICE - SOCIETA' A RESPONSABILITA' LIMITAT A		IT	N1
 AGRICULTURAL PRODUCTS EXTENSION, LLC		US	N3
-AGRICULTURAL SERVICES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000550699
+AGRICULTURAL SERVICES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000550699	90
 AGRICULTURAL SERVICES INTERNATIONAL, INC		US	N3
 AGRICULTURAL TRADING COMPANY		BE	N1
 AGRICULTURA NACIONAL SA DE CV		MX	N1
@@ -2940,7 +2923,7 @@ AGRIENERGIA VALLE PESIO SOCIETA' AGRICOLA CONSORTILE A RESPONSABILITA' LIMITATA	
 AGRIENERGIE VENETE SOCIETA' AGRICOLA SRL		IT	N1
 AGRIENERGY 2 S.R.L.		IT	N1
 AGRIENERGY BIO SRL SOCIETA' AGRICOLA		IT	N1
-AGRI-ENERGY, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000427020
+AGRI-ENERGY, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000427020	90
 AGRIENERGY SOCIETA' AGRICOLA - S.R.L.		IT	N1
 AGRI-ENERGY SOCIETA' AGRICOLA S.S.		IT	N1
 AGRI-ENTERPRISES PTY. LTD.		AU	N5
@@ -3051,7 +3034,7 @@ AGRIFORGROUP S.R.L.		IT	N1
 AGRIFORM - SOCIETA' COOPERATIVA AGRICOLA, PIU' BREVEMENTE AGRIFORM S.C.A.		IT	N1
 AGRIFORNO LA SPIGA S.R.L.		IT	N1
 AGRIFORT TECHNOLOGIES PRIVATE LIMITED		IN	N1
-AGRIFOS FERTILIZER L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056955521
+AGRIFOS FERTILIZER L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056955521	90
 AGRIFOTOVOLTAICO S.R.L		IT	N1
 Agrifrance SA		CH	N1
 AGRI FRANCHINO S.R.L.		IT	N1
@@ -3162,7 +3145,7 @@ Agrilait SEC		CA	N5
 Agrilanda B.V.		NL	N1
 AGRILAND BIOTECH LIMITED		IN	N1
 AgriLand Farming Co. Inc		US	N3
-Agriland FS		US	M3	OSHA: 3 final violations, penalty $15,000, inspection 346996473 (2024); OSHA: 3 final violations, penalty $35,748, inspection 348570128 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348570128|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346996473
+Agriland FS		US	M3	OSHA: 3 final violations, penalty $15,000, inspection 346996473 (2024); OSHA: 3 final violations, penalty $35,748, inspection 348570128 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348570128|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346996473	90
 AGRILAND NECULA S.R.L.		RO	N1
 Agriland NURSERY, INC		US	N3
 AGRILAND SOCIETA' AGRICOLA S.R.L.		IT	N1
@@ -3208,7 +3191,7 @@ AGRIMACCHINE S.R.L.		IT	N1
 AgriMachines SE		CZ	N1
 AGRIMAD SOCIETA' AGRICOLA S.R.L.		IT	N1
 Agrima Farm Inc		US	N3
-Agrima Farm Labor		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 346546427 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346546427
+Agrima Farm Labor		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 346546427 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346546427	85
 AGRI-MAG Sp. z o.o.		PL	N1
 AGRIMAINE METHANISATION		FR	N5
 AGRIMAN		FR	N5
@@ -3220,7 +3203,7 @@ AGRIMARCHETTO S.S. SOCIETA' AGRICOLA		IT	N1
 AGRIMARES S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 AGRIMAR ESTUDIOS, S.L.		ES	N1
 AGRIMARKET IBLEA S.R.L.		IT	N1
-Agri-Mark, Inc		US	M3	OSHA: 2 final violations, penalty $5,762, inspection 347384885 (2024); OSHA: 7 final violations, penalty $60,906, inspection 345995559 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000308239|https://echo.epa.gov/detailed-facility-report?fid=110049416155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347384885
+Agri-Mark, Inc		US	M3	OSHA: 2 final violations, penalty $5,762, inspection 347384885 (2024); OSHA: 7 final violations, penalty $60,906, inspection 345995559 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000308239|https://echo.epa.gov/detailed-facility-report?fid=110049416155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347384885	90
 AGRI MARK INDIA PRIVATE LIMITED		IN	N1
 AGRIMA ROOF & FACADE SYSTEMS		IN	N1
 AGRIMARSICA SRL		IT	N1
@@ -3436,7 +3419,7 @@ AGRIPLANTECH SOCIETA' AGRICOLA S.R.L.		IT	N1
 AGRIPLANT HUGUET S.L.		ES	N1
 AGRIPLANT S.R.L.		IT	N1
 AGRIPLAS		FR	N5
-AGRI-PLAS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037718360
+AGRI-PLAS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037718360	90
 AGRIPLAST S.P.A.		IT	N1
 AGRIPLAST TECH INDIA PRIVATE LIMITED		IN	N1
 AGRI PLEINE FOUGERES		FR	N5
@@ -3471,7 +3454,7 @@ AGRIPRIME INDUSTRIES PRIVATE LIMITED		IN	N1
 AGRI PROCESS INNOVATIONS TECHNOLOGIES LLP		IN	N1
 AGRIPROD TRADERS PRIVATE LIMITED		IN	N1
 AGRIPRODUCTORA DE FAMILIA S DE RL DE CV		MX	N1
-Agri-Products Inc		US	M3	OSHA: 3 final violations, penalty $16,760, inspection 346814197 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346814197
+Agri-Products Inc		US	M3	OSHA: 3 final violations, penalty $16,760, inspection 346814197 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346814197	90
 东阿奥瑞塑业有限公司	AGRI PRODUCTS INDUSTRIAL CO.,LTD	CN	N1
 "AGRIPROGRESS - S.R.L.".		IT	N1
 AGRIPRO INDUSTRIES		IN	N1
@@ -3596,7 +3579,7 @@ AGRIS ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ ΣΠΟΡΟΙ-ΣΠΟΡΟΦΥΤΑ	AGRIS S.A. S
 AGRIS spol. s r.o.		CZ	N1
 AGRIS S.R.L.		IT	N1
 AGRISTAR HITECH		IN	N1
-AGRI STAR MEAT AND POULTRY LLC		US	M3	OSHA: 1 final violation, penalty $13,653, inspection 345824858 (2022); OSHA: 2 final violations, penalty $6,697, inspection 347640187 (2024); OSHA: 3 final violations, penalty $11,162, inspection 347713265 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022411291|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347713265|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347640187
+AGRI STAR MEAT AND POULTRY LLC		US	M3	OSHA: 1 final violation, penalty $13,653, inspection 345824858 (2022); OSHA: 2 final violations, penalty $6,697, inspection 347640187 (2024); OSHA: 3 final violations, penalty $11,162, inspection 347713265 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022411291|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347713265|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347640187	90
 AGRISTAR SOCIETA' AGRICOLA SRL		IT	N1
 AGRISTO		BE	N1
 Agristo B.V.		NL	N1
@@ -3664,7 +3647,7 @@ Agritect Advies B.V.		NL	N1
 AGRITEER, LLC		US	N3
 AGRITEHNICA SERVICE SRL		RO	N1
 AGRITEK IBERICA 2013 SOCIEDAD LIMITADA		ES	N1
-Agritek Industries, Inc		US	M3	OSHA: 23 final violations, penalty $8,500, inspection 348709080 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348709080
+Agritek Industries, Inc		US	M3	OSHA: 23 final violations, penalty $8,500, inspection 348709080 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348709080	85
 AGRITEKTOR Szolgáltató és Tanácsadó Zártkörűen Működő Részvénytársaság	AGRITEKTOR Szolgaltato es Tanacsado Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 Agri-Tel Grain Ltd		CA	N5
 Agritel International (Ukraine)		GB	N5
@@ -3731,7 +3714,7 @@ Agrium Potash Ltd		CA	N5
 Agrium South Pacific Pty Limited		AU	N5
 Agrium SP Holdings Pty Limited		AU	N5
 Agrium SP Investment Pty Limited		AU	N5
-AGRIUM US INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007030186|https://echo.epa.gov/detailed-facility-report?fid=110056955576
+AGRIUM US INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007030186|https://echo.epa.gov/detailed-facility-report?fid=110056955576	90
 AGRIUNO S.R.L.		IT	N1
 AGRIURBE S.R.L. IN LIQUIDAZIONE		IT	N1
 AGRIUS INDIA PRIVATE LIMITED		IN	N1
@@ -3998,3 +3981,20 @@ Agrobs GmbH		DE	N1
 Agrobs GmbH & Co. KG		DE	N1
 Agrobud BHP Spółka Akcyjna	Agrobud BHP Spolka Akcyjna	PL	N1
 Agrobud BHP Spółka Akcyjna	Agrobud BHP Spolka Akcyjna	PL	N1
+AGRO BUDDY ORGANICS PRIVATE LIMITED		IN	N1
+AGRO BULAR SOCIEDAD COOPERATIVA ANDALUZA		ES	N1
+АГРОБУЛ-Р	AGROBUL-R LLC	BG	N1
+AGRO-BURRIANA SL		ES	N1
+AGROBUSINESS Consulting GmbH		AT	N1
+AGRO-BUSINESS TRADE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO-BUSINESS TRADE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AGRO-BUSINESS TRADE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO-BUSINESS TRADE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AGRO BY RAX, UNIPESSOAL, LDA (ZONA FRANCA DA MADEIRA)		PT	N1
+AGRO CABELLO SL		ES	N1
+AGROCACERES, S..L.		ES	N1
+AGROCALAVERON SL		ES	N1
+AGROCAMPIL SA		ES	N1
+AGROCAMPING S.L.		ES	N1
+AGROCAMPO ALBACETE SOCIEDAD LIMITADA		ES	N1
+AGROCAMPO PENINSULAR SA DE CV		MX	N1
+AGROCAÑA E INDUSTRIA DEL VALLE S.A.S.	AGROCANA E INDUSTRIA DEL VALLE S.A.S.	CO	N1
+AGROCANDI SL		ES	N1

@@ -1,80 +1,3 @@
-CHORUBY CONSTRUCTION LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071705996
-CHORUM GESTION GIE		FR	N5
-CHORUM uvoz, izvoz, zastopstva, trgovina, d.o.o.		SI	N1
-CHORUS AGRO PRIVATE LIMITED		IN	N1
-Chorus Aviation Inc		CA	N5
-CHORUS LAW LIMITED		GB	N5
-CHORUS LIFESTYLE PRIVATE LIMITED		IN	N1
-CHORUS LIMITED		NZ	N1
-Chorus Limited		AU	N5
-Chorus New Zealand Limited		AU	N5
-Chorus One AG		CH	N1
-CHORUS RESEARCH ENGINEERING DISTRIBUTION S.R.L.		RO	N1
-CHORUS WIND Kemberg GmbH & Co. KG		DE	N1
-CHORZOWSKO-ŚWIĘTOCHŁOWICKIE PRZEDSIĘBIORSTWO WODOCIĄGÓW I KANALIZACJI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CHORZOWSKO-SWIETOCHLOWICKIE PRZEDSIEBIORSTWO WODOCIAGOW I KANALIZACJI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-CHORZOWSKO-ŚWIĘTOCHŁOWICKIE PRZEDSIĘBIORSTWO WODOCIĄGÓW I KANALIZACJI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CHORZOWSKO-SWIETOCHLOWICKIE PRZEDSIEBIORSTWO WODOCIAGOW I KANALIZACJI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-CHOSA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CHOSA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-CHOSA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CHOSA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Chosen Express Logistics Inc		US	N3
-Chosen Fresh Farms Limited		CA	N5
-CHOSEN INDUSTRIES LIMITED		GB	N5
-CHOSEN PRODUCTS LLC		US	N3
-Chosen Valley Care Center		US	N3
-chosen wood window		US	N3
-Chota Community Health Services		US	N3
-CHOTANAGPUR INDUSTRIES		IN	N1
-Chotěbořské bytové družstvo	Choteborske bytove druzstvo	CZ	N1
-Chotěbořské strojírny, a.s.	Choteborske strojirny, a.s.	CZ	N1
-C. HOTEL		FR	N5
-CHOTIA COAL MINES PRIVATE LIMITED		IN	N1
-CHOTTANIKARAI AMMAN ROAD TRANSPORT		IN	N1
-CHOTU LAL LADU LAL JAIN		IN	N1
-CHOUBEYJI FOODS PRIVATE LIMITED		IN	N1
-CHOUBEY LOGISTICS PRIVATE LIMITED		IN	N1
-CHOU BLANC		FR	N5
-Choucas S.A.		CH	N1
-Chou Chou Patisserie GmbH		CH	N1
-CHOUDHARI METAL SYNDICATE		IN	N1
-CHOUDHARY AGRO FARM		IN	N1
-CHOUDHARY AGRO FOODS		IN	N1
-CHOUDHARY AND BROTHERS		IN	N1
-CHOUDHARY AUTOMOTIVES PRIVATE LIMITED		IN	N1
-CHOUDHARY AUTO TRADERS		IN	N1
-CHOUDHARY BITUMEN AND ALLIED PRODUCTS PRIVATE LIMITED		IN	N1
-CHOUDHARY EXPORTS		IN	N1
-CHOUDHARY FOOD PRODUCTS		IN	N1
-CHOUDHARY FREIGHT CARRIER		IN	N1
-CHOUDHARY FREIGHT CORPORATION		IN	N1
-CHOUDHARY GARMENTS		IN	N1
-CHOUDHARY GARMENTS PRIVATE LIMITED		IN	N1
-CHOUDHARY ICE AND COLD STORAGE PVT LTD		IN	N1
-CHOUDHARY INDUSTRIES PRIVATE LIMITED		IN	N1
-CHOUDHARY JEWELLERS		IN	N1
-CHOUDHARY LEATHER CREATIONS CHENNAI		IN	N1
-CHOUDHARY METAL DISTRIBUTORS		IN	N1
-CHOUDHARY POLY SILKS PRIVATE LIMITED		IN	N1
-CHOUDHARY PRODUCTS (INDIA)		IN	N1
-CHOUDHARY STEEL INDUSTRIES		IN	N1
-CHOUDHARY TAR AND CHEMICALS		IN	N1
-CHOUDHARY TRANSPORT		IN	N1
-CHOUDHARY WAREHOUSERS LLP		IN	N1
-CHOUDHARY WINE		IN	N1
-CHOUDHRY ENTERPRISES		IN	N1
-CHOUDHURY ENTERPRISE		IN	N1
-CHOUDHURY RICE & CHUDA MILL		IN	N1
-CHOUEL SL		ES	N1
-Chouette Management Limited		BS	N1
-CHOUGULE INDUSTRIES		IN	N1
-CHOUGULE METALS PRIVATE LIMITED		IN	N1
-CHOUHAN DIAMONDS PRIVATE LIMITED		IN	N1
-CHOUHAN JEWELLERS		IN	N1
-CHOUKSEY AGRO PRIVATE LIMITED		IN	N1
-Choulartons Australia Pty Ltd		AU	N5
-CHOUPI		BE	N1
-CHOURASIA ELECTRICALS PRIVATE LIMITED		IN	N1
-Choura Venue Services		US	N3
-CHOURGNOZ		FR	N5
-ΧΟΥΡΗΣ ΓΙΑΝΝΗΣ ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.	CHOURIS GIANNIS COMPANY	GR	N1
 CHOUTEAU PNEUS		FR	N5
 Chova Pty Ltd		AU	N5
 CHOVI LOGISTIC SOCIEDAD LIMITADA		ES	N1
@@ -85,7 +8,7 @@ CHOWDESHWARI BREEDING POULTRY FARMS		IN	N1
 CHOWDHRY RUBBER & CHEMICAL PRIVATE LIMITED		IN	N1
 CHOWDHURY CEMENT & PAINTS TRADERS PRIVATE LIMITED		IN	N1
 Chowdhury Consulting AB		SE	N1
-Chowel Weldparts, Inc		US	M3	OSHA: 3 final violations, penalty $9,284, inspection 348089673 (2025); Wage and Hour: back wages $7,997; 11 violations, case 1959830 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348089673|https://dataportal.dol.gov/
+Chowel Weldparts, Inc		US	M3	OSHA: 3 final violations, penalty $9,284, inspection 348089673 (2025); Wage and Hour: back wages $7,997; 11 violations, case 1959830 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348089673|https://dataportal.dol.gov/	90
 CHOWGHURIA AGRO PRODUCTS PRIVATE LIMITED		IN	N1
 CHOWGULE CONSTRUCTION CHEMICALS PRIVATE LIMITED		IN	N1
 CHOWGULE INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -112,7 +35,7 @@ CHP GROUP, s.r.o.		CZ	N1
 CHP Master I Limited Partnership		CA	N5
 Ch-Polymers Oy		FI	N1
 CHP PROJECTS PTY LTD		AU	N5
-C&H Precision Weapons		US	M3	OSHA: 2 final violations, penalty $2,393, inspection 345974497 (2022); OSHA: 3 final violations, penalty $3,017, inspection 346185820 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345974497|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346185820
+C&H Precision Weapons		US	M3	OSHA: 2 final violations, penalty $2,393, inspection 345974497 (2022); OSHA: 3 final violations, penalty $3,017, inspection 346185820 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345974497|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346185820	85
 CH Projekt Korlátolt Felelősségű Társaság "végelszámolás alatt"	CH Projekt Kft "v. a."	HU	N1
 CH Projekt Korlátolt Felelősségű Társaság "végelszámolás alatt"	CH Projekt Kft "v. a."	HU	N1
 CH PROMENADA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CH PROMENADA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -134,7 +57,7 @@ Chr. Augustinus Fabrikker Aktieselskab		DK	N1
 CHRC Åkeri AB	CHRC Akeri AB	SE	N1
 CHR Consulting Services, Inc		US	N3
 Chrec Aruba Casino N.V.		AW	N1
-C H REED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001027610
+C H REED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001027610	90
 CHRESTEN DAHLGAARD ApS		DK	N1
 Chrestomathy, Inc		US	N3
 ΧΡΗΣΤΟΣ Β.ΤΣΙΟΥΡΛΙΝΗΣ & ΥΙΟΙ ΙΚΕ	CHRESTOS B.TSIOURLINES & YIOI IKE	GR	N1
@@ -158,17 +81,17 @@ Chrimatier B.V.		NL	N1
 CHRIMESI GmbH		DE	N1
 CHRIN BROS INC		US	N3
 Chrin Brothers Inc		US	N3
-Chrin Hauling Inc		US	M3	OSHA: 5 final violations, penalty $8,330, inspection 347270266 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347270266
+Chrin Hauling Inc		US	M3	OSHA: 5 final violations, penalty $8,330, inspection 347270266 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347270266	85
 ChriNi Ι.Κ.Ε.		GR	N1
 Chrin of Delaware Inc		US	N3
 CHR INTERNATIONAL PROJECTS LIMITED		GB	N5
 CHRIS		FR	N5
-Chris Albritton Construction Company, Inc		US	M3	Wage and Hour: back wages $4,660; penalty $12,267; 2 violations, case 1994203 (2024)	https://dataportal.dol.gov/
+Chris Albritton Construction Company, Inc		US	M3	Wage and Hour: back wages $4,660; penalty $12,267; 2 violations, case 1994203 (2024)	https://dataportal.dol.gov/	90
 Chrisama KG		DE	N1
 CHRISANDER.DK ApS		DK	N1
 CHRIS ANDERSEN ROOFING, A TECTA AMERICA COMPANY, LLC		US	N3
 Chrisanntha Construction Corporation		US	N3
-CHRIS AUFFENBERG FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006062777
+CHRIS AUFFENBERG FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006062777	90
 CHRIS BALMOND PRODUCTIONS LIMITED		GB	N5
 CHRISBI AS		NO	N1
 Chrisbit ApS		DK	N1
@@ -181,9 +104,9 @@ Chris Coffee Service Inc		US	N3
 CHRISCO HAMPERS AUSTRALIA LIMITED		AU	N5
 CHRISCO HAMPERS AUSTRALIA LIMITED		NZ	N1
 Chris & Co. s.r.o.		CZ	N1
-CHRIS CRAFT CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002153008
+CHRIS CRAFT CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002153008	90
 Chris De Meyer Electronic Design & Engineering		BE	N1
-CHRIS DIAGNOSTIC INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004490827
+CHRIS DIAGNOSTIC INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004490827	90
 Chris' Electrical Service, Inc		US	N3
 CHRIS ELGOOD ASSOCIATES LIMITED		GB	N5
 Chris Financials And Technologies AB		SE	N1
@@ -215,11 +138,11 @@ CHRISMAY TRADING LTD		FR	N5
 CHRISMDP LTD		GB	N5
 CHRISMECANIQUE		FR	N5
 Chrismo Consulting AB		SE	N1
-CHRIS MULLINS CO., LLC		US	M3	OSHA: 1 final violation, penalty $2,500, inspection 345763445 (2022); OSHA: 2 final violations, penalty $300, inspection 348539743 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348539743|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345763445
+CHRIS MULLINS CO., LLC		US	M3	OSHA: 1 final violation, penalty $2,500, inspection 345763445 (2022); OSHA: 2 final violations, penalty $300, inspection 348539743 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348539743|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345763445	85
 CHRISNEAUX LIMITED		GB	N5
 CHRIS NET		FR	N5
 CHRIS PETRO AS		NO	N1
-CHRIS PHAM, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071546258
+CHRIS PHAM, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071546258	90
 ΧΡΥΣΑΦΟΠΟΥΛΟΣ ΑΝΩΝΥΜΟΣ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΚΑΛΛΥΝΤΙΚΩΝ-ΕΙΔΩΝ ΔΩΡΩΝ-ΠΑΙΓΝΙΔΙΩΝ-ΟΡΓΑΝΩΝ ΓΥΜΝΑΣΤΙΚΗΣ	CHRISSAFOPOULOS S.A.	GR	N1
 Chris Sluis Consultancy B.V.		NL	N1
 CHRIS sports AG		CH	N1
@@ -255,8 +178,8 @@ CHRISTENSEN CONTRACTING SERVICES PTY LTD		AU	N5
 CHRISTENSEN FAMILY LLC		US	N3
 CHRISTENSEN FARM MIDWEST LLC		US	N3
 Christensen Farms & Feedlots, Inc.		US	N3
-CHRISTENSEN FARMS MIDWEST, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070936632|https://echo.epa.gov/detailed-facility-report?fid=110054066470
-CHRISTENSEN FIBERGLASS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045485916
+CHRISTENSEN FARMS MIDWEST, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070936632|https://echo.epa.gov/detailed-facility-report?fid=110054066470	90
+CHRISTENSEN FIBERGLASS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045485916	90
 Christensen & Giannini, LLC		US	N3
 Christensen Lumber Inc		US	N3
 CHRISTENSEN MACHINERY & SUPPLY		US	N3
@@ -295,7 +218,7 @@ CHRISTIANA MEBLE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTO
 CHRISTIANA MEBLE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	CHRISTIANA MEBLE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 CHRISTIANA MILLWORK INC		US	N3
 Christian Anders Olsson AB		SE	N1
-CHRISTIAN ANKER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071181064
+CHRISTIAN ANKER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071181064	90
 CHRISTIANAPOL MEBLE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	CHRISTIANAPOL MEBLE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 CHRISTIANAPOL MEBLE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	CHRISTIANAPOL MEBLE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 Christian Art Gifts, Inc		US	N3
@@ -318,7 +241,7 @@ Christian Combes		BE	N1
 Christian Community Homes and Services		US	N3
 Christian Community Homes of Osceola		US	N3
 ХРИСТИАН КОНСУЛТИНГ ГРУП ООД	CHRISTIAN CONSULTING GROUP LLC	BG	N1
-CHRISTIAN COUNTY CONCRETE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011109610
+CHRISTIAN COUNTY CONCRETE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011109610	90
 CHRISTIAN DAGO		FR	N5
 CHRISTIAN DAVIN PRODUCTION		FR	N5
 Christian Delivery and Chair Service, Inc		US	N3
@@ -329,7 +252,7 @@ CHRISTIAN DIOR AUSTRALIA PTY LTD		AU	N5
 CHRISTIAN DIOR COUTURE		FR	N5
 Christian Dior Couture Canada Inc		CA	N5
 Christian Dior Far East Limited		HK	N1
-CHRISTIAN DIOR PERFUMES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067266719
+CHRISTIAN DIOR PERFUMES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067266719	90
 CHRISTIAN DIOR TRADING INDIA PRIVATE LIMITED		IN	N1
 CHRISTIAN DIOR UK LIMITED		GB	N5
 CHRISTIAN DOUGLASS GROUP LIMITED		GB	N5
@@ -356,14 +279,14 @@ Christian Gutjahr Gesellschaft m.b.H.		AT	N1
 Christian Hahne Consulting Aktiebolag		SE	N1
 Christian Halleröd design AB		SE	N1
 Christian Hauser GmbH		AT	N1
-Christian Health Care Center		US	M3	OSHA: 1 final violation, penalty $11,823, inspection 348008996 (2025); OSHA: 2 final violations, penalty $4,661, inspection 345813257 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348008996|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813257
+Christian Health Care Center		US	M3	OSHA: 1 final violation, penalty $11,823, inspection 348008996 (2025); OSHA: 2 final violations, penalty $4,661, inspection 345813257 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348008996|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813257	90
 Christian Health Care Center		US	N3
 CHRISTIAN HEATING COOLING PLUMBING & ELECTRICAL		US	N3
 Christian Heights Nursing And Rehabilitation Center		US	N3
 Christian Henriksen ApS		DK	N1
 CHRISTIAN HERMANN POULSEN APS		DK	N1
 CHRISTIAN HEUSICOM CONSEILS		BE	N1
-CHRISTIAN HILL DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044241264
+CHRISTIAN HILL DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044241264	90
 Christian Hjort AB		SE	N1
 CHRISTIAN HOMES INC		US	N3
 Christian Horizons PEO		US	N3
@@ -449,7 +372,7 @@ Christian Söder Trading UG (haftungsbeschränkt)		DE	N1
 Christianson Air Conditioning and Plumbing		US	N3
 Christianson, Johnson, and Taylor Enterprises, LLC		US	N3
 Christianson Roofing		US	N3
-CHRISTIAN SPIRITUAL ALLIANCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010041356
+CHRISTIAN SPIRITUAL ALLIANCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010041356	90
 CHRISTIANSSAND IT AS		NO	N1
 Christiansson Consulting B.V.		NL	N1
 Christian Stangl Wirtschaftstreuhand GmbH Steuerberatungsgesellschaft		AT	N1
@@ -520,14 +443,14 @@ Christine Nöstlingers Buchstabenfabrik Nachlassverwertungs GmbH	Christine Nostl
 Christine Radell AB		SE	N1
 Christine Remson		US	N3
 CHRISTITIA		BE	N1
-CHRISTI WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008634059
+CHRISTI WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008634059	90
 Christliche Hospiz Ostsachsen gGmbH		DE	N1
 Christlicher Freizeit- und Reisedienst GmbH cfr bibel-tours		DE	N1
-Christman Cable Inc		US	M3	OSHA: 3 final violations, penalty $7,999, inspection 346391725 (2023); Wage and Hour: back wages $31,805; 22 violations, case 2007592 (2025)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346391725
+Christman Cable Inc		US	M3	OSHA: 3 final violations, penalty $7,999, inspection 346391725 (2023); Wage and Hour: back wages $31,805; 22 violations, case 2007592 (2025)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346391725	90
 Christman Constructors, Inc		US	N3
 Christman Mid-Atlantic Constructors		US	N3
 Christmann Transporte GmbH		DE	N1
-CHRISTMANS WINDHAM HOUSE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049313060
+CHRISTMANS WINDHAM HOUSE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049313060	90
 Christmas At The Movies Productions Inc.		CA	N5
 CHRISTMAS BUSINESS DE MEXICO SA DE CV		MX	N1
 CHRISTMAS COMMON UK LIMITED		GB	N5
@@ -538,7 +461,7 @@ CHRISTMAS KINGDOM PTY LTD		AU	N5
 Christmas Lumber Company, Inc		US	N3
 Christmas On Love Lake Productions Inc.		CA	N5
 Christner Contracting Inc		US	N3
-CHRISTODOULOS G. VASSILIADES & CO. LLC		CY	H1	On the US Treasury list of blocked persons (SDN List) as CHRISTODOULOS G. VASSILIADES & CO. LLC	https://sanctionssearch.ofac.treas.gov/
+CHRISTODOULOS G. VASSILIADES & CO. LLC		CY	H1	On the US Treasury list of blocked persons (SDN List) as CHRISTODOULOS G. VASSILIADES & CO. LLC	https://sanctionssearch.ofac.treas.gov/	85
 Christof Degroote		BE	N1
 Christofer Erixon Music AB		SE	N1
 Christofer Marquart AB		SE	N1
@@ -593,7 +516,7 @@ Christopher Ranch LLC		US	N3
 Christopher Schroll GmbH		AT	N1
 Christophersen siden 1945 A/S		DK	N1
 Christophers Manor		US	N3
-Christopherson mechanical		US	M3	OSHA: 4 final violations, penalty $17,379, inspection 347948507 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948507
+Christopherson mechanical		US	M3	OSHA: 4 final violations, penalty $17,379, inspection 347948507 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948507	90
 Christopherson Plumbing		US	N3
 CHRISTOPHER STEWART WINE & SPIRITS INC.		CA	N5
 Christopherus Apotheke Mag. pharm. Angelika Steinlechner KG		AT	N1
@@ -626,12 +549,12 @@ Christos Tzirmpis KG		AT	N1
 CHRISTOS VISVARDIS FZCO		AE	N1
 CHRISTOVE LIMITED		GI	N1
 Christowe & Co. Limited		GI	N1
-Christ Panos Foods Corporation		US	M3	OSHA: 2 final violations, penalty $5,958, inspection 348277229 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348277229
+Christ Panos Foods Corporation		US	M3	OSHA: 2 final violations, penalty $5,958, inspection 348277229 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348277229	90
 Christ + Partner Finanzmarketing GmbH		DE	N1
 Christ the King Manor		US	N3
 Christure AB		SE	N1
 CHRISTUS Good Shepherd - Longview		US	N3
-CHRISTUS Health		US	M3	Wage and Hour: 1 violation, case 1971132 (2024)	https://dataportal.dol.gov/
+CHRISTUS Health		US	M3	Wage and Hour: 1 violation, case 1971132 (2024)	https://dataportal.dol.gov/	90
 CHRISTUS Health Champion EMS		US	N3
 CHRISTUS Mother Frances - Sulphur Springs		US	N3
 Christus Santa Rosa		US	N3
@@ -647,12 +570,12 @@ Christy Catalytics, LLC		US	N3
 Christy-Foltz, Inc		US	N3
 CHRISTY FRIEDGRAM INDUSTRY PRIVATE LIMITED		IN	N1
 Christy Industrial Holdings		US	N3
-Christy Minerals, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071435679
+Christy Minerals, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071435679	90
 CHRISTY MODERN RICE MILL		IN	N1
 CHRISTY PLUMBING & HEATING LIMITED		GB	N5
 CHRISTY QUALITY FOODS (INDIA) PRIVATE LIMITED		IN	N1
 Christy's OÜ		EE	N1
-CHRISTY VAULT COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066143783
+CHRISTY VAULT COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066143783	90
 Christy Webber & Company		US	N3
 CHRIS VAN WOENSEL		BE	N1
 Chrisviva		BE	N1
@@ -669,10 +592,10 @@ CHR NUMERIQUE		FR	N5
 CHROAM LIMITED		GB	N5
 C.H. ROBINSON (AUSTRALIA) PTY LTD		AU	N5
 C.H. Robinson Company (Canada) Ltd		CA	N5
-C.H. Robinson Company, Inc		US	M3	OSHA: 1 final violation, penalty $325, inspection 346389539 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346389539
+C.H. Robinson Company, Inc		US	M3	OSHA: 1 final violation, penalty $325, inspection 346389539 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346389539	85
 C.H. ROBINSON FINANCE (IRELAND) UNLIMITED COMPANY		IE	N1
 C.H ROBINSON FRANCE		FR	N5
-C.H. Robinson International, Inc		US	M3	US Treasury: penalty or settlement USD 257,690 (2024-12-13)	https://ofac.treasury.gov/system/files/2024-12/20241213_ch_robinson.pdf
+C.H. Robinson International, Inc		US	M3	US Treasury: penalty or settlement USD 257,690 (2024-12-13)	https://ofac.treasury.gov/system/files/2024-12/20241213_ch_robinson.pdf	95
 C.H. ROBINSON TRADE MANAGEMENT PTY LTD		AU	N5
 C.H. ROBINSON WORLDWIDE (AU) PTY LTD		AU	N5
 CH ROBINSON WORLDWIDE (AUSTRALIA) PTY LIMITED		AU	N5
@@ -693,9 +616,9 @@ CHROLIN AS		NO	N1
 Chr.Olsen Consulting ApS		DK	N1
 Chroma Acrylics, Inc		US	N3
 致茂電子股份有限公司	CHROMA ATE INC.	TW	N1
-Chroma Color Corporation		US	M3	OSHA: 1 final violation, penalty $7,000, inspection 347878373 (2025); OSHA: 4 final violations, penalty $44,000, inspection 348335357 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051094953|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348335357|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347878373
+Chroma Color Corporation		US	M3	OSHA: 1 final violation, penalty $7,000, inspection 347878373 (2025); OSHA: 4 final violations, penalty $44,000, inspection 348335357 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051094953|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348335357|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347878373	90
 Chroma Consult I/S		DK	N1
-CHROMADORA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009552590
+CHROMADORA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009552590	90
 CHROMA FILM ApS		DK	N1
 Chromagen Australia Pty Ltd		AU	N5
 Chroma Graphics, Inc		US	N3
@@ -703,21 +626,21 @@ Chroma Graphics, Inc		US	N3
 CHROMA LABS Ε.Ε.	CHROMA LABS L.P.	GR	N1
 CHROMA LABS Ε.Ε.	CHROMA LABS L.P.	GR	N1
 CHROMALEONT S.R.L.		IT	N1
-CHROMALLOY CASTINGS TAMPA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039574519
+CHROMALLOY CASTINGS TAMPA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039574519	90
 Chromalloy Corporation		US	N3
 Chromalloy Gas Turbine Corporation		US	N3
 บริษัท ครอมัลลอย (ประเทศไทย) จำกัด	CHROMALLOY (THAILAND) LTD.	TH	N1
-Chromalox		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 346273311 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346273311
+Chromalox		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 346273311 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346273311	90
 CHROMALOX (UK) LIMITED		GB	N5
-CHROMAL PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002632278
+CHROMAL PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002632278	90
 ChromaPro OÜ		EE	N1
 ChromaScape Holdings, LLC		US	N3
-Chromascape, LLC		US	M3	OSHA: 1 final violation, penalty $4,681, inspection 348017112 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031002199|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348017112
+Chromascape, LLC		US	M3	OSHA: 1 final violation, penalty $4,681, inspection 348017112 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031002199|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348017112	90
 CHROMASOUND Műszaki Szolgáltató és Kereskedelmi Zártkörűen Működő Részvénytársaság	CHROMASOUND Muszaki Szolgaltato es Kereskedelmi Zartkoruen Mukodo Reszvenytarsasag	HU	N1
-CHROMASOURCE INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070031691
+CHROMASOURCE INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070031691	90
 Chroma Speciality Chemicals Corporation		CA	N5
 cHRoMAsupport		BE	N1
-CHROMATAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071841391
+CHROMATAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071841391	90
 ΧΡΩΜΑΤΑ ΒΥΘΟΥ ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	CHROMATA VYTHOU ESTIASI SMPC	GR	N1
 Chroma Technology		US	N3
 Chromatic Feelings, Unipessoal Lda		PT	N1
@@ -727,12 +650,12 @@ CHROMATOGRAPHIC SPECIALTIES INC.		CA	N5
 CHROME 44 INC.		CA	N5
 CHROME AUTOMOTIVES		IN	N1
 CHROME CONSULTING PTY LTD		AU	N5
-Chrome Deposit Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008459168
+Chrome Deposit Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008459168	90
 Chrome Electric LLC		US	N3
 КРОУМ АЙ ДИЗАЙН БЪЛГАРИЯ	CHROME EYE DESIGN BULGARIA	BG	N1
-Chrome Hearts Factory LLC		US	M3	OSHA: 3 final violations, penalty $30,625, inspection 348490558 (2025); OSHA: 4 final violations, penalty $26,910, inspection 348331034 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348331034|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348490558
+Chrome Hearts Factory LLC		US	M3	OSHA: 3 final violations, penalty $30,625, inspection 348490558 (2025); OSHA: 4 final violations, penalty $26,910, inspection 348331034 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348331034|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348490558	90
 CHROME IBERICA ALLOYS SL		ES	N1
-CHROME INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072043428
+CHROME INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072043428	90
 CHROME INC.		CA	N5
 CHROMEMEMORY - DESENVOLVIMENTO DE SOFTWARE LDA		PT	N1
 CHROME NETTOYAGE		FR	N5
@@ -740,20 +663,20 @@ CHROME NETTOYAGE 37		FR	N5
 CHROME NETTOYAGE 41-45		FR	N5
 CHROME NETTOYAGE 72		FR	N5
 CHROME NETTOYAGES		FR	N5
-CHROME NICKEL PLATING COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002140521
+CHROME NICKEL PLATING COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002140521	90
 CHROMENI STEELS LIMITED		IN	N1
 CHROME ROAD EXPORT LTD.		CA	N5
-CHROME SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018128765
+CHROME SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018128765	90
 CHROMETAN EXPORTS PRIVATE LIMITED		IN	N1
-CHROME TECH OF WISCONSIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000417344
-ChromeTech of Wisconsin, Inc		US	M3	OSHA: 2 final violations, penalty $3,939, inspection 348738121 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348738121
+CHROME TECH OF WISCONSIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000417344	90
+ChromeTech of Wisconsin, Inc		US	M3	OSHA: 2 final violations, penalty $3,939, inspection 348738121 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348738121	90
 Chrome United Co., Ltd.		WS	N1
 CHROMEWRIGHT INC		US	N3
 CHROMIUM		FR	N5
-CHROMIUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000893597|https://echo.epa.gov/detailed-facility-report?fid=110002038269
+CHROMIUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000893597|https://echo.epa.gov/detailed-facility-report?fid=110002038269	90
 Chromium Dental II LLC		US	N3
-Chromium Industries		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000435930
-Chromium Plating Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000454847
+Chromium Industries		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000435930	90
+Chromium Plating Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000454847	90
 Chromiumtrade SA		CH	N1
 CHROMODYNAMICS COMPUTING PTY LTD		AU	N5
 ΧΡΩΜΟΛΑΚ ΑΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΕΤΑΙΡΕΙΑ ΧΡΩΜΑΤΩΝ ΒΕΡΝΙΚΙΩΝ ΚΑΙ ΧΗΜΙΚΩΝ ΠΡΟΪΟΝΤΩΝ	CHROMOLAC ANONYME INDUSTRY OF PAINTS VARNISHES AND CHEMICALS INDUSTRIES	GR	N1
@@ -822,12 +745,12 @@ Chrüzi GmbH	Chruzi GmbH	CH	N1
 CHR VERMONT PTY LTD		AU	N5
 CHR. WINTHERS VEJ 22 ApS		DK	N1
 CHRY Holdings Ltd		CA	N5
-CHRYLER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037488536
+CHRYLER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037488536	90
 Chrysalide Services Sàrl		CH	N1
 Chrysal International B.V.		NL	N1
 CHRYSALIS COMMUNITY CARE GROUP LIMITED		GB	N5
 Chrysalis Packaging & Assembly Corp		US	N3
-CHRYSALIS RE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039174648
+CHRYSALIS RE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039174648	90
 Chrysalis Services, LLC		US	N3
 CHRYSALIS TRADING PRIVATE LIMITED		IN	N1
 Chrysalis Woods & Plastics Limited Partnership		CA	N5
@@ -845,7 +768,7 @@ CHRYSCAPITAL ADVISORS LLP		IN	N1
 CHRYSCO FLOWERS PTY. LTD.		AU	N5
 ΧΡΥΣΕΛ ΔΑΝΜΑΡ ΣΥΜΒΟΥΛΟΙ ΕΠΙΧΕΙΡΗΣΕΩΝ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	CHRYSEL DANMAR S.A.	GR	N1
 ΧΡΥΣΗ ΕΛΑΙΑ Ι.Κ.Ε.	CHRYSI ELAIA P.C.	GR	N1
-CHRYSLER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022411264
+CHRYSLER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022411264	90
 CHRYSLER DODGE JEEP RAM OF UTICA		US	N3
 Chrysler Encapsulated Seals Inc		US	N3
 CHRYSLER GROUP LLC		US	N3
@@ -865,7 +788,7 @@ CHS Acquisitions		US	N3
 CHS AGRITRADE HUNGARY KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	CHS AGRITRADE HUNGARY Kft	HU	N1
 CHS AGRITRADE HUNGARY KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	CHS AGRITRADE HUNGARY Kft	HU	N1
 CHS Agronegocio - Industria e Comercio Ltda		BR	N1
-C & H SALVAGE CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019582487
+C & H SALVAGE CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019582487	90
 CHS AMBALAJ SANAYİ ANONİM ŞİRKETİ		TR	N1
 CHS Bloomington Indiana Management, LLC		US	N3
 CHS BROADBENT PTY LTD		AU	N5
@@ -879,7 +802,7 @@ CHS Healthcare Pty Ltd		AU	N5
 CHS Health Systems		US	N3
 CHS Hungary Kereskedelmi és Szolgáltató Kft.	CHS Hungary Kereskedelmi es Szolgaltato Kft.	HU	N1
 C.H SIMMONS & N.D SIMMONS		AU	N5
-CHS Inc		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347615288 (2024); OSHA: 1 final violation, penalty $2,563, inspection 348672445 (2026); OSHA: 1 final violation, penalty $6,034, inspection 347612640 (2024); OSHA: 2 final violations, penalty $9,930, inspection 348066713 (2025); OSHA: 4 final violations, penalty $49,650, inspection 348692724 (2026); OSHA: 7 final violations, penalty $33,764, inspection 348963927 (2026); OSHA: final penalty USD 400,014, inspection 346218506 in NE (2023-03-08); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348963927|https://echo.epa.gov/detailed-facility-report?fid=110000595124|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348692724
+CHS Inc		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347615288 (2024); OSHA: 1 final violation, penalty $2,563, inspection 348672445 (2026); OSHA: 1 final violation, penalty $6,034, inspection 347612640 (2024); OSHA: 2 final violations, penalty $9,930, inspection 348066713 (2025); OSHA: 4 final violations, penalty $49,650, inspection 348692724 (2026); OSHA: 7 final violations, penalty $33,764, inspection 348963927 (2026); OSHA: final penalty USD 400,014, inspection 346218506 in NE (2023-03-08); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348963927|https://echo.epa.gov/detailed-facility-report?fid=110000595124|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348692724	90
 C&H Skov I ApS		DK	N1
 C&H Skov II ApS		DK	N1
 CENTRE D'HÉBERGEMENT ET DE SOINS DE LONGUE DURÉE L.-B.-DESJARDINS INC.	CHSLD L.-B.-Desjardins inc.	CA	N5
@@ -894,19 +817,19 @@ CHS SINGAPORE TRADING COMPANY PTE. LTD.		SG	N1
 CHS Solar Source a.s.		CZ	N1
 CHS Systemladenbau GmbH		AT	N1
 CHS Trading Company Australia Pty Ltd		AU	N5
-C&H SUGAR CO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000482807
+C&H SUGAR CO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000482807	90
 CHS VENTURES LIMITED		GB	N5
 CHT Auto Ltd		CA	N5
 CHT-Chemnitzer Haustechnik GmbH		DE	N1
-C H THOMPSON CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000875358
-CH Thompson Finishing		US	M3	OSHA: 5 final violations, penalty $2,532, inspection 348039793 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348039793
+C H THOMPSON CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000875358	90
+CH Thompson Finishing		US	M3	OSHA: 5 final violations, penalty $2,532, inspection 348039793 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348039793	85
 C.H.T. PRINT PRODUCTION		BE	N1
 C & H TRADE LTD		GB	N5
 CH Trading Ab Oy		FI	N1
 C H TRAN FAMILY PTY LTD		AU	N5
 CHT Switzerland AG		CH	N1
 CHT Transport GmbH		DE	N1
-CHT USA Inc		US	M3	OSHA: 2 final violations, penalty $1,500, inspection 347383408 (2024); OSHA: 2 final violations, penalty $4,963, inspection 346489958 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061907218|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347383408|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346489958
+CHT USA Inc		US	M3	OSHA: 2 final violations, penalty $1,500, inspection 347383408 (2024); OSHA: 2 final violations, penalty $4,963, inspection 346489958 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061907218|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347383408|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346489958	90
 CHU AGENCY LIMITED		HK	N1
 创达电子	CHUANG DA ELECTRONIC	MO	N1
 CHUANG DAI CORPORATION LIMITED		HK	N1
@@ -980,15 +903,15 @@ Chuckanut Builders		US	N3
 Chuck Bracelin Trucking, Inc		US	N3
 Chuck Chapman Electric/DBA CC Electric		US	N3
 Chuck Hafner's Farmers Market, Inc		US	N3
-chucking machine products		US	M3	OSHA: 2 final violations, penalty $6,620, inspection 347898835 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347898835
+chucking machine products		US	M3	OSHA: 2 final violations, penalty $6,620, inspection 347898835 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347898835	85
 Chuckles, Inc		US	N3
 Chuck McDonald Farms		US	N3
 Chuckran Auto Parts		US	N3
 CHUCK'S AUTO PARTS SOLUTIONS		US	N3
 CHUCK'S AUTO SALVAGE INC		US	N3
-CHUCK'S BODY SHOP INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008812972
+CHUCK'S BODY SHOP INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008812972	90
 Chuck's Heating & A/C, Inc		US	N3
-CHUCK'S U-PULL, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005655013
+CHUCK'S U-PULL, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005655013	90
 Chuckwallla Valley Raceway, LLC		US	N3
 Chudds Chrysler Ltd		CA	N5
 CHUDĚJ, s.r.o.	CHUDEJ, s.r.o.	CZ	N1
@@ -1017,7 +940,7 @@ Chui Publishing AB		SE	N1
 Chukar Cherries		US	N3
 Chukchansi Gold Resort & Casino		US	N3
 Chula Vista Electric Co		US	N3
-Chula Vista, Inc		US	M3	Wage and Hour: back wages $1,985; 15 violations, case 1996867 (2024)	https://dataportal.dol.gov/
+Chula Vista, Inc		US	M3	Wage and Hour: back wages $1,985; 15 violations, case 1996867 (2024)	https://dataportal.dol.gov/	90
 CHULA VISTA MARKET INC		US	N3
 CHU LIN SL		ES	N1
 Chulio Hills Health & Rehab, LLC		US	N3
@@ -1043,7 +966,7 @@ CHUNGHWA PICTURE TUBES, LTD.		TW	N1
 CHUNGIBARIE TEA ESTATES PRIVATE LIMITED		IN	N1
 CHUN-GI LTD.		BZ	N1
 松柏（广东）电池工业有限公司	CHUNG PAK(GUANG DONG)BATTERY INDUSTRIAL CO.,LTD.	CN	N1
-CHUNG SENG INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070816257
+CHUNG SENG INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070816257	90
 Chung Shan Plastics Pte. Ltd.		SG	N1
 CHUNG SHU YU ApS		DK	N1
 CHUNG'S ORIENTAL TRADING PTY. LTD.		AU	N5
@@ -1056,7 +979,7 @@ Chun & Lee, Inc		US	N3
 CHUN SHING INTERNATIONAL TRADING PTY LTD		AU	N5
 ch Unternehmensberatung GmbH		AT	N1
 空氣產品(香港)有限公司	CHUN WANG INDUSTRIAL GASES (H.K.) LIMITED	HK	N1
-CHUNWEI INC		US	M3	Wage and Hour: back wages $9,096; 1 violation, case 1992586 (2024)	https://dataportal.dol.gov/
+CHUNWEI INC		US	M3	Wage and Hour: back wages $9,096; 1 violation, case 1992586 (2024)	https://dataportal.dol.gov/	90
 CHUN WING LAM		FR	N5
 CHUN YANG INTERNATIONAL (HK) COMPANY LIMITED		HK	N1
 Chunye WANG KG		AT	N1
@@ -1070,7 +993,7 @@ CHUPINPACK		FR	N5
 CHUPSIA SDN BERHAD		MY	N1
 Churchdane Commercial Centre Inc.		CA	N5
 Church & Dwight Canada Inc		CA	N5
-Church & Dwight Co. Inc		US	M7	OSHA: 1 final violation, inspection 348771643 (2026); OSHA: 1 final violation, penalty $8,052, inspection 346281355 (2023); OSHA: 3 final violations, penalty $16,593, inspection 347341638 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008054069|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771643|https://echo.epa.gov/detailed-facility-report?fid=110069225252
+Church & Dwight Co. Inc		US	M7	OSHA: 1 final violation, inspection 348771643 (2026); OSHA: 1 final violation, penalty $8,052, inspection 346281355 (2023); OSHA: 3 final violations, penalty $16,593, inspection 347341638 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008054069|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771643|https://echo.epa.gov/detailed-facility-report?fid=110069225252	85
 CHURCH & DWIGHT MANUFACTURING CO., INC		US	N3
 CHURCH & DWIGHT UK LIMITED		GB	N5
 CHURCHES FIRE SECURITY LTD		GB	N5
@@ -1106,7 +1029,7 @@ Churchill Technologies LLC		US	N3
 CHURCHILL TRUCKING LTD.		CA	N5
 Churchman Transport & Logistik GmbH		DE	N1
 CHURCHTOWN ApS		DK	N1
-CHURCHTOWN FIRE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051314779
+CHURCHTOWN FIRE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051314779	90
 Churchview Supportive Living		US	N3
 Churh & Dwight Co., Inc		US	N3
 CHU RIVER INTERNATIONAL LIMITED		HK	N1
@@ -1120,7 +1043,7 @@ Chutter Attractions Company		CA	N5
 CHUVASSIA LIMITED		BZ	N1
 CHUVITEX - TRADING LDA		PT	N1
 中庸スプリング株式会社	Chuyo Spring Co.Ltd.	JP	N1
-Chuy & Son's Labor Inc		US	M3	OSHA: 1 final violation, penalty $375, inspection 348743410 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348743410
+Chuy & Son's Labor Inc		US	M3	OSHA: 1 final violation, penalty $375, inspection 348743410 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348743410	85
 滁州经济技术开发总公司	Chuzhou Economic and Technological Development General Corporation	CN	N1
 滁州韩上电器有限公司	CHUZHOU HANSHANG ELECTRICAL APPLIANCES CO.,LTD.	CN	N1
 滁州新彩家用玻璃有限公司	CHUZHOU SINCA HOME GLASS CO.,LTD	CN	N1
@@ -1135,7 +1058,7 @@ Chvill Mérnökiroda Korlátolt Felelősségű Társaság		HU	N1
 CH vodní stavby a.s.	CH vodni stavby a.s.	CZ	N1
 CHV Trading Company B.V.		NL	N1
 CH-WAUTERS ET FILS		FR	N5
-C & H Well Servicing, Inc		US	M3	Wage and Hour: 1 violation, case 5110207 (2026)	https://dataportal.dol.gov/
+C & H Well Servicing, Inc		US	M3	Wage and Hour: 1 violation, case 5110207 (2026)	https://dataportal.dol.gov/	90
 CHW FORGE PRIVATE LIMITED		IN	N1
 CH. Wirth Luftbild GmbH		AT	N1
 Χ. ΞΕΝΟΣ ΑΝΩΝΥΜΟΣ ΤΟΥΡΙΣΤΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ	CH. XENOS ANONYMOS TOURISTIKI KAI EMPORIKI ETAIREIA	GR	N1
@@ -1216,7 +1139,7 @@ CIAMPALINI S.N.C. DI CIAMPALINI PAOLO & CO		IT	N1
 CIAM POLYPACK INDUSTRIES LLP		IN	N1
 CIAN AGRO INDUSTRIES & INFRASTRUCTURE LIMITED		IN	N1
 CIAN AGRO & LOGISTIC PRIVATE LIMITED		IN	N1
-Cianbro Corporation		US	M3	Wage and Hour: back wages $22,546; 137 violations, case 2000050 (2025)	https://dataportal.dol.gov/
+Cianbro Corporation		US	M3	Wage and Hour: back wages $22,546; 137 violations, case 2000050 (2025)	https://dataportal.dol.gov/	90
 CIANCIOSI TRASPORTI E SERVIZI S.R.L.		IT	N1
 CIANCIULLO MARMI - S.R.L.		IT	N1
 CIANCONE S.R.L.		IT	N1
@@ -1242,7 +1165,7 @@ Ciarra Construction		US	N3
 CIARR INDUSTRIES PRIVATE LIMITED		IN	N1
 CIARROCCHI VIVAI SOCIETA' AGRICOLA A RESPONSABILITA' LIMITATA		IT	N1
 CIAS ACCIAI S.R.L.		IT	N1
-CIA SALVAGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024435869
+CIA SALVAGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024435869	90
 CIAS ELETTRONICA S.R.L.		IT	N1
 CIASFPA CTRE INTERCOM ACT SOC FAVEUR PERS AGEES SERVICE D'AIDE MENAGERE		FR	N5
 CIASTECZKA Z KRAKOWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Ciasteczka z Krakowa Spolka z ograniczona odpowiedzialnoscia	PL	N1
@@ -1301,13 +1224,13 @@ CIBL. EXPERTS		FR	N5
 CIB LÍZING ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG		HU	N1
 Cibo Installationen KG		AT	N1
 Cibola General Hospital		US	N3
-CIBOLA MUTUAL WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039382030
+CIBOLA MUTUAL WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039382030	90
 CIBOMAT		FR	N5
 Ciboney Online Ltd.		BZ	N1
 CIB Önkéntes Kölcsönös Nyugdíjpénztár		HU	N1
 CIBO RIQUALIFICAZIONE SOCIALE PROJECTS S.R.L.		IT	N1
 CIBOVINUM - IMPORT SARL		CH	N1
-Cibovita.Inc		US	M3	OSHA: 1 final violation, penalty $10,592, inspection 348662404 (2026); OSHA: 1 final violation, penalty $17,025, inspection 349128488 (2026); OSHA: 1 final violation, penalty $3,618, inspection 349013482 (2026); OSHA: 1 final violation, penalty $49,650, inspection 348907106 (2026); OSHA: 1 final violation, penalty $7,366, inspection 346730401 (2023); OSHA: 1 final violation, penalty $82,757, inspection 349008268 (2026); OSHA: 2 final violations, penalty $19,860, inspection 347681637 (2025); OSHA: 2 final violations, penalty $58,162, inspection 347681843 (2025); OSHA: 2 final violations, penalty $9,950, inspection 349094003 (2026); OSHA: 7 final violations, penalty $41,495, inspection 346229602 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349094003|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349128488|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348907106
+Cibovita.Inc		US	M3	OSHA: 1 final violation, penalty $10,592, inspection 348662404 (2026); OSHA: 1 final violation, penalty $17,025, inspection 349128488 (2026); OSHA: 1 final violation, penalty $3,618, inspection 349013482 (2026); OSHA: 1 final violation, penalty $49,650, inspection 348907106 (2026); OSHA: 1 final violation, penalty $7,366, inspection 346730401 (2023); OSHA: 1 final violation, penalty $82,757, inspection 349008268 (2026); OSHA: 2 final violations, penalty $19,860, inspection 347681637 (2025); OSHA: 2 final violations, penalty $58,162, inspection 347681843 (2025); OSHA: 2 final violations, penalty $9,950, inspection 349094003 (2026); OSHA: 7 final violations, penalty $41,495, inspection 346229602 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349094003|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349128488|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348907106	90
 CIBPAY		AZ	N1
 CIBPF2 (FPI) Pte. Ltd.		SG	N1
 CIBRAFERTIL COMPANHIA BRASILEIRA DE FERTILIZANTES		BR	N1
@@ -1323,7 +1246,7 @@ CIBUS MERON APS		DK	N1
 Cibus Retail Finland 2 Oy		FI	N1
 CIBUS SALMO AS		NO	N1
 Cibus Supply & Trading B.V.		NL	N1
-CIB Wire & Iron Works, LLC		US	M3	OSHA: 3 final violations, penalty $4,558, inspection 348814302 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348814302
+CIB Wire & Iron Works, LLC		US	M3	OSHA: 3 final violations, penalty $4,558, inspection 348814302 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348814302	90
 CIC		US	N3
 CICABOOM S.R.L.		IT	N1
 C.I.C.A. COSTRUZIONI, INFISSI, CARPENTERIA, ARREDAMENTI - S.R.L.		IT	N1
@@ -1395,7 +1318,7 @@ CICOBAIL		FR	N5
 CICO CARRIERE		FR	N5
 Cico Concepts B.V.		NL	N1
 CICOGNA ELECTRIC & SIGN		US	N3
-Cicoil LLC		US	M3	OSHA: 2 final violations, penalty $18,420, inspection 347121444 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347121444
+Cicoil LLC		US	M3	OSHA: 2 final violations, penalty $18,420, inspection 347121444 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347121444	85
 CICOLANI MAURO & FIGLI - SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 C.I. COLOMBIAN MINT S.A.S		CO	N1
 C.I. Colombian Natural Resources I S.A.S.		CO	N1
@@ -1418,7 +1341,7 @@ CI-CO SA		RO	N1
 CIC PRIVATE DEBT		FR	N5
 "CIC" Radsport GmbH		AT	N1
 CICSA INDUSTRIALES DEL CALOR SL.		ES	N1
-CICS INC.		US	M3	US Labor Department: child labor penalty USD 70,534 in 1 case(s), 8 minors (2023-08-03)	https://dataportal.dol.gov/
+CICS INC.		US	M3	US Labor Department: child labor penalty USD 70,534 in 1 case(s), 8 minors (2023-08-03)	https://dataportal.dol.gov/	95
 CICS Pty Ltd		AU	N5
 CICT (HK) Limited		HK	N1
 CI Cultiva ApS		DK	N1
@@ -1448,7 +1371,7 @@ CIDEM Hranice, a.s.		CZ	N1
 CIDE PRODUCTIONS TOONS AND GAMES S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
 CIDER		FR	N5
 CIDER HOUSE ICT PTY LTD		AU	N5
-CIDER PRESS WOODWORKS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071679757
+CIDER PRESS WOODWORKS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071679757	90
 CID Europe Swiss AG		CH	N1
 CIDIAL SA		CH	N1
 江苏赛迪进出口有限公司	CIDIC CO.,LTD	CN	N1
@@ -1646,7 +1569,7 @@ CI GAMES SPÓŁKA EUROPEJSKA	CI GAMES SPOLKA EUROPEJSKA	PL	N1
 CI GAMES SPÓŁKA EUROPEJSKA	CI GAMES SPOLKA EUROPEJSKA	PL	N1
 CIGANGA S.L.		ES	N1
 CIGARETTE COMPONENTS LIMITED		GB	N5
-Cigarette Holdings, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020517298
+Cigarette Holdings, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020517298	90
 Cigarettes Électroniques LKVape Inc.	Cigarettes Electroniques LKVape Inc.	CA	N5
 Cigar Factory J.Sundqvist Oy Ab		FI	N1
 CIGARPUROS TRAIDING S.L		ES	N1
@@ -1749,10 +1672,10 @@ CILIA & LIA SERVICE S.R.L.		IT	N1
 CILIA OÜ		EE	N1
 CILICIA UAB		LT	N1
 JÆRSØLV OG BUNADER AS	CILIE AS	NO	N1
-CIL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000772432
+CIL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000772432	90
 Ciliox Valore GmbH		DE	N1
 CILIS LTD.		BZ	N1
-CIL ISOTOPE SEPARATIONS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009662338
+CIL ISOTOPE SEPARATIONS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009662338	90
 CILIS - SOCIETA' COOPERATIVA		IT	N1
 Cilix AB		SE	N1
 CILJAN AS		NO	N1
@@ -1804,23 +1727,23 @@ Cimare Oy		FI	N1
 CIMAR PRODUZIONE – S.R.L.		IT	N1
 CIMARREDI S.R.L.		IT	N1
 Cimarron Circle Construction Company		US	N3
-Cimarron Energy		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023115378
+Cimarron Energy		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023115378	90
 CIMARRONES S.A. DE C.V		MX	N1
-Cimarron Label		US	M3	OSHA: 3 final violations, penalty $6,609, inspection 346089741 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346089741
+Cimarron Label		US	M3	OSHA: 3 final violations, penalty $6,609, inspection 346089741 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346089741	85
 Cimarron Lumber & Supply Company		US	N3
 Cimarron Machine Services		US	N3
 Cimarron Memorial Hospital		US	N3
 Cimarron Trailers K LLC		US	N3
 CIMAR SA		CH	N1
 CIMA+ S.E.N.C.		CA	N5
-CIMA SERVICES MANAGEMENT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054868032
+CIMA SERVICES MANAGEMENT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054868032	90
 "C.I.M.A. SOCIETA' ITALIANA TURISTICA AEREA MARITTIMA S.R.L." IN SIGLA "C.I.M.A. S.R.L."		IT	N1
 CIMAS S.R.L. SOCIETA' BENEFIT		IT	N1
 cima Ventures GmbH		AT	N1
 CIMAX S.R.L.		IT	N1
 CIMBALI GROUP S.P.A.		IT	N1
 CIM BANQUE SA		CH	N1
-CIMBAR PERFORMANCE MINERALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070027830
+CIMBAR PERFORMANCE MINERALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070027830	90
 CIMB BANK BERHAD		MY	N1
 ធនាគារ ស៊ីអាយអិមប៊ី ភីអិលស៊ី	CIMB Bank PLC	KH	N1
 CIMBER ADVISOR ApS		DK	N1
@@ -1835,14 +1758,14 @@ CIMBRIA MANUFACTURING A/S		DK	N1
 ธนาคาร ซีไอเอ็มบี ไทย จำกัด (มหาชน)	CIMB Thai Bank Public Company Limited	TH	N1
 Cimcap AG		CH	N1
 CIMC Financial Leasing (Hong Kong) Limited		HK	N1
-CIMCO AIR CONDITIONING AND SHEET METAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070134461
+CIMCO AIR CONDITIONING AND SHEET METAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070134461	90
 CIMCO BUILDING SOLUTIONS LLC		US	N3
 Cimco B.V.		NL	N1
-CIMCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070909305
-CIMCO MANAGEMENT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072155179
+CIMCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070909305	90
+CIMCO MANAGEMENT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072155179	90
 CIMCOOL INDUSTRIAL PRODUCTS LLC		US	N3
 CIMCO PCC Limited		GI	N1
-CIMCO RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070120088
+CIMCO RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070120088	90
 CIMCO Refrigeration Inc		CA	N5
 CIMCO Refrigeration Inc		US	N3
 Cimcorp USA, Inc		US	N3
@@ -1888,7 +1811,7 @@ CIMIC GROUP LIMITED		AU	N5
 C.I MINERAL METALS LOGISTICS & SOLUTIONS S.A.S.		CO	N1
 Cimini & Associates Inc		US	N3
 Cimino Box and Pallet LLC		US	N3
-CiminoCare		US	M3	OSHA: 1 final violation, penalty $275, inspection 349105122 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349105122
+CiminoCare		US	M3	OSHA: 1 final violation, penalty $275, inspection 349105122 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349105122	90
 CIMINO IMPIANTI S.R.L.		IT	N1
 Cimino's Cabinet Doors		US	N3
 Cimir Hans Blixt Aktiebolag		SE	N1
@@ -1905,7 +1828,7 @@ CIMME SODIMAT		FR	N5
 CIMMEX D.O.O.		SI	N1
 CIMO Compagnie industrielle de Monthey SA		CH	N1
 CIMODIN S.L.		ES	N1
-Cimolai-HY		US	M3	OSHA: 7 final violations, penalty $27,000, inspection 349139931 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349139931
+Cimolai-HY		US	M3	OSHA: 7 final violations, penalty $27,000, inspection 349139931 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349139931	85
 CIMON Enterprise AB		SE	N1
 CIMONTUBO INGINERIA INDUSTRIALA S.R.L.		RO	N1
 CIMOS d.d. AVTOMOBILSKA INDUSTRIJA		SI	N1
@@ -1913,7 +1836,7 @@ CIMPA		FR	N5
 Cimpel & partneři s.r.o.	Cimpel & partneri s.r.o.	CZ	N1
 CIMPEXCO ENTREPRISE IMPORT EXPORT INC.		CA	N5
 CIMPEX PACKAGING PRIVATE LIMITED		IN	N1
-CIMPL'S INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000564354
+CIMPL'S INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000564354	90
 Cimpl s.r.o.		CZ	N1
 Cimpor - Indústria de Cimentos, S.A.	Cimpor - Industria de Cimentos, S.A.	PT	N1
 CIMPRESS PUBLIC LIMITED COMPANY		IE	N1
@@ -1952,7 +1875,7 @@ Cinch Connectivity Solutions		US	N3
 CINCH KIT, LLC		US	N3
 Cincinella OÜ	Cincinella OU	EE	N1
 Cincinnati AL Operations LLC		US	N3
-CINCINNATI BULK TERMINALS LLC		US	M3	OSHA: 1 final violation, penalty $5,500, inspection 346992506 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001626303|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346992506
+CINCINNATI BULK TERMINALS LLC		US	M3	OSHA: 1 final violation, penalty $5,500, inspection 346992506 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001626303|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346992506	90
 Cincinnati Cadillac LLC		US	N3
 Cincinnati Center City Development Corporation		US	N3
 Cincinnati Children's Hosptial Medical Center		US	N3
@@ -1972,13 +1895,13 @@ CINCINNATI GLOBAL UNDERWRITING LIMITED		GB	N5
 CINCINNATI GLOBAL UNDERWRITING SERVICES LIMITED		GB	N5
 Cincinnati Goodwill Work Services		US	N3
 Cincinnati Habitat for Humanity Inc		US	N3
-Cincinnati Incorporated		US	M3	OSHA: 1 final violation, penalty $11,550, inspection 348432550 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348432550
+Cincinnati Incorporated		US	M3	OSHA: 1 final violation, penalty $11,550, inspection 348432550 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348432550	90
 CINCINNATI LOGISTICS PARK AIRPORT WEST BUILDING I, LLC		US	N3
-Cincinnati Mine Machinery		US	M3	OSHA: 1 final violation, inspection 348486101 (2026); OSHA: 2 final violations, penalty $2,000, inspection 348486523 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348486523|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348486101
+Cincinnati Mine Machinery		US	M3	OSHA: 1 final violation, inspection 348486101 (2026); OSHA: 2 final violations, penalty $2,000, inspection 348486523 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348486523|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348486101	85
 Cincinnati Museum center		US	N3
 Cincinnati Nature Center		US	N3
 Cincinnati Playhouse in the Park		US	N3
-Cincinnati Reds		US	M3	OSHA: 1 final violation, penalty $1,234, inspection 347713596 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347713596
+Cincinnati Reds		US	M3	OSHA: 1 final violation, penalty $1,234, inspection 347713596 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347713596	85
 CINCINNATI RENEWABLE FUELS LLC		US	N3
 Cincinnati SNF Healthcare LLC		US	N3
 Cincinnati's Optimum Residential Environments		US	N3
@@ -2009,7 +1932,7 @@ Cinder Grey LLC		US	N3
 Cinder LLC		US	N3
 CINDICALFE INDUSTRIA DE CALÇADO LDA		PT	N1
 Cindicator Limited		GI	N1
-Cind-r-lite Block Company		US	M3	OSHA: 1 final violation, penalty $3,518, inspection 348214503 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348214503
+Cind-r-lite Block Company		US	M3	OSHA: 1 final violation, penalty $3,518, inspection 348214503 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348214503	90
 CIND S.R.L.		IT	N1
 Cindy Huyghens BV		BE	N1
 CINDY'S HOT SHOTS 2, LLC		US	N3
@@ -2027,7 +1950,7 @@ CINEFRANCE STUDIOS		FR	N5
 CINE GESTION		BE	N1
 "CINELINK" Kereskedelmi és Szolgáltató Betéti Társaság	"CINELINK" Bt.	HU	N1
 "CINELINK" Kereskedelmi és Szolgáltató Betéti Társaság	"CINELINK" Bt.	HU	N1
-CINELLI SCRAP METAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032551637
+CINELLI SCRAP METAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032551637	90
 CINEL OFFICINE MECCANICHE S.P.A.		IT	N1
 Cinema 6 Holdings Ltd		CA	N5
 CINEMA DE L'HOTEL DE VILLE		FR	N5
@@ -2040,7 +1963,7 @@ Cinemaseat Group ApS		DK	N1
 CINEMA TEATRO APOLLO S.R.L.		IT	N1
 CINEMA-TELEVISION LIMITED		IE	N1
 CINEMATHEQUE FRANCAISE		FR	N5
-Cinemation Design		US	M3	OSHA: 7 final violations, penalty $5,246, inspection 345838296 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345838296
+Cinemation Design		US	M3	OSHA: 7 final violations, penalty $5,246, inspection 345838296 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345838296	85
 CINEMUNDO , LDA		PT	N1
 CINEPHASE		FR	N5
 Cinephile Stockholm AB		SE	N1
@@ -2096,20 +2019,20 @@ CINKCIARZ.PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W UPADŁOŚCI	CINKCIAR
 CINKCIARZ.PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ W UPADŁOŚCI	CINKCIARZ.PL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA W UPADLOSCI	PL	N1
 CINK Hydro - Energy k.s.		CZ	N1
 Cinley OÜ		EE	N1
-Cinnabar California, Inc		US	M3	OSHA: 3 final violations, penalty $18,000, inspection 346168875 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346168875
+Cinnabar California, Inc		US	M3	OSHA: 3 final violations, penalty $18,000, inspection 346168875 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346168875	90
 Cinnabar Hills Golf Club		US	N3
 CINNABAR VALLEY FARMS LTD.		CA	N5
 Cinnad flower Company		SA	N1
-CINNAMON BAY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004264037
+CINNAMON BAY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004264037	90
 Cinnamon Bay Resort		US	N3
 株式会社ＣＩＮＮＡＭＯＮ	CINNAMON Co., Ltd.	JP	N1
 Cinnamond Atomis Partnership		IE	N1
 Cinnamon Energy Systems		US	N3
 Cinnamon Hills Youth Crisis Center		US	N3
-CINNAMON RIDGE UTILITIES,INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022498723
+CINNAMON RIDGE UTILITIES,INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022498723	90
 CINNAMON SPICE KENT LTD		GB	N5
 Cinnamon Ventures GmbH		DE	N1
-CINNAMON WOODS MHP, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033200471
+CINNAMON WOODS MHP, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033200471	90
 CINNET SERV S.R.L.		RO	N1
 C-Innovation, LLC		US	N3
 C-Innovations OÜ	C-Innovations OU	EE	N1
@@ -2131,7 +2054,7 @@ CINQUEPASCAL S.R.L.		IT	N1
 CINQUESETTE S.R.L.		IT	N1
 CINQUEVIE S.R.L.		IT	N1
 CINQUINA TRASPORTI E SERVIZI S.R.L.		IT	N1
-CINRAM INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000864547
+CINRAM INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000864547	90
 CINSA SA DE CV		MX	N1
 CINSIAE S.R.L.		IT	N1
 Cint AB		SE	N1
@@ -2139,10 +2062,10 @@ CINTAC A/S		DK	N1
 CINTA-CONSTRUTORA DE EQUIPAMENTO INDUSTRIAL E AGRICOLA LDA		PT	N1
 CINTACOR STOR PLANET S.L.		ES	N1
 Cintaf International Zártkörűen Működő Részvénytársaság		HU	N1
-CINTAS		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 346966401 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002306923|https://echo.epa.gov/detailed-facility-report?fid=110070824277|https://echo.epa.gov/detailed-facility-report?fid=110069427490
+CINTAS		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 346966401 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002306923|https://echo.epa.gov/detailed-facility-report?fid=110070824277|https://echo.epa.gov/detailed-facility-report?fid=110069427490	90
 Cintas Canada Limited		CA	N5
 Cintas Canada Limitée		CA	N5
-CINTAS CORPORATE SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070520816
+CINTAS CORPORATE SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070520816	90
 Cintas Corporation No. 2		CA	N5
 Cintas Partnership 168		US	N3
 Cintas Partnership #305		US	N3
@@ -2176,7 +2099,7 @@ CIOCIOSANU SRL		RO	N1
 CIOCIRLIA SA		RO	N1
 星欧鑫供应链管理（无锡）有限公司	CIOC Supplier Management (Wuxi) Co., Ltd.	CN	N1
 CIOFETTI SOLLEVAMENTO INDUSTRIALE S.R.L.		IT	N1
-C&I OF HOUMA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046312209
+C&I OF HOUMA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046312209	90
 CIOKS ApS		DK	N1
 CIOLACU CAR SRL		RO	N1
 CIOLI ARREDAMENTI S.R.L.		IT	N1
@@ -2260,7 +2183,7 @@ CIPOLLA GIOVANNI LUIGI E MARINO S.S. - SOCIETA' AGRICOLA		IT	N1
 CIPOLLESCHI TRASPORTI S.R.L		IT	N1
 ČIPOS Ostrava a.s.	CIPOS Ostrava a.s.	CZ	N1
 CIPÓ Sütő és Cukrászipari Kft		HU	N1
-CIP PAINT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070491173
+CIP PAINT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070491173	90
 Cipparrone Contracting Inc		US	N3
 CIP Paving LLC		US	N3
 CIPPY FRUIT PRODUCTS		IN	N1
@@ -2270,7 +2193,7 @@ Cipresso B.V.		NL	N1
 CIPRIANI, LLC		CK	N1
 CIPRIANI SHIPPING S.R.L.		IT	N1
 CIPRIANO AS		NO	N1
-Cipriano Coating Technology, Inc		US	M3	OSHA: 1 final violation, inspection 347286643 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347286643
+Cipriano Coating Technology, Inc		US	M3	OSHA: 1 final violation, inspection 347286643 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347286643	90
 CIPRIANO DANIEL & FILHOS S.A.		PT	N1
 CIPRIANO TRUCKS S.R.L.		IT	N1
 CIPRISVE SL		ES	N1
@@ -2299,7 +2222,7 @@ CIRAULO TRASPORTI S.R.L.		IT	N1
 CIRAVEGNA GIUSEPPE S.R.L.		IT	N1
 ÇIRAYLAR CAM İNŞAAT MALZEMELERİ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 Cirba Solutions		US	N3
-CIRBA SOLUTIONS SERVICES US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070206106
+CIRBA SOLUTIONS SERVICES US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070206106	90
 Cirbin Inc.		CA	N5
 Cirby Holdings, LLC		US	N3
 Circa39 Hotel		US	N3
@@ -2342,7 +2265,7 @@ CIRCLE CARGO PRIVATE LIMITED		IN	N1
 CIRCLE CBG INDIA PRIVATE LIMITED		IN	N1
 Circle City ABA		US	N3
 Circle City KC, LLC		US	N3
-CIRCLE CITY TRANSPORT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010105117
+CIRCLE CITY TRANSPORT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010105117	90
 CIRCLE CLINICAL SERVICES LIMITED		GB	N5
 CIRCLE C MECHANICAL,LLC		US	N3
 Circle C Millwork, Inc		US	N3
@@ -2350,7 +2273,7 @@ Circle C Millwork, Inc		US	N3
 Circle Consult OÜ		EE	N1
 Circle C Paving and Construction LLC		US	N3
 CIRCLE CREDIT UNION LIMITED		GB	N5
-Circle D Corporation		US	M3	OSHA: 6 final violations, penalty $9,789, inspection 348951641 (2026); OSHA: 9 final violations, penalty $8,848, inspection 347416661 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348951641|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347416661
+Circle D Corporation		US	M3	OSHA: 6 final violations, penalty $9,789, inspection 348951641 (2026); OSHA: 9 final violations, penalty $8,848, inspection 347416661 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348951641|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347416661	85
 CIRCLE DECONTAMINATION LIMITED		GB	N5
 Circle D Farms LLC		US	N3
 Circle Electric, Inc		US	N3
@@ -2368,38 +2291,38 @@ Circle Graphics, Inc		US	N3
 CIRCLE GROUP ApS		DK	N1
 Circle Group NL B.V.		NL	N1
 CIRCLE H BORING, LLC		US	N3
-Circle H Citrus, Inc		US	M3	Wage and Hour: back wages $6,462; penalty $3,032; 47 violations, case 2000894 (2025); Wage and Hour: penalty $1,898; 1 violation, case 1960221 (2022)	https://dataportal.dol.gov/
-Circle H Contractors, LP		US	M3	OSHA: 1 final violation, penalty $12,000, inspection 347746448 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347746448
+Circle H Citrus, Inc		US	M3	Wage and Hour: back wages $6,462; penalty $3,032; 47 violations, case 2000894 (2025); Wage and Hour: penalty $1,898; 1 violation, case 1960221 (2022)	https://dataportal.dol.gov/	90
+Circle H Contractors, LP		US	M3	OSHA: 1 final violation, penalty $12,000, inspection 347746448 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347746448	90
 CIRCLE HEALTH GROUP LIMITED		GB	N5
 Circlehill OÜ		EE	N1
 CIRCLE HOSPITAL (READING) LIMITED		GB	N5
-CIRCLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011182656
+CIRCLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011182656	90
 Circle, Inc		US	N3
 Circle Infiniti Inc		US	N3
 CIRCLE INTERNET FINANCIAL LIMITED		IE	N1
 CIRCLE INTERNET FINANCIAL TRADING COMPANY LIMITED		IE	N1
 Circle K Belgium		BE	N1
 Circle K Energy Trading SA		CH	N1
-CIRCLE K INDUSTRIES LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110056999832
+CIRCLE K INDUSTRIES LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110056999832	90
 Circle K Ireland Approved Profit Sharing Scheme		IE	N1
 CIRCLE K IRELAND ENERGY LIMITED		IE	N1
 CIRCLE K IRELAND FUEL TRADING LIMITED		IE	N1
 Circle K Ontario LP		CA	N5
 CIRCLE K POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CIRCLE K POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 CIRCLE K POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CIRCLE K POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-CIRCLE K STORES INC		US	M3	OSHA: 2 final violations, penalty $2,350, inspection 347763591 (2024); Wage and Hour: 1 violation, case 1972054 (2022); Wage and Hour: 1 violation, case 2001841 (2025); Wage and Hour: 2 violations, case 1995699 (2024); Wage and Hour: 3 violations, case 1959173 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022312086|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347763591
+CIRCLE K STORES INC		US	M3	OSHA: 2 final violations, penalty $2,350, inspection 347763591 (2024); Wage and Hour: 1 violation, case 1972054 (2022); Wage and Hour: 1 violation, case 2001841 (2025); Wage and Hour: 2 violations, case 1995699 (2024); Wage and Hour: 3 violations, case 1959173 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022312086|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347763591	90
 CIRCLE K TERMINAL ALABAMA LLC		US	N3
 Circle K Treasury Operations Europe Aktsiaselts		EE	N1
 CIRCLE ΚΥΚΛΟΣ ΕΜΠΟΡΙΚΗ ΞΕΝΟΔΟΧΕΙΑΚΗ ΤΟΥΡΙΣΤΙΚΗ ΚΑΤΑΣΚΕΥΑΣΤΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	CIRCLE - KYKLOS TRAVEL S.A.	GR	N1
 CIRCLE L AUSTRALIA PTY LTD		AU	N5
 Circle Machine Rolls, Inc		US	N3
 Circle Markets Limited		NZ	N1
-Circle M Contractors		US	M3	OSHA: 1 final violation, penalty $1,350, inspection 346921901 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346921901
+Circle M Contractors		US	M3	OSHA: 1 final violation, penalty $1,350, inspection 346921901 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346921901	85
 CIRCLE OFFSHORE LIMITED		GB	N5
 Circle of Life		US	N3
 Circle of Life AB		SE	N1
 Circle Packaging		US	N3
-Circle Plumbing and Heating		US	M3	OSHA: 2 final violations, inspection 347261067 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347261067
+Circle Plumbing and Heating		US	M3	OSHA: 2 final violations, inspection 347261067 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347261067	85
 CIRCLE PRODUCTIONS LTD.		CA	N5
 Circle Products GmbH		DE	N1
 CIRCLE SA		CH	N1
@@ -2407,7 +2330,7 @@ Circle Sales & Import Ltd.		CA	N5
 Circle Seafoods QALICB		US	N3
 CIRCLES FRANCE		FR	N5
 Circle S Inc		US	N3
-Circles of Care, Inc		US	M3	OSHA: 1 final violation, penalty $40,000, inspection 347106155 (2024); OSHA: 1 final violation, penalty $7,000, inspection 345991079 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347106155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345991079
+Circles of Care, Inc		US	M3	OSHA: 1 final violation, penalty $40,000, inspection 347106155 (2024); OSHA: 1 final violation, penalty $7,000, inspection 345991079 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347106155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345991079	90
 CIRCLE SOLUTIONS GROUP PTY LTD		AU	N5
 CIRCLESQUARE INTERNATIONAL FZCO		AE	N1
 CIRCLE SQUARE INTERNATIONAL PTY. LTD.		AU	N5
@@ -2417,7 +2340,7 @@ Circle S Ranch LLC		US	N3
 Circle S Shavings		US	N3
 CIRCLES S.L.		ES	N1
 CIRCLE SUPPORT LIMITED		GB	N5
-CIRCLE T ENTERPRISES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070948914
+CIRCLE T ENTERPRISES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070948914	90
 Circle Three Feed Yard, Ltd		US	N3
 Circle Transport		US	N3
 Circlevest Oy Ab		FI	N1
@@ -2426,7 +2349,7 @@ Circleville Post Acute		US	N3
 Circle V Services, Inc		US	N3
 CIRCLE V SPECIALIZED INC		US	N3
 Circle W Farms II, LLC		US	N3
-Circle W Trailers Inc		US	M3	OSHA: 2 final violations, penalty $1,659, inspection 347199440 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199440
+Circle W Trailers Inc		US	M3	OSHA: 2 final violations, penalty $1,659, inspection 347199440 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347199440	90
 CIRCLE X CATTLE CO PTY LTD		AU	N5
 Circle X Land & Cattle, Co. Ltd		US	N3
 CIRCLE ZTC LIMITED		BB	N1
@@ -2457,7 +2380,7 @@ CIRCUIT CHECK INC.		CA	N5
 Circuit Check, Inc		US	N3
 Circuit Design Specialties, Inc		US	N3
 Circuit Electric		US	N3
-CIRCUIT ENGINEERING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001380096
+CIRCUIT ENGINEERING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001380096	90
 Circuit Interruption Technology, Inc		US	N3
 CIRCUIT MEISTER S.R.L.		RO	N1
 CIRCUITO SEIS CUCHILLA GRANDE S.A.		UY	N1
@@ -2469,14 +2392,14 @@ CIRCUITS99 AUTOMOTIVE PRIVATE LIMITED		IN	N1
 CIRCUITS CMR LTÉE	CIRCUITS CMR LTEE	CA	N5
 CIRCUIT SERVICES LLC		US	N3
 CIRCUITS IMPRIMES DE BELLEME		FR	N5
-CIRCUITS WEST INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035442955
+CIRCUITS WEST INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035442955	90
 Circuit Transit Inc		US	N3
 Circular Advisory Oy		FI	N1
 CIRCULAR CUBE S.R.L.		IT	N1
 CIRCULARE LIMITED		GB	N5
 Circular Evolution B.V.		NL	N1
 CIRCULAR FINANCE		FR	N5
-CIRCULAR GALAXY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070518281
+CIRCULAR GALAXY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070518281	90
 Circular - Gestão de Restaurantes, S.A	CIRCULAR-Gestao de Restaurantes, S.A.	PT	N1
 Circularity sl		ES	N1
 Circular Materials		CA	N5
@@ -2512,7 +2435,7 @@ CIRCULUS, založništvo, d.o.o.		SI	N1
 Circum Oy		FI	N1
 Circumpolair B.V.		NL	N1
 circum productions GmbH		DE	N1
-CIRCUS AND ELDORADO JOINT VENTURE, LLC		US	M3	OSHA: 11 final violations, penalty $7,836, inspection 347698565 (2024); OSHA: 5 final violations, penalty $28,810, inspection 347698490 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347698490|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347698565
+CIRCUS AND ELDORADO JOINT VENTURE, LLC		US	M3	OSHA: 11 final violations, penalty $7,836, inspection 347698565 (2024); OSHA: 5 final violations, penalty $28,810, inspection 347698490 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347698490|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347698565	90
 CIRCUS BELGIUM		BE	N1
 CIRCUS CASINO FRANCE		FR	N5
 Circus Center		US	N3
@@ -2566,7 +2489,7 @@ Cirkit Electro-Components Private Limited		IN	N1
 Cirkevný zbor ECAV na Slovensku Kežmarok	Cirkrevny zbor ECAV na Slovensku Kezmarok	SK	N1
 CIRL PTY LTD		AU	N5
 CIRMA ENTREPRISE		FR	N5
-C.I.R. MANAGEMENT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060369934
+C.I.R. MANAGEMENT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060369934	90
 CIRMECH EXPORTS		IN	N1
 Cirmon s.r.o.		CZ	N1
 CIRM SERVIZI S.R.L.		IT	N1
@@ -2587,7 +2510,7 @@ Cirque du Soleil America Newco, Inc		US	N3
 Cirque du Soleil Canada Inc		CA	N5
 Cirque du Soleil Holding USA Newco, Inc		US	N3
 Cirque du Soleil Inc		CA	N5
-Cirque du Soleil Nevada Newco, Inc		US	M3	OSHA: 1 final violation, penalty $15,625, inspection 346803141 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346803141
+Cirque du Soleil Nevada Newco, Inc		US	M3	OSHA: 1 final violation, penalty $15,625, inspection 346803141 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346803141	90
 Cirque du Soleil Orlando Newco, LLC		US	N3
 Cirque Lodge, Inc		US	N3
 CIRRIS INC		US	N3
@@ -2596,12 +2519,11 @@ CIRRO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CIRRO SPOLKA Z OGRANICZONA OD
 Cirrostratus OÜ		EE	N1
 Cirrus Aero, UAB		LT	N1
 CIRRUS AG PTY LTD		AU	N5
-Cirrus Aircraft		US	M3	OSHA: 1 final violation, penalty $1,400, inspection 346427347 (2023); OSHA: 1 final violation, penalty $350, inspection 348056383 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348056383|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346427347
 CIRRUS AS		NO	N1
 CIRRUS COLLECTIVE LTD		GB	N5
 Cirrus Consulting ehf.		IS	N1
 Cirrus Controls and Automation, LLC		US	N3
-CIRRUS DESIGN CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110068107408
+CIRRUS DESIGN CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110068107408	90
 CIRRUS FUND MANAGERS (PROPRIETRY) LIMITED		NA	N1
 Cirrus Group B.V.		NL	N1
 CIRRUS INNS LIMITED		GB	N5
@@ -2624,7 +2546,7 @@ CIRSA SERVICIOS CORPORATIVOS S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
 CIRSCO, Commercial Industrial Roof Services Company, Inc		US	N3
 CIRSE Congress Research Education GmbH		AT	N1
 CIR S.P.A. - COMPAGNIE INDUSTRIALI RIUNITE		IT	N1
-CIRTECH INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000480113
+CIRTECH INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000480113	90
 Cirtec Medical		US	N3
 CIRTEK PTY LTD		AU	N5
 CIRTEQ LIMITED		GB	N5
@@ -2701,13 +2623,13 @@ CISION GROUP LIMITED		GB	N5
 CISI S.R.L.		IT	N1
 ÇİSİY TEKSTİL SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 C.I. S&J HENAO SAS		CO	N1
-CISLAK MANUFACTURING INC		US	M3	OSHA: 3 final violations, inspection 346167307 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346167307
+CISLAK MANUFACTURING INC		US	M3	OSHA: 3 final violations, inspection 346167307 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346167307	90
 CISMA AMBIENTE S.P.A.		IT	N1
 CIS-MIC IT Consultancy Company Limited		SL	N1
 CisMJ AB		SE	N1
 CISMO Clearing Integrated Services and Market Operations GmbH		AT	N1
 CISNE 50 SA		ES	N1
-CISNE NY CONSTRUCTION INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070107571
+CISNE NY CONSTRUCTION INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070107571	90
 Cisneros Farm Labor Services, LLC		US	N3
 Cisneros Terrazzo, Inc		US	N3
 CISNEROS Y HERNANDEZ SL		ES	N1
@@ -2833,12 +2755,12 @@ Citair, Inc		CA	N5
 Citalex Kereskedelmi és Szolgáltató Betéti Társaság	Citalex Kereskedelmi es Szolgaltato Beteti Tarsasag	HU	N1
 CITALLIOS		FR	N5
 CITA REALITI SDN. BHD.		MY	N1
-Citarella Operating, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071370507
-CITATION GRAPHICS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110020049259
+Citarella Operating, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071370507	90
+CITATION GRAPHICS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110020049259	90
 Citation Healthcare Labels, LLC		US	N3
 CITATION HOLDINGS LIMITED		GB	N5
 CITATION LIMITED		GB	N5
-CITATION OIL AND GAS CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070891000|https://echo.epa.gov/detailed-facility-report?fid=110007352612
+CITATION OIL AND GAS CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070891000|https://echo.epa.gov/detailed-facility-report?fid=110007352612	90
 CITBA		FR	N5
 CITC Communication & IT-Consulting OG		AT	N1
 CITC Enterprises, Inc		US	N3
@@ -2891,8 +2813,7 @@ Citfin, spořitelní družstvo		CZ	N1
 CIT GLOBAL SERVICES, S.L.		ES	N1
 CITGO HOLDINGS TERMINALS, LLC		US	N3
 CITGO HOLDING TERMINALS LLC		US	N3
-CITGO Petroleum Corporation		US	M3	OSHA: 1 final violation, inspection 345926927 (2022); OSHA: 2 final violations, penalty $3,963, inspection 345929053 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002227634|https://echo.epa.gov/detailed-facility-report?fid=110000597248|https://echo.epa.gov/detailed-facility-report?fid=110064153632
-CITGO Refining and Chemicals Co. L.P		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347645442 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347645442
+CITGO Petroleum Corporation		US	M3	OSHA: 1 final violation, inspection 345926927 (2022); OSHA: 2 final violations, penalty $3,963, inspection 345929053 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002227634|https://echo.epa.gov/detailed-facility-report?fid=110000597248|https://echo.epa.gov/detailed-facility-report?fid=110064153632	90
 Citia Group Ltd		AE	N1
 CITIAUTO - COMÉRCIO DE AUTOMÓVEIS, S.A.		PT	N1
 CİTİBANK ANONİM ŞİRKETİ		TR	N1
@@ -2953,7 +2874,7 @@ CITIC Limited		HK	N1
 中信金属香港有限公司	CITIC METAL (HK) LIMITED	HK	N1
 CITICON ΤΕΧΝΙΚΗ Θ. ΤΣΙΡΟΠΟΥΛΟΣ ΚΑΙ ΣΙΑ ΕΕ	CITICON TECHNIKI TH. TSIROPOULOS LP (LIMITED PARTNERSHIP)	GR	N1
 CITICON ΤΕΧΝΙΚΗ Θ. ΤΣΙΡΟΠΟΥΛΟΣ ΚΑΙ ΣΙΑ ΕΕ	CITICON TECHNIKI TH. TSIROPOULOS LP (LIMITED PARTNERSHIP)	GR	N1
-CITICORP DATA SYSTEMS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110029886434
+CITICORP DATA SYSTEMS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110029886434	90
 CITICORP FINANCE (INDIA) LIMITED		IN	N1
 CITICORP FINANCE TAIWAN INC.		TW	N1
 CITICORP FINANCIAL SERVICES LIMITED		HK	N1
@@ -3038,7 +2959,7 @@ CITIGROUP SECURITIES SAE		EG	N1
 花旗金融信息服务（中国）有限公司	CITIGROUP SERVICES AND TECHNOLOGY (CHINA) LIMITED	CN	N1
 CITIGROUP SERVICES CHILE SPA		CL	N1
 シティグループ・サービス・ジャパン合同会社	Citigroup Services Japan G.K.	JP	N1
-CITIGROUP TECHNOLOGY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110021120482
+CITIGROUP TECHNOLOGY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110021120482	90
 Citigroup Technology Infrastructure (Hong Kong) Limited		HK	N1
 CITIGROUP TRANSACTION SERVICES (M) SDN. BHD.		MY	N1
 CITI HEDGE FUND SERVICES (IRELAND), LIMITED		IE	N1
@@ -3109,7 +3030,7 @@ CITIZEN MACHINERY UK LTD		GB	N5
 CITIZEN METALLOYS LIMITED		IN	N1
 CITIZEN PACKAGING INDUSTRIES PVT LTD		IN	N1
 CITIZENPLANE		FR	N5
-CITIZEN PRINTING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001722253
+CITIZEN PRINTING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001722253	90
 CITIZEN RAIN GEARS PRIVATE LIMITED		IN	N1
 Citizens Alliance Bank		US	N3
 Citizens' Ambulance Service		US	N3
@@ -3128,12 +3049,12 @@ Citizens Logistics LLC		US	N3
 Citizens Medical Center Inc		US	N3
 Citizens National Bank of Park Rapids		US	N3
 Citizens of Humanity LLC		US	N3
-CITIZENS OF WESTFIELD LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064600846
+CITIZENS OF WESTFIELD LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064600846	90
 Citizens State Bank		US	N3
 Citizens State Bank Norwood Young America		US	N3
 CITIZENS STATE BANK OF WAVERLY INC		US	N3
-CITIZENS UTILITIES CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018854765
-CITIZENS WATER SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012987679
+CITIZENS UTILITIES CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018854765	90
+CITIZENS WATER SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012987679	90
 CITIZEN TREASURY PLC		GB	N5
 CITIZEN TUBE MILLS		IN	N1
 CITIZEN UMBRELLA MANUFACTURERS LIMITED		IN	N1
@@ -3208,18 +3129,18 @@ CITRON HYGIENE UK LIMITED		GB	N5
 Citronix, Inc		US	N3
 CITRON PC		FR	N5
 Citrosuco GmbH		AT	N1
-Citrosuco North America INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000588926
+Citrosuco North America INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000588926	90
 CITROSUCO S/A AGROINDUSTRIA.		BR	N1
 CITRO TRASPORTI SRL		IT	N1
-CITRUS & ALLIED ESSENCES LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000339367
+CITRUS & ALLIED ESSENCES LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000339367	90
 Citrus - alpha ApS		DK	N1
 CITRUSCO LIMITED		BS	N1
 Citrus Communication Pte. Ltd.		SG	N1
 Citrus, vedno sveže ideje, d.o.o.	Citrus d.o.o.	SI	N1
-Citrus Extracts LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070264594
+Citrus Extracts LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070264594	90
 Citrus Health and Rehab		US	N3
 Citrus Heights Respiratory and Rehabilitation		US	N3
-Citrus Hills Investment Properties		US	M3	OSHA: 2 final violations, penalty $19,861, inspection 347923286 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347923286
+Citrus Hills Investment Properties		US	M3	OSHA: 2 final violations, penalty $19,861, inspection 347923286 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347923286	85
 CITRUSHR LTD		GB	N5
 Citrus Landscaping, LLC		US	N3
 Citrus Motors Ontario, Inc		US	N3
@@ -3229,7 +3150,7 @@ Citrus Plus Inc		US	N3
 Citrus Products, Inc		US	N3
 CITRUS PUBLISHING INC		US	N3
 CITRUS ROOFING AND CONSTRUCTION, LLC		US	N3
-CITRUS SPRINGS UTILITY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053885514
+CITRUS SPRINGS UTILITY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053885514	90
 Citrus Surgery Center		US	N3
 Citrus Systems		US	N3
 Citrus Valley Health Partners		US	N3
@@ -3260,7 +3181,7 @@ City Advisors društvo s ograničenom odgovornošću za savjetovanje	City Adviso
 CITY AERO OÜ	CITY AERO OU	EE	N1
 City-Air Oy		FI	N1
 CITY ALLOYS PRIVATE LIMITED		IN	N1
-City Aluminum Foundry		US	M3	OSHA: 1 final violation, inspection 347396954 (2024); OSHA: 1 final violation, penalty $1,250, inspection 347616005 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347616005|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347396954
+City Aluminum Foundry		US	M3	OSHA: 1 final violation, inspection 347396954 (2024); OSHA: 1 final violation, penalty $1,250, inspection 347616005 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347616005|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347396954	85
 CITY AND COUNTY HEALTHCARE GROUP LIMITED		GB	N5
 CITY AND GUILDS KINEO LIMITED		GB	N5
 CITY AND GUILDS OF LONDON INSTITUTE		GB	N5
@@ -3270,7 +3191,7 @@ City Asphalt		US	N3
 CITY AUTO (2016) HOLDINGS PTY LTD		AU	N5
 CITY AUTO (2016) PTY LTD		AU	N5
 City Auto Glass		US	N3
-City Auto Group, LLC		US	M3	OSHA: 1 final violation, inspection 348500216 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348500216
+City Auto Group, LLC		US	M3	OSHA: 1 final violation, inspection 348500216 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348500216	90
 CITY AUTO GROUP-TALLAHASSEE, LLC		US	N3
 CITY AUTO GROUP-TALLAHASSEE TWO, LLC		US	N3
 City Automatic Recycling Inc		US	N3
@@ -3281,7 +3202,7 @@ City Back Packers Vandrarhem i Stockholm Aktiebolag		SE	N1
 City Bank PLC		BD	N1
 CITY BARBEQUE		US	N3
 City Bar B.V.		NL	N1
-CITY BARK AND RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045013917
+CITY BARK AND RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045013917	90
 City Bau GmbH, Chemnitz		DE	N1
 City Beverage - Illinois L.L.C		US	N3
 City Bike OÜ		EE	N1
@@ -3290,7 +3211,7 @@ CITYBIZ PARK HANDLOWY SUCHY LAS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CIT
 Cityblock Health, Inc		US	N3
 Cityboard Media Sp. z o.o.		PL	N1
 City Brewery		US	N3
-City Brewing Company, LLC		US	M3	OSHA: 1 final violation, penalty $12,098, inspection 347361776 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014400889|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347361776
+City Brewing Company, LLC		US	M3	OSHA: 1 final violation, penalty $12,098, inspection 347361776 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014400889|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347361776	90
 City Brokerage Limited		BD	N1
 City Building and Engineering Services, LLC		US	N3
 CITY BUILDING (CONTRACTS) LLP		GB	N5
@@ -3327,7 +3248,7 @@ Citycon Group Ltd		AI	N1
 CITY CONSULTING LIMITED		GB	N5
 CITY CORNER Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
 CITY CORP GROUP LTD		GB	N5
-CITY CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013008636
+CITY CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013008636	90
 City & County Paving Corp		US	N3
 City Creek Post Acute		US	N3
 CityDance Productions, Inc		US	N3
@@ -3337,16 +3258,16 @@ CITY DEVELOPMENTS LIMITED		SG	N1
 City Drive GmbH		DE	N1
 CITY EDIBLE OIL LIMITED		BD	N1
 CITY ΕΚΠΑΙΔΕΥΤΙΚΗ ΕΤΑΙΡΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	CITY EKPAIDEYTIKI LTD	GR	N1
-CITY ELECTRICAL FACTORS LIMITED		GB	M5	UK Health and Safety Executive: fined GBP 4m. A worker suffered severe crush injuries from a load of over 200 kg (2026-10)	https://press.hse.gov.uk/2026/10/16/electrical-wholesaler-fined-4million-after-workers-crush-injuries-mean-he-now-needs-24-7-care/
+CITY ELECTRICAL FACTORS LIMITED		GB	M5	UK Health and Safety Executive: fined GBP 4m. A worker suffered severe crush injuries from a load of over 200 kg (2026-10)	https://press.hse.gov.uk/2026/10/16/electrical-wholesaler-fined-4million-after-workers-crush-injuries-mean-he-now-needs-24-7-care/	95
 City Electric of Plainview, Inc		US	N3
-City Electric Supply		US	M3	OSHA: 2 final violations, penalty $15,938, inspection 346896376 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346896376
+City Electric Supply		US	M3	OSHA: 2 final violations, penalty $15,938, inspection 346896376 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346896376	90
 City Electric Supply Corporation		CA	N5
 City Electric Supply Pty Ltd		AU	N5
 City Electrics Zankena GmbH		AT	N1
 CITY ELEVATOR LTD.		CA	N5
 CITY ENERGY NETWORK LIMITED		GB	N5
 CITY ENVIRONMENTAL SERVICES INC		US	N3
-CITY ENVIRONMENTAL SERVICES LF, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110034151450
+CITY ENVIRONMENTAL SERVICES LF, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110034151450	90
 CITY ERGON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.	CITY ERGON SINGLE MEMBER P.C.	GR	N1
 CITY ERGON ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.	CITY ERGON SINGLE MEMBER P.C.	GR	N1
 CITY & ESSEX LIMITED		GB	N5
@@ -3417,7 +3338,7 @@ City Home K Társasház	City Home K Tarsashaz	HU	N1
 City Home L Társasház	City Home L Tarsashaz	HU	N1
 City Home M Társasház	City Home M Tarsashaz	HU	N1
 CITY HOMES MASTER BUILDER INC		CA	N5
-CITY HOSPITAL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007891102
+CITY HOSPITAL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007891102	90
 CITY HOSPITALS INDEPENDENT COMMERCIAL ENTERPRISES LIMITED		GB	N5
 City Hotel GmbH		AT	N1
 CITY HOTEL S.R.L.		IT	N1
@@ -3434,7 +3355,7 @@ City Kauppapaikat Oy		FI	N1
 CITYKEY S.R.L.		IT	N1
 City Kids to Wilderness Project Inc		US	N3
 CITYLABS LIMITED		GB	N5
-CITY Laundering		US	M3	OSHA: 5 final violations, penalty $6,734, inspection 346565054 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346565054
+CITY Laundering		US	M3	OSHA: 5 final violations, penalty $6,734, inspection 346565054 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346565054	85
 CITY-LEASING Pénzügyi Szolgáltató Zártkörűen Működő Részvénytársaság	CITY-LEASING Zrt	HU	N1
 CITY-LEASING Pénzügyi Szolgáltató Zártkörűen Működő Részvénytársaság	CITY-LEASING Zrt	HU	N1
 CITY LEATHER CO.(LEICESTER) LIMITED		GB	N5
@@ -3457,8 +3378,8 @@ City Lockers Lda		PT	N1
 CITYLOG		FR	N5
 City Logistics and Transport Inc		US	N3
 City Lumber Company		US	N3
-City Lumber Inc		US	M3	OSHA: 1 final violation, penalty $4,700, inspection 346120702 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346120702
-City Machine Technologies		US	M3	OSHA: 5 final violations, penalty $16,680, inspection 348864232 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348864232
+City Lumber Inc		US	M3	OSHA: 1 final violation, penalty $4,700, inspection 346120702 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346120702	90
+City Machine Technologies		US	M3	OSHA: 5 final violations, penalty $16,680, inspection 348864232 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348864232	85
 CITY MACHINE TOOL & DIE CO INC		US	N3
 City Machine & Welding Inc		US	N3
 City Makers Contracting Company One Person		SA	N1
@@ -3483,15 +3404,15 @@ City Net		US	N3
 CITY OF ATHENS PTE. LTD.		SG	N1
 City of Bridgetown Co-operative Credit Union Limited		BB	N1
 City of Code GmbH		AT	N1
-CITY OF GRANBURY-PLANT - 2682 TX 567 LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012916498
-CITY OF LAKE WALES/PARK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013164262
-CITY OF LATHROP CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070479692
+CITY OF GRANBURY-PLANT - 2682 TX 567 LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012916498	90
+CITY OF LAKE WALES/PARK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013164262	90
+CITY OF LATHROP CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070479692	90
 CITY OF LOMPOC - CORP		US	N3
 CITY OF LONDON TELECOMMUNICATIONS LIMITED		GB	N5
 City of Peterborough Holdings Inc		CA	N5
 City of Prague Development Corporation a.s.		CZ	N1
 City of Refuge, Inc		US	N3
-CITY OF TREES BUILDING COMPANY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071425193
+CITY OF TREES BUILDING COMPANY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071425193	90
 CITY OF YORK TRADING LIMITED		GB	N5
 City Oil Co., Inc		US	N3
 CITY ONE ACCUEIL		FR	N5
@@ -3541,14 +3462,14 @@ City Rise Safety, LLC		US	N3
 City Rise Safety, LLC		US	N3
 City Roasting Company LLC		US	N3
 CITY ROLLING MILLS PRIVATE LIMITED		IN	N1
-CITYSAFE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025312837
-CITY SALVAGE & RECYCLING INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110045124539
+CITYSAFE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025312837	90
+CITY SALVAGE & RECYCLING INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110045124539	90
 CITYSCAPE CONTRACTORS INC		US	N3
 Cityscape Development Limited		HK	N1
 City-Scape Pte. Ltd.		SG	N1
 CityScape Roofing, Inc		US	N3
 City Scooter OÜ		EE	N1
-City Scrap Metal, Inc		US	M3	OSHA: 1 final violation, penalty $3,972, inspection 347786642 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347786642
+City Scrap Metal, Inc		US	M3	OSHA: 1 final violation, penalty $3,972, inspection 347786642 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347786642	90
 CITY SECURITIES LTD		MC	N1
 CITY SEED CRUSHING INDUSTRIES LIMITED		BD	N1
 CITY SERVICES		FR	N5
@@ -3595,7 +3516,7 @@ Citytandläkarna i Borås Aktiebolag		SE	N1
 CITY TAPE LONDON LIMITED		GB	N5
 CITY TEA JUNCTION PRIVATE LIMITED		IN	N1
 Cityteam Pty Ltd		AU	N5
-CITY TERRACE RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088456
+CITY TERRACE RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088456	90
 CITY TIMBER PTY. LTD.		AU	N5
 City Tire Company Inc		US	N3
 CITY TOWERS PEDREGAL SA DE CV		MX	N1
@@ -3604,10 +3525,10 @@ City Towing Inc		US	N3
 CITY TRADE LOGISTICS PRIVATE LIMITED		IN	N1
 CITY TRADER AUSTRALIA PTY LTD		AU	N5
 City Trading London LTD		GB	N5
-City Transfer, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040118501
+City Transfer, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040118501	90
 City Transfer & Storage Co		US	N3
 City Transit Management, Inc		US	N3
-CITY TRANSIT MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564614
+CITY TRANSIT MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564614	90
 CITY TRANSPORT CORPORATION		IN	N1
 ستيترافيل م.د.م.س	CITYTRAVEL DMCC	AE	N1
 City Travel Limited		GI	N1
@@ -3637,12 +3558,12 @@ CITY WHARF GLASGOW LIMITED		GB	N5
 City Wheels Zrt.		HU	N1
 City Wide Building Services LLC		US	N3
 Citywide Commercial Services		US	N3
-CITY WIDE CONSTRUCTION CORP		US	M3	OSHA: 2 final violations, penalty $5,000, inspection 346610991 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610991
+CITY WIDE CONSTRUCTION CORP		US	M3	OSHA: 2 final violations, penalty $5,000, inspection 346610991 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610991	85
 City Wide Facility Solutions (Phoenix)		US	N3
 City Wide Insulation of Madison, Inc		US	N3
 CITY WIDE LOCKSMITHS LTD.		CA	N5
 Citywide Logistics LLC		US	N3
-Citywide Mobile Response Corp		US	M3	Wage and Hour: back wages $29,136; 31 violations, case 1998936 (2024)	https://dataportal.dol.gov/
+Citywide Mobile Response Corp		US	M3	Wage and Hour: back wages $29,136; 31 violations, case 1998936 (2024)	https://dataportal.dol.gov/	90
 City Wide of Boston		US	N3
 CITY WIDE PRODUCE LTD.		CA	N5
 CITY WIDE RADIATOR LTD.		CA	N5
@@ -3712,15 +3633,15 @@ CİVELEKLER TEKSTİL SANAYİ VE ANONİM ŞİRKETİ		TR	N1
 CIVEN LIMITED		VC	N1
 Civeo Canada LP		CA	N5
 CIVEO CORPORATION		CA	N5
-CIVEO OFFSHORE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009583799
+CIVEO OFFSHORE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009583799	90
 CIVEO PTY LTD		AU	N5
-CIVEO USA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043484912
+CIVEO USA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043484912	90
 CIVERA CLAUDIO-CARLO E TULIO SOCIETA' AGRICOLA		IT	N1
 CIVERA ELECTRIFICACIONES SL		ES	N1
 CIVERS 90 SL		ES	N1
 CIVES AS		NO	N1
-Cives Corporation		US	M3	OSHA: 2 final violations, penalty $15,939, inspection 346535347 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052679749|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346535347
-CIVES STEEL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000361199
+Cives Corporation		US	M3	OSHA: 2 final violations, penalty $15,939, inspection 346535347 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052679749|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346535347	90
+CIVES STEEL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000361199	90
 Civesta Fyren AB		SE	N1
 CIV & G S.R.L.		IT	N1
 CIVI 2006 Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
@@ -3762,10 +3683,10 @@ Civil Bank Limited		NP	N1
 CIVIL Biztonsági Szolgálat Zártkörűen Működő Részvénytársaság		HU	N1
 CIVILCAST PTY LTD		AU	N5
 Civil Concrete Constructors LLC		US	N3
-CIVIL CONSTRUCTION CO. & ENVIRONMENTAL SVCS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062654603
-CIVIL CONSTRUCTION COMPANY & ENVIRONMENTAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071346750
+CIVIL CONSTRUCTION CO. & ENVIRONMENTAL SVCS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062654603	90
+CIVIL CONSTRUCTION COMPANY & ENVIRONMENTAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071346750	90
 Civil Construction Contractors, LLC		US	N3
-Civil Constructors Inc		US	M3	OSHA: 2 final violations, penalty $63,750, inspection 346302003 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070741725|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346302003
+Civil Constructors Inc		US	M3	OSHA: 2 final violations, penalty $63,750, inspection 346302003 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070741725|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346302003	90
 Civil Contracting, LLC		US	N3
 CIVIL CONTRACTORS (AUST) PTY LTD		AU	N5
 Civil Contractors, Inc		US	N3
@@ -3806,7 +3727,7 @@ Civil Solutions Associates Inc		US	N3
 Civil Substations Inc		US	N3
 CIVILTHINK S.L.		ES	N1
 Civilus B.V.		NL	N1
-Civil Werx		US	M3	OSHA: 1 final violation, penalty $10,427, inspection 347831950 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347831950
+Civil Werx		US	M3	OSHA: 1 final violation, penalty $10,427, inspection 347831950 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347831950	85
 Civil Works Contracting		US	N3
 Civil Works OÜ		EE	N1
 CIVIPOL		FR	N5
@@ -3876,10 +3797,10 @@ CJ Automotive AB		SE	N1
 CJ AUTOMOTIVE INDIANA LLC		US	N3
 C-JAY AS		NO	N1
 C. J. BAKKEGAARD ApS		DK	N1
-CJB APPLIED TECHNOLOGIES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070814317
-CJBBB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054863313
+CJB APPLIED TECHNOLOGIES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070814317	90
+CJBBB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054863313	90
 CJB Industries, Inc		US	N3
-CJ Bio America		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 347244832 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347244832
+CJ Bio America		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 347244832 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347244832	90
 CJ BIO MALAYSIA SDN. BHD.		MY	N1
 CJB Logistics		US	N3
 CJ BLOK FABRYKA ELEMENTÓW BUDOWLANYCH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	CJ BLOK FABRYKA ELEMENTOW BUDOWLANYCH SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3897,7 +3818,7 @@ CJ CHINA LIMITED		HK	N1
 CJC Homes Inc.		CA	N5
 CJC Import & Export Pty Ltd		AU	N5
 CJC Konsult AB		SE	N1
-C & J CLARK AMERICA INC		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 346164833 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346164833
+C & J CLARK AMERICA INC		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 346164833 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346164833	90
 C. & J. CLARK INTERNATIONAL LIMITED		GB	N5
 C&J CLARK LIMITED		GB	N5
 C. J. Coakley co., Inc		US	N3
@@ -3935,7 +3856,7 @@ C&J Fibrication Inc		US	N3
 C-J FILIAL ACCRETIONS LTD.		CA	N5
 CJ FINANCE PTY LTD		AU	N5
 CJFIT PTY LTD		AU	N5
-C J FOODS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007131077
+C J FOODS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007131077	90
 CJ FOODS VIETNAM COMPANY LIMITED		VN	N1
 CJFS Farma, Lda.		PT	N1
 CJF Shipping, LLC		US	N3
@@ -3980,7 +3901,7 @@ C.J.J. Farming Inc		US	N3
 CJ.Jilvero AB		SE	N1
 CJK Group Inc		US	N3
 C.J. Korenhof B.V.		NL	N1
-C J KRANTZ INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006660372
+C J KRANTZ INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006660372	90
 CJK Sherman, LP		US	N3
 CJK Trading UG (haftungsbeschränkt)		DE	N1
 C J L		FR	N5
@@ -3998,3 +3919,82 @@ C.J. Mahan Construction Company		US	N3
 C.J. Maintenance, Inc		US	N3
 C.J. Marketing Ltd		CA	N5
 CJ Markets GmbH		CH	N1
+CJM AUTOMOTIVE GROUP, INC		US	N3
+CJ&M CONTRACTING PTY LTD		AU	N5
+CJM Drycleaners Corp		US	N3
+CJMK INC		US	N3
+C.J.M. Kok-Bakker B.V.		NL	N1
+CJM LLC		US	N3
+C.J. Moyna & Sons, LLC		US	M3	Wage and Hour: 1 violation, case 2006031 (2025)	https://dataportal.dol.gov/	90
+CJM PUDSEY LIMITED		GB	N5
+CJ-Mund GmbH		DE	N1
+C.J. Mushroom Co., LLC		US	M3	Wage and Hour: 1 violation, case 1990209 (2024)	https://dataportal.dol.gov/	85
+CJN CONSIGNMENT AND BROKERAGE LTD.		CA	N5
+CJNC SMSF PTY LTD		AU	N5
+CJNK AS		NO	N1
+CJN Sàrl	CJN SARL	CH	N1
+CJOHNSEN ApS		DK	N1
+씨제이올리브영 주식회사	CJ Olive Young Corporation	KR	N1
+C.J.O'SHEA AND COMPANY LIMITED		GB	N5
+C J O'SHEA GROUP LIMITED		GB	N5
+CJ Östberg AB	Visionsbolaget 5461 AB	SE	N1
+C-JOY POULTRY MEATS PRODUCTION, INC.		PH	N1
+CJP		FR	N5
+C & J PALLETS INC		US	N3
+CJP Columbia Properties Hotel LLC		US	N3
+CJ PENINSULA RESOURCES PTE. LTD.		SG	N1
+CJPI ApS		DK	N1
+CJP INFOTECH LTD		GB	N5
+CJ Pony Parts		US	N3
+CJ PRESTATIONS		FR	N5
+CJ Production Aktiebolag		SE	N1
+CJ PROLINE ApS		DK	N1
+C.J. Pronk B.V.		NL	N1
+C&J Quarterback Holdings Ltd		CA	N5
+CJRACH LIMITED		GB	N5
+CJRA LTD		GB	N5
+CJR CONSULTANCY - FZCO		AE	N1
+C & J Recycling CRAIG SMITH		US	N3
+CJ RESOURCES PTE. LTD.		SG	N1
+C. J. RODRIGUES, LDA		PT	N1
+CJ ROOM LTD		GB	N5
+C.J. RYDER AND COMPANY LIMITED		IE	N1
+CJS Acres Ltd.		CA	N5
+CJ Samhällsbyggledning AB	CJ Samhallsbyggledning AB	SE	N1
+CJSC Bank of Asia		KG	N1
+Закрытое акционерное общество "Кофас Рус Страховая Компания"	CJSC Coface Rus Insurance Company	RU	N1
+CJSC Development Bank of Tajikistan		TJ	N1
+"Ист Гейт Кастоди” жабык акционердик коому	CJSC East Gate Custody	KG	N1
+ЗАО "Евроопт"	CJSC Euroopt	BY	N1
+"ФИНКА Банкы" жабык акционердик коом	CJSC "Finca Bank"	KG	N1
+C-J Schnell Consulting AB		SE	N1
+Акционерное общество закрытого типа "ИНЕКОБАНК"	CJSC "INECOBANK"	AM	N1
+Закрытое акционерное общество "Совместное предприятие "Евразия М4"	CJSC "Joint Venture "Eurasia M4"	RU	N1
+Закрытое акционерное общество "Свинокомплекс Короча"	CJSC "SK Korocha"	RU	N1
+Закрытае акцыянернае таварыства "Цэптар Банк"	CJSC "Zepter Bank	BY	N1
+Закрытое акционерное общество "ЗОЛОТАЯ КОРОНА"	CJSC "ZOLOTAYA KORONA"	RU	N1
+CJ SE ASIA PTE. LTD.		SG	N1
+CJ SELECTA S.A.		BR	N1
+CJS gallery of Modern Art , lda		PT	N1
+C. J. SHAH & CO		IN	H1	On the US Treasury list of blocked persons (SDN List) as C. J. SHAH AND CO.	https://sanctionssearch.ofac.treas.gov/	100
+C J SHEERAN GROUP LIMITED		IE	N1
+C.J. SHEERAN LIMITED		IE	N1
+CJS Konsult i Jönköping AB	CJS Konsult i Jonkoping AB	SE	N1
+СИ ДЖЕЙ СОЛАР	CJ SOLAR LTD	BG	N1
+CJS Plumbing Inc		US	N3
+CJS - PLV		FR	N5
+CJ Spray Inc		US	N3
+CJ's Sales and Service of Ocala Inc		US	N3
+CJS Securities (Pty) Ltd		ZA	N1
+C J S SPECIALTY CHEMICALS PRIVATE LIMITED		IN	N1
+CJS s.r.o.		CZ	N1
+"ТенгриКоин" жабык акционердик коому	CJST "TengriCoin"	KG	N1
+C.J.T. Baan B.V.		NL	N1
+C&J Tech of Alabama		US	N3
+C & J Tire Service Inc		US	M3	OSHA: 7 final violations, penalty $10,600, inspection 348089400 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348089400	90
+CJ TMI MANUFACTURING AMERICA, LLC		US	M3	OSHA: 1 final violation, penalty $11,600, inspection 346456023 (2023); OSHA: 6 final violations, penalty $225,000, inspection 346925019 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070213939|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925019|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346456023	90
+CJ TRANSPORT GRUPPEN A/S		DK	N1
+CJ TRASPORTI SUD S.R.L.		IT	N1
+CJ TRUCKING & EXCAVATING LLC		US	M3	OSHA: 3 final violations, penalty $2,100, inspection 347260739 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347260739	85
+CJ TRUCKING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043939469	90
+C & J TRUCK PARTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070099706	90

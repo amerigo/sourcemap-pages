@@ -1,49 +1,3 @@
-Axel Plastics Research Labs		US	N3
-AXEL POLYMERS LIMITED		IN	N1
-Axel QUATAERT		BE	N1
-Axel REE Limited		AU	N5
-Axel Royal, LLC		US	N3
-AXEL ACCESSORIES ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΚΑΙ ΒΙΟΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ ΓΥΝΑΙΚΕΙΩΝ ΑΞΕΣΟΥΑΡ ΜΟΔΑΣ-ΕΝΔΥΜΑΤΩΝ ΚΑΙ ΥΠΟΔΗΜΑΤΩΝ	AXEL SA	GR	N1
-Axelsa AB		SE	N1
-AXEL SECURITIES		AL	N1
-Axel Semrau GmbH		DE	N1
-AXELSEN FLODVEJ 73 B ApS		DK	N1
-Axel Sigurðarson slf.	Axel Sigurdarson slf.	IS	N1
-Axel Sigurðarson slf.	Axel Sigurdarson slf.	IS	N1
-Axel Springer SE		DE	N1
-AXELSPUR WAREHOUSE, LLC		US	N3
-AXEL S.R.L.		IT	N1
-Axelsson Bygg i Tranås AB	Axelsson Bygg i Tranaas AB	SE	N1
-Axelsson Bygg i Tranås AB	Axelsson Bygg i Tranaas AB	SE	N1
-Axelssons Lantbruk AB		SE	N1
-Axels transport AB		SE	N1
-Axelton, s.r.o.		SK	N1
-AXEL TRADING		FR	N5
-AxelVantage UG (haftungsbeschränkt)		DE	N1
-اكسيليا ش.ذ.م.م-منطقة حرة	AXELYA L.L.C-FZ	AE	N1
-AXEMA		FR	N5
-AXEMALE		FR	N5
-Axe Management		BE	N1
-AXE METAL		FR	N5
-Axemia AB		SE	N1
-AXEMOS INDUSTRIES PRIVATE LIMITED		IN	N1
-AXENCE		FR	N5
-AXENCO		FR	N5
-AXENDI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AXENDI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AXENDI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AXENDI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Axenics		US	N3
-AXENL I LP		CA	N5
-AXEN MANAGEMENT LLP		GB	N5
-Axen OÜ		EE	N1
-AXENS		FR	N5
-AXENS		FR	N5
-Axens Canada Specialty Aluminas Inc		CA	N5
-Axens North America		US	N3
-aXenta AG		CH	N1
-AXENTA a.s.		CZ	N1
-AXENTA s. r. o.		SK	N1
-AXENTER AS		NO	N1
-AXENTE SWISS GmbH		CH	N1
 Axentia Group AB (publ)		SE	N1
 AXENT INTERNATIONAL		BE	N1
 AXENTIS		FR	N5
@@ -162,12 +116,12 @@ AXIGHT SPECIAL OPPORTUNITIES SMA I LP		AE	N1
 AXIGON a.s.		CZ	N1
 AXI International		BE	N1
 axilaris GmbH		DE	N1
-AXIL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001982604
+AXIL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001982604	90
 AXILEO		FR	N5
 AXILLIADE		FR	N5
 Axilliem OÜ	Axilliem OU	EE	N1
-Axillon Aerospace (Erlanger), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006497763
-Axillon Aerospace (Rockmart), Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000356659
+Axillon Aerospace (Erlanger), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006497763	90
+Axillon Aerospace (Rockmart), Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000356659	90
 Axillon Aerospace (San Diego), Inc		US	N3
 AXILONE METAL S.A.		ES	N1
 AXILONE PLASTIQUE		FR	N5
@@ -226,7 +180,7 @@ AXIOM EDUCATION VICTORIA FINANCE PTY LIMITED		AU	N5
 Axiom ehf		IS	N1
 Axiom Electronics LLC		US	N3
 AXIOM ENERGY CONVERSION LIMITED		IN	N1
-Axiom Engineering Inc		US	M3	OSHA: 1 final violation, inspection 347552382 (2024); OSHA: 3 final violations, penalty $17,345, inspection 346396138 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347552382|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346396138
+Axiom Engineering Inc		US	M3	OSHA: 1 final violation, inspection 347552382 (2024); OSHA: 3 final violations, penalty $17,345, inspection 346396138 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347552382|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346396138	90
 AXIOM EQUIPMENT INC.		CA	N5
 Axiom Family of Companies		US	N3
 AXIOM FINANCIAL GROUP INC.		CA	N5
@@ -256,7 +210,7 @@ AXIOMITY AG		DE	N1
 Sabiedrība ar ierobežotu atbildību "AXIOM"	"AXIOM" LLC	LV	N1
 Axiom Manufacturing Services LLC		US	N3
 AXIOM MANUFACTURING SERVICES LTD		GB	N5
-AXIOM MATERIALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070249442
+AXIOM MATERIALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070249442	90
 Axiom Medical, Inc		US	N3
 Axiom Metals, Inc		US	N3
 AXIOM MINERALS		IN	N1
@@ -335,7 +289,7 @@ Axis Company, LLC		US	N3
 AXIS CONSEILS		FR	N5
 Axis Construction		US	N3
 Axis Construction		US	N3
-Axis Construction Management, LLC		US	M3	OSHA: 3 final violations, penalty $5,313, inspection 346229065 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346229065
+Axis Construction Management, LLC		US	M3	OSHA: 3 final violations, penalty $5,313, inspection 346229065 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346229065	90
 Axis Contracting, Inc		US	N3
 AxisCore s. r. o.		SK	N1
 Axis Cyber Security Ltd		IL	N1
@@ -372,17 +326,17 @@ AXIS LILLE		FR	N5
 اكسيس المحدودة	Axis Limited	AE	N1
 AXIS MACHINE TOOLS PTY LIMITED		AU	N5
 Axis Machine Works LLC		US	N3
-Axis Machining Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070502912
+Axis Machining Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070502912	90
 AXIS MANUFACTURE PTY LTD		AU	N5
 AXIS MEDICARE LIMITED		IE	N1
 AXIS METAL DESIGN, INC		US	N3
 AXIS Minnesota, Inc		US	N3
 AXIS MUNDI, PRODAJA POSLOVNIH IN PROMOCIJSKIH DARIL, D.O.O.		SI	N1
-AXIS NEWCO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070621294
+AXIS NEWCO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070621294	90
 AxisNorth Solutions, Inc		US	N3
 Axis Operating Company LLC		US	N3
 Axis Optik s.r.o.		CZ	N1
-Axis Pipe and Tube		US	M3	OSHA: 1 final violation, penalty $4,822, inspection 346466402 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346466402
+Axis Pipe and Tube		US	M3	OSHA: 1 final violation, penalty $4,822, inspection 346466402 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346466402	85
 Axis Power, LLC		US	N3
 AXIS PROJECTS		BE	N1
 AXIS PROMOTION		FR	N5
@@ -390,7 +344,7 @@ AXIS PROPRETE SERVICES		FR	N5
 AXIS REKEL		FR	N5
 AXIS RELIANCE PTY LTD		AU	N5
 Axis Rendszerház Informatikai Fejleszto és Tanácsadó Korlátolt Felelosségu Társaság		HU	N1
-AXIS RENTAL SOLUTIONS, L LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071545587
+AXIS RENTAL SOLUTIONS, L LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071545587	90
 AXIS RE SE		IE	N1
 AXIS RE SE ESCRITORIO DE REPRESENTACAO NO BRASIL LTDA.		BR	N1
 Axis Residential LLC		US	N3
@@ -402,7 +356,7 @@ AXIS TELECOM LTD		GB	N5
 AXIS TOOLING		IN	N1
 AXIS UK SERVICES LIMITED		GB	N5
 Axis Warehouse LLC		US	N3
-AXIS WELDING & MACHINE WORKS INC		US	M3	OSHA: 3 final violations, inspection 346372428 (2023); OSHA: 8 final violations, penalty $3,000, inspection 346350259 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006378277|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346350259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346372428
+AXIS WELDING & MACHINE WORKS INC		US	M3	OSHA: 3 final violations, inspection 346372428 (2023); OSHA: 8 final violations, penalty $3,000, inspection 346350259 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006378277|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346350259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346372428	90
 AXIS WIND FARMS (ANANTAPUR) PRIVATE LIMITED		IN	N1
 AXIS WIND FARMS (MPR DAM ) PRIVATE LIMITED		IN	N1
 AXIS WIND FARMS (RAYALASEEMA) PRIVATE LIMITED		IN	N1
@@ -413,8 +367,8 @@ AXI Technologies (International) Ltd.		LC	N1
 AXITER CONFCOMMERCIO S.P.A.		IT	N1
 AxiTrader LLC		VC	N1
 Axium Extendicare LTC LP		CA	N5
-Axium Foods, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001363195
-AXIUM GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042285390
+Axium Foods, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001363195	90
+AXIUM GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042285390	90
 AXIUM INFRASTRUCTURE GLOBAL I LP		CA	N5
 AXIUM INFRASTRUCTURE INC.		CA	N5
 Axium Infrastructure NA IV LP		CA	N5
@@ -422,8 +376,8 @@ AXIUM INFRASTRUCTURE NA LIMITED PARTNERSHIP		CA	N5
 Axium LTC Limited Partnership		CA	N5
 Axium Northern Solar Limited Partnership		CA	N5
 Axium Packaging, LLC		US	N3
-AXIUM PLASTICS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070085972
-AXIUM SCIENTIFIC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055452665
+AXIUM PLASTICS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070085972	90
+AXIUM SCIENTIFIC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055452665	90
 axium solar		US	N3
 AXIUM YARROW LIMITED PARTNERSHIP		CA	N5
 AXIUS		FR	N5
@@ -441,7 +395,6 @@ AXLE ENERGY LIMITED		GB	N5
 Axle Informatics		US	N3
 AXLEMACO		FR	N5
 AXLE MARINE PTE. LTD.		SG	N1
-Axle of Dearborn		US	M3	OSHA: 8 final violations, penalty $12,900, inspection 348977018 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348977018
 AXLE PAPER PRIVATE LIMITED		IN	N1
 AXLE TECH PTY LTD		AU	N5
 AXLIN AS		NO	N1
@@ -495,7 +448,7 @@ AXON CABLE		FR	N5
 Axon' Cable Inc		US	N3
 AXONCAVE SL		ES	N1
 AXON ΧΡΗΜΑΤΙΣΤΗΡΙΑΚΗ ΑΕΠΕΥ	AXON CHRIMATISTIRIAKI AEPEY	GR	N1
-AXON CIRCUIT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000832788
+AXON CIRCUIT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000832788	90
 Axon Development Corporation		CA	N5
 AXONE		FR	N5
 AXONE AUTOMOBILES		FR	N5
@@ -578,7 +531,7 @@ AXSIUM GROUP LTD.		CA	N5
 AXS NORDIC AB		SE	N1
 AXSO		FR	N5
 Axsol AB		SE	N1
-A & X STEEL AND ALUMINUM COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110059801433
+A & X STEEL AND ALUMINUM COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110059801433	90
 Axsy B.V.		NL	N1
 AXSYSNAV		FR	N5
 AXT AS		NO	N1
@@ -695,7 +648,7 @@ AYANA RENEWABLE POWER THREE PRIVATE LIMITED		IN	N1
 AYANASIA LIMITED		GB	N5
 Ayanda B.V.		NL	N1
 AYAN ENERGY LIMITED		PK	N1
-A YANKEE LINE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064873141
+A YANKEE LINE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064873141	90
 AYANNA FARMS		IN	N1
 AYANOĞLU DOĞA VE SU ÜRÜNLERİ İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 AYAN PROJECTS PRIVATE LIMITED		IN	N1
@@ -732,7 +685,7 @@ AYCE Trading B.V.		NL	N1
 AYCIC CONSULT SL		ES	N1
 AYCM Magyarország Korlátolt Felelősségű Társaság		HU	N1
 AYCM SportPass Europe Korlátolt Felelősségű Társaság		HU	N1
-AYCOCK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004868616
+AYCOCK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004868616	90
 AY CONSEIL		FR	N5
 AYCORE MADENCİLİK İTHALAT VE İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 AYC QUIMICA		VE	N1
@@ -745,7 +698,7 @@ AYDENTIDEM		BG	N1
 AYDEP BAKERY AND PLC SL		ES	N1
 Aydin-Bau GmbH		DE	N1
 AYDIN BORU ENDÜSTRİSİ ANONİM ŞİRKETİ		TR	N1
-Aydin Displays		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051711803
+Aydin Displays		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051711803	90
 Aydiner Inşaat Anonim Şirketi		TR	N1
 AYDIN KURUYEMİŞ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 AYDIN ÖRME SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
@@ -776,7 +729,7 @@ AYEON ENTERPRISES INC.		CA	N5
 AYERBE INDUSTRIAL DE MOTORES SA		ES	N1
 AYERGA COMPONENTES S.L.		ES	N1
 Ayers Basement Systems		US	N3
-AYERS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031764213
+AYERS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031764213	90
 Ayers Farms Inc		US	N3
 Ayers Mechanical Group LLC		US	N3
 AYERS PAYROLL AND CONTRACTOR SERVICES PTY LTD		AU	N5
@@ -834,13 +787,13 @@ AYMAS MAKİNA SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 AYMAX CONSULTING		FR	N5
 A.Y. McDonald Industries		US	N3
 AY MCDONALD MANUFACTURING CO		US	N3
-A.Y. MCDONALD MFG. CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071667244
+A.Y. MCDONALD MFG. CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071667244	90
 AYM-Consulting GmbH		CH	N1
 AYMERIC FINANCES		FR	N5
 AYMERICK CHASTENET DE GERY ARCHITECTE		FR	N5
 Aymer Limited		IE	N1
 AYMEX PETROCHEMICALS TRADING - DMCC		AE	N1
-AYM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012706107
+AYM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012706107	90
 AYMING		FR	N5
 AYMING DEVELOPPEMENT		FR	N5
 Aymon-Louise B.V.		NL	N1
@@ -894,7 +847,7 @@ Ayrshire Farm		US	N3
 Ayrshire Inc		US	N3
 AYRSHIRE METAL PRODUCTS PUBLIC LIMITED COMPANY		GB	N5
 AYR VENTURES ApS		DK	N1
-AYR Wellness		US	M3	OSHA: 6 final violations, penalty $17,188, inspection 346626815 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346626815
+AYR Wellness		US	M3	OSHA: 6 final violations, penalty $17,188, inspection 346626815 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346626815	85
 Ayr Wellness Inc		CA	N5
 AYS 3000 SL		ES	N1
 AYS AGRO FOODS		IN	N1
@@ -904,7 +857,7 @@ AYSCOM CELULAR DE SERVICIOS S.L		ES	N1
 AY SECURITIES & COMMODITIES LIMITED		IN	N1
 Aysen Corp.		KN	N1
 AYSEN S.E.C.		CA	N5
-AYSHA ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049421746
+AYSHA ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049421746	90
 AYSHA TRADERS		IN	N1
 AYS JEWELLS		IN	N1
 A Y S JEWELS PRIVATE LIMITED		IN	N1
@@ -1169,7 +1122,7 @@ AZALIS SRL		RO	N1
 AZAMABAD TEA CO PVT LTD		IN	N1
 AZAMBUJA VIRDE CELLA, S.A.		PT	N1
 AZAM RUBBER PRODUCTS PRIVATE LIMITED		IN	N1
-AZAM SAMMA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564031
+AZAM SAMMA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564031	90
 AZAM UTAMA SDN. BHD.		MY	N1
 AZAN CHECKOUT LIMITED		IE	N1
 AZANIA BANK PUBLIC LIMITED COMPANY		TZ	N1
@@ -1192,7 +1145,7 @@ AZATLAR OTOMOTİV İNŞAAT EMLAK TURİZM TEKSTİL SANAYİ VE TİCARET A.Ş.		TR	
 AZAT SERVICES LTD		GB	N5
 AZ AUST HOLDINGS PTY LTD		AU	N5
 AZAYO TRADE SRL		RO	N1
-AZAZAT INVESTMENT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054131578
+AZAZAT INVESTMENT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054131578	90
 AZAZEL LIMITED		GB	N5
 AZB ApS		DK	N1
 AZBF B.V.		NL	N1
@@ -1202,12 +1155,12 @@ Azcal Management Company		US	N3
 أزكابتل لتنظيم المؤتمرات والندوات وادارتها ذ.م.م	AZCAPITAL FOR CONFERENCES & SEMINARS ORGANIZING L.L.C	AE	N1
 AZC MARMIN		FR	N5
 AZCO CONSTRUCTION, INC		US	N3
-AZCO INC		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347992521 (2025); OSHA: 2 final violations, penalty $776, inspection 347682304 (2024); Wage and Hour: back wages $851,799; 1,128 violations, case 1991354 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347992521|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347682304|https://dataportal.dol.gov/
+AZCO INC		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347992521 (2025); OSHA: 2 final violations, penalty $776, inspection 347682304 (2024); Wage and Hour: back wages $851,799; 1,128 violations, case 1991354 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347992521|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347682304|https://dataportal.dol.gov/	90
 Azcoitia Construcciones SA de CV		MX	N1
 AZ COMERCIO INTERNACIONAL BIENES DE EQUIPO SL		ES	N1
 Az Company for Trading, Contracting and Car Rental		SA	N1
 AZCONA & PANTOJA SL		ES	N1
-AZCON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010011049
+AZCON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010011049	90
 Azcon Metals		US	N3
 AZCON s.r.o.		SK	N1
 AZ CONSULTING		FR	N5
@@ -1235,7 +1188,7 @@ AZEITÃO-CAR - COMÉRCIO E REPRESENTAÇÃO DE VEÍCULOS LDA		PT	N1
 AZEITEIRA DO MEDITERRÂNEO, UNIPESSOAL LDA	AZEITEIRA DO MEDITERRANEO, UNIPESSOAL LDA	PT	N1
 AZEK AG		CH	N1
 Azek Building Products		US	N3
-AZ ELECTRONIC MATERIALS USA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029921459
+AZ ELECTRONIC MATERIALS USA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029921459	90
 AZ elektroprojekce s.r.o.		CZ	N1
 AZ Elektrostav, a.s.		CZ	N1
 Azelis Americas CASE LLC		US	N3
@@ -1254,7 +1207,7 @@ AZELIS UK LIMITED		GB	N5
 azemos partner ag		CH	N1
 AZEM TEKSTİL SANAYİ TİCARET LİMİTED ŞİRKETİ		TR	N1
 AZENCO GROUPE		FR	N5
-Azenco US Corp		US	M3	OSHA: 1 final violation, penalty $5,297, inspection 348457326 (2026); OSHA: 2 final violations, penalty $9,268, inspection 348455528 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348455528|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348457326
+Azenco US Corp		US	M3	OSHA: 1 final violation, penalty $5,297, inspection 348457326 (2026); OSHA: 2 final violations, penalty $9,268, inspection 348455528 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348455528|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348457326	90
 AZ ENERGY PTY LTD		AU	N5
 AZ Engineering GmbH		AT	N1
 AZENN		FR	N5
@@ -2073,7 +2026,7 @@ AZOMURES SA		RO	N1
 AZONE POLYFAB LLP		IN	N1
 AZON MANAGEMENT		FR	N5
 AZON PROPERTIES LLC		US	N3
-AZON USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000408826
+AZON USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000408826	90
 AZOOBI LTD		GB	N5
 A-Zoom Delivery Service LLC		US	N3
 AZOQUE 39 SL		ES	N1
@@ -2095,7 +2048,7 @@ AZORRA AIRCRAFT IRELAND 4 LIMITED		IE	N1
 AZORRA FINANCE AIRCRAFT IRELAND 5 LIMITED		IE	N1
 AZORRA SINGAPORE PTE. LTD.		SG	N1
 AZORRA SOAR TLB AIRCRAFT IRELAND 1 LIMITED		IE	N1
-AZOTH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071248352
+AZOTH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071248352	90
 AZOTOS CONSULTING		FR	N5
 A & Z OÜ		EE	N1
 AZOVE - SOCIETA' AGRICOLA COOPERATIVA SIGLA "AZOVE SOC. AGR. COOP."		IT	N1
@@ -2107,7 +2060,7 @@ AZP CV s.r.o.		CZ	N1
 AZPEITIA TRANSPORTS EUROPEENS		FR	N5
 A.Z. PERASOLE S.R.L.		IT	N1
 АЗП ЕООД и Ко КД	AZP GmbH & Co.KG	BG	N1
-A & Z PHARMACEUTICAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004545797
+A & Z PHARMACEUTICAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004545797	90
 A.Z. Pharmacy LLC		US	N3
 AZPITUR LODGINGS, S.L.		ES	N1
 AZ Plastik, spol. s r.o.		CZ	N1
@@ -2119,7 +2072,7 @@ A & Z POWER Kereskedelmi Korlátolt Felelősségű Társaság	A & Z POWER Kft.	H
 A & Z POWER Kereskedelmi Korlátolt Felelősségű Társaság	A & Z POWER Kft.	HU	N1
 AZ Prison Eye Care		US	N3
 AZ PROTECT d.o.o. za zastupanje u osiguranju		HR	N1
-AZ PROTOTYPE INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071893877
+AZ PROTOTYPE INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071893877	90
 AZP SOLUTIONS S.R.L.		RO	N1
 Azqore SA		CH	N1
 AZQ WOOD PTY LTD		AU	N5
@@ -2151,18 +2104,18 @@ AZ Southeast Distributors LLC		US	N3
 AZ Steeltrading s.r.o.		CZ	N1
 AZTA - COMÉRCIO E INDÚSTRIA DE PELES E TEXTEIS S.A.		PT	N1
 AZTAG PTY LTD		AU	N5
-Aztalan Bio LLC		US	M3	OSHA: 2 final violations, penalty $9,680, inspection 347106411 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056935385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347106411
+Aztalan Bio LLC		US	M3	OSHA: 2 final violations, penalty $9,680, inspection 347106411 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056935385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347106411	90
 Aztalan Engineering, Inc		US	N3
 AZTECA BAKERIES LLC		US	N3
 AZTECA DYE AND LAUNDRY CORPORATION		US	N3
 Azteca Energy Services		US	N3
 Azteca Enterprises		US	N3
-Azteca Foods, Inc		US	M3	OSHA: 1 final violation, penalty $6,776, inspection 347096935 (2024); OSHA: 1 final violation, penalty $7,813, inspection 346756604 (2023); OSHA: 1 final violation, penalty $9,900, inspection 348740762 (2026); OSHA: 3 final violations, penalty $7,261, inspection 347097248 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348740762|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347097248|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347096935
-AZTECA MILLING L.P		US	M3	OSHA: 1 final violation, penalty $11,250, inspection 346834856 (2023); OSHA: 1 final violation, penalty $16,550, inspection 348861733 (2026); OSHA: 1 final violation, penalty $3,600, inspection 346499437 (2023); OSHA: 5 final violations, penalty $12,000, inspection 346694573 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006009808|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861733|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346834856
+Azteca Foods, Inc		US	M3	OSHA: 1 final violation, penalty $6,776, inspection 347096935 (2024); OSHA: 1 final violation, penalty $7,813, inspection 346756604 (2023); OSHA: 1 final violation, penalty $9,900, inspection 348740762 (2026); OSHA: 3 final violations, penalty $7,261, inspection 347097248 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348740762|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347097248|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347096935	90
+AZTECA MILLING L.P		US	M3	OSHA: 1 final violation, penalty $11,250, inspection 346834856 (2023); OSHA: 1 final violation, penalty $16,550, inspection 348861733 (2026); OSHA: 1 final violation, penalty $3,600, inspection 346499437 (2023); OSHA: 5 final violations, penalty $12,000, inspection 346694573 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006009808|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861733|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346834856	90
 AZTECA OCULT MEDIA S.R.L.		RO	N1
 AZTECA PRODUCTS & SERVICES SL		ES	N1
 اﺗﻤﺘﺔ ازﺗﻴﻚ ش.ذ.م.م-ﻣﻨﻄﻘﺔ ﺣﺮة	AZTEC AUTOMATION L.L.C-FZ	AE	N1
-AZTEC AUTO SALVAGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064861323
+AZTEC AUTO SALVAGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064861323	90
 AZTECA VACUNAS SA DE CV		MX	N1
 AZTECAVO S A P I DE CV		MX	N1
 AZTEC BUILDING SOLUTIONS PTY LTD		AU	N5
@@ -2188,19 +2141,19 @@ AZTECH DIGITAL Ι.Κ.Ε.	AZTECH DIGITAL P.C.	GR	N1
 AZTECH MEDIA PTY LTD		AU	N5
 Aztechnology Systems LLC		US	N3
 AZtech Osaühing	AZtech Osauhing	EE	N1
-Aztech Plastering LLC		US	M3	OSHA: 1 final violation, inspection 348680265 (2026); OSHA: 2 final violations, penalty $7,477, inspection 348707886 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680265|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348707886
+Aztech Plastering LLC		US	M3	OSHA: 1 final violation, inspection 348680265 (2026); OSHA: 2 final violations, penalty $7,477, inspection 348707886 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680265|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348707886	90
 AZTECH SERVICES AUSTRALIA PTY LTD		AU	N5
 AZTECH WELL CONSTRUCTION PTY LTD		AU	N5
-AZTEC IMPORTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070520118
+AZTEC IMPORTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070520118	90
 AZTEC INDUSTRIES AUSTRALIA PTY. LTD.		AU	N5
 Aztec Industries LLC		US	N3
 AZTEC INFORMATICA S.R.L.		IT	N1
 AZTEC INTERNATIONAL SPÓŁKA AKCYJNA	AZTEC INTERNATIONAL SPOLKA AKCYJNA	PL	N1
 AZTEC INTERNATIONAL SPÓŁKA AKCYJNA	AZTEC INTERNATIONAL SPOLKA AKCYJNA	PL	N1
 Aztec Landscaping, Inc		US	N3
-Aztec Manufacturing Corporation		US	M3	OSHA: 7 final violations, penalty $1,300, inspection 346773286 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346773286
-AZTEC MANUFACTURING PTNR LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022525604
-Aztec Masonry Inc		US	M3	OSHA: 1 final violation, penalty $600, inspection 346312853 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346312853
+Aztec Manufacturing Corporation		US	M3	OSHA: 7 final violations, penalty $1,300, inspection 346773286 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346773286	90
+AZTEC MANUFACTURING PTNR LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022525604	90
+Aztec Masonry Inc		US	M3	OSHA: 1 final violation, penalty $600, inspection 346312853 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346312853	90
 ازتك ميدل ايست للمقاولات ذ.م.م	AZTEC MIDDLE EAST CONTRACTING L.L.C	AE	N1
 AZTEC MINERALS CORP.		CA	N5
 Aztec Powerline Services Inc		US	N3
@@ -2211,7 +2164,7 @@ Aztec Shaffer LLC		US	N3
 Aztec Steel		US	N3
 Aztecs Telecom Inc		US	N3
 Aztec Welding Services LLC		US	N3
-Aztec Well Servicing Co		US	M3	OSHA: 1 final violation, penalty $5,214, inspection 348860636 (2026); OSHA: 2 final violations, penalty $13,990, inspection 347246472 (2024); OSHA: 2 final violations, penalty $19,037, inspection 348842659 (2026); OSHA: 3 final violations, penalty $49,662, inspection 348588872 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348842659|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348860636|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348588872
+Aztec Well Servicing Co		US	M3	OSHA: 1 final violation, penalty $5,214, inspection 348860636 (2026); OSHA: 2 final violations, penalty $13,990, inspection 347246472 (2024); OSHA: 2 final violations, penalty $19,037, inspection 348842659 (2026); OSHA: 3 final violations, penalty $49,662, inspection 348588872 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348842659|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348860636|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348588872	85
 AZTEK LOGISTICS LIMITED		GB	N5
 AZTEK PROCESSORS PRIVATE LIMITED		IN	N1
 AZTEK TEKNOLOJİ ÜRÜNLERİ TİCARET ANONİM ŞİRKETİ		TR	N1
@@ -2257,7 +2210,7 @@ Azul Hospitality Denver LLC		US	N3
 Azul Hospitality, LLC		US	N3
 Azul Hospitality - North Bay, LLC		US	N3
 AZUL LINHAS AEREAS BRASILEIRAS S.A.		BR	N1
-AZUL OPERATING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072084293
+AZUL OPERATING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072084293	90
 AZUL PARAPENTE SL		ES	N1
 AZUL PISCINAS Y DISEÑOS SL		ES	N1
 AZUL PLAZA MAR SL		ES	N1
@@ -2281,7 +2234,7 @@ AZUR		FR	N5
 Azura AG		CH	N1
 AZURA GROUP LTD		GB	N5
 AZURA JEWELS		IN	N1
-Azura Living, LLC		US	M3	OSHA: 2 final violations, penalty $996, inspection 346774078 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346774078
+Azura Living, LLC		US	M3	OSHA: 2 final violations, penalty $996, inspection 346774078 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346774078	90
 Azura Logistics LLC		US	N3
 Azura Middle East Limited		AE	N1
 AZURA MONACO		MC	N1
@@ -2301,7 +2254,7 @@ AZURE CANADA INC.		CA	N5
 AZURE CONTRACTING LIMITED		IE	N1
 AZURE ELECTRICS, S.L.		ES	N1
 AZUREENNE D INCENDIE		FR	N5
-AZURE ETG, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043726386
+AZURE ETG, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043726386	90
 Azure Flight Support LLC		US	N3
 AZURE GREEN TECH PRIVATE LIMITED		IN	N1
 Azure Homes Inc		US	N3
@@ -2313,7 +2266,7 @@ Azure Northwest Homes LLC		US	N3
 AZURE OVERSEAS LTD.		GI	N1
 Azure Parcel Lines Corp Pte Ltd		SG	N1
 AZURE PARTNERS PTE. LTD.		SG	N1
-Azure Pool Finishers LLC		US	M3	OSHA: 2 final violations, penalty $9,376, inspection 346628944 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346628944
+Azure Pool Finishers LLC		US	M3	OSHA: 2 final violations, penalty $9,376, inspection 346628944 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346628944	90
 AZURE POWER (KARNATAKA) PRIVATE LIMITED		IN	N1
 Azure Resources DMCC		AE	N1
 Azure Service Solutions LLC		US	N3
@@ -2372,12 +2325,12 @@ AZZAYT AGROALIMENTARIA SL		ES	N1
 AzzCap Pty Ltd		AU	N5
 AZZEDINE ALAIA SAS		FR	N5
 AZZ Galvanizing - Canton East LLC		US	N3
-AZZ GALVANIZING LOUISIANA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494901
-AZZ GALVANIZING-RENO LLC		US	M3	OSHA: 1 final violation, inspection 346590680 (2023); OSHA: 1 final violation, inspection 346599020 (2023); OSHA: 1 final violation, penalty $2,625, inspection 348458753 (2025); OSHA: 2 final violations, penalty $7,032, inspection 346685449 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348458753|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346685449|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346590680
-AZZ GALVANIZING ROCKFORD LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000437153
+AZZ GALVANIZING LOUISIANA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494901	90
+AZZ GALVANIZING-RENO LLC		US	M3	OSHA: 1 final violation, inspection 346590680 (2023); OSHA: 1 final violation, inspection 346599020 (2023); OSHA: 1 final violation, penalty $2,625, inspection 348458753 (2025); OSHA: 2 final violations, penalty $7,032, inspection 346685449 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348458753|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346685449|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346590680	90
+AZZ GALVANIZING ROCKFORD LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000437153	90
 AZZ GmbH		AT	N1
 AZZI GLASS PTY LTD		AU	N5
-AZZ Inc		US	M3	OSHA: 1 final violation, penalty $8,297, inspection 347384653 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347384653
+AZZ Inc		US	M3	OSHA: 1 final violation, penalty $8,297, inspection 347384653 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347384653	85
 AZZIONA MOVILIDAD SL		ES	N1
 Azzi, spol. s r.o.		CZ	N1
 azzm amaan rent the car		SA	N1
@@ -2422,7 +2375,7 @@ AÞG91 ehf.		IS	N1
 A.Μ.S ΣΥΣΤΗΜΑΤΑ ΟΡΓΑΝΩΣΗΣ ΑΡΧΕΙΩΝ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	A.M.S SYSTIMATA ORGANOSIS ARCHEION ETAIREIA PERIORISMENIS EUTHYNIS	GR	N1
 AΝΩΝΥΜΟΣ-ΕΜΠΟΡΙΚΗ-ΑΝΤΙΠΡΟΣΩΠΕΥΤΙΚΗ-ΕΙΣΑΓΩΓΙΚΗ-ΕΞΑΓΩΓΙΚΗ-ΤΟΥΡΙΣΤΙΚΗ-ΞΕΝΟΔΟΧΕΙΑΚΗ-ΓΕΩΡΓΙΚΗ ΚΑΙ ΟΙΚΟΔΟΜΙΚΗ ΕΤΑΙΡΕΙΑ ΤΡΟΦΙΜΩΝ ΗΛΙΑΣ ΔΟΥΚΑΣ	ANONYMOUS-COMMERCIAL-REPRESENTATIVE-IMPORT-EXPORT-TOURISTIC-HOTEL-AGRICULTURAL AND BUILDING FOOD COMPANY ILIAS DUKAS	GR	N1
 AΣΤΡΙΩΝ ΚΑΦΕΣΤΙΑΤΟΡΙΑ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ	ASTRION KAFESTIATORIA ANONYMOS ETAIREIA	GR	N1
-Aкционерное Общество "арконик Смз"	Joint-stock Company "Arkonik Smz"	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY SAMARA METALLURGICAL PLANT	https://sanctionssearch.ofac.treas.gov/
+Aкционерное Общество "арконик Смз"	Joint-stock Company "Arkonik Smz"	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY SAMARA METALLURGICAL PLANT	https://sanctionssearch.ofac.treas.gov/	100
 "Aлкатраз България" ЕООД	Alcatraz Bulgaria EOOD	BG	N1
 Aсэтгэш ХХК	ASetgesh LLC	MN	N1
 AХЕЛОЙ 2012 ООД	AHELOY 2012 OOD	BG	N1
@@ -2542,7 +2495,7 @@ B 3 ApS		DK	N1
 B3B ehf.		IS	N1
 "B3C"		FR	N5
 B 3 C		FR	N5
-B3C FUEL SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070633467
+B3C FUEL SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070633467	90
 B3Consult		BE	N1
 B3 CONSULTING POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	B3 CONSULTING POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 B3 CONSULTING POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	B3 CONSULTING POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2819,7 +2772,7 @@ BABCOCK WANSON GROUP		FR	N5
 BabCom SA		CH	N1
 BAB DUERO SL		ES	N1
 BABE B.V.		NL	N1
-Babe Farms		US	M3	OSHA: 2 final violations, penalty $1,150, inspection 348733866 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348733866
+Babe Farms		US	M3	OSHA: 2 final violations, penalty $1,150, inspection 348733866 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348733866	85
 BABELFISH AS		NO	N1
 BABELFISH MEDIA LIMITED		GB	N5
 Bábelhal Webstudio Fejlesztő, Tanácsadó és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
@@ -2949,8 +2902,8 @@ Babylonia (Gibraltar) Limited		GI	N1
 Babylon Micro-Farms		US	N3
 BABYLON MONETARY SERVICES INC.		CA	N5
 BABYLON OPERATIONS PTY LTD		AU	N5
-BABYLON RIDING CENTER, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071324662
-BABYLON VAULT COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019903657
+BABYLON RIDING CENTER, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071324662	90
+BABYLON VAULT COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019903657	90
 BABY MARINE EASTERN EXPORTS		IN	N1
 BABYMARINE SEAFOOD RETAIL PRIVATE LIMITED		IN	N1
 BABY MAYA DEVI STEELS PRIVATE LIMITED		IN	N1
@@ -2985,9 +2938,9 @@ BACAO S A S		CO	N1
 Bacapital Group Pty Ltd		AI	N1
 BA-CA Presto Leasing GmbH		AT	N1
 BACAR CONSTRUCTORS INC		US	N3
-Bacardi Bottling Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053709670
+Bacardi Bottling Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053709670	90
 Bacardi Canada, Inc		CA	N5
-BACARDI CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012592186
+BACARDI CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012592186	90
 BACARDI GLOBAL BRANDS LIMITED		GB	N5
 BACARDI INDIA PRIVATE LIMITED		IN	N1
 BACARDI-MARTINI AUSTRALIA PTY LTD		AU	N5
@@ -3068,9 +3021,9 @@ BACH & CO ApS		DK	N1
 BACHE-GABRIELSEN NORGE AS		NO	N1
 BACHELIER		FR	N5
 Bachelor Controls, Inc		US	N3
-BACHEM AMERICAS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012538833
+BACHEM AMERICAS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012538833	90
 BACHEM INC		US	N3
-BACH ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045414084
+BACH ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045414084	90
 Bach Environmental, Inc		US	N3
 Bacher GmbH Metallverarbeitung		DE	N1
 Bacher GmbH Stahl- und Metallbau		DE	N1
@@ -3107,7 +3060,7 @@ BACHL Hőszigetelőanyag-gyártó Korlátolt Felelősségű Társaság	BACHL Kft
 BACHL, spol. s r.o.		CZ	N1
 Bachmaier & Co. Maschinenbau GmbH		DE	N1
 Bachman Fx Partnership		CA	N5
-BACHMAN IRON WORKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001075755
+BACHMAN IRON WORKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001075755	90
 BACHMANITY AS		NO	N1
 BACHMANN ALUTEC GmbH		DE	N1
 Bachmann Catalyst GmbH		DE	N1
@@ -3123,7 +3076,7 @@ Bachmann & Partner Assekuranz-Makler GmbH		DE	N1
 BACHMANN ROMANIA SRL		RO	N1
 Bachman Services Inc		US	N3
 Bachman's Inc		US	N3
-Bachman's Roofing, Building & Remodeling, LLC		US	M3	OSHA: 2 final violations, penalty $12,000, inspection 347447070 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347447070
+Bachman's Roofing, Building & Remodeling, LLC		US	M3	OSHA: 2 final violations, penalty $12,000, inspection 347447070 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347447070	85
 Bachman Tool & Die Co		US	N3
 Bachner Elektro GmbH & Co. KG		DE	N1
 BACHOCO COMERCIAL SA DE CV		MX	N1
@@ -3167,7 +3120,7 @@ Backaliden Konferens AB		SE	N1
 BACKB ApS		DK	N1
 Backbar Hospitality Management LLC		US	N3
 BACK BAR SPIRITS LIMITED		GB	N5
-Backbay Construction, Inc		US	M3	Wage and Hour: 2 violations, case 1955065 (2022)	https://dataportal.dol.gov/
+Backbay Construction, Inc		US	M3	Wage and Hour: 2 violations, case 1955065 (2022)	https://dataportal.dol.gov/	90
 Backbone Adventures Inc		US	N3
 Backbone Fiber Systems, LLC		US	N3
 BACKBONE GLOBAL AG		CH	N1
@@ -3305,7 +3258,7 @@ Backer Elektro CZ a.s.		CZ	N1
 Bäcker Fleischerfachgeschäft GmbH		DE	N1
 BACKER GROUP LIMITED		GB	N5
 Backerhaus Veit Ltd		CA	N5
-BACKER LANDSCAPING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042061185
+BACKER LANDSCAPING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042061185	90
 Backer Marketing Services B.V.		NL	N1
 "BACKER OBR" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BACKER OBR" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "BACKER OBR" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BACKER OBR" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3313,7 +3266,7 @@ BACKE ROGALAND AS		NO	N1
 BACKE ROMERIKE AS		NO	N1
 Backers Baker Ab		FI	N1
 Backers Food GmbH		DE	N1
-Backer's Potato Chip Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025311455
+Backer's Potato Chip Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025311455	90
 Backers Rederi AS		NO	N1
 Bäcker Steiner GmbH	Backer Steiner GmbH	AT	N1
 Bäcker Wiedemann GmbH	Backer Wiedemann GmbH	DE	N1
@@ -3398,17 +3351,17 @@ Backwardation Metals SL		ES	N1
 Backwelt Pilz GmbH		AT	N1
 Backwood Bridges, LLC		US	N3
 Backwoods Energy Services GP		CA	N5
-BACKWOODS SMOKE SHACK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051825806
+BACKWOODS SMOKE SHACK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051825806	90
 Backwoods Ten AB		SE	N1
 Backyard Beans Coffee Co		US	N3
-Backyard Buddy, LLC		US	M3	OSHA: 3 final violations, penalty $8,702, inspection 346114986 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346114986
+Backyard Buddy, LLC		US	M3	OSHA: 3 final violations, penalty $8,702, inspection 346114986 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346114986	90
 Backyard Kids, LLC		US	N3
 Backyard Lawn Master, LLC		US	N3
 BACKYARD LOGISTICS AND SOLUTIONS		IN	N1
 Backyard Monkey LLC		US	N3
 Backyard Nature Products LLC		US	N3
 Backyard PlayNation, LLC		US	N3
-Backyard Products, LLC		US	M3	OSHA: 5 final violations, penalty $28,088, inspection 348505777 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348505777
+Backyard Products, LLC		US	M3	OSHA: 5 final violations, penalty $28,088, inspection 348505777 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348505777	85
 Backyard Reflections		US	N3
 BackYard Vineyards Corp		CA	N5
 BAC Latam SSC Sociedad Anonima		CR	N1
@@ -3421,7 +3374,7 @@ Bacol AG		CH	N1
 BACOLO FARM LIMITED		IE	N1
 Baco Metallic Industries		IN	N1
 B:A Communication AB		SE	N1
-B & A Company, Inc		US	M3	OSHA: 2 final violations, penalty $3,188, inspection 346814817 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346814817
+B & A Company, Inc		US	M3	OSHA: 2 final violations, penalty $3,188, inspection 346814817 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346814817	90
 BACON AS		NO	N1
 Baconberg OÜ	Baconberg OU	EE	N1
 Bacon & Bold GmbH		AT	N1
@@ -3440,7 +3393,7 @@ BACQUEYRISSES CARS & BUS		FR	N5
 BACQUEYRISSES-SOCIETE AUTOMOBILES		FR	N5
 БА Кредитанщалт Булус	BA Creditanstalt Bulus	BG	N1
 Bacres Grain Inc		CA	N5
-BACS1 Dealership LLC		US	M3	OSHA: 2 final violations, penalty $4,701, inspection 347483737 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347483737
+BACS1 Dealership LLC		US	M3	OSHA: 2 final violations, penalty $4,701, inspection 347483737 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347483737	90
 BÁCSAI AGRÁR ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG		HU	N1
 BÁCSALMÁS VÁROS ÖNKORMÁNYZATA		HU	N1
 BAC San José Pensiones Operadora de Planes Complementarias Sociedad Anonima	BAC San Jose Pensiones SA	CR	N1
@@ -3464,7 +3417,7 @@ BÁCS-TENDER Beruházás-szervező és Tanácsadó Korlátolt Felelősségű Tá
 BACTA LIMITED		GB	N5
 BACTECH ENVIRONMENTAL CORPORATION		CA	N5
 BACTERCONSULTORS SL		ES	N1
-Bactolac Pharmaceutical, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070205765
+Bactolac Pharmaceutical, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070205765	90
 "BACTO - TECH" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BACTO - TECH" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "BACTO - TECH" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BACTO - TECH" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "B-ACT" SPÓŁKA AKCYJNA	"B-ACT" SPOLKA AKCYJNA	PL	N1
@@ -3538,7 +3491,7 @@ BADER DE MEXICO S EN C POR A DE CV		MX	N1
 Bader GmbH		DE	N1
 Bader Maschinen GmbH		AT	N1
 Bader Mechanical, Inc		US	N3
-BADE ROOFING CO INC		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348108994 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070208202|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348108994
+BADE ROOFING CO INC		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348108994 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070208202|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348108994	85
 "BADER POLSKA" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BADER POLSKA" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "BADER POLSKA" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BADER POLSKA" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 bader Suleiman albalawi for trading company		SA	N1
@@ -3555,9 +3508,9 @@ Badger Bob's Services, LLC		CA	N5
 Badger Boiled Ham		US	N3
 Badger Brothers Management		US	N3
 Badger Brothers Moving		US	N3
-Badger Color Concentrates		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069456662
+Badger Color Concentrates		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069456662	90
 Badger Consulting AB		SE	N1
-Badger Corrugating Company		US	M3	OSHA: 2 final violations, inspection 346508039 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346508039
+Badger Corrugating Company		US	M3	OSHA: 2 final violations, inspection 346508039 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346508039	90
 BADGER CREEK FARMS, INC		US	N3
 BADGER CREEK LIMITED		US	N3
 Badger Custom Pallet		US	N3
@@ -3567,33 +3520,33 @@ badger environmental & earthworks inc		US	N3
 Badger Evergreen Nursery LLC		US	N3
 Badger Express LLC		US	N3
 BADGER FEDERAL SERVICES, INC		US	N3
-BADGER FOUNDRY COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110011117291
+BADGER FOUNDRY COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110011117291	90
 BADGER HEALTHCARE LIMITED		GB	N5
 BADGER HOLDINGS AUSTRALIA PTY LIMITED		AU	N5
-BADGER HOLSTEINS OF UNITY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044241157
+BADGER HOLSTEINS OF UNITY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044241157	90
 Badger Industries		US	N3
 Badger Infrastructure Solutions Ltd		CA	N5
 Badgerland Connections		US	N3
-Badgerland Metal Building Erectors, Inc		US	M3	OSHA: 2 final violations, penalty $9,931, inspection 348746264 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348746264
+Badgerland Metal Building Erectors, Inc		US	M3	OSHA: 2 final violations, penalty $9,931, inspection 348746264 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348746264	90
 Badger Liquor		US	N3
 Badger Magnetics Inc		US	N3
 Badger Manufacturing (Canada) Ltd		CA	N5
 Badger Meter, Inc		CA	N5
-Badger Mining Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002035459
+Badger Mining Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002035459	90
 BADGER MOUNTAIN, INC		US	N3
 BADGER NORTH FARMS, LLC		US	N3
 Badger Pharmacy, LLC		US	N3
-Badger Plastics & Supply, Inc		US	M3	OSHA: 5 final violations, penalty $11,916, inspection 348270539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348270539
+Badger Plastics & Supply, Inc		US	M3	OSHA: 5 final violations, penalty $11,916, inspection 348270539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348270539	85
 Badger Plug Company		US	N3
 Badger Precision Cut Stock		US	N3
 Badger Railing Inc		US	N3
 Badger Remediation Services		US	N3
 BADGER SPECIAL PROJECTS LIMITED		GB	N5
-Badger State Ethanol		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038166365
+Badger State Ethanol		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038166365	90
 Badger State Fruit Processing, Inc		US	N3
 Badger State Kiln & Hardwoods LLC		US	N3
 BADGER STATE WASTE LLC		US	N3
-Badger Swimpools, Inc		US	M3	OSHA: 1 final violation, penalty $2,954, inspection 348440074 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348440074
+Badger Swimpools, Inc		US	M3	OSHA: 1 final violation, penalty $2,954, inspection 348440074 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348440074	90
 Badger Tag & Label Corp		US	N3
 Badger Tire & Wheel		US	N3
 Badger Trailer & Equipment dba Thermo King of Southeast Wisconsin		US	N3
@@ -3636,7 +3589,7 @@ BADJA PTY LIMITED		AU	N5
 BADJATE AGRO		IN	N1
 BADJATE EXPORTS		IN	N1
 Bad Kleinkirchheimer Bergbahnen, Sport- und Kuranlagen Gesellschaft m.b.H. & Co KG.		AT	N1
-BADLANDS AGGREGATE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070392584
+BADLANDS AGGREGATE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070392584	90
 Badlands Contracting, LLC		US	N3
 Badlands Hotel & Campground		US	N3
 Badlands KOA		US	N3
@@ -3651,7 +3604,7 @@ BAD OG BO AS		NO	N1
 Bádogtető Korlátolt Felelősségű Társaság	Badogteto Korlatolt Felelossegu Tarsasag	HU	N1
 BÁDOG -VÁR Korlátolt Felelősségű Társaság		HU	N1
 BADOLI TRADERS PRIVATE LIMITED		IN	N1
-BADON'S TRAILER PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070375013
+BADON'S TRAILER PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070375013	90
 BADOO LIMITED		GB	N5
 BADOO TRADING LIMITED		GB	N5
 BADOR		BE	N1
@@ -3708,7 +3661,7 @@ BAECD LTD		GB	N5
 Bächle GmbH Elektroinstallationen	Baechle GmbH Elektroinstallationen	DE	N1
 Bäckerei Möbius GmbH & Co. KG	Baeckerei Moebius GmbH & Co. KG	DE	N1
 Bäckerei u. Konditorei Bolten GmbH	Baeckerei u. Konditorei Bolten GmbH	DE	N1
-BAE Industries, Inc		US	M3	OSHA: 5 final violations, penalty $19,500, inspection 347928160 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003679449|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347928160
+BAE Industries, Inc		US	M3	OSHA: 5 final violations, penalty $19,500, inspection 347928160 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003679449|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347928160	90
 Bæjarás ehf.	Baejaras ehf.	IS	N1
 Bæjarbakarí ehf	Baejarbakari ehf	IS	N1
 Bæjarbúið ehf	Baejarbuid ehf	IS	N1
@@ -3726,7 +3679,7 @@ BÆLTHUSET NORD A/S	BAELTHUSET NORD A/S	DK	N1
 Bændasamtök Íslands	Baendasamtok Islands	IS	N1
 B.A ENTREPRISE ApS		DK	N1
 BA EQUIPMENT GROUP PTY LTD		AU	N5
-BAER AGGREGATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002442027
+BAER AGGREGATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002442027	90
 BAERCHEN LIMITED		BS	N1
 Baerdt B.V.		NL	N1
 BÆREKRAFT AS	BAEREKRAFT AS	NO	N1
@@ -3735,7 +3688,7 @@ Baer Energy Automation GmbH		DE	N1
 Baeriswyl Tschanz & Partner AG		CH	N1
 Baerlocher		US	N3
 BAERLOCHER KİMYA SANAYİ TİCARET LİMİTED ŞİRKETİ		TR	N1
-BAERLOCHER USA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000390336
+BAERLOCHER USA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000390336	90
 Baer's Crest (Canada) Inc.		CA	N5
 BAER SHOES (INDIA) PRIVATE LIMITED		IN	N1
 بيرتون تريدنغ اند شيبنغ - م.م.ح	Baerton Trading and Shipping - F.Z.E	AE	N1
@@ -3747,7 +3700,7 @@ BÆRUM KOMMUNE	BAERUM KOMMUNE	NO	N1
 Baer Von Ekul OÜ	Baer Von Ekul OU	EE	N1
 BAESSATO EDILIZIA SPECIALIZZATA - S.R.L. IN FORMA ABBREVIATA BAES SATO ES - S.R.L. IN LIQUIDAZIONE		IT	N1
 BAEST Machines & Structures, a.s.		CZ	N1
-BAE SYS LAND & ARMAMENTS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000333595
+BAE SYS LAND & ARMAMENTS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000333595	90
 BAE System Inc		US	N3
 BAE SYSTEMS APPLIED INTELLIGENCE (ASIA PACIFIC) PTE. LIMITED		SG	N1
 BAE SYSTEMS APPLIED INTELLIGENCE (IRELAND) LIMITED		IE	N1
@@ -3759,14 +3712,14 @@ BAE SYSTEMS AUSTRALIA LIMITED		AU	N5
 BAE SYSTEMS GCS INTERNATIONAL LIMITED		GB	N5
 BAE SYSTEMS GLOBAL COMBAT SYSTEMS MUNITIONS LIMITED		GB	N5
 BAE Systems Hägglunds Aktiebolag		SE	N1
-BAE Systems, Inc		US	M3	Wage and Hour: back wages $54,765; 35 violations, case 1953126 (2022)	https://dataportal.dol.gov/
+BAE Systems, Inc		US	M3	Wage and Hour: back wages $54,765; 35 violations, case 1953126 (2022)	https://dataportal.dol.gov/	90
 BAE SYSTEMS INFO & ELECTRONIC SYS INC		US	N3
-BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020757411
+BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020757411	90
 BAE SYSTEMS (KAZAKHSTAN) LIMITED		GB	N5
-BAE SYSTEMS LAND & ARMAMENTS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042012014
+BAE SYSTEMS LAND & ARMAMENTS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042012014	90
 BAE SYSTEMS LAND ARMAMENTS L.P		US	N3
 BAE SYSTEMS MARINE LIMITED		GB	N5
-BAE SYSTEMS MARITIME SOLUTIONS JACKSONVILLE LLC		US	M3	OSHA: 5 final violations, penalty $43,030, inspection 348927484 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348927484|https://echo.epa.gov/detailed-facility-report?fid=110057268031
+BAE SYSTEMS MARITIME SOLUTIONS JACKSONVILLE LLC		US	M3	OSHA: 5 final violations, penalty $43,030, inspection 348927484 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348927484|https://echo.epa.gov/detailed-facility-report?fid=110057268031	90
 BAE SYSTEMS MARITIME SOLUTIONS SAN DIEGO INC		US	N3
 BAE SYSTEMS (MILITARY AIR) OVERSEAS LIMITED		GB	N5
 BAE SYSTEMS (OMAN) LIMITED		GB	N5
@@ -3869,11 +3822,11 @@ BAGCHI ENGINEERING INDUSTRIES PRIVATE LIMITED		IN	N1
 BAGCHI KOTNIS AND DAUGHTERS LTD		GB	N5
 B.A.G. CONVERGENCE LIMITED		IN	N1
 BagCo Pty. Ltd.		AU	N5
-BAGCRAFT PACKAGING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000434977
-BAGCRAFT PAPERCON 1 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070627203
+BAGCRAFT PACKAGING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000434977	90
+BAGCRAFT PAPERCON 1 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070627203	90
 BAGCRAFTPAPERCON III LLC		US	N3
 Bagdad Export & Import Oy		FI	N1
-BAGDASARIAN PACKING THERMAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049549477
+BAGDASARIAN PACKING THERMAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049549477	90
 Bagdasarian Services, LLC		US	N3
 BA GebäudevermietungsgmbH	BA GebaudevermietungsgmbH	AT	N1
 Bagela CZ s.r.o.		CZ	N1
@@ -3911,7 +3864,7 @@ Baggio Inc.		JP	N1
 BAGGIONI ARREDAMENTI S.R.L.		IT	N1
 BAGGIO S.R.L. TRASPORTI COMBINATI		IT	N1
 BAGGOT PHARMACY LTD		IE	N1
-BAGGS MAN CAMP-NABORS DRILLING USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038917081
+BAGGS MAN CAMP-NABORS DRILLING USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038917081	90
 BAGHBAN PACKAGING LLP		IN	N1
 BAGHBARI TEA COMPANY PRIVATE LIMITED		IN	N1
 Baghdadi International AG		CH	N1
@@ -3957,7 +3910,7 @@ BAGLIETTO LIMITED PARTNERSHIP		CA	N5
 "BAGLIO DEL CRISTO DI CAMPOBELLO SOCIETA' AGRICOLA A.R.L." IN FOR MA ABBREVIATA "BAGLIO DEL CRISTO DI CAMPOBELLO S.R.L." O BAGLIO DEL CRISTO DI C AMPOBELLO" O " BAGLIO DEL CRISTO "		IT	N1
 BAGLIONI SOCIETA' A RESPONSABILITA' LIMITATA - IN BREVE BAGLIONI S.R.L.		IT	N1
 BAGLIO PILERI SOCIETA' SEMPLICE AGRICOLA		IT	N1
-Bag Makers, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005948895
+Bag Makers, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005948895	90
 BAGMANE CLEAN ENERGY PRIVATE LIMITED		IN	N1
 BAGMANE CONSTRUCTIONS PRIVATE LIMITED		IN	N1
 BAGMANE RIO PRIVATE LIMITED		IN	N1
@@ -3998,3 +3951,50 @@ BAG POLY PACKAGING SOLUTIONS		IN	N1
 BAG POLY TEXTILES & FURNISHINGS		IN	N1
 B.AGRAWAL STONE PRODUCTS LIMITED		IN	N1
 BAGR Berliner Aluminiumwerk GmbH		DE	N1
+BAG REAL ESTATE INC		CA	N5
+Bagrecha Jewellers Private Limited		IN	N1
+BAGREES CEREALS PRIVATE LIMITED		IN	N1
+Bagreni Handelsgesellschaft UG (haftungsbeschränkt) & Co. KG		DE	N1
+BAGRIDIHI ARJJUNA POULTRY FARM PRIVATE LIMITED		IN	N1
+B AGRO Březová s.r.o.	B AGRO Brezova s.r.o.	CZ	N1
+B-AGRO Kereskedelmi és Szolgáltató Betéti Társaság	B-AGRO Bt	HU	N1
+BAGRODIA DYES & CHEMICALS LLP		IN	N1
+B-AGRO Kereskedelmi és Szolgáltató Betéti Társaság	B-AGRO Bt	HU	N1
+B.A. GROUP SRL		IT	N1
+BAGRRYS INDIA PRIVATE LIMITED		IN	N1
+BAG SALES & MANAGEMENT CONSULTANCY LIMITED		GB	N5
+Bagsco Pty Ltd		AU	N5
+BAGS Grain Handels GmbH		AT	N1
+Bags, Inc		US	N3
+BAGSMART PTY LTD		AU	N5
+BAGS OF CHOICE LIMITED		GB	N5
+Bags To Go Enterprises-Nevada, LLC		US	N3
+BAG SUPPLIES CANADA LTD.		CA	N5
+BAG SUPPLY COMPANY		US	N3
+BAGSVÆRD STATIONSCENTER ApS	BAGSVAERD STATIONSCENTER ApS	DK	N1
+BAGSVÆRD STATIONSCENTER ApS	BAGSVAERD STATIONSCENTER ApS	DK	N1
+BAGSVÆRD TRANSPORT A/S		DK	N1
+BAG-TECH POLYMERS		IN	N1
+Bag Tex Packaging Inc		CA	N5
+BAGTRANS PTY LIMITED		AU	N5
+Bag Truck LLC		US	N3
+BAGUETTE S.R.L.		IT	N1
+BAGUETTE TRANSLATIONS		IL	N1
+Bagui S A		AR	N1
+BAGUL EXIM PRIVATE LIMITED		IN	N1
+BAGULYA ROLLER FLOUR MILL		IN	N1
+BAGUR LOGISTICS PARK PRIVATE LIMITED		IN	N1
+BAGUR MOBEL S.A.		ES	N1
+BAGUT GmbH		DE	N1
+BAGUYLED		FR	N5
+BAGWARA POLY FILMS PRIVATE LIMITED		IN	N1
+Bagwell Supply Ltd.		CA	N5
+BAĞ YAĞLARI SANAYİ VE TİCARET TÜRK ANONİM ŞİRKETİ		TR	N1
+BAGYAMA HOMES PRIVATE LIMITED		IN	N1
+BAGYU Szolgáltató és Tanácsadó Korlátolt Felelősségű Társaság	BAGYU Szolgaltato es Tanacsado Korlatolt Felelossegu Tarsasag	HU	N1
+Bagzoom s.r.o.		CZ	N1
+BAHABHAL INDUSTRIES PRIVATE LIMITED		IN	N1
+BAHACO GDPR AI Cloud Korlátolt Felelősségű Társaság		HU	N1
+BAHADIR KİMYA SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
+BAHADURA AGRO INDUSTRIES		IN	N1
+BAHADUR COLD STORAGE PRIVATE LIMITED		IN	N1

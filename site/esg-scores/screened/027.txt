@@ -1,51 +1,3 @@
-B E C CHEMICALS PRIVATE LIMITED		IN	N1
-Becco Contractors Inc		US	M3	Wage and Hour: 1 violation, case 1963884 (2022)	https://dataportal.dol.gov/
-Beccs AB		SE	N1
-Bec-Don, Inc		US	N3
-BECEAN AVENIR		FR	N5
-BECE Chemie Peter Beck GmbH		DE	N1
-BECEDAS EQUIPAMIENTOS INTEGRALES SLU		ES	N1
-BEC-Energie Consult GmbH		DE	N1
-Be Central		BE	N1
-BECERRA BURSATIL S.A.		AR	N1
-BEC FEED SOLUTIONS PTY LTD		AU	N5
-BEC Financial Technologies a.m.b.a.		DK	N1
-Becfin GmbH		AT	N1
-BEC Gesellschaft für Produktmanagement GmbH	BEC Gesellschaft fur Produktmanagement GmbH	DE	N1
-BECG Management, LLC		US	N3
-BECH-ANDERSEN CONSULT ApS		DK	N1
-Bechelet Limited		BS	N1
-BE Chemicals AB		SE	N1
-Becher GmbH Textilberatung & -vertrieb		DE	N1
-Be.Cherish Lda		PT	N1
-BECHER STRATEGY CONSULTORS S.L.		ES	N1
-BECH-HANSEN ApS		DK	N1
-BECHIK PRODUCTS		US	N3
-Bech Kristensen ApS		DK	N1
-Bechlem GmbH		DE	N1
-BECH Logistics ApS		DK	N1
-Bechmann GmbH		DE	N1
-BECH NIELSEN ÅRHUS ApS	BECH NIELSEN ARHUS ApS	DK	N1
-Bech Projekt ApS		DK	N1
-BECHRIS		BE	N1
-BECHTEL AUSTRALIA PROPRIETARY LIMITED		AU	N5
-Bechtel Australia Proprietary Limited		CA	N5
-Bechtel Canada Co		CA	N5
-Bechtel Canada Co. (BCANDCO) and Northbech Co. (NOBC)		CA	N5
-BECHTEL CONSTRUCTION (AUSTRALIA) PTY LTD		AU	N5
-BECHTEL ENERGY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071357505
-BECHTEL HOLDINGS LIMITED		GB	N5
-BECHTEL LIMITED		GB	N5
-Bechtel Limited		CA	N5
-BECHTEL MANAGEMENT COMPANY LIMITED		GB	N5
-Bechtel Management Company Limited		CA	N5
-BECHTEL NUCLEAR POWER COMPANY LIMITED		GB	N5
-Bechtel Plant Machinery INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001237698
-Bechtel & Szilagyi Gesellschaft mit beschränkter Haftung & Co KG Kies- und Betonwerke		DE	N1
-Bechtel (Western Australia) Pty Ltd		AU	N5
-Bechtel (Western Australia) Pty Ltd		CA	N5
-Becht Industrial Group		US	N3
-Bechtle		BE	N1
 Bechtle Austria GmbH		AT	N1
 BECHTLE COMSOFT		FR	N5
 BECHTLE DIRECT		FR	N5
@@ -74,11 +26,11 @@ BECIS SEA Pte Ltd		SG	N1
 Beck Adventures Group s.r.o.		CZ	N1
 BECK AG GROSSHANDEL		CH	N1
 BECK AND ROBERTSON PTY LTD		AU	N5
-BECKART ENVIRONMENTAL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110005499442
+BECKART ENVIRONMENTAL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110005499442	90
 BECK AS		NO	N1
-Beck & Bellucci, Inc		US	M3	OSHA: 7 final violations, penalty $10,486, inspection 347833477 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347833477
+Beck & Bellucci, Inc		US	M3	OSHA: 7 final violations, penalty $10,486, inspection 347833477 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347833477	90
 BECKBURY TECHNOLOGY EUROPE LIMITED		IE	N1
-BECK BUS TRANSPORTATION CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043482228
+BECK BUS TRANSPORTATION CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043482228	90
 Beck Cabinet Company		US	N3
 BECK & CO. ApS		DK	N1
 Beck Construction, LLC		US	N3
@@ -98,12 +50,12 @@ Becker Automotive Designs, Inc		US	N3
 Becker Better Impact GmbH		DE	N1
 Becker Blacktop LLC		US	N3
 BECKER-CHEMIE GMBH Reinigungs- und Pflegemittel		DE	N1
-BECKER CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070566539
+BECKER CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070566539	90
 BECKER DENTAL LABORATORY INC		US	N3
-BECKER DRIVE ROAD & WELL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054023267
+BECKER DRIVE ROAD & WELL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054023267	90
 Becker Electric Company, Inc		US	N3
 BECKER FARBY PRZEMYSŁOWE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
-Becker Farms, Inc		US	M3	US Labor Department: child labor penalty USD 63,297 in 1 case(s), 6 minors (2023-09-03); Wage and Hour: back wages $54,687; penalty $63,297; 119 violations, case 1983133 (2023)	https://dataportal.dol.gov/
+Becker Farms, Inc		US	M3	US Labor Department: child labor penalty USD 63,297 in 1 case(s), 6 minors (2023-09-03); Wage and Hour: back wages $54,687; penalty $63,297; 119 violations, case 1983133 (2023)	https://dataportal.dol.gov/	90
 BECKER FINANCES		FR	N5
 BECKER GLOBAL AMERICA INC		US	N3
 Becker GmbH CAD-CAM-CAST		DE	N1
@@ -118,7 +70,7 @@ BECKER INDUSTRIAL COATINGS LIMITED		GB	N5
 贝科工业涂料（上海）有限公司	Becker Industrial Coatings(Shanghai)Ltd.	CN	N1
 BECKER INDUSTRIE S.A.S		FR	N5
 BECKER INDUSTRIE SAS SUCURSAL EN ESPAÑA		ES	N1
-Becker Iron & Metal		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110046466329
+Becker Iron & Metal		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110046466329	90
 베커코리아 주식회사	Becker Korea Co.,Ltd	KR	N1
 Becker Logistik Internationale Spedition GmbH		DE	N1
 Becker: Medical Human Solutions KG		AT	N1
@@ -133,7 +85,7 @@ Becker's Fleischwaren Gesellschaft mit beschränkter Haftung		DE	N1
 Beckers Maskin & Vägentreprenad AB		SE	N1
 BECKER SOCIETA' A RESPONSABILITA' LIMITATA SOCIETA' TRA AVVOCATI IN SIGLA: BECKER S.T.A. O BECKER S.T.A.R.L.		IT	N1
 BECKER SOLID WOOD AND SERVICE S.R.L.		RO	N1
-BECKER SPECIALTY CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000790485
+BECKER SPECIALTY CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000790485	90
 Becker + Stahl GmbH		DE	N1
 Becker Stahl-Service GmbH		DE	N1
 Becker & Team Elektrotechnik GmbH		DE	N1
@@ -171,18 +123,18 @@ BECK INTERNATIONAL LIMITED		IE	N1
 BECK & JØRGENSEN A/S	BECK & JORGENSEN A/S	DK	N1
 BECK & JØRGENSEN A/S	BECK & JORGENSEN A/S	DK	N1
 BECKkonzept Projektentwicklungs-GmbH		DE	N1
-BECKLEY ASPHALT & AGGREGATE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010860755
+BECKLEY ASPHALT & AGGREGATE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010860755	90
 BECKLEY CONSULTANCY SERVICES LTD		GB	N5
 Beckley Crane & Construction, Inc		US	N3
 Beckley Health Partners		US	N3
-Beckley Mechanical Company		US	M3	Wage and Hour: back wages $5,339; 22 violations, case 2007197 (2025)	https://dataportal.dol.gov/
+Beckley Mechanical Company		US	M3	Wage and Hour: back wages $5,339; 22 violations, case 2007197 (2025)	https://dataportal.dol.gov/	90
 Beckley's Camping Center		US	N3
-BECKLEY WATER CO		US	M3	OSHA: 4 final violations, penalty $9,930, inspection 348241746 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007873033|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348241746
+BECKLEY WATER CO		US	M3	OSHA: 4 final violations, penalty $9,930, inspection 348241746 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007873033|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348241746	90
 Beckley Water Compaby		US	N3
 Becklin Holdings		US	N3
 Beck Logistics LLC		US	N3
 BECKMAN COULTER FRANCE		FR	N5
-Beckman Coulter, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040099336|https://echo.epa.gov/detailed-facility-report?fid=110027964460|https://echo.epa.gov/detailed-facility-report?fid=110031410827
+Beckman Coulter, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040099336|https://echo.epa.gov/detailed-facility-report?fid=110027964460|https://echo.epa.gov/detailed-facility-report?fid=110031410827	90
 BECKMAN INSTRUMENTS INCORPORATED		US	N3
 BECKMANN CONVERTING, INC		US	N3
 Beckmann Elektronik GmbH		DE	N1
@@ -191,8 +143,8 @@ Beckmann Reisen GmbH		DE	N1
 Beckmann Trading GmbH		DE	N1
 Beckmann & Vagedes GmbH		DE	N1
 BECKMANN VOLMER WIND TECH,LP		US	N3
-Beckman Production Services		US	M3	OSHA: 12 final violations, penalty $9,200, inspection 347165276 (2024); OSHA: 2 final violations, penalty $2,100, inspection 347948135 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948135|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347165276
-Beck Manufacturing International Inc		US	M3	OSHA: 4 final violations, penalty $15,494, inspection 348320128 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348320128
+Beckman Production Services		US	M3	OSHA: 12 final violations, penalty $9,200, inspection 347165276 (2024); OSHA: 2 final violations, penalty $2,100, inspection 347948135 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347948135|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347165276	85
+Beck Manufacturing International Inc		US	M3	OSHA: 4 final violations, penalty $15,494, inspection 348320128 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348320128	85
 Beck Manufacturing International Inc		US	N3
 BECK MASKIN AS		NO	N1
 Beck Maskin Sverige AB		SE	N1
@@ -222,15 +174,15 @@ Beck & Pollitzer Sweden AB		GB	N5
 Beck & Pollitzer Ticaret Ltd Sirketi		GB	N5
 Beck & Pollitzer Ukraine TOV		GB	N5
 Beck & Pollitzer US Inc		GB	N5
-BECK SAND & GRAVEL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006823009
+BECK SAND & GRAVEL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006823009	90
 Beck's Classic Mfg. Inc		US	N3
 Beck's Construction Company		US	N3
 BECKSPACE LTD		GB	N5
 Beck Spedition GmbH		DE	N1
 Becks Plastilin GmbH & Co. KG		DE	N1
-BECKS QUALITY CABINETS INC		US	M3	OSHA: 3 final violations, penalty $7,166, inspection 348647298 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348647298
+BECKS QUALITY CABINETS INC		US	M3	OSHA: 3 final violations, penalty $7,166, inspection 348647298 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348647298	90
 BECK'S SANITATION INC		US	N3
-Beck's Superior Hybrids Inc		US	M3	OSHA: 1 final violation, penalty $9,324, inspection 346277015 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071499850|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346277015
+Beck's Superior Hybrids Inc		US	M3	OSHA: 1 final violation, penalty $9,324, inspection 346277015 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071499850|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346277015	85
 Beckstoffer Vineyard		US	N3
 Beckstoffer Vineyards - Mendocino		US	N3
 Beckstoffer Vineyards Napa Valley		US	N3
@@ -240,12 +192,12 @@ BECK TECHNOLOGIES		FR	N5
 Becktek Industrial Coatings Oy		FI	N1
 Beck Trade Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Beck Trade Kft	HU	N1
 Beck Trade Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Beck Trade Kft	HU	N1
-BECK VILLAGE PLAZA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070779768
+BECK VILLAGE PLAZA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070779768	90
 BECKWITH ELECTRIC A DIVISION OF HUBBELL POWER SYSTEMS INC		US	N3
-BECKWITH LUMBER COMPANY, INC		US	M3	OSHA: 2 final violations, penalty $9,000, inspection 347433286 (2024); OSHA: 3 final violations, penalty $644, inspection 347433351 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070917729|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347433286|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347433351
-BECKWITH MACHINERY COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007758952
+BECKWITH LUMBER COMPANY, INC		US	M3	OSHA: 2 final violations, penalty $9,000, inspection 347433286 (2024); OSHA: 3 final violations, penalty $644, inspection 347433351 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070917729|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347433286|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347433351	85
+BECKWITH MACHINERY COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007758952	90
 BECKWITH RETAIL LIMITED		GB	N5
-BECKYS DANCE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071234695
+BECKYS DANCE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071234695	90
 BECKY'S NOTES LIMITED		IE	N1
 Becle S.A.B. de C.V.		MX	N1
 首置管理有限公司	BECL Management Limited	HK	N1
@@ -256,7 +208,7 @@ BE-CLOUD Belgium		BE	N1
 BEC Machine Products		US	N3
 B. E. C. Mechanical, Inc		US	N3
 BecMed Oy		FI	N1
-BECNEL RENTAL TOOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060236043
+BECNEL RENTAL TOOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060236043	90
 BECO AS		NO	N1
 BECO Asset Management LLC		US	N3
 BECO BEARINGS & COMPONENTS S.R.L		IT	N1
@@ -301,13 +253,13 @@ B.E.C.S.		BE	N1
 BEC TİCARET VE DANIŞMANLIK LİMİTED ŞİRKETİ		TR	N1
 BECTIN LIMITED		GB	N5
 BECTOCHEM ORGANICS		IN	N1
-Becton Dickinson		US	M3	OSHA: 1 final violation, penalty $11,396, inspection 345814800 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345814800
+Becton Dickinson		US	M3	OSHA: 1 final violation, penalty $11,396, inspection 345814800 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345814800	85
 Becton & Dickinson and Company		US	N3
-Becton Dickinson and Company		US	M3	OSHA: 1 final violation, penalty $750, inspection 348260076 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348260076
+Becton Dickinson and Company		US	M3	OSHA: 1 final violation, penalty $750, inspection 348260076 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348260076	90
 Becton, Dickinson and Company		CA	N5
 Becton, Dickinson B.V.		NL	N1
 Becton Dickinson Canada Inc		CA	N5
-Becton Dickinson Caribe LTD		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346498348 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346498348
+Becton Dickinson Caribe LTD		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346498348 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346498348	90
 Becton Dickinson de Mexico, S.A. de C.V.		MX	N1
 BECTON DICKINSON FRANCE		FR	N5
 BECTON DICKINSON Gesellschaft mit beschränkter Haftung	BECTON DICKINSON Gesellschaft mit beschrankter Haftung	DE	N1
@@ -324,7 +276,7 @@ Becura AB		SE	N1
 BE Curious 25 GmbH		DE	N1
 Bečvomill s.r.o.		CZ	N1
 BE CYBER SECURE LTD		GB	N5
-Bedabox LLC		US	M3	Wage and Hour: 1 violation, case 1963353 (2022)	https://dataportal.dol.gov/
+Bedabox LLC		US	M3	Wage and Hour: 1 violation, case 1963353 (2022)	https://dataportal.dol.gov/	90
 Bedachungen Arnolds GmbH		DE	N1
 BEDACOM SA DE CV		MX	N1
 BEDA ENERJİ DAĞITIM VE PERAKENDE SATIŞ HİZMETLERİ ANONİM ŞİRKETİ		TR	N1
@@ -341,7 +293,7 @@ Beďa Transport, s.r.o.	Beda Transport, s.r.o.	CZ	N1
 BEDAUX FINANCE & BUSINESS SERVICES S.L.		ES	N1
 BÉDAY Gyógyszerkereskedelmi Betéti Társaság		HU	N1
 BED BATH & BEYOND		US	N3
-BEDBUG CENTRAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071339405
+BEDBUG CENTRAL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071339405	90
 Bedco Division de Gérodon Inc	BEDCO, DIVISION DE GERODON INC.	CA	N5
 Bedcolab Limitée		CA	N5
 BEDCOLAB LTEE		CA	N5
@@ -383,30 +335,30 @@ BEDFORD INCLUSIVE LEARNING AND TRAINING TRUST		GB	N5
 Bedford Industries		US	N3
 BEDFORD LIMESTONE SUPPLIERS GROUP LLC		US	N3
 Bedford Machine & Tool		US	N3
-BEDFORD MEADOWS-LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013106370
+BEDFORD MEADOWS-LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013106370	90
 Bedford Pape, INC		US	N3
 بيدفورد فارما - ش م ح	BEDFORD PHARMA - FZCO	AE	N1
 Bedford Production AB		SE	N1
-BEDFORD READY MIX CONCRETE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070570009
+BEDFORD READY MIX CONCRETE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070570009	90
 Bedford Ready Mix Limited		CA	N5
 BEDFORD REGAN LIMITED		GB	N5
-Bedford Reinforced Plastics Inc		US	M3	OSHA: 1 final violation, penalty $10,372, inspection 347411068 (2024); OSHA: 1 final violation, penalty $10,641, inspection 348181876 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348181876|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347411068
+Bedford Reinforced Plastics Inc		US	M3	OSHA: 1 final violation, penalty $10,372, inspection 347411068 (2024); OSHA: 1 final violation, penalty $10,641, inspection 348181876 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348181876|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347411068	90
 Bedford Road Pharmacy, Inc		US	N3
 Bedford Rural Electric Cooperative, Inc		US	N3
 Bedford SNF Healthcare LLC		US	N3
 Bedford Springs Health and Rehab		US	N3
 BEDFORD STONE & MASONRY SUPPLY CORP		US	N3
 Bedford Storage Investment dba Fostek Corp		US	N3
-BEDFORD TECHNOLOGY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067945362
+BEDFORD TECHNOLOGY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067945362	90
 BEDFORD TRANSPORT LIMITED		IE	N1
-Bedford Weaving		US	M3	OSHA: 1 final violation, penalty $1,608, inspection 346668940 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008181074|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346668940
+Bedford Weaving		US	M3	OSHA: 1 final violation, penalty $1,608, inspection 346668940 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008181074|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346668940	90
 Bedford West IBC		KN	N1
 Bedgear LLC		CA	N5
 Bedgear LLC		US	N3
 BEDHaVO AG		CH	N1
 BEDHEAD PTY LTD		AU	N5
 BEDI CAST AND FORGE PRIVATE LIMITED		IN	N1
-BEDICO PPCW LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071962916
+BEDICO PPCW LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071962916	90
 BEDI EXPORTS INTERNATIONAL		IN	N1
 BeDiligent Unipessoal LDA		PT	N1
 BEDIMENSIONAL S.P.A.		IT	N1
@@ -425,12 +377,12 @@ BEDMOND MOTOR CENTRE LTD		GB	N5
 BEDMUTHA INDUSTRIES LIMITED		IN	N1
 BEDNARCZYK PISKOR SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 BEDNAR FMT s.r.o.		CZ	N1
-Bedner Growers, Inc		US	M3	OSHA: 1 final violation, penalty $8,110, inspection 347953242 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347953242
+Bedner Growers, Inc		US	M3	OSHA: 1 final violation, penalty $8,110, inspection 347953242 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347953242	90
 BEDO CZ s.r.o.		CZ	N1
 BEDOGNA F.LLI S.R.L.		IT	N1
 Bedon Construction		US	N3
 BEDORE TOURS INC		US	N3
-Bedoukian Research Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070542179
+Bedoukian Research Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070542179	90
 BEDOW CORPORATION S.A		UY	N1
 Bed Quarter Co.for Trading one person company		SA	N1
 BEDRE BOLIG AS		NO	N1
@@ -454,9 +406,9 @@ Bedrock Building Supplies LLC		US	N3
 Bedrock Chem Infra LLP		IN	N1
 Bedrock Concrete LLC		US	N3
 Bedrock Consultants Limited		BS	N1
-BEDROCK EMERALD LAKE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012904526
+BEDROCK EMERALD LAKE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012904526	90
 Bedrock Energy, Inc		US	N3
-Bedrock Granite, Inc		US	M3	OSHA: 5 final violations, penalty $20,000, inspection 347042699 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347042699
+Bedrock Granite, Inc		US	M3	OSHA: 5 final violations, penalty $20,000, inspection 347042699 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347042699	90
 Bedrock HCS		US	N3
 Bedrock HCS at Abbotsford		US	N3
 Bedrock HCS at Beaver Dam		US	N3
@@ -465,19 +417,19 @@ BEDROCK Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	BEDR
 Bedrock Manufacturing		US	N3
 BEDROCK MINES LP		US	N3
 BEDROCK MONACO S.A.M.		MC	N1
-BEDROCK QUARRY AND GRAVEL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072131889
-Bedrock Quartz Surfaces		US	M3	OSHA: 5 final violations, penalty $2,275, inspection 345774152 (2022); OSHA: 8 final violations, penalty $1,750, inspection 345774426 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345774426|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345774152
+BEDROCK QUARRY AND GRAVEL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072131889	90
+Bedrock Quartz Surfaces		US	M3	OSHA: 5 final violations, penalty $2,275, inspection 345774152 (2022); OSHA: 8 final violations, penalty $1,750, inspection 345774426 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345774426|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345774152	85
 BEDROCK SA		CH	N1
 Bedrocks HCS		US	N3
 BedRock Siteworks LLC		US	N3
 BEDROCK,s.r.o.		CZ	N1
-BEDROCK WOOD DALE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013164645
+BEDROCK WOOD DALE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013164645	90
 BEDROCK WOODLAWN MANOR LLC		US	N3
 BEDROOM ELEGANCE LIMITED		IE	N1
 BEDROOM ELEGANCE (SALES) LIMITED		IE	N1
 BEDROOM TRADERS LTD		GB	N5
 Beds & Borders, Inc		US	N3
-BEDSOLE CONSTRUCTION, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070829037
+BEDSOLE CONSTRUCTION, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070829037	90
 BEDSPACE RESOURCE LIMITED		GB	N5
 BEDSTPENSION FORSIKRINGSMÆGLER A/S	BEDSTPENSION A/S	DK	N1
 BEDSTPENSION FORSIKRINGSMÆGLER A/S	BEDSTPENSION A/S	DK	N1
@@ -499,7 +451,7 @@ BEE AS		NO	N1
 Beeb BV		BE	N1
 Beebe Construction		US	N3
 Beebe Healthcare		US	N3
-BEEBE HOSPITAL SUSSEX CT INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001409958
+BEEBE HOSPITAL SUSSEX CT INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001409958	90
 Beebe Landscape Services, Inc		US	N3
 BEEBE PLUMBING INC		US	N3
 BEEBİRD TEKNOLOJİ ANONİM ŞİRKETİ		TR	N1
@@ -511,14 +463,14 @@ BEEBRYTE S.A.S		FR	N5
 BEE by BY		FR	N5
 BEECAL DEVELOPMENTS LTD.		CA	N5
 BeeCapital s. r. o.		SK	N1
-Bee Cave MC Care Properties LLC		US	M3	Wage and Hour: back wages $1,601; 20 violations, case 1971440 (2022)	https://dataportal.dol.gov/
+Bee Cave MC Care Properties LLC		US	M3	Wage and Hour: back wages $1,601; 20 violations, case 1971440 (2022)	https://dataportal.dol.gov/	90
 BEECH ACRES		US	N3
 Beechbrook Ireland SME I LP		IE	N1
 BEECHBROOK PRIVATE DEBT III L.P.		GB	N5
 BEECHBROOK UK SME CREDIT FEEDER II L.P.		GB	N5
 BEECHBROOK UK SME CREDIT FEEDER I L.P.		GB	N5
 BEECH BUSINESS SERVICES LIMITED		GB	N5
-BEECH CREEK COAL CO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044894709
+BEECH CREEK COAL CO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044894709	90
 BEECHENHURST LTD		GB	N5
 Beecher Emission Solution Technologies LLC		US	N3
 BEECHER MANOR NURSING AND REHABILITATION CENTER LLC		US	N3
@@ -527,7 +479,7 @@ BEECHER'S AUTO SALVAGE INC		US	N3
 BEECHES TRADING LTD		GB	N5
 BEECH FARM SOLAR LIMITED		GB	N5
 BEECHFIELD HEALTHCARE LIMITED		IE	N1
-BEECH FORK PROCESSING INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071363735
+BEECH FORK PROCESSING INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071363735	90
 BEECHGROVE COUNTRY FOODS INC.		CA	N5
 BEECH HEALTHCARE LIMITED		GB	N5
 BEECH HILL DENTAL PRACTICE LIMITED		GB	N5
@@ -551,7 +503,7 @@ BEECH WOODHOUSE STUDIO LIMITED		GB	N5
 BEECHWOOD LAND CO LLC		US	N3
 BEECHWOOD LEGAL ADVISORS LIMITED		GB	N5
 BEECHWOOD PARTNERSHIP		IE	N1
-BEECHWOOD REST HOME INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012847303
+BEECHWOOD REST HOME INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012847303	90
 Beechwood Structured Finance Public Limited Company		IE	N1
 Beechworth Honey Pty Ltd		AU	N5
 Bee-Clean US Holdings, LLC		US	N3
@@ -562,7 +514,7 @@ BEECRAZEE INC		US	N3
 BEEDAL		BE	N1
 BEE DEE BAGS (AUST) PTY LTD		AU	N5
 BEE DEE CYCLE INDUSTRIES		IN	N1
-BEEDE ELECTRICAL INSTRUMENT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004087880
+BEEDE ELECTRICAL INSTRUMENT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004087880	90
 Beedie Development Limited Partnership		CA	N5
 BEE EL INDUSTRIES		IN	N1
 BEE ENGINEERING		FR	N5
@@ -579,15 +531,15 @@ BEEF-MAREK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BEEF-MAREK SPOLKA Z OGRA
 Beef Northwest Feeders, LLC		US	N3
 BEEF ON FOOD, S.L.		ES	N1
 BEE FOOD & DRINKS SL		ES	N1
-Bee Forest LLC		US	M3	OSHA: 3 final violations, penalty $6,741, inspection 347468795 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347468795
+Bee Forest LLC		US	M3	OSHA: 3 final violations, penalty $6,741, inspection 347468795 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347468795	90
 Bee Forest Products Inc		US	N3
 Beeforyou Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 BEEF PRODUCERS AUSTRALIA PTY LIMITED		AU	N5
-BEEF PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448178
+BEEF PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448178	90
 Beefrost AB		SE	N1
 BEEGEE POLYMERS		IN	N1
 Beeghly Tree, LLC		US	N3
-BEE GREEN RECYCLING & SUPPLY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071545323
+BEE GREEN RECYCLING & SUPPLY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071545323	90
 Beehaven Inc		US	N3
 BEE HEALTH LIMITED		GB	N5
 BEEHIVE ADVANCE FZCO		AE	N1
@@ -597,7 +549,7 @@ BEEHIVE INDUSTRIES, LLC		US	N3
 Beehive Moving, LLC		US	N3
 BeeHive Trading LLC		US	N3
 Beehive Trading, s. r. o.		SK	N1
-Bee Imagine LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070711075
+Bee Imagine LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070711075	90
 BEE INOVATION s.r.o.		CZ	N1
 BEEIN SPÓŁKA AKCYJNA	BEEIN SPOLKA AKCYJNA	PL	N1
 BEEIN SPÓŁKA AKCYJNA	BEEIN SPOLKA AKCYJNA	PL	N1
@@ -645,10 +597,10 @@ Beeline Development, Inc		US	N3
 BEELINE EDGE LIMITED		IE	N1
 Beeline Logistics LLC		US	N3
 Bee Line Materials, LLC		US	N3
-BEELINE PROPERTY HOLDCO, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064534972
+BEELINE PROPERTY HOLDCO, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064534972	90
 Bee Line Ready Mix		US	N3
 BEELIX		FR	N5
-BEELMAN RIVER TERMINALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009412652|https://echo.epa.gov/detailed-facility-report?fid=110002393419
+BEELMAN RIVER TERMINALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009412652|https://echo.epa.gov/detailed-facility-report?fid=110002393419	90
 Beelna društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge	Beelna d.o.o.	HR	N1
 Beelna društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge	Beelna d.o.o.	HR	N1
 CÔNG TY CỔ PHẦN GIAO NHẬN VẬN TẢI CON ONG	BEE LOGISTICS CORPORATION	VN	N1
@@ -659,11 +611,11 @@ BEEMARKETS PTY LTD		AU	N5
 B E E M Blitz-Elektro-Erzeugnisse Manufaktur Handels-GmbH		DE	N1
 Beem Credit Union		CA	N5
 Beemer Construction Company Inc		US	N3
-BEEMERVILLE AUTO WRECKING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211200
-BEEMER WELL DRILLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069056997
+BEEMERVILLE AUTO WRECKING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070211200	90
+BEEMER WELL DRILLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069056997	90
 BEEM LIMITED		HK	N1
 BEEMON TECNOLOGIA LTDA		BR	N1
-BEEMSTERBOER SLAG CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039132523
+BEEMSTERBOER SLAG CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039132523	90
 BEENA CHEMICALS AND FERTILIZERS PRIVATE LIMITED		IN	N1
 BEENA GUPTA		IN	N1
 BEENA IRON TRADERS		IN	N1
@@ -700,7 +652,7 @@ BEE-POWER INTERNATIONAL PTY LTD		AU	N5
 BEÉP-SZER Ipari és Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
 BEERAKA DISTRIBUTIONS PTY LTD		AU	N5
 BEER AND GARDEN SRL		IT	N1
-Beer and Slabaugh		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051863024
+Beer and Slabaugh		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051863024	90
 BEERBOHM LTD.		BS	N1
 BeerCo		BE	N1
 BeerdaSteenhuisen B.V.		NL	N1
@@ -708,7 +660,7 @@ Beer'd Brewing Company, LLC		US	N3
 Beerdigungsinstitut Dubreuil GmbH		DE	N1
 Beerdigungsverein Osterholz-Scharmbeck und Umgegend		DE	N1
 BEER DISTRIBUTION FRANCE		FR	N5
-BEE REMODELING LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071666520
+BEE REMODELING LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071666520	90
 Beerepoot Online B.V.		NL	N1
 BEER GAS CYMRU CYF		GB	N5
 Beer GmbH		DE	N1
@@ -716,7 +668,7 @@ Beerman Heating and Cooling, Inc		US	N3
 Beer Nutzfahrzeuge GmbH		DE	N1
 Beerput B.V.		NL	N1
 BeertOog B.V.		NL	N1
-BEER TREE BREW CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070765495
+BEER TREE BREW CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070765495	90
 BEERTS SECURITY SYSTEMS		BE	N1
 BEERVIEW LIMITED		GB	N5
 Beer Wholesale Jr. Inc		US	N3
@@ -729,16 +681,16 @@ BEE SENG FRUIT SUPPLY PTE LTD		SG	N1
 BEE SERVICES UK LTD		GB	N5
 BEES Global AG		CH	N1
 Bees Handels GmbH		DE	N1
-BEES HONEY WAGON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214150
+BEES HONEY WAGON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214150	90
 Beesi Biene GmbH		DE	N1
 BEESLEY & FILDES LIMITED		GB	N5
 BEESLEY'S OUTFITTERS LIMITED		GB	N5
-BEESLEYS POINT SEA-DOO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049338329
+BEESLEYS POINT SEA-DOO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049338329	90
 Beesline International S.A.L		LB	N1
 Bee Smart Korlátolt Felelősségű Társaság		HU	N1
 Бии Смарт Текнолоджис	Bee Smart Technologies AD	BG	N1
 Bees Merkury Sp. z o.o. S.K.		PL	N1
-BEE'S NEST LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070155084
+BEE'S NEST LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070155084	90
 BEESON PTY LTD		AU	N5
 BEESPEED TECHNICAL ENGINEERING CENTER S.R.L.		RO	N1
 بيسبوك كريتف للاعمال الفنية ش.ذ.م.م	BEESPOKE CREATIVE TECHNICAL WORKS L.L.C	AE	N1
@@ -746,7 +698,7 @@ BEE SQUARED FZE		AE	N1
 BeeStar, upravljanje podjetij, d.o.o.		SI	N1
 BEESTONE UNLIMITED COMPANY		IE	N1
 BEESURE LTD		GB	N5
-Bee Sweet Citrus, Inc		US	M3	OSHA: 3 final violations, penalty $18,810, inspection 345926190 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345926190
+Bee Sweet Citrus, Inc		US	M3	OSHA: 3 final violations, penalty $18,810, inspection 345926190 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345926190	90
 BEETACHEM INDUSTRIES		IN	N1
 Beet AG		CH	N1
 Beeta Lahendused OÜ		EE	N1
@@ -823,11 +775,11 @@ BEFESA ZINC COMERCIAL SA		ES	N1
 Befesa Zinc Duisburg GmbH		DE	N1
 Befesa Zinc Freiberg GmbH		DE	N1
 Befesa Zinc Germany GmbH		DE	N1
-BEFESA ZINC METAL LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055619399
+BEFESA ZINC METAL LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055619399	90
 BEFESA ZINC OXIDO SOCIEDAD ANONIMA		ES	N1
 BEFESA ZINC RECYTECH		FR	N5
 BEFESA ZINC SA		ES	N1
-Befesa Zinc US Inc		US	M3	OSHA: 1 final violation, penalty $12,500, inspection 347270621 (2024); OSHA: 1 final violation, penalty $944, inspection 348201559 (2025); OSHA: 13 final violations, penalty $12,000, inspection 348547399 (2026); OSHA: 3 final violations, penalty $22,324, inspection 347037418 (2023); OSHA: 9 final violations, penalty $19,359, inspection 347819831 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000603749|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348547399|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348201559
+Befesa Zinc US Inc		US	M3	OSHA: 1 final violation, penalty $12,500, inspection 347270621 (2024); OSHA: 1 final violation, penalty $944, inspection 348201559 (2025); OSHA: 13 final violations, penalty $12,000, inspection 348547399 (2026); OSHA: 3 final violations, penalty $22,324, inspection 347037418 (2023); OSHA: 9 final violations, penalty $19,359, inspection 347819831 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000603749|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348547399|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348201559	90
 Beff Jezos OÜ		EE	N1
 BEF Foods, INC		US	N3
 B.E. Fin		BE	N1
@@ -908,7 +860,7 @@ BEGOLUX ILUMINAÇÃO, UNIPESSOAL LDA	BEGOLUX ILUMINACAO, UNIPESSOAL LDA	PT	N1
 Begoma Spedition Aktiebolag		SE	N1
 BEGOMVİL TURİZM OTELCİLİK İNŞAAT TİCARET ANONİM ŞİRKETİ		TR	N1
 BEGON AS		NO	N1
-BE GONE GREEN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071675138
+BE GONE GREEN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071675138	90
 Begonia Medical Ltd		GB	N5
 Bego Payroll Services B.V.		NL	N1
 BEGORRA INFRASTRUCTURE AND DEVELOPERS PRIVATE LIMITED		IN	N1
@@ -947,7 +899,7 @@ Behälterbau Hacker GmbH		DE	N1
 Beham Techn. Handels GmbH		AT	N1
 Behamu B.V.		NL	N1
 BEHÁN AND SON Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	BEHAN AND SON Szolgaltato es Kereskedelmi Korlatolt Felelossegu Tarsasag	HU	N1
-Behan Bros., Inc		US	M3	OSHA: 2 final violations, penalty $7,453, inspection 347202780 (2024); Wage and Hour: back wages $840; 2 violations, case 1979481 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347202780|https://dataportal.dol.gov/
+Behan Bros., Inc		US	M3	OSHA: 2 final violations, penalty $7,453, inspection 347202780 (2024); Wage and Hour: back wages $840; 2 violations, case 1979481 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347202780|https://dataportal.dol.gov/	90
 BEHANDELING TRANSPORT EN SERVICES		BE	N1
 BEHANDLER MORTEN LAURIDSEN ApS		DK	N1
 Behandlungszentrum Aschau GmbH		DE	N1
@@ -1122,8 +1074,8 @@ BEHIMO A/S		DK	N1
 Behind Stage s.r.o.		CZ	N1
 BEHIND THE DOOR		BE	N1
 Behlen Industries LP		CA	N5
-BEHLEN MANUFACTURING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051397332
-Behlen Mfg. Co		US	M3	OSHA: 3 final violations, penalty $14,565, inspection 347945495 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000447990|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945495
+BEHLEN MANUFACTURING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051397332	90
+Behlen Mfg. Co		US	M3	OSHA: 3 final violations, penalty $14,565, inspection 347945495 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000447990|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347945495	90
 BEHLERT & BLANKE, LDA		PT	N1
 Behler-Young Company		US	N3
 Behl GmbH		DE	N1
@@ -1131,12 +1083,12 @@ Behling Bauprojekt GmbH Entwicklungsgesellschaft für Handels- und Gewerbezentre
 Behl Precision Fabricating Inc		US	N3
 Behmer GmbH		DE	N1
 BEHN GmbH		DE	N1
-Behnke Enterprises, Inc		US	M3	OSHA: 2 final violations, penalty $9,218, inspection 346380876 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346380876
+Behnke Enterprises, Inc		US	M3	OSHA: 2 final violations, penalty $9,218, inspection 346380876 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346380876	90
 BEHNKE INC		US	N3
 Behnken Concrete LLC		US	N3
 BEHN RÅDGIVNING AS	BEHN RADGIVNING AS	NO	N1
 Behold Group B.V.		NL	N1
-Behold Washington, LLC		US	M3	OSHA: 3 final violations, penalty $17,964, inspection 345785182 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345785182
+Behold Washington, LLC		US	M3	OSHA: 3 final violations, penalty $17,964, inspection 345785182 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345785182	90
 BE HOSPITALITY SERVICOS ADMINISTRATIVOS LTDA		BR	N1
 Behouden Leven B.V.		NL	N1
 BeHousing Groep		BE	N1
@@ -1156,7 +1108,7 @@ Behroz Bostanian AB		SE	N1
 Behr Paint Company		US	N3
 Behr Process Canada, Ltd		CA	N5
 Behr Process LLC		CA	N5
-Behr Process LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001976130|https://echo.epa.gov/detailed-facility-report?fid=110011264773|https://echo.epa.gov/detailed-facility-report?fid=110017875361
+Behr Process LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001976130|https://echo.epa.gov/detailed-facility-report?fid=110011264773|https://echo.epa.gov/detailed-facility-report?fid=110017875361	90
 Behst Machinery Corp		CA	N5
 BEH TECHNOLOGY SOLUTIONS LTD		GB	N5
 Behzadi Care AB		SE	N1
@@ -1171,7 +1123,7 @@ Beideck International Cooperation GmbH		CH	N1
 بيديك انترناشونال تريدينغ ش.ذ.م.م-منطقة حرة	BEIDECK INTERNATIONAL TRADING LLC	AE	N1
 BEID SHIPPING PTE. LTD.		SG	N1
 Beienrode Bergwerks-Gesellschaft mit beschränkter Haftung	Beienrode Bergwerks-Gesellschaft mit beschrankter Haftung	DE	N1
-BEIER CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059699081
+BEIER CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059699081	90
 บริษัท ไบเออร์สด๊อรฟ (ประเทศไทย) จำกัด	Beierdorf (Thailand) Company Limited	TH	N1
 Beier Radio, LLC		US	N3
 Beiersdorf AG		CA	N5
@@ -1375,7 +1327,7 @@ BEJUSI SL		ES	N1
 Be Just B.V.		NL	N1
 BEKA & BOLSCHARE IBERIAN AGRIBUSINESS SCR SA		ES	N1
 Beka B.V.		NL	N1
-Bekaert		US	M3	OSHA: 2 final violations, penalty $4,824, inspection 348441155 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348441155|https://echo.epa.gov/detailed-facility-report?fid=110000453553
+Bekaert		US	M3	OSHA: 2 final violations, penalty $4,824, inspection 348441155 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348441155|https://echo.epa.gov/detailed-facility-report?fid=110000453553	90
 BEKAERT BRADFORD UK LIMITED		GB	N5
 BEKAERTDESLEE		BE	N1
 BEKAERTDESLEE CZ S.R.O.		CZ	N1
@@ -1387,7 +1339,7 @@ BEKAERT INDUSTRIES PRIVATE LIMITED		IN	N1
 贝卡尔特（沈阳）精细帘线有限公司	BEKAERT (SHENYANG) ADVANCED CORDS CO., LTD.	CN	N1
 贝卡尔特沈阳精密钢制品有限公司	Bekaert Shenyang Advance Product Co., Ltd.	CN	N1
 BEKAERT TEKSTIL SANAYI VE TICARET ANONIM SIRKETI		TR	N1
-BEKAERT TIRE REINFORCEMENT US CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000356739
+BEKAERT TIRE REINFORCEMENT US CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000356739	90
 B.E.K. AF 1.6.1999 ApS		DK	N1
 BEKA FINANCE SV SA		ES	N1
 BEKA GRUPPEN AS		NO	N1
@@ -1401,7 +1353,7 @@ BeKa Tec GmbH		DE	N1
 BEKAUW		BE	N1
 BEKA Varad OÜ	BEKA Varad OU	EE	N1
 BEK CARE LLC		US	N3
-BEK Consulting, LLC		US	M3	OSHA: 1 final violation, penalty $8,341, inspection 349030023 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349030023
+BEK Consulting, LLC		US	M3	OSHA: 1 final violation, penalty $8,341, inspection 349030023 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349030023	90
 BÉKE-METÁL Kereskedelmi Korlátolt Felelősségű Társaság	BEKE-METAL Kereskedelmi Korlatolt Felelossegu Tarsasag	HU	N1
 BÉKE Mezőgazdasági Korlátolt Felelősségű Társaság		HU	N1
 Beker Ventures B.V.		NL	N1
@@ -1476,7 +1428,7 @@ BEKS Kommunikációs Technika Korlátolt Felelősségű Társaság	BEKS KFT.	HU	
 BEKSLE CONSULTING AS		NO	N1
 BEKSZ-HÁZGAZDA Társasházkezelő és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 BEK TARIM LİMİTED ŞİRKETİ		TR	N1
-Bekum America Corporation		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 347149064 (2024); OSHA: 2 final violations, penalty $2,450, inspection 346568603 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347149064|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346568603
+Bekum America Corporation		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 347149064 (2024); OSHA: 2 final violations, penalty $2,450, inspection 346568603 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347149064|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346568603	85
 BEKUM - Maschinenfabriken Gesellschaft mit beschränkter Haftung		DE	N1
 Bekum Maschinenfabrik Traismauer Gesmbh		AT	N1
 BEL		FR	N5
@@ -1525,7 +1477,7 @@ Belance Pty Ltd		AU	N5
 BÉLAND COMMUNICATIONS INC.	BELAND COMMUNICATIONS INC.	CA	N5
 Belangen Gemeenschap Savelkoul B.V.		NL	N1
 Belangen Hanssen B.V.		NL	N1
-Belanger		US	M3	OSHA: 11 final violations, penalty $8,450, inspection 345721435 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345721435
+Belanger		US	M3	OSHA: 11 final violations, penalty $8,450, inspection 345721435 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345721435	90
 BÉLANGER LAMINÉS INC.	BELANGER LAMINES INC.	CA	N5
 BELANO, s.r.o.		SK	N1
 BELA PADEL CENTER S.L.		ES	N1
@@ -1533,7 +1485,7 @@ Belara GmbH		CH	N1
 BELARDI FOOD GROUP		MC	N1
 BelArt Company LLC		US	N3
 BELARTZA CERAMICAS SL		ES	N1
-Адкрытае акцыянернае таварыства "Беларускi банк развiцця i рэканструкцыi "Белiнвестбанк"	"Belarusian Bank for Development and Reconstruction "Belinvestbank" Joint-Stock Company	BY	H1	On the US Treasury list of blocked persons (SDN List) as BELARUSSIAN BANK OF DEVELOPMENT AND RECONSTRUCTION BELINVESTBANK JOINT STOCK COMPANY	https://sanctionssearch.ofac.treas.gov/
+Адкрытае акцыянернае таварыства "Беларускi банк развiцця i рэканструкцыi "Белiнвестбанк"	"Belarusian Bank for Development and Reconstruction "Belinvestbank" Joint-Stock Company	BY	H1	On the US Treasury list of blocked persons (SDN List) as BELARUSSIAN BANK OF DEVELOPMENT AND RECONSTRUCTION BELINVESTBANK JOINT STOCK COMPANY	https://sanctionssearch.ofac.treas.gov/	100
 Адкрытае акцыянернае таварыства «Беларускi народны банк»	Belaruski Narodny Bank	BY	N1
 Belast Ding B.V.		NL	N1
 Belastingadviesbureau Emma B.V.		NL	N1
@@ -1544,7 +1496,7 @@ Belattand 2017 Korlátolt Felelősségű Társaság	Belattand 2017 Kft.	HU	N1
 Belatti, s.r.o.		SK	N1
 BELAUGH 2016 LIMITED		GB	N5
 BELAVE PRODUTOS ALIMENTARES LDA		PT	N1
-Belavia-Belarusian Airlines		BY	H1	On European Union Consolidated Financial Sanctions List as OJSC »Belavia Belarusian Airlines«	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2022.046.01.0003.01.ENG&toc=OJ%3AL%3A2022%3A046%3ATOC
+Belavia-Belarusian Airlines		BY	H1	On European Union Consolidated Financial Sanctions List as OJSC »Belavia Belarusian Airlines«	https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2022.046.01.0003.01.ENG&toc=OJ%3AL%3A2022%3A046%3ATOC	85
 BELBAK HEDİYELİK EŞYA TURİZM SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 BELBANA		BE	N1
 BELBCL		FR	N5
@@ -1573,7 +1525,7 @@ BELCO		FR	N5
 BELCO AVIA SRL		RO	N1
 Belco Forest Products		US	N3
 BELCOF TRADING AND CONSULTING		BE	N1
-BELCO INDUSTRIAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070540997
+BELCO INDUSTRIAL SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070540997	90
 Belco Industries		US	N3
 BELCONAVA INVESTMENTS PTY LTD		AU	N5
 BELCON WEAVELON PRIVATE LIMITED		IN	N1
@@ -1589,11 +1541,11 @@ Osaühing Fermex International	BELDAN CONSULTING	EE	N1
 BELDARE & NIMBALKAR INFRA LLP		IN	N1
 Belden Brick & Supply LLC		US	N3
 Belden Canada ULC		CA	N5
-Belden Construction LLC		US	M3	OSHA: 3 final violations, penalty $1,430, inspection 346505696 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346505696
+Belden Construction LLC		US	M3	OSHA: 3 final violations, penalty $1,430, inspection 346505696 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346505696	90
 Belden Inc		CA	N5
-Belden Inc		US	M3	OSHA: 1 final violation, penalty $4,500, inspection 346621006 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346621006
+Belden Inc		US	M3	OSHA: 1 final violation, penalty $4,500, inspection 346621006 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346621006	90
 Belden Universal		US	N3
-BELDEN WIRE & CABLE COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000402895
+BELDEN WIRE & CABLE COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000402895	90
 Belde Projekt GmbH		DE	N1
 Beldex SA		CH	N1
 BELDING HAUSMAN INC		US	N3
@@ -1664,7 +1616,7 @@ BELFO MINES & MINERALS PRIVATE LIMITED		IN	N1
 Belfonte Ice Cream Co		US	N3
 BELFONT HOMES (BIRMINGHAM) LIMITED		GB	N5
 Belford Electric, Inc		US	N3
-BELFORD MARINE RAILWAY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030594970
+BELFORD MARINE RAILWAY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030594970	90
 Belford Patrick Inc		US	N3
 BELFOR Environmental		US	N3
 BELFOR (FRANCE)		FR	N5
@@ -1672,7 +1624,7 @@ BELFOR Long Island		US	N3
 BELFORT DISTRIBUTION		FR	N5
 Belfort Labs		BE	N1
 BELFOR UK LIMITED		GB	N5
-BELFOR USA Group Inc		US	M3	OSHA: 2 final violations, penalty $3,000, inspection 346409204 (2023); OSHA: 2 final violations, penalty $6,207, inspection 348138546 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005330150|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348138546|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346409204
+BELFOR USA Group Inc		US	M3	OSHA: 2 final violations, penalty $3,000, inspection 346409204 (2023); OSHA: 2 final violations, penalty $6,207, inspection 348138546 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005330150|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348138546|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346409204	90
 Belfrics International Limited		MY	N1
 BELFRIGO AD		BG	N1
 Belfurt Limited		CA	N5
@@ -1695,7 +1647,7 @@ BELG CAFE LTD		GB	N5
 BELGEE DIAMONDS PRIVATE LIMITED		IN	N1
 BELGEMAT CONSULT		BE	N1
 Belger B.V.		NL	N1
-BELGER CARTAGE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006698449
+BELGER CARTAGE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006698449	90
 BELGIAN AIR TRAVEL		BE	N1
 BELGIAN BOX OFFICE		BE	N1
 BELGIAN CYCLING FACTORY		BE	N1
@@ -1716,7 +1668,7 @@ BELGIAN SHELL		BE	N1
 Belgian Shoes		BE	N1
 BELGIAN TRADING AND BUNKERING		BE	N1
 BELGI FOOTWEAR LLP		IN	N1
-BelGioioso Cheese		US	M3	OSHA: 1 final violation, penalty $9,225, inspection 348903626 (2026); OSHA: 15 final violations, penalty $33,030, inspection 347428617 (2024); OSHA: 2 final violations, penalty $11,624, inspection 345796494 (2022); OSHA: 4 final violations, penalty $14,692, inspection 347089096 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348903626|https://echo.epa.gov/detailed-facility-report?fid=110072145502|https://echo.epa.gov/detailed-facility-report?fid=110000594321
+BelGioioso Cheese		US	M3	OSHA: 1 final violation, penalty $9,225, inspection 348903626 (2026); OSHA: 15 final violations, penalty $33,030, inspection 347428617 (2024); OSHA: 2 final violations, penalty $11,624, inspection 345796494 (2022); OSHA: 4 final violations, penalty $14,692, inspection 347089096 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348903626|https://echo.epa.gov/detailed-facility-report?fid=110072145502|https://echo.epa.gov/detailed-facility-report?fid=110000594321	90
 BELGIPAR		BE	N1
 BELGIQUE EXPORT DISTRIB		FR	N5
 Belgique SOUS TRAITANCE		BE	N1
@@ -1827,7 +1779,7 @@ Belize Orca & Peace Limited		BZ	N1
 BELJAEFF OÜ	BELJAEFF OU	EE	N1
 北京市政交通一卡通支付有限公司	BELJING MUNICIPAL ADMINISTRATION & COMMUNICATION CARD PAYMENT CO.LTD.	CN	N1
 北京中标纵横标准科技有限公司	Beljing Zhongbiao Zongheng Standard Technology Co., Ltd.	CN	N1
-Belk		US	M3	Wage and Hour: 1 violation, case 1992196 (2024)	https://dataportal.dol.gov/
+Belk		US	M3	Wage and Hour: 1 violation, case 1992196 (2024)	https://dataportal.dol.gov/	85
 Belker Oy		FI	N1
 Belkin Canada Corporation		CA	N5
 Belkin Inc		US	N3
@@ -1844,7 +1796,7 @@ BELLA AND JJ PTY LTD		AU	N5
 BELLA AURORA LABS, SA		ES	N1
 BELLA BEAUTY ApS		DK	N1
 BELLABERG IMPEX SRL		RO	N1
-BELLA BLAST LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016747494
+BELLA BLAST LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016747494	90
 Bella Blue Water		US	N3
 Белла България АД	BELLA BULGARIA SA	BG	N1
 BELLA CANVAS LLC		US	N3
@@ -1852,14 +1804,14 @@ Bella Care BF Handelsbolag		SE	N1
 Bella Casa Service Management, LLC		US	N3
 BELLACHARA PTY LTD		AU	N5
 BellaChasa SA		CH	N1
-Bella Concrete Construction, LLC		US	M3	OSHA: 3 final violations, penalty $500, inspection 346079460 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346079460
+Bella Concrete Construction, LLC		US	M3	OSHA: 3 final violations, penalty $500, inspection 346079460 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346079460	90
 Bella Construction of Key West, Inc		US	N3
 Bella Consult AG		CH	N1
 BELLAD AUTO PARTS		IN	N1
 Belladonna-Pharma Egészségügyi Betéti Társaság	Belladonna-Pharma Egeszsegugyi Beteti Tarsasag	HU	N1
 BELLADORO INC.		CA	N5
 Bella Elevator dba Cibes Symmetry		US	N3
-Bella Elevator LLC		US	M3	OSHA: 4 final violations, penalty $25,534, inspection 348086273 (2025); OSHA: 6 final violations, penalty $12,000, inspection 346748528 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348086273|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346748528
+Bella Elevator LLC		US	M3	OSHA: 4 final violations, penalty $25,534, inspection 348086273 (2025); OSHA: 6 final violations, penalty $12,000, inspection 346748528 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348086273|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346748528	90
 BEL.LA FARMA S.R.L.		IT	N1
 Bellafleur B.V.		NL	N1
 Bellaflora Gartencenter Gesellschaft m.b.H.		AT	N1
@@ -1876,7 +1828,7 @@ Bellai Groupe Ltd.		CA	N5
 Bella Industries Oy		FI	N1
 BELLAING DISTRIBUTION		FR	N5
 BELLAIRE CORPORATION		US	N3
-BELLAIRE OIL COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013855989
+BELLAIRE OIL COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013855989	90
 بيلير فودز تريدنج - ش م ح	BELLAIR FOODS TRADING - FZCO	AE	N1
 BELLA ITALIA TRAVEL AGENCY - S.R.L.		IT	N1
 Bell Aliant Regional Communications, Limited Partnership		CA	N5
@@ -1897,7 +1849,7 @@ BELLAMY'S AUSTRALIA LIMITED		AU	N5
 BELLAMY'S ORGANIC PTY LTD		AU	N5
 Bell Analytics AB		SE	N1
 Bella Napoli Italian American Bakery of Troy		US	N3
-BELLANAVE CORPORATION		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110040489343
+BELLANAVE CORPORATION		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110040489343	90
 Bell and Carlson		US	N3
 BELLANDI S.P.A.		IT	N1
 BELLANDOR FIN CORP PTY LTD		AU	N5
@@ -1918,7 +1870,7 @@ BELLARINE FOODS PTY LIMITED		AU	N5
 BELLARINI LIMITED		GB	N5
 Bellaris HR		BE	N1
 Bellaro		BE	N1
-BELL ARTHUR WATER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012840220
+BELL ARTHUR WATER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012840220	90
 BELLARY STEELS CORPORATION		IN	N1
 БЕЛЛАС ЕООД	BELLAS EOOD	BG	N1
 BELLA SIGNATURE HOMES LLC		US	N3
@@ -1949,7 +1901,7 @@ Bellavance Beverage Company		US	N3
 BELLAVEDUTA S.R.L. - INDUSTRIA DEL MARMO E DEL GRANITO		IT	N1
 BELLAVIA MEDICAL		BE	N1
 Bella View Unlimited Company		IE	N1
-BELLA VISTA DAIRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070250610
+BELLA VISTA DAIRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070250610	90
 Bella Vista Farming Co., LLC		US	N3
 BELLA VISTA FUNERAL HOME & CREMATORY, INC		US	N3
 BELLAVISTA INSUESE SOCIETA' AGRICOLA S.R.L.		IT	N1
@@ -1971,18 +1923,18 @@ Bell & Blaire LLC		US	N3
 Bellbrook Fence Co Inc		US	N3
 Bellbrook Health and Rehab		US	N3
 Bell Bros Steel, Inc		US	N3
-Bell Brothers Heating and Air, Inc		US	M3	OSHA: 1 final violation, penalty $5,400, inspection 347245037 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347245037
+Bell Brothers Heating and Air, Inc		US	M3	OSHA: 1 final violation, penalty $5,400, inspection 347245037 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347245037	90
 BELL BUILDING PROJECTS LIMITED		GB	N5
-BELL BUOY CRAB CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017890503
+BELL BUOY CRAB CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017890503	90
 Bell Business Development LLC		US	N3
-BELL CABINETRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071515839
+BELL CABINETRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071515839	90
 Bell Cabinets		US	N3
 Bell-Camp Manufacturing Inc		CA	N5
 Bell Canada		CA	N5
 Bell Canaux de distribution inc		CA	N5
-Bell-Carter Foods LLC		US	M3	OSHA: 1 final violation, penalty $15,750, inspection 345857668 (2022); OSHA: 2 final violations, penalty $18,750, inspection 345805683 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345857668|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345805683
+Bell-Carter Foods LLC		US	M3	OSHA: 1 final violation, penalty $15,750, inspection 345857668 (2022); OSHA: 2 final violations, penalty $18,750, inspection 345805683 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345857668|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345805683	90
 Bell Channels Inc		CA	N5
-BELL CHEMICAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000362811
+BELL CHEMICAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000362811	90
 Bell City Foundry (Brantford) Ltd.		CA	N5
 BELL & CLEMENTS LIMITED		GB	N5
 BELL & CLEMENTS (LONDON) LIMITED		GB	N5
@@ -1991,7 +1943,7 @@ BELLCOM HOSTING ApS		DK	N1
 Bell Company, Inc		US	N3
 BELLCOM UDVIKLING ApS		DK	N1
 Bell Concrete INC		US	N3
-Bell Container Corp		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 346802622 (2023); OSHA: 2 final violations, penalty $20,000, inspection 347117368 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015173051|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347117368|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346802622
+Bell Container Corp		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 346802622 (2023); OSHA: 2 final violations, penalty $20,000, inspection 347117368 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015173051|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347117368|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346802622	90
 bellcontainers		US	N3
 BELL CONTRACTING LIMITED		GB	N5
 Bell Contractors Inc		US	N3
@@ -2013,8 +1965,8 @@ BELLECAVE VILLACORTA ABOGADOS GLOBAL, S.L.P.		ES	N1
 BELLECAVE VILLACORTA ABOGADOS, S.L.P.		ES	N1
 BELLECHASSE		FR	N5
 Bellechasse Corporation		BS	N1
-BELLE CHASSE DRYDOCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066913665
-BELLE CHASSE MARINE TRANSPORTATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070670590
+BELLE CHASSE DRYDOCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066913665	90
+BELLE CHASSE MARINE TRANSPORTATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070670590	90
 Belle Chemical		US	N3
 BELLECOUR ASSURANCES		FR	N5
 BELLE DECORATION AG		CH	N1
@@ -2029,11 +1981,11 @@ BelleFlex Technologies LLC		US	N3
 Bellefontaine Health Center LLC		US	N3
 BELLEFONTAINE SERVICE REGIE DE QUARTIER		FR	N5
 BELLEFONTE BUILDING SUPPLY LLC		US	N3
-BELLEFONTE CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051850555
+BELLEFONTE CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051850555	90
 Bellefonte Emergency Medical Services		US	N3
 Belle Fountain		US	N3
-BELLE FOURCHE PIPELINE COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070106838
-BELLE GROVE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070526365
+BELLE FOURCHE PIPELINE COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070106838	90
+BELLE GROVE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070526365	90
 Belle Harbor Manor		US	N3
 Belle Houdstermaatschappij B.V.		NL	N1
 BELLEHUNTER PTY LTD		AU	N5
@@ -2041,7 +1993,7 @@ Bellejumelle B.V.		NL	N1
 Bell Electrical Supply Inc		US	N3
 BELLE LIFE LIMITED		GB	N5
 BELLEMARE MANUTENTION INC.		CA	N5
-Bellemarque LLC		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348820424 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348820424
+Bellemarque LLC		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348820424 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348820424	90
 Belle Meade Exterminating		US	N3
 Belle Mead Farmers LLC		US	N3
 BELLE MEAT ΕΠΕΞΕΡΓΑΣΙΑ ΚΑΙ ΕΜΠΟΡΙΑ ΚΡΕΑΤΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΩΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ.	BELLE MEAT MEAT PROCESSING AND TRADING SINGLE-MEMBER LIMITED LIABILITY COMPANY.	GR	N1
@@ -2076,13 +2028,13 @@ Belle Teche Nursing and Rehabilition		US	N3
 Belle Technologies Korlátolt Felelősségű Társaság	Belle Technologies Kft	HU	N1
 Belle Technologies Korlátolt Felelősségű Társaság	Belle Technologies Kft	HU	N1
 Belletetes Inc		US	N3
-BELLE TIRE DISTRIBUTORS		US	M3	OSHA: 1 final violation, penalty $4,095, inspection 347592685 (2024); OSHA: 2 final violations, penalty $2,400, inspection 346105794 (2022); OSHA: 3 final violations, inspection 347114621 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347592685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347114621|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346105794
+BELLE TIRE DISTRIBUTORS		US	M3	OSHA: 1 final violation, penalty $4,095, inspection 347592685 (2024); OSHA: 2 final violations, penalty $2,400, inspection 346105794 (2022); OSHA: 3 final violations, inspection 347114621 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347592685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347114621|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346105794	85
 Bellet Management Consulting AB		SE	N1
 BELLETTI MOBILI S.R.L. IN LIQUIDAZIONE		IT	N1
 BELLETTI NARCISO E GUGLIELMO S.S. SOCIETA' AGRICOLA		IT	N1
 Belle Vernon Lodging Associates, LLC		US	N3
 Belleview Baltmore County Club Corp		US	N3
-Belleview Investment Group, LLC		US	M3	Wage and Hour: back wages $3,076; 29 violations, case 2005134 (2025)	https://dataportal.dol.gov/
+Belleview Investment Group, LLC		US	M3	Wage and Hour: back wages $3,076; 29 violations, case 2005134 (2025)	https://dataportal.dol.gov/	90
 Belleview SA		CH	N1
 BELLEVIEW SAND & GRAVEL INC		US	N3
 BELLEVIGNY DISTRI		FR	N5
@@ -2095,7 +2047,7 @@ BELLEVILLE PHARMEXPERTS		FR	N5
 Belleville Shoe Manufacturing Company, Inc		US	N3
 BELLEVILLE SHOE MFG CO		US	N3
 Belleville Wire Cloth Co., Inc		US	N3
-BELLE VISTA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010878452
+BELLE VISTA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010878452	90
 Bellevue 2 GmbH		DE	N1
 Belle-Vue Conseils Sàrl	Belle-Vue Conseils Sarl	CH	N1
 Bellevue Consulting AG		CH	N1
@@ -2105,10 +2057,10 @@ BELLEVUE GROUP AG		CH	N1
 BELLE VUE - GROUPE DESIMO		FR	N5
 Bellevue Healthcare Group		US	N3
 Bellevue Lighting LLC		US	N3
-Bellevue Manufacturing Co		US	M3	OSHA: 4 final violations, penalty $17,714, inspection 346190325 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346190325
+Bellevue Manufacturing Co		US	M3	OSHA: 4 final violations, penalty $17,714, inspection 346190325 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346190325	85
 Bellevue Medical Center Zurich AG		CH	N1
 Bellevue of Cascadia LLC		US	N3
-Bellevue Operations LLC		US	M3	Wage and Hour: penalty $25,006; 5 violations, case 1987903 (2023)	https://dataportal.dol.gov/
+Bellevue Operations LLC		US	M3	Wage and Hour: penalty $25,006; 5 violations, case 1987903 (2023)	https://dataportal.dol.gov/	90
 Bellevue Ophthalmology Zürich AG		CH	N1
 BELLEVUE ORCHARD PTY LTD		AU	N5
 Bellevue OÜ		EE	N1
@@ -2123,16 +2075,16 @@ Bell ExpressVu SEC		CA	N5
 BELLEZAS DE ESTE OÜ	BELLEZAS DE ESTE OU	EE	N1
 Bellezza Innovations Limited		HK	N1
 BELL FINANCIAL GROUP LIMITED		AU	N5
-Bell Flavors and Fragrances		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002377525
+Bell Flavors and Fragrances		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002377525	90
 Bell Flavors & Fragrances (Canada) Co		CA	N5
-BELLFLOWER HOME GARDEN WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013136070
+BELLFLOWER HOME GARDEN WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013136070	90
 Bellflower International Inc.		BS	N1
 בלפלאור.ניס בע"מ	BELLFLOWER.NISS LTD	IL	N1
-BELLFLOWER RECYCLING CENTER INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071260480
+BELLFLOWER RECYCLING CENTER INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071260480	90
 BELL FLOWER TRADING COMPANY PVT LTD		IN	N1
 BELL FLOW SYSTEMS LIMITED		GB	N5
 Bell Food Group AG		CH	N1
-BELL FORD LAND COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071825933
+BELL FORD LAND COMPANY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071825933	90
 BellForest Switzerland AG		CH	N1
 BELL FRANCE		FR	N5
 Bellgal Pty Ltd		AU	N5
@@ -2156,13 +2108,13 @@ BELLIFER s. r. o.		SK	N1
 Bell Incorporated		US	N3
 BEL LINEA RAJO, S.L.		ES	N1
 BELLINGE REGNSKABSSERVICE ApS		DK	N1
-BELLINGER PRODUCE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051469567
+BELLINGER PRODUCE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051469567	90
 Bellingham Auto and Truck Services, Inc		US	N3
 Bellingham Cold Storage		US	N3
 Bellingham Energy LLC		US	N3
 Bellingham Forest Products Ltd		CA	N5
 Bellingham Grocery Outlet		US	N3
-Bellingham Marine Industries Inc		US	M3	OSHA: 3 final violations, penalty $14,750, inspection 347847758 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040317564|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347847758
+Bellingham Marine Industries Inc		US	M3	OSHA: 3 final violations, penalty $14,750, inspection 347847758 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040317564|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347847758	90
 Bellingham North of Cascadia LLC		US	N3
 Bellingham Professional Finishes		US	N3
 Bellingham Property Management Ltd		CA	N5
@@ -2175,13 +2127,13 @@ Bellini ApS		DK	N1
 BELLINI CIPRIANI AS		NO	N1
 BELLINI ROBERTO E BELLINI GIUSTILIANO S.S. SOCIETA' AGRICOLA		IT	N1
 BELLINI SYNERGY PTE. LTD.		SG	N1
-BELLIN MEMORIAL HOSPITAL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043458665
+BELLIN MEMORIAL HOSPITAL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043458665	90
 BELLIO ENVIRONMENTAL SERVICES AND TRANSPORTATION LLC		US	N3
-BELLIO TRUCKING COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008301989
+BELLIO TRUCKING COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008301989	90
 BELLISARIO CEREALI SRL ENUNCIABILE ANCHE: B.C. TRASPORTI SRL OVVERO B.C. SERVIZI SRL		IT	N1
 Bellis Bohemia, s.r.o.		CZ	N1
 BELLIS GRAVFERDSBYRÅ AS	BELLIS GRAVFERDSBYRA AS	NO	N1
-Bellisio Foods Inc		US	M3	OSHA: 2 final violations, penalty $16,000, inspection 349111864 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349111864
+Bellisio Foods Inc		US	M3	OSHA: 2 final violations, penalty $16,000, inspection 349111864 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349111864	85
 BELLISSIMMO		BE	N1
 Bellissimo Ventures OÜ	Bellissimo Ventures OU	EE	N1
 Bellis Steel		US	N3
@@ -2192,8 +2144,8 @@ Bell IT Consulting Számítástechnikai Betéti Társaság	Bell IT Consulting Bt
 Bel Living		BE	N1
 BELLKENDAL, S.A.		PT	N1
 Bellkom Development AB		SE	N1
-Bell Laboratories, Inc		US	M3	OSHA: 2 final violations, penalty $12,585, inspection 346861818 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071675101|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861818
-BELL LABS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420161
+Bell Laboratories, Inc		US	M3	OSHA: 2 final violations, penalty $12,585, inspection 346861818 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071675101|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861818	90
+BELL LABS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420161	90
 BELL LAKE CATTLE COMPANY		US	N3
 BELL LAMINATES		IN	N1
 Bell Lap Logistics LLC		US	N3
@@ -2203,13 +2155,13 @@ Bell Litho Inc		US	N3
 Bell & Lowe LLC		US	N3
 Bell Lumber & Pole Canada, ULC		CA	N5
 Bell Lumber & Pole Company		CA	N5
-Bell Lumber & Pole Company		US	M3	OSHA: 4 final violations, penalty $10,577, inspection 347690034 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056267864|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347690034
+Bell Lumber & Pole Company		US	M3	OSHA: 4 final violations, penalty $10,577, inspection 347690034 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056267864|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347690034	90
 Bell Lumber & Pole Company - Washington		US	N3
 Bell Lumber & Pole MB, ULC		CA	N5
 Bell Machine Company, Inc		US	N3
 Bellman & Symfon Europe AB		SE	N1
 Bellman & Symfon Group AB		SE	N1
-BELL MARK TECHNOLOGIES CORP		US	M3	OSHA: 1 final violation, inspection 348705112 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348705112|https://echo.epa.gov/detailed-facility-report?fid=110052652349
+BELL MARK TECHNOLOGIES CORP		US	M3	OSHA: 1 final violation, inspection 348705112 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348705112|https://echo.epa.gov/detailed-facility-report?fid=110052652349	85
 BELLMAWR WATERFRON DEVELOPMENT LLC		US	N3
 Bellmead I Enterprises, LLC		US	N3
 Bell Mechanical Services LLC		US	N3
@@ -2225,9 +2177,9 @@ BELLMONT CABINETS		US	N3
 BELLMORE LIMITED		GI	N1
 Bellmountain Ventures GmbH		DE	N1
 BELLMOUNT RESORTS		IN	N1
-BELL MT LAND DEV CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069565866
+BELL MT LAND DEV CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069565866	90
 BELLMUNT S.A.		ES	N1
-BELL NURSERY USA LLC		US	M3	Wage and Hour: penalty $8,589; 5 violations, case 1985226 (2023)	https://dataportal.dol.gov/
+BELL NURSERY USA LLC		US	M3	Wage and Hour: penalty $8,589; 5 violations, case 1985226 (2023)	https://dataportal.dol.gov/	90
 Bell Oak of Seneca LLC		US	N3
 Bello Alimentos Ltda		BR	N1
 BELLO.ALSINA ELECTRICIDAD SOCIEDAD LIMITADA LABORAL		ES	N1
@@ -2252,7 +2204,7 @@ Bellora ltd Oy		FI	N1
 Bellöstrand AB		SE	N1
 BELLOTA AGRISOLUTIONS AND TOOLS PRIVATE LIMITED		IN	N1
 Bellota Agrisolutions, S.L.U		CA	N5
-Bellota Agrisolutions & Tools, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070616741
+Bellota Agrisolutions & Tools, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070616741	90
 Bellota Agrisolutions & Tools USA LLC		CA	N5
 Bellota Herramientas, S.L.U		CA	N5
 Bellota México, S.A. de C.V		CA	N5
@@ -2267,7 +2219,7 @@ BELLOWS TECHNOLOGY LIMITED		GB	N5
 BELL PACKAGING CORP		US	N3
 bellpark legal ag		CH	N1
 BELLPARK SOLUTIONS INC.		CA	N5
-BELL PARTNERS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467917
+BELL PARTNERS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467917	90
 BELLPER S.L.		ES	N1
 BELL PHARMACEUTICALS AND COSMETICS PRIVATE LIMITED		IN	N1
 BELL PLASTICS LIMITED		GB	N5
@@ -2289,29 +2241,29 @@ BELL'S EDGE PTY LTD		AU	N5
 BELL SHIPPING LIMITED		GB	N5
 BELLS MOTOR GROUP LIMITED		GB	N5
 Bells Nursing And Rehabilitation Center		US	N3
-Bell Socialization Services, Inc		US	M3	OSHA: 1 final violation, penalty $4,755, inspection 346062755 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346062755
+Bell Socialization Services, Inc		US	M3	OSHA: 1 final violation, penalty $4,755, inspection 346062755 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346062755	90
 BELLS OF LAZONBY LIMITED		GB	N5
 BELLS OF STEEL INC.		CA	N5
 BELL SOLAR PTY LTD		AU	N5
 Bell Solutions techniques Inc		CA	N5
 Bellsonica Auto Component India Private Limited		IN	N1
 BELL,SONS & CO.(DRUGGISTS)LIMITED		GB	N5
-BELLSOUTH TELECOMMUNICATIONS, LLC		US	M3	OSHA: 1 final violation, penalty $300, inspection 346275399 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346275399
+BELLSOUTH TELECOMMUNICATIONS, LLC		US	M3	OSHA: 1 final violation, penalty $300, inspection 346275399 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346275399	90
 Bell Sp. z o.o.		PL	N1
 BELL'S SEAFOODS LTD		GB	N5
 BELLS SRL		IT	N1
 Bell, Stahl- und Anlagenbau GmbH.,		DE	N1
 BELLSTAR TRADING PRIVATE LIMITED		IN	N1
-BELL STEEL COMPANY		US	M3	OSHA: 1 final violation, inspection 347962169 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347962169
+BELL STEEL COMPANY		US	M3	OSHA: 1 final violation, inspection 347962169 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347962169	90
 Bell Technical Solutions Inc		CA	N5
 Bell Textron Canada Limited		CA	N5
 BELL TEXTRON INC		US	N3
 Bell Textron Prague, a.s.		CZ	N1
 BELLTHORPE PTY. LTD.		AU	N5
-BELL TIMBER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071955128|https://echo.epa.gov/detailed-facility-report?fid=110071932846|https://echo.epa.gov/detailed-facility-report?fid=110071915659
+BELL TIMBER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071955128|https://echo.epa.gov/detailed-facility-report?fid=110071932846|https://echo.epa.gov/detailed-facility-report?fid=110071915659	90
 Bell Tool, Inc		US	N3
 Belltor Global Solutions Limited		HK	N1
-BELL TOWER BIBLE OF WAWAKA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051599089
+BELL TOWER BIBLE OF WAWAKA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051599089	90
 钟楼区荷花猪八戒大世界电子产品商行	Bell Tower DIstrict Lotus Pig eight quit big world electronic products firm	CN	N1
 Belltown Delivery LLC		US	N3
 BELLUATI S.R.L.		IT	N1
@@ -2342,14 +2294,14 @@ Bell Verwertungs- u. Dienstleistungs GmbH		DE	N1
 BELLVIEW DAIRY LTD.		CA	N5
 BELLWAY HOMES LIMITED		GB	N5
 BELLWAY P L C		GB	N5
-Bellweather Construction LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071861047
+Bellweather Construction LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071861047	90
 بيل ويذر انترناشونال )ش.م.ح(	BELLWEATHER INTERNATIONAL FZC	AE	N1
 Bellwether		US	N3
 Bellwether AB		SE	N1
 Bellwether Beach Resort		US	N3
 بيل وذر براند كونسلتنسي	BELLWETHER BRAND CONSULTANCY	AE	N1
 BELLWETHER CONSULTING, UNIPESSOAL LDA		PT	N1
-Bellwether Farms, LLC		US	M3	OSHA: 10 final violations, penalty $5,560, inspection 347452369 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347452369
+Bellwether Farms, LLC		US	M3	OSHA: 10 final violations, penalty $5,560, inspection 347452369 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347452369	90
 BELLWETHER FUTURES LTD		GB	N5
 貝爾威有限公司	BELLWETHER LIMITED	HK	N1
 Bell Wire Communication		US	N3
@@ -2372,9 +2324,9 @@ Belmaks metal works		IN	N1
 BELMAN FLEXIBLES INDIA PRIVATE LIMITED		IN	N1
 Bel-Mar AS		NO	N1
 BELMARE IMPORTATION & DISTRIBUTION		FR	N5
-Belmar Integrated Logistics		US	M3	OSHA: 1 final violation, penalty $6,914, inspection 347633331 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347633331
-Belmark Inc		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 347875221 (2025); OSHA: 1 final violation, penalty $8,287, inspection 345920730 (2022); OSHA: 3 final violations, penalty $9,286, inspection 347992620 (2025); OSHA: 4 final violations, penalty $17,259, inspection 345946073 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012176769|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347875221|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347992620
-BELMARMI INC		US	M3	OSHA: 9 final violations, penalty $2,410, inspection 347012809 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347012809
+Belmar Integrated Logistics		US	M3	OSHA: 1 final violation, penalty $6,914, inspection 347633331 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347633331	90
+Belmark Inc		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 347875221 (2025); OSHA: 1 final violation, penalty $8,287, inspection 345920730 (2022); OSHA: 3 final violations, penalty $9,286, inspection 347992620 (2025); OSHA: 4 final violations, penalty $17,259, inspection 345946073 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012176769|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347875221|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347992620	90
+BELMARMI INC		US	M3	OSHA: 9 final violations, penalty $2,410, inspection 347012809 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347012809	85
 BELMAYNE DEVELOPMENT COMPANY LIMITED		IE	N1
 BELMAYNE INDEPENDENT FINANCIAL SERVICES LLP		GB	N5
 Belmentor Oy		FI	N1
@@ -2399,7 +2351,7 @@ Belmont Construction		US	N3
 Belmont Consultancy B.V.		NL	N1
 BELMONTE & ASSOCIÉS		BE	N1
 BELMONTE MOBILI S.R.L.		IT	N1
-Belmont Engineered Plastics		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 346948821 (2024); OSHA: 3 final violations, penalty $7,000, inspection 347884264 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347884264|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346948821
+Belmont Engineered Plastics		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 346948821 (2024); OSHA: 3 final violations, penalty $7,000, inspection 347884264 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347884264|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346948821	90
 Belmont Farm Supply Inc		CA	N5
 BELMONT FOOD		BE	N1
 Belmont Food Group		BE	N1
@@ -2417,13 +2369,13 @@ Belmont Nursery Inc		US	N3
 Belmont Plating Works Inc		US	N3
 Belmont Plywood & Door Company, LLC		US	N3
 Belmont Resources Inc.		CA	N5
-BELMONT SALES BARN RLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049574938
+BELMONT SALES BARN RLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049574938	90
 Belmont Souvenirs, LLC		US	N3
 BELMONT S.R.L. COSTRUZIONE MONTAGGIO MANUTENZIONE IMPIANTI INDUSTRIALI		IT	N1
 BELMONT STREET JV LLP		GB	N5
 Belmont Terrace		US	N3
 Belmont Terrace Nursing and Rehabilitation Center		US	N3
-BELMONT TEXTILE MACHINERY CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018515123
+BELMONT TEXTILE MACHINERY CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018515123	90
 Belmont Trading Co., Inc		US	N3
 Belmont Village		US	N3
 Belmont Village		US	N3
@@ -2459,12 +2411,12 @@ Belmont Village Sr. Living		US	N3
 Belmont Village Sr. Living		US	N3
 Belmont Village Sr. Living		US	N3
 Belmont Village Thousand Oaks		US	N3
-BELMONT WATERWORKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012875344
+BELMONT WATERWORKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012875344	90
 BELMORA GmbH		DE	N1
 BELMULLET HOSPITALITY GROUP LIMITED		IE	N1
 Belmunt AG		CH	N1
 BELNA MARINE LTD		LR	N1
-BELNA PETROLEUM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008117484
+BELNA PETROLEUM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008117484	90
 BELNICHA		BE	N1
 BE.LO advokátní kancelář s.r.o.		CZ	N1
 Bel Oak		US	N3
@@ -2508,7 +2460,7 @@ BELPASSO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BELPASSO SPOLKA Z OGRANICZ
 BELPATRA TEXTILES PRIVATE LIMITED		IN	N1
 Belpélló ApS		DK	N1
 BELPERIO ENTERPRISES PTY LTD		AU	N5
-BELPES MANUFACTURING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070203234
+BELPES MANUFACTURING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070203234	90
 BELPHIA CONSULTING LTD		GI	N1
 BELPICO CORPORATION		BZ	N1
 BELPLAST Műanyagfeldolgozó Kft.	BELPLAST Kft.	HU	N1
@@ -2519,7 +2471,7 @@ Belprojex		BE	N1
 Belpro Medical inc.		CA	N5
 Bel Rae Senior Living		US	N3
 BELRAM TRADING SPRL		BE	N1
-BEL-RAY CO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000320607
+BEL-RAY CO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000320607	90
 belrey		BE	N1
 Belrick Corporation		US	N3
 Belrico Oy		FI	N1
@@ -2540,7 +2492,7 @@ BELSCAN CONTINENTAL		BE	N1
 BELSENSO EXECUTIVE AS		NO	N1
 BELSERI TEA CO. (INDIA) PRIVATE LTD		IN	N1
 BELSHAW BROS., INC		US	N3
-BELSHAW BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070737163
+BELSHAW BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070737163	90
 Belshe Industries, Inc		US	N3
 BELSHIPS MANAGEMENT (SINGAPORE) PTE LTD		SG	N1
 BELSHIRE ENV SVCS INC		US	N3
@@ -2548,14 +2500,14 @@ Belsilvana AG		CH	N1
 BELSIM GROUP SA en liquidation		CH	N1
 BEL SOGNO - SOCIETA' AGRICOLA S.R.L.		IT	N1
 BEL & SONIA PTY LTD		AU	N5
-Belson Steel Center Scrap, Inc		US	M3	OSHA: 2 final violations, penalty $8,874, inspection 347101164 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347101164
+Belson Steel Center Scrap, Inc		US	M3	OSHA: 2 final violations, penalty $8,874, inspection 347101164 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347101164	90
 BEL S.P.A.		IT	N1
 Belstar FZE		AE	N1
 BEL-STAR S.A.		CO	N1
 BELSTONE		BE	N1
 Belstra Farm & Garden, LLC		US	N3
 Belstra Group Farms		US	N3
-Belstra Milling Company, Inc		US	M3	OSHA: 1 final violation, penalty $1,350, inspection 348854753 (2026); OSHA: 1 final violation, penalty $3,200, inspection 346100241 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348854753|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346100241
+Belstra Milling Company, Inc		US	M3	OSHA: 1 final violation, penalty $1,350, inspection 348854753 (2026); OSHA: 1 final violation, penalty $3,200, inspection 346100241 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348854753|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346100241	85
 BELSVIK ELEKTRO AS		NO	N1
 BEL SÝRY ČESKO A.S.		CZ	N1
 BELTA		FR	N5
@@ -2575,7 +2527,7 @@ BELTHARA BREWERIES PRIVATE LIMITED		IN	N1
 BELTIA AUTOMOTIVE		BE	N1
 BELTINE AUTOMOTIVE PRIVATE LIMITED		IN	N1
 Belting Medical AB		SE	N1
-Beltline Electric Co Inc		US	M3	Wage and Hour: back wages $2,061; 10 violations, case 1998886 (2024)	https://dataportal.dol.gov/
+Beltline Electric Co Inc		US	M3	Wage and Hour: back wages $2,061; 10 violations, case 1998886 (2024)	https://dataportal.dol.gov/	85
 Beltline Properties III, LLC		US	N3
 Beltmann Group Incorporated		US	N3
 BELT MEDIAÇÃO DE SEGUROS, LDA		PT	N1
@@ -2584,13 +2536,13 @@ BELTO AS		NO	N1
 Beltone Fixed Income		EG	N1
 Beltone Securities Brokerage		EG	N1
 BELTON GUN CLUB INC		US	N3
-Belton Industries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012707080
+Belton Industries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012707080	90
 BELTON SUSPENSION COMPONENTS PTY. LTD.		AU	N5
 BELTO SUD		FR	N5
 BelTower		BE	N1
 Belt Paving, Inc		US	N3
 BELT PLAST, s.r.o.		CZ	N1
-BELT POWER, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071176722
+BELT POWER, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071176722	90
 Beltra Limited		HK	N1
 BELTRAME LUCIANO S.R.L.		IT	N1
 BELTRAMI DANIELE E MARCO SOCIETA' AGRICOLA S.S.		IT	N1
@@ -2603,10 +2555,10 @@ BELTRAN GRAIN SUMINISTROS, S.L.		ES	N1
 BELTRAN MENESES SL		ES	N1
 Beltratec		BE	N1
 BELTRIMEX		BE	N1
-Beltservice Corporation		US	M3	OSHA: 1 final violation, penalty $7,813, inspection 346340581 (2023); OSHA: 4 final violations, penalty $16,739, inspection 348606351 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348606351|https://echo.epa.gov/detailed-facility-report?fid=110000440381|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346340581
+Beltservice Corporation		US	M3	OSHA: 1 final violation, penalty $7,813, inspection 346340581 (2023); OSHA: 4 final violations, penalty $16,739, inspection 348606351 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348606351|https://echo.epa.gov/detailed-facility-report?fid=110000440381|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346340581	90
 BELTS VIGO SL		ES	N1
 Belt Technologies, Inc		US	N3
-BELT TRANSFER COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013402184
+BELT TRANSFER COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013402184	90
 BELU ACTIVIDADES EMPRESARIALES, SL		ES	N1
 Be Lucky Korlátolt Felelősségű Társaság		HU	N1
 Beluga4Health OÜ		EE	N1
@@ -2649,7 +2601,7 @@ BELVEDERE TRADING LLC		US	N3
 Belvedere Trading SG Private Limited		SG	N1
 BELVEDERE TROGIR, dioničko društvo za ugostiteljstvo i turizam	BELVEDERE TROGIR d.d.	HR	N1
 BELVEDERE TROGIR, dioničko društvo za ugostiteljstvo i turizam	BELVEDERE TROGIR d.d.	HR	N1
-BELVEDERE USA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000612481
+BELVEDERE USA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000612481	90
 Belven		BE	N1
 BELVE, s.r.o.		SK	N1
 BELVIDIS		FR	N5
@@ -2657,11 +2609,11 @@ Belvika Trade and Packaging Ltd		CA	N5
 BELVIOND S.R.L.		RO	N1
 Belvisio		BE	N1
 Belvista (Suisse) SA		CH	N1
-BELVOIR SALVAGE LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876507
+BELVOIR SALVAGE LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876507	90
 Belvore GmbH		CH	N1
 BELVO TECHNOLOGIES S A P I DE CV		MX	N1
 BELWIND		BE	N1
-BELWITH PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042283203
+BELWITH PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042283203	90
 BELWOOD POULTRY LIMITED		CA	N5
 Belyaev & Belyaev, SIA		LV	N1
 BELYSSE		BE	N1
@@ -2679,7 +2631,7 @@ Bema Commodities B.V.		NL	N1
 ＢＥＭＡＣ株式会社	BEMAC Corporation	JP	N1
 BEMA ELECTRONIC MANUFACTURING INC		US	N3
 BEMA IMPORT SÀRL		CH	N1
-BEMA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071949197
+BEMA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071949197	90
 BE.MAIN SA		CH	N1
 BeMaKe B.V.		NL	N1
 BEMA KG		AT	N1
@@ -2695,7 +2647,7 @@ BEMARA ALIMENTACION TEIXEIRO SL		ES	N1
 BEMAR ADUANAS Y TRANSPORTES S.L.		ES	N1
 BEMA RAIL TRAINING LIMITED		GB	N5
 BEMAR FISHING, S.L.		ES	N1
-B&E MARINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006705618
+B&E MARINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006705618	90
 BEMARK ApS		DK	N1
 BEMAR PLAST S.R.L.		IT	N1
 BEMAR SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	BEMAR SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
@@ -2737,13 +2689,13 @@ B.E. Meyers & Co		US	N3
 Bemiddeling Yn Agraryske Saken B.V.		NL	N1
 BEMIJA d.o.o., izdelava in montaža jeklenih konstrukcij, Ljubljana		SI	N1
 Be Mine Productions Inc.		CA	N5
-Bemis Associates, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071095630
-BEMIS COMPANY INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045604057|https://echo.epa.gov/detailed-facility-report?fid=110000862610|https://echo.epa.gov/detailed-facility-report?fid=110024547631
+Bemis Associates, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071095630	90
+BEMIS COMPANY INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045604057|https://echo.epa.gov/detailed-facility-report?fid=110000862610|https://echo.epa.gov/detailed-facility-report?fid=110024547631	90
 Bemis Gin, LLC		US	N3
 Bemis Healthcare Packaging Ireland Limited		IE	N1
-Bemis Manufacturing		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010887479
-BEMIS PACKAGING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000423006
-BEMIS WISCONSIN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000855487
+Bemis Manufacturing		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010887479	90
+BEMIS PACKAGING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000423006	90
+BEMIS WISCONSIN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000855487	90
 BEMIT, družba za trgovanje, d.o.o.		SI	N1
 Bemito GmbH in Liquidation		CH	N1
 BEM IT- und Elektro-Service GmbH		DE	N1
@@ -2771,11 +2723,11 @@ Bempro Global Group Inc.		CA	N5
 BEM PTE. LTD.		SG	N1
 BEMRICH ELECTRIC AND TELEPHONE, INC		US	N3
 BEMROSE BOOTH PARAGON LIMITED		GB	N5
-BEMSCO INC		US	M3	OSHA: 6 final violations, penalty $2,350, inspection 348935495 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348935495
+BEMSCO INC		US	M3	OSHA: 6 final violations, penalty $2,350, inspection 348935495 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348935495	90
 BEMS Seaflowers Oy		FI	N1
 BEM Systems Inc		US	N3
-BEMUS LANDSCAPE INC		US	M3	OSHA: 1 final violation, penalty $560, inspection 346795172 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346795172
-BEMUS POINT VETERANS CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067292628
+BEMUS LANDSCAPE INC		US	M3	OSHA: 1 final violation, penalty $560, inspection 346795172 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346795172	90
+BEMUS POINT VETERANS CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067292628	90
 BEM VINDO - COMPRA E VENDA DE IMÓVEIS, LDA		PT	N1
 BEM VINDO GENERAL TRADING LLC		AE	N1
 Bemwops Oirsbeek B.V.		NL	N1
@@ -2800,7 +2752,7 @@ BENAL s.r.o.		CZ	N1
 BENALU		FR	N5
 BENAMACHZA PTY LTD		AU	N5
 BENAMARA LIMITED		GI	N1
-BENAMATI WATER SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071768160
+BENAMATI WATER SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071768160	90
 BEN AMBER BYL FARM		US	N3
 Benames SA		CH	N1
 BEN AMOR DENTAL		BE	N1
@@ -2835,7 +2787,7 @@ Benbrook		US	N3
 BEN BUCKLER EYEWEAR PTY LTD		AU	N5
 BEN BURGESS & CO LIMITED		GB	N5
 BEN BURGESS HOLDINGS LIMITED		GB	N5
-Bencardino Excavating, Inc		US	M3	OSHA: 1 final violation, penalty $1,244, inspection 347554248 (2024); OSHA: 1 final violation, penalty $4,978, inspection 347090862 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347554248|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347090862
+Bencardino Excavating, Inc		US	M3	OSHA: 1 final violation, penalty $1,244, inspection 347554248 (2024); OSHA: 1 final violation, penalty $4,978, inspection 347090862 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347554248|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347090862	90
 BENCAVA PTY LTD		AU	N5
 BENCEMAR, S.L.		ES	N1
 BENCÉS-HÁZ Építőipari és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
@@ -2844,8 +2796,8 @@ BEN CHALLUM LIMITED		GB	N5
 BENCHEMARK PRINTING INC		US	N3
 BENCH GROEP		BE	N1
 Benchlevel Developments Limited		GB	N5
-BENCHLEY BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003621108
-Benchmade Knife Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004817413
+BENCHLEY BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003621108	90
+Benchmade Knife Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004817413	90
 Benchmark		US	N3
 Benchmark		US	N3
 Benchmark Abbey LLC		US	N3
@@ -2868,23 +2820,23 @@ Benchmark Construction		US	N3
 Benchmark Construction Company, Inc		US	N3
 BENCHMARK CORP.		CA	N5
 BENCHMARK DEVELOPMENTS LLC		US	N3
-BENCHMARK DISTRIBUTION TERMINALS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006005679
+BENCHMARK DISTRIBUTION TERMINALS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006005679	90
 Benchmark Duck Key LLC		US	N3
-Benchmark Duck NC LLC		US	M3	Wage and Hour: back wages $1,261; 14 violations, case 1986565 (2023)	https://dataportal.dol.gov/
-Benchmark Education Company, LLC		US	M3	OSHA: 2 final violations, penalty $9,403, inspection 347573800 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347573800
+Benchmark Duck NC LLC		US	M3	Wage and Hour: back wages $1,261; 14 violations, case 1986565 (2023)	https://dataportal.dol.gov/	90
+Benchmark Education Company, LLC		US	M3	OSHA: 2 final violations, penalty $9,403, inspection 347573800 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347573800	90
 Benchmark Electronics		US	N3
-BENCHMARK ELECTRONICS INC		US	M3	OSHA: 4 final violations, penalty $8,512, inspection 348603390 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070126509|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348603390|https://echo.epa.gov/detailed-facility-report?fid=110040107568
-BENCHMARK ENERGY PRODS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000466040
+BENCHMARK ELECTRONICS INC		US	M3	OSHA: 4 final violations, penalty $8,512, inspection 348603390 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070126509|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348603390|https://echo.epa.gov/detailed-facility-report?fid=110040107568	90
+BENCHMARK ENERGY PRODS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000466040	90
 BENCH MARKETING		BE	N1
 БЕНЧМАРК ФИНАНС	BenchMark Finance AD	BG	N1
 Benchmark Foam Inc		US	N3
 BENCHMARK GENETICS CHILE SPA		CL	N1
 BENCHMARK GENETICS ICELAND HF		IS	N1
-BENCHMARK GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067190186
+BENCHMARK GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067190186	90
 BENCHMARK HEALTHCARE HOLDINGS PTY LIMITED		AU	N5
 BENCHMARK HEALTHCARE PTY LTD		AU	N5
 BENCHMARK HOLDINGS LIMITED		GB	N5
-Benchmark Hospitality of Texas LLC		US	M3	Wage and Hour: 1 violation, case 1996322 (2024)	https://dataportal.dol.gov/
+Benchmark Hospitality of Texas LLC		US	M3	Wage and Hour: 1 violation, case 1996322 (2024)	https://dataportal.dol.gov/	90
 Benchmark III Corporation		US	N3
 BENCHMARK INFRAPROJECTS		IN	N1
 BENCHMARK INTERNATIONAL INC.		CA	N5
@@ -2910,7 +2862,7 @@ Benchmark River & Rail Terminal		US	N3
 BENCHMARK SITE DEVELOPMENT LLC		US	N3
 BENCHMARK - SURREY PTY LTD		AU	N5
 Benchmark TAMU LLC		US	N3
-Benchmark Utility Services		US	M3	OSHA: 4 final violations, inspection 346334634 (2023); OSHA: 8 final violations, penalty $30,136, inspection 346331622 (2023); Wage and Hour: back wages $207; 2 violations, case 1980412 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346331622|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346334634
+Benchmark Utility Services		US	M3	OSHA: 4 final violations, inspection 346334634 (2023); OSHA: 8 final violations, penalty $30,136, inspection 346331622 (2023); Wage and Hour: back wages $207; 2 violations, case 1980412 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346331622|https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346334634	85
 Benchmark Vail, LLC		US	N3
 Benchmark Waikiki Management LLC		US	N3
 Benchmark Wireline Products, Inc		US	N3
@@ -2966,7 +2918,7 @@ BENDEN Korlátolt Felelősségű Társaság		HU	N1
 BenDent Oy		FI	N1
 Bender Anlæg ApS		DK	N1
 BENDER AUTO PARTS INC		US	N3
-Bender CCP		US	M3	OSHA: 2 final violations, penalty $560, inspection 348687468 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348687468
+Bender CCP		US	M3	OSHA: 2 final violations, penalty $560, inspection 348687468 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348687468	85
 BENDER CHEVROLET-GMC, INC		US	N3
 Bender Consulting AB		SE	N1
 Bender Consulting GmbH		AT	N1
@@ -2978,7 +2930,7 @@ Bender GmbH Maschinenbau- u. Streckmetallfabrik		DE	N1
 Benderi Arhitektuuribüroo OÜ		EE	N1
 Bender Industries GmbH & Co. KG		DE	N1
 Bender Lumber		US	N3
-BENDER MACHINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014000311
+BENDER MACHINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014000311	90
 BENDER MANAGEMENT, INC		US	N3
 BENDER PLUMBING SUPPLIES, INCORPORATED		US	N3
 BENDER PLUMBING SUPPLIES OF BRIDGEPORT, LLC		US	N3
@@ -2988,7 +2940,7 @@ Bender Ready Mix Inc		US	N3
 Bender Rosenthal Inc		US	N3
 Bender Service GmbH		DE	N1
 BENDER SHIPBUILDING & REPAIR CO INC		US	N3
-Bender Warehouse Company		US	M3	OSHA: 3 final violations, penalty $3,104, inspection 348421298 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348421298
+Bender Warehouse Company		US	M3	OSHA: 3 final violations, penalty $3,104, inspection 348421298 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348421298	90
 Bendes Trans Korlátolt Felelősségű Társaság	Bendes Trans Kft.	HU	N1
 Bendes Trans Korlátolt Felelősségű Társaság	Bendes Trans Kft.	HU	N1
 BENDETTI A.		BE	N1
@@ -3013,7 +2965,7 @@ Bendio AG		CH	N1
 Bendita Parcela, Unipessoal, Lda		PT	N1
 BenDit GmbH		DE	N1
 Bendix Commercial Vehicles Systems, LLC		US	N3
-BENDIX COMMERCIAL VEHICLE SYS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000400520
+BENDIX COMMERCIAL VEHICLE SYS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000400520	90
 Bendix Commercial Vehicle Systems, LLC		US	N3
 BENDIX CVS DE MEXICO SA DE CV		MX	N1
 BENDIX FOREIGN EXCHANGE CORPORATION		CA	N5
@@ -3024,8 +2976,8 @@ BENDIX STREET LIMITED		GB	N5
 BENDIX TRANSPORT DANMARK A/S		DK	N1
 Bend of Cascadia LLC		US	N3
 BENDON GEAR AND MACHINE, INC		US	N3
-BENDOR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071407628
-BendPak, Inc		US	M3	OSHA: 1 final violation, penalty $1,277, inspection 348051087 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348051087
+BENDOR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071407628	90
+BendPak, Inc		US	M3	OSHA: 1 final violation, penalty $1,277, inspection 348051087 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348051087	90
 Bendra Lietuvos ir Latvijos įmonė uždaroji akcinė bendrovė "DANVITA"		LT	N1
 Bendra Lietuvos ir Vokietijos įmonė uždaroji akcinė bendrovė "LUKSORA"		LT	N1
 Bendra Lietuvos-Olandijos įmonė uždaroji akcinė bendrovė "VTEX"		LT	N1
@@ -3038,7 +2990,7 @@ Bendtech Inc.		CA	N5
 BENDTECH INNOVATION LLP		IN	N1
 Bend-Tech LLC		US	N3
 BendTec, LLC		US	N3
-BEND-TEK INC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 347067985 (2024); OSHA: 6 final violations, penalty $10,050, inspection 348317108 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348317108|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347067985
+BEND-TEK INC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 347067985 (2024); OSHA: 6 final violations, penalty $10,050, inspection 348317108 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348317108|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347067985	90
 Bendt OÜ	Gerli Bendt	EE	N1
 Bendula s.r.o.		SK	N1
 BENDY PRODUCTS LIMITED		IN	N1
@@ -3060,7 +3012,7 @@ BENEDETTI E CO. S.R.L.		IT	N1
 BENEDETTI GIORGIO E GABRIELE SOCIETA AGRICOLA		IT	N1
 BENEDETTI IVAN E MAURO S.S. SOCIETA' AGRICOLA		IT	N1
 BENEDETTINA S.P.A.		IT	N1
-Benedettini Cabinets, LP		US	M3	OSHA: 2 final violations, penalty $14,917, inspection 345729461 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345729461
+Benedettini Cabinets, LP		US	M3	OSHA: 2 final violations, penalty $14,917, inspection 345729461 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345729461	90
 BENEDETTO KITCHENS PRIVATE LIMITED		IN	N1
 BeneDico Pty Ltd		AU	N5
 BENEDICTA INTERNATIONAL TRADING GmbH		DE	N1
@@ -3073,7 +3025,6 @@ Benedictine		US	N3
 Benedictine at the Shrine		US	N3
 Benedictine Care Community		US	N3
 Benedictine Health System		US	N3
-Benedictine Living		US	M3	OSHA: 4 final violations, penalty $4,600, inspection 348808163 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348808163
 Benedictine Living Community		US	N3
 Benedictine Living Community Bismarck		US	N3
 Benedictine Living Community La Crosse		US	N3
@@ -3084,7 +3035,6 @@ Benedictine Living Madonna Meadows		US	N3
 BENEDICTINES DE NOTRE DAME DU CALVAIRE		FR	N5
 Benedictine - Shakopee		US	N3
 Benedictine Staffing LLC		US	N3
-Benedict Refrigeration Service, Inc		US	M3	OSHA: 1 final violation, penalty $2,979, inspection 348029992 (2025); OSHA: 1 final violation, penalty $3,907, inspection 346328602 (2023); OSHA: 1 final violation, penalty $4,925, inspection 348197385 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348029992|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346328602
 BENEDICTUS MEDIA BUYING AND PLANNING PTY LTD		AU	N5
 "Бенедиктас Медия" ЕООД	Benediktas Media Ltd.	BG	N1
 Benedikt Bochtler UG (haftungsbeschränkt)		DE	N1
@@ -3110,7 +3060,7 @@ BENEFICIADORA LA PAZ SA DE CV		MX	N1
 Beneficiadora Norteña de Cafe, S. A.	Beneficiadora Nortena de Cafe, S. A.	NI	N1
 Beneficia ehf.		IS	N1
 Beneficial Building Services, Inc		US	N3
-Beneficial Insectary		US	M3	OSHA: 3 final violations, penalty $1,200, inspection 346529696 (2023); OSHA: 4 final violations, penalty $1,870, inspection 346356843 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346529696|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356843
+Beneficial Insectary		US	M3	OSHA: 3 final violations, penalty $1,200, inspection 346529696 (2023); OSHA: 4 final violations, penalty $1,870, inspection 346356843 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346529696|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356843	90
 BENEFICIAL TECHNOLOGIES, LLC		US	N3
 BENEFICIJ upravljanje in storitve d.o.o.		SI	N1
 BENEFICIO DE CAFE INLOHER S. de R. L.		HN	N1
@@ -3148,7 +3098,7 @@ BENE INDIA OFFICE FURNITURE PRIVATE LIMITED		IN	N1
 BENE INOX		FR	N5
 Beneke.Co.Consulting GmbH		DE	N1
 BENE KETHER CO LTD		WS	N1
-Beneke Wire Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008973548
+Beneke Wire Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008973548	90
 BENEKI		FR	N5
 BENEKOV ESCO s.r.o.		CZ	N1
 BENEKOVterm s.r.o.		CZ	N1
@@ -3234,7 +3184,7 @@ BENEVENT LIMITED		BS	N1
 Benevento Aggregates LLC		US	N3
 Benevento Asphalt Corp		US	N3
 Benevento Bituminous Products LLC		US	N3
-Benevento Concrete Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071077006
+Benevento Concrete Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071077006	90
 Benevento Sand & Stone Corp		US	N3
 BENEVENTUM AS		NO	N1
 Beneventura B.V.		NL	N1
@@ -3247,7 +3197,7 @@ Benevolent Corp		US	N3
 Benevolente B.V.		NL	N1
 BENEYTO RUBIO SA		ES	N1
 BENFICA ESTÁDIO - CONSTRUÇÃO E GESTÃO DE ESTÁDIOS S.A.	BENFICA ESTADIO - CONSTRUCAO E GESTAO DE ESTADIOS S.A.	PT	N1
-BENFIELD CORPORATE PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070760297
+BENFIELD CORPORATE PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070760297	90
 Benfield Electric Co. of VA		US	N3
 BENFIELD FARMS LIMITED PARTNERSHIP		US	N3
 Benfield Sanitation Services Inc		US	N3
@@ -3292,7 +3242,7 @@ BENGAL PAPER AND BOX HOSPITALITY SERVICES PRIVATE LIMITED		IN	N1
 Bengal Pest Control, LLC		US	N3
 BENGAL PHARMACEUTICALS		IN	N1
 BENGAL PIPE INDUSTRIES		IN	N1
-BENGAL PIPELINE COMPANY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007291126
+BENGAL PIPELINE COMPANY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007291126	90
 BENGAL PIPE MFG. CO.		IN	N1
 BENGAL RBM PROMOTERS PRIVATE LIMITED		IN	N1
 BENGAL SEEDS & AGRO INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -3311,7 +3261,7 @@ BENGAL WINES PRIVATE LIMITED		IN	N1
 BENGANI COMMODITIES PRIVATE LIMITED		IN	N1
 BENGANI EXPORTS (INDIA) PRIVATE LIMITED		IN	N1
 Bengan Trading i Stockholm AB		SE	N1
-BENGARD RANCH		US	M3	OSHA: 3 final violations, penalty $900, inspection 347998205 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347998205
+BENGARD RANCH		US	M3	OSHA: 3 final violations, penalty $900, inspection 347998205 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347998205	90
 B en G BOUW		BE	N1
 蚌埠冠平机械有限公司	BengBu Champion Machinery CO.,LTD.,	CN	N1
 蚌埠周商国际粮油进出口有限公司	BENGBU CITY ZHOUSHANG INTERNATIONAL CEREALS OILS IMPORT AND EXPORT LIMITED COMPANY	CN	N1
@@ -3368,12 +3318,12 @@ BENGUELA GLOBAL FUND MANAGERS		ZA	N1
 Ben Hall Law		US	N3
 BENHAMS 57, SCR, SA		ES	N1
 BENHAM WOLVERHAMPTON LTD		GB	N5
-BEN HERE LP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071770
-Ben Hill Roofing and Siding Co		US	M3	OSHA: 1 final violation, penalty $2,270, inspection 348783168 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348783168
+BEN HERE LP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071770	90
+Ben Hill Roofing and Siding Co		US	M3	OSHA: 1 final violation, penalty $2,270, inspection 348783168 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348783168	85
 Ben Hill Roofing Co., Inc		US	N3
 Ben Hokum and Son Limited		CA	N5
 Ben Hudelson Farms LLC		US	N3
-Ben Hur Construction Company		US	M3	Wage and Hour: 3 violations, case 1993803 (2024)	https://dataportal.dol.gov/
+Ben Hur Construction Company		US	M3	Wage and Hour: 3 violations, case 1993803 (2024)	https://dataportal.dol.gov/	85
 BEN HUR INDUSTRY		FR	N5
 Beniach Construction Company Inc		US	N3
 BENIAGH FARMS PTY LTD		AU	N5
@@ -3414,7 +3364,7 @@ BENIPUERTAS SL		ES	N1
 Benique B.V.		NL	N1
 BENIREST FOOD SOCIEDAD LIMITADA		ES	N1
 BENIRU AS		NO	N1
-BENISE-DOWLING & ASSOCIATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005695970
+BENISE-DOWLING & ASSOCIATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005695970	90
 Beniso ApS		DK	N1
 BENISOL SL		ES	N1
 BENISON PACKAGING AND MANUFACTURING PRIVATE LIMITED		IN	N1
@@ -3452,7 +3402,7 @@ BENJAMIN HVM		BE	N1
 Benjamin Management B.V.		NL	N1
 BENJAMIN M DEL CAMPO SA DE CV		MX	N1
 Benjamin Moore and Company		CA	N5
-Benjamin Moore & Co		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000319307
+Benjamin Moore & Co		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000319307	90
 Benjamin Moore et Cie Limitée		CA	N5
 Benjamins ApS		DK	N1
 Benjamin Seeman, DO, LLC		US	N3
@@ -3466,7 +3416,7 @@ Benjano One Pty Limited		AU	N5
 Benja Oy		FI	N1
 BENJA SIAM MIDTBYEN AS		NO	N1
 BENJER, INC		US	N3
-BENJERS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067529491
+BENJERS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067529491	90
 Benjert Farms Inc		US	N3
 Benj. Heskia Gesellschaft m.b.H. & Co KG		AT	N1
 BENJI FINANCES		FR	N5
@@ -3488,7 +3438,7 @@ Benkey Fund Management B.V.		NL	N1
 BENKI		BE	N1
 Benkler GmbH Metallbau		DE	N1
 BENKLIE		BE	N1
-BENKO PRODUCTS/ROBBINS INDUSTRIAL FURNACE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062673496
+BENKO PRODUCTS/ROBBINS INDUSTRIAL FURNACE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062673496	90
 BENKO s.r.o., dřevařský podnik, Kopidlno	BENKO s.r.o., drevarsky podnik, Kopidlno	CZ	N1
 BENKTESH SYNTH PROCESSORS PVT LTD		IN	N1
 Benlai Limited		VU	N1
@@ -3552,20 +3502,20 @@ Bennett Family of Companies		US	N3
 Bennett Family of Companies		US	N3
 BENNETT FINANCE PTY LTD		AU	N5
 BENNETT HAY LIMITED		GB	N5
-Bennett Heat Treating & Brazing Co Inc		US	M3	OSHA: 3 final violations, penalty $19,000, inspection 346160039 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346160039
-BENNETT HEAT TREATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004137489
+Bennett Heat Treating & Brazing Co Inc		US	M3	OSHA: 3 final violations, penalty $19,000, inspection 346160039 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346160039	85
+BENNETT HEAT TREATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004137489	90
 Bennett Hills Rehabilitation and Care Center		US	N3
 BENNETT INFRASTRUCTURE SOLUTIONS PTY LTD		AU	N5
 Bennett iTimber CO LLC		US	N3
 BENNETT JONES LLP		CA	N5
-BENNETT LOGGING & LUMBER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070877262
+BENNETT LOGGING & LUMBER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070877262	90
 Bennett Lumber Products, Inc		US	N3
 Bennett Management Company		US	N3
 BENNETT MANAGEMENT CONTRACTORS (GB) LIMITED		GB	N5
 Bennett Marine		US	N3
 Bennett Metal Products, Inc		US	N3
 Bennett Mfg		US	N3
-BENNETT MINERAL COMPANY INCORPORATED		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071711018
+BENNETT MINERAL COMPANY INCORPORATED		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071711018	90
 BENNETT OPIE,LIMITED		GB	N5
 Bennett Packaging		US	N3
 Bennett Paving Inc		US	N3
@@ -3580,7 +3530,7 @@ BENNETT'S PETROLEUM SUPPLIES PTY. LTD		AU	N5
 Bennett Supply Co		US	N3
 BENNETT SUPPLY OF NY LLC		US	N3
 BENNETT TESTING SERVICE INC		US	N3
-BENNETT TIMBER CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066907930
+BENNETT TIMBER CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066907930	90
 Bennett Tool & Die		US	N3
 Ben Nevis and Partners B.V.		NL	N1
 BEN NEVIS CLEANCO LIMITED		GB	N5
@@ -3603,9 +3553,9 @@ BENNJI PTY LTD		AU	N5
 BENNON Group a. s.		CZ	N1
 BEN-NOON ApS		DK	N1
 Bennopex Oy		FI	N1
-Bennora LP		US	M3	OSHA: 3 final violations, penalty $9,732, inspection 348231440 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348231440
+Bennora LP		US	M3	OSHA: 3 final violations, penalty $9,732, inspection 348231440 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348231440	90
 Benno Wimmer Metallbau GmbH		DE	N1
-BENNU GLASS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043882643
+BENNU GLASS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043882643	90
 Bennusoft OÜ		EE	N1
 BENNWOOD TEKNIC TEXTILES		IN	N1
 Benny Andersson Produktion Aktiebolag		SE	N1
@@ -3624,14 +3574,14 @@ Benny Nilssons Byggnads Aktiebolag		SE	N1
 Benny Persson Försäljnings AB	Benny Persson Forsaljnings AB	SE	N1
 BENNY PRODUCT PRIVATE LIMITED		IN	N1
 BENNY REBEL FOTOSAFARIS GmbH		DE	N1
-BENNY'S BAKER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072232757
+BENNY'S BAKER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072232757	90
 Benny's B-Quik of Baton Rouge Number Three, LLC		US	N3
 Benny's Car Wash		US	N3
 Benny's Car Wash and B-Quik of Baton Rouge Number Four, LLC		US	N3
-BENNY'S CARWASH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063220170
+BENNY'S CARWASH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063220170	90
 Benny's Car Wash of Siegen, LLC		US	N3
 Benny's Denham, LLC		US	N3
-BENNYS EXPERSS CARWASH OF GONZALES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040091316
+BENNYS EXPERSS CARWASH OF GONZALES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040091316	90
 Benny's Express Car Wash Number 2, LLC		US	N3
 Benny's Express Car Wash of Gonzales, LLC		US	N3
 Bennys Isoleringstjänst Aktiebolag	Bennys Isoleringstjanst Aktiebolag	SE	N1
@@ -3650,7 +3600,7 @@ BENOIT JONKEAU		BE	N1
 BENOIT LE TAPIS BROSSE - BTB		FR	N5
 Benoit Premium Threading, LLC		US	N3
 BENOIT TOUTAIN		FR	N5
-BENO J GUNDLACH CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070904686
+BENO J GUNDLACH CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070904686	90
 Beno Kamps B.V.		NL	N1
 BENOLCA B.V.		NL	N1
 BENO Light Industrial GmbH & Co. KGaA		DE	N1
@@ -3680,7 +3630,7 @@ BENOW PRODUCTION SL		ES	N1
 "BENOX" B. KASZUBOWSKI SPÓŁKA JAWNA	"BENOX" B. KASZUBOWSKI SPOLKA JAWNA	PL	N1
 BENOX SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 BENOY LIMITED		GB	N5
-BENOZ ENTERPRISE, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070936466
+BENOZ ENTERPRISE, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070936466	90
 Ben Parker Co., Inc		US	N3
 BENPARTS PTY. LTD.		AU	N5
 BEN PERKINS TRADING PTY LTD		AU	N5
@@ -3716,7 +3666,7 @@ BENSKINS - TRADING, LDA		PT	N1
 BENSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	BENSKI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 BENSKI SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	BENSKI SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 BEN SKY LIMITED		GB	N5
-Bens Masonry LLC		US	M3	OSHA: 1 final violation, inspection 348733510 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348733510
+Bens Masonry LLC		US	M3	OSHA: 1 final violation, inspection 348733510 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348733510	90
 BENSO GARMENTING		IN	N1
 BENSO GARMENT PRIVATE LIMITED		IN	N1
 BENSOLAR GREEN ENERGY PRIVATE LIMITED		IN	N1
@@ -3725,7 +3675,7 @@ Benson Aquaculture Ltd.		CA	N5
 BENSON CABINETRY & MILLWORK LTD.		CA	N5
 Benson-Claughery Contracting Inc		US	N3
 Benson Construction & Development, LLC		US	N3
-Benson Construction, Inc		US	M3	Wage and Hour: 33 violations, case 1981262 (2023)	https://dataportal.dol.gov/
+Benson Construction, Inc		US	M3	Wage and Hour: 33 violations, case 1981262 (2023)	https://dataportal.dol.gov/	90
 BENSON E ASHLEY SL		ES	N1
 Benson Electric Co		US	N3
 BENSON ENTERPRISES LIMITED		GB	N5
@@ -3735,10 +3685,10 @@ Benson Hospital		US	N3
 Bensonhurst Center for Rehabilitation and Healthcare		US	N3
 Benson Integrated Marketing Solutions		US	N3
 BENSONLILY MELBOURNE PTY LTD		AU	N5
-BENSON METAL CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055369783
+BENSON METAL CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055369783	90
 BENSON-MFI PTY LTD		AU	N5
 BENSON POLYMERS LIMITED		IN	N1
-BENSON-QUINN COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000554221
+BENSON-QUINN COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000554221	90
 Benson Regional Air Group Inc		US	N3
 Benson's		BE	N1
 Benson Security Systems, Inc		US	N3
@@ -3753,19 +3703,19 @@ BENSON STREET LIMITED		IE	N1
 Benson + Turner Foods Inc		US	N3
 BENSON WOODWORKING COMPANY		US	N3
 BENS PRECISION INSTRUMENTS INC		US	N3
-BENS RESTAURANT AND BAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051327426
+BENS RESTAURANT AND BAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051327426	90
 BENS Retail		BE	N1
 BENS SOPARFI		FR	N5
-Ben's Structural Fabrication		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008848337
-Ben's Supercenter LLC		US	M3	OSHA: 4 final violations, penalty $1,250, inspection 347414195 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347414195
-BEN'S SUPERCENTER - MARLETTE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784521
+Ben's Structural Fabrication		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008848337	90
+Ben's Supercenter LLC		US	M3	OSHA: 4 final violations, penalty $1,250, inspection 347414195 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347414195	85
+BEN'S SUPERCENTER - MARLETTE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784521	90
 Ben's Surfshack B.V.		NL	N1
 BenStan Logistics LLC		US	N3
 Benster AB		SE	N1
 Benster B.V.		NL	N1
 Benstocken´s Parkering - Airport Carservice Aktiebolag	Benstockens Parkering - Airport Carservice Aktiebolag	SE	N1
 BEN STREBEL LIMITED		GB	N5
-BENS TRUCK AND EQUIPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002650364
+BENS TRUCK AND EQUIPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002650364	90
 Bens & vd Hurk Zonwering B.V.		NL	N1
 BENSWAY SURVEYS LTD		GB	N5
 Benta AlJazeera Ltd Co		SA	N1
@@ -3800,7 +3750,7 @@ BENTE HAUGEL-NIELSEN ApS		DK	N1
 Bent Electrical Contractors, Inc		US	N3
 BENTELER AUTOMOTIVE BELGIUM		BE	N1
 本特勒汽车零部件（上海）有限公司	Benteler Automotive Component(Shanghai)Co.,Ltd	CN	N1
-BENTELER AUTOMOTIVE INCORPORATED		US	M3	OSHA: 6 final violations, penalty $6,620, inspection 348322058 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348322058|https://echo.epa.gov/detailed-facility-report?fid=110003577157
+BENTELER AUTOMOTIVE INCORPORATED		US	M3	OSHA: 6 final violations, penalty $6,620, inspection 348322058 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348322058|https://echo.epa.gov/detailed-facility-report?fid=110003577157	90
 BENTELER AUTOMOTIVE INDIA PRIVATE LIMITED		IN	N1
 Benteler Automotive International GmbH		DE	N1
 BENTELER Automotive Klášterec s.r.o.	BENTELER Automotive Klasterec s.r.o.	CZ	N1
@@ -3825,7 +3775,7 @@ Benteler Rothrist AG		CH	N1
 BENTELER SISTEMAS AUTOMOTIVOS LTDA.		BR	N1
 Benteler South Africa (Pty.) Ltd.		ZA	N1
 BENTELER Steel/Tube GmbH & Co. KG		DE	N1
-Benteler Steel/Tube Manufacturing Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030796
+Benteler Steel/Tube Manufacturing Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030796	90
 BENTELER STEEL/TUBE (UK) LTD		GB	N5
 Benteler Trading Europe GmbH		CH	N1
 Benteler Trading Global GmbH		CH	N1
@@ -3849,7 +3799,7 @@ BENT HALLING-SØRENSEN ApS	BENT HALLING-SORENSEN ApS	DK	N1
 BENTHAM DEVELOPMENTS LIMITED		GB	N5
 BENTHE ANDERSEN ApS		DK	N1
 Bentheimer-Holz Gesellschaft mit beschränkter Haftung		DE	N1
-BENTHEM BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046329399
+BENTHEM BROTHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046329399	90
 BENTHIC LIMITED		GB	N5
 Benthol as		NO	N1
 BenThor automation s.r.o.		CZ	N1
@@ -3865,7 +3815,7 @@ BENTLAY FITTINGS LIMITED		IN	N1
 BENTLAY SMART SOLUTIONS PRIVATE LIMITED		IN	N1
 Bentley Acquisitions LLC		US	N3
 Bentley Assisted Living		US	N3
-Bentley Builders LLC		US	M3	OSHA: 1 final violation, penalty $753, inspection 348029174 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348029174
+Bentley Builders LLC		US	M3	OSHA: 1 final violation, penalty $753, inspection 348029174 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348029174	90
 Bentley Commons		US	N3
 Bentley Commons at Lynchburg		US	N3
 Bentley Endovascular Group AB (publ)		SE	N1
@@ -3906,18 +3856,18 @@ BENTOLI AGRINUTRITION INDIA PRIVATE LIMITED		IN	N1
 BENTO MANAGEMENT GROUP LLC		US	N3
 BENTOM SPÓŁKA AKCYJNA	BENTOM SPOLKA AKCYJNA	PL	N1
 BENTOM SPÓŁKA AKCYJNA	BENTOM SPOLKA AKCYJNA	PL	N1
-BENTON & BROWN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001266638
+BENTON & BROWN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001266638	90
 BENTON COMMERCIAL LOTS, LLC		US	N3
 Benton Concrete of North Carolina LLC		US	N3
 Benton Concrete & Utilities, LLC		US	N3
 BENTON COUNTY STONE COMPANY, INC		US	N3
 Benton Dairy LLC		US	N3
-Benton Foundry, Inc		US	M3	OSHA: 1 final violation, penalty $8,170, inspection 348878679 (2026); OSHA: 3 final violations, penalty $10,500, inspection 346785751 (2023); OSHA: 5 final violations, penalty $18,000, inspection 348508938 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000984249|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348878679|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348508938
+Benton Foundry, Inc		US	M3	OSHA: 1 final violation, penalty $8,170, inspection 348878679 (2026); OSHA: 3 final violations, penalty $10,500, inspection 346785751 (2023); OSHA: 5 final violations, penalty $18,000, inspection 348508938 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000984249|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348878679|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348508938	90
 Benton-Franklin Public Transportation Benefit Area		US	N3
-Benton Georgia LLC		US	M3	OSHA: 1 final violation, penalty $14,502, inspection 346112782 (2022); OSHA: 3 final violations, penalty $3,850, inspection 346132731 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346132731|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346112782
+Benton Georgia LLC		US	M3	OSHA: 1 final violation, penalty $14,502, inspection 346112782 (2022); OSHA: 3 final violations, penalty $3,850, inspection 346132731 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346132731|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346112782	90
 BENTON HOUSE LIMITED		GB	N5
-Benton Integrity Roofing Systems, Inc		US	M3	OSHA: 2 final violations, penalty $3,618, inspection 348976465 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348976465
-BENTON INVESTMENT GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050759014
+Benton Integrity Roofing Systems, Inc		US	M3	OSHA: 2 final violations, penalty $3,618, inspection 348976465 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348976465	90
+BENTON INVESTMENT GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050759014	90
 BENTONITE PERFORMANCE MINERALS LLC		US	N3
 BENTON OIL SERVICE, INC		US	N3
 Bento Nouveau Inc		US	N3
@@ -3929,7 +3879,7 @@ Benton's Equipment & Construction, Inc		US	N3
 BENTON SERVICES		FR	N5
 Benton's Ready Mixed Concrete, Inc		US	N3
 Bentons Sand and Gravel		US	N3
-BENTON UTILITIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016615778
+BENTON UTILITIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016615778	90
 Bentonville Brewing LLC		US	N3
 Bentonville Retirement, L.L.C		US	N3
 BENTOS - INDÚSTRIA DE MÁRMORES LDA	BENTOS - INDUSTRIA DE MARMORES LDA	PT	N1
@@ -3948,7 +3898,7 @@ CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU BẾN TRE	BENTRE IMPORT EXPORT JOINT-S
 Bent River Brewing Co		US	N3
 Bentropy Research		BE	N1
 BENT ROSGAARD ApS		DK	N1
-BENTS COURT WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051678047
+BENTS COURT WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051678047	90
 BENTSEN GLAS ApS		DK	N1
 BENTSEN SILKEBORG ApS		DK	N1
 BENTS GARDEN CENTRE LIMITED		GB	N5
@@ -3977,7 +3927,7 @@ BENVIC SAS		FR	N5
 BENVIG HEAT TRANSFER spol. s r.o.		CZ	N1
 BENVIL SA		ES	N1
 BENVINDO & AUGUSTO BRANDÃO, LDA		PT	N1
-BEN WEITSMAN OF ROCHESTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004382356
+BEN WEITSMAN OF ROCHESTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004382356	90
 BENWORTH PTY LTD		AU	N5
 BENXING IMPORT & EXPORT LIMITED		HK	N1
 本钢集团有限公司	BENXI STEEL GROUP CORPORATION	CN	N1
@@ -3994,7 +3944,57 @@ Benzel's Bretzel Bakery, Inc		US	N3
 BENZEN AS		NO	N1
 BENZ GmbH Werkzeugsysteme		DE	N1
 Ben zijn B.V.		NL	N1
-BENZINA & MARKET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049415003
+BENZINA & MARKET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049415003	90
 Benzinger Freight GmbH		DE	N1
 בן ציון כרמל הנדסה בע"מ	Ben Zion Carmel Engineering Ltd	IL	N1
 BENZ LARSSON PTY LTD		AU	N5
+BENZ MINING CORP.		CA	N5
+BENZO CHEM INDUSTRIES PVT LTD		IN	N1
+Benz Oil Co., Inc		US	N3
+Benz-oil Kereskedelmi és Szolgáltató KFT	Benz-oil Kft	HU	N1
+Benz-oil Kereskedelmi és Szolgáltató KFT	Benz-oil Kft	HU	N1
+BENZO LIMITED		IE	N1
+"BENZOL" Ipari Kereskedelmi és Szolgáltató Kft.		HU	N1
+BENZON AUTOTRASPORTI S.R.L.		IT	N1
+BENZONIA VILLAGE OF-LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013128579	90
+BENZO PRODUCTS (INDIA) PVT LTD		IN	N1
+BENZOT-HAR SA		RO	N1
+BENZ PACKAGING SOLUTIONS PRIVATE LIMITED		IN	N1
+Be Ob GmbH		DE	N1
+Beo Cista Energija d.o.o. Beograd		RS	N1
+"БЕО" ЕООД	"BEO" EOOD	BG	N1
+BEO - EXPORT AUSTRALIA PTY LIMITED		AU	N5
+비오브 주식회사	BEOF COMPANY LTD	KR	N1
+BEOFON SRL		RO	N1
+BeOm Consult		BE	N1
+BEOM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044281951	90
+beOmni ehf.		IS	N1
+BeOmnis Consult OÜ		EE	N1
+Beond Aviation DWC LLC		AE	N1
+BEONE		BE	N1
+BeOne Europe SIA		LV	N1
+BE ONE MARKET SL		ES	N1
+BeOne Medicines AG		CH	N1
+BEONE MEDICINES FRANCE SARL		FR	N5
+BeOne Medicines I GmBH		CH	N1
+BeOne Medicines USA, Inc		US	N3
+BEONE SOLUCIONES PUBLICITARIAS SL		ES	N1
+"BEONE" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BEONE" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+"BEONE" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BEONE" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+BE ONE TEXTILES PRIVATE LIMITED		IN	N1
+BEONIT		BE	N1
+BeonKob		BE	N1
+BEOOPS S.R.L		IT	N1
+BEO-PA Kereskedelmi Korlátolt Felelősségű Társaság	BEO-PA Kft.	HU	N1
+BEO-PA Kereskedelmi Korlátolt Felelősségű Társaság	BEO-PA Kft.	HU	N1
+Β & Ε ΟΡΙΖΟΝΤΕΣ Ι.Κ.Ε	B & E ORIZONTES P.C.	GR	N1
+BEORN AS		NO	N1
+BEOS Elektronik-Technologie GmbH		DE	N1
+SWISS LIFE VANTE WÜLFRATH GMBH & CO. KG	BEOS LOGISTICS DRITTE PROJEKTGESELLSCHAFT GMBH & CO. KG	DE	N1
+BEO SOCIETA' AGRICOLA A RESPONSABILITA' LIMITATA		IT	N1
+Beotel		BE	N1
+Beothic Fish Processors Limited		CA	N5
+BEO TRADE COM SRL		RO	N1
+BEOWULF MINING PLC		GB	N5
+Bepa Huybrecht		BE	N1
+BEPA IMPEX Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1

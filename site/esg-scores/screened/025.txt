@@ -1,50 +1,3 @@
-Bank Spółdzielczy w Kalwarii Zebrzydowskiej	Bank Spoldzielczy w Kalwarii Zebrzydowskiej	PL	N1
-Bank Spółdzielczy w Kamiennej Górze	Bank Spoldzielczy w Kamiennej Gorze	PL	N1
-BANK SPÓŁDZIELCZY W KARCZEWIE	BANK SPOLDZIELCZY W KARCZEWIE	PL	N1
-Bank Spółdzielczy w Kątach Wrocławskich	Bank Spoldzielczy w Katach Wroclawskich	PL	N1
-Bank Spółdzielczy w Kazimierzu Dolnym	Bank Spoldzielczy w Kazimierzu Dolnym	PL	N1
-BANK SPÓŁDZIELCZY W KCYNI	BANK SPOLDZIELCZY W KCYNI	PL	N1
-BANK SPÓŁDZIELCZY W KIELCACH	BANK SPOLDZIELCZY W KIELCACH	PL	N1
-Bank Spółdzielczy w Kłobucku	Bank Spoldzielczy w Klobucku	PL	N1
-BANK SPÓŁDZIELCZY W KŁODAWIE	BANK SPOLDZIELCZY W KLODAWIE	PL	N1
-Bank Spółdzielczy w Kłodzku	Bank Spoldzielczy w Klodzku	PL	N1
-BANK SPÓŁDZIELCZY W KOBIERZYCACH	BANK SPOLDZIELCZY W KOBIERZYCACH	PL	N1
-Bank Spółdzielczy w Kołaczycach	Bank Spoldzielczy w Kolaczycach	PL	N1
-BANK SPÓŁDZIELCZY W KOLBUSZOWEJ	BANK SPOLDZIELCZY W KOLBUSZOWEJ	PL	N1
-BANK SPÓŁDZIELCZY W KOLNIE	BANK SPOLDZIELCZY W KOLNIE	PL	N1
-BANK SPÓŁDZIELCZY W KONINIE	BANK SPOLDZIELCZY W KONINIE	PL	N1
-BANK SPÓŁDZIELCZY W KONOPISKACH	BANK SPOLDZIELCZY W KONOPISKACH	PL	N1
-Bank Spółdzielczy w Końskich	Bank Spoldzielczy w Konskich	PL	N1
-BANK SPÓŁDZIELCZY W KÓRNIKU	BANK SPOLDZIELCZY W KORNIKU	PL	N1
-BANK SPÓŁDZIELCZY W KORONOWIE	BANK SPOLDZIELCZY W KORONOWIE	PL	N1
-Bank Spółdzielczy w Korycinie	Bank Spoldzielczy w Korycinie	PL	N1
-BANK SPÓŁDZIELCZY W KOŚCIANIE	BANK SPOLDZIELCZY W KOSCIANIE	PL	N1
-BANK SPÓŁDZIELCZY W KOŚCIERZYNIE	BANK SPOLDZIELCZY W KOSCIERZYNIE	PL	N1
-Bank Spółdzielczy w Kostrzynie	Bank Spoldzielczy w Kostrzynie	PL	N1
-Bank Spółdzielczy w Kowalewie Pomorskim	Bank Spoldzielczy w Kowalewie Pomorskim	PL	N1
-Bank Spółdzielczy w Kowalu	Bank Spoldzielczy w Kowalu	PL	N1
-Bank Spółdzielczy w Kożuchowie	Bank Spoldzielczy w Kozuchowie	PL	N1
-Bank Spółdzielczy w Krapkowicach	Bank Spoldzielczy w Krapkowicach	PL	N1
-Bank Spółdzielczy w Krasnosielcu z siedzibą w Makowie Mazowieckim	Bank Spoldzielczy w Krasnosielcu z siedziba w Makowie Mazowieckim	PL	N1
-BANK SPÓŁDZIELCZY W KRASNYMSTAWIE	BANK SPOLDZIELCZY W KRASNYMSTAWIE	PL	N1
-BANK SPÓŁDZIELCZY W KROKOWEJ	BANK SPOLDZIELCZY W KROKOWEJ	PL	N1
-BANK SPÓŁDZIELCZY W KROŚNIE ODRZAŃSKIM	BANK SPOLDZIELCZY W KROSNIE ODRZANSKIM	PL	N1
-BANK SPÓŁDZIELCZY W KROTOSZYNIE	BANK SPOLDZIELCZY W KROTOSZYNIE	PL	N1
-BANK SPÓŁDZIELCZY W KRUSZWICY	Bank Spoldzielczy w Kruszwicy	PL	N1
-Bank Spółdzielczy w Krzepicach	Bank Spoldzielczy w Krzepicach	PL	N1
-BANK SPÓŁDZIELCZY W KRZESZOWICACH	BANK SPOLDZIELCZY W KRZESZOWICACH	PL	N1
-Bank Spółdzielczy w Krzywdzie	Bank Spoldzielczy w Krzywdzie	PL	N1
-Bank Spółdzielczy w Łańcucie	Bank Spoldzielczy w Lancucie	PL	N1
-BANK SPÓŁDZIELCZY W ŁAPACH	BANK SPOLDZIELCZY W LAPACH	PL	N1
-BANK SPÓŁDZIELCZY W ŁASINIE	BANK SPOLDZIELCZY W LASINIE	PL	N1
-Bank Spółdzielczy w Łaskarzewie	Bank Spoldzielczy w Laskarzewie	PL	N1
-Bank Spółdzielczy w Łęcznej	Bank Spoldzielczy w Lecznej	PL	N1
-BANK SPÓŁDZIELCZY W LEGIONOWIE	BANK SPOLDZIELCZY W LEGIONOWIE	PL	N1
-Bank Spółdzielczy w Legnicy	Bank Spoldzielczy w Legnicy	PL	N1
-Bank Spółdzielczy w Leśnicy	Bank Spoldzielczy w Lesnicy	PL	N1
-Bank Spółdzielczy w Leśniowicach	Bank Spoldzielczy w Lesniowicach	PL	N1
-Bank Spółdzielczy w Leżajsku	Bank Spoldzielczy w Lezajsku	PL	N1
-BANK SPÓŁDZIELCZY W LIMANOWEJ	BANK SPOLDZIELCZY W LIMANOWEJ	PL	N1
 BANK SPÓŁDZIELCZY W LIPCE	BANK SPOLDZIELCZY W LIPCE	PL	N1
 Bank Spółdzielczy w Lipinkach	Bank Spoldzielczy w Lipinkach	PL	N1
 BANK SPÓŁDZIELCZY W LIPNIE	BANK SPOLDZIELCZY W LIPNIE	PL	N1
@@ -684,10 +637,10 @@ BANK.SYS s.r.o.		CZ	N1
 BANKTECH AUSTRALIA PTY. LIMITED		AU	N5
 БАНКТЕКО ЕООД	BANKTECO EOOD	BG	N1
 Bank Thalwil Genossenschaft		CH	N1
-Акционерное общество Банк "Объединенный капитал"	Bank "United capital"	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY BANK UNITED CAPITAL	https://sanctionssearch.ofac.treas.gov/
+Акционерное общество Банк "Объединенный капитал"	Bank "United capital"	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY BANK UNITED CAPITAL	https://sanctionssearch.ofac.treas.gov/	100
 BANKURA AGRO FARMING PRIVATE LIMITED		IN	N1
 BANKURA AGRO PROCESSING PVT LTD		IN	N1
-Акционерное общество коммерческий банк "Уральский финансовый дом"	Bank Ural FD	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY COMMERCIAL BANK URAL FD	https://sanctionssearch.ofac.treas.gov/
+Акционерное общество коммерческий банк "Уральский финансовый дом"	Bank Ural FD	RU	H1	On the US Treasury list of blocked persons (SDN List) as JOINT STOCK COMPANY COMMERCIAL BANK URAL FD	https://sanctionssearch.ofac.treas.gov/	100
 Bánkúti Sport KFT		HU	N1
 BANKUTRAMANA BULLION AND DIAMOND		IN	N1
 BANKUTRAMANA BULLION AND DIAMOND PRIVATE LIMITED		IN	N1
@@ -701,7 +654,7 @@ Banky AB		SE	N1
 BANKYARANI LOGISTICS PRIVATE LIMITED		IN	N1
 Банк "Йошкар-Ола" (публичное акционерное общество)	Bank "Yoshkar-Ola"	RU	N1
 "Банк Заречье" (Акционерное общество)	Bank Zarechye (Joint Stock Company)	RU	N1
-Банк ЗЕНИТ (публичное акционерное общество)	Bank ZENIT (Public Joint Stock Company)	RU	H1	On the US Treasury list of blocked persons (SDN List) as BANK ZENIT PUBLIC JOINT STOCK COMPANY	https://sanctionssearch.ofac.treas.gov/
+Банк ЗЕНИТ (публичное акционерное общество)	Bank ZENIT (Public Joint Stock Company)	RU	H1	On the US Treasury list of blocked persons (SDN List) as BANK ZENIT PUBLIC JOINT STOCK COMPANY	https://sanctionssearch.ofac.treas.gov/	100
 Банк "ЦЕРИХ" (закрытое акционерное общество)	Bank "ZERICH" (closed joint-stock company)	RU	N1
 BANK ZIMMERBERG AG		CH	N1
 bank zweiplus ag		CH	N1
@@ -729,16 +682,16 @@ Banner Batterien Hungária Kereskedelmi Korlátolt Felelősségű Társaság		HU
 Banner Batterien International AG		CH	N1
 BANNER BUSINESS SUPPLIES LTD		GB	N5
 Banner Capital Management, LLC		US	N3
-BANNER CREEK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064197051
+BANNER CREEK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064197051	90
 Banner Engineering		US	N3
 BANNER ENGINEERING INDIA PRIVATE LIMITED		IN	N1
 Banner Environmental Services, Inc		US	N3
 Banner GmbH		AT	N1
 BANNER GROUP LIMITED		GB	N5
-BANNER LAKEWOOD STORAGE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030451
+BANNER LAKEWOOD STORAGE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070030451	90
 BANNERMAN ENERGY LTD		AU	N5
 Banner Metalcraft Inc		US	N3
-Banner Metals Group		US	M3	OSHA: 2 final violations, penalty $10,938, inspection 346748288 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346748288
+Banner Metals Group		US	M3	OSHA: 2 final violations, penalty $10,938, inspection 346748288 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346748288	90
 Banner Mold & Die Co Inc		US	N3
 Banner Moulded Products		US	N3
 BANNER OIL & GAS, LLC		US	N3
@@ -748,7 +701,7 @@ BANNER SEVENTEEN, LLC		US	N3
 BANNERS INK PTY. LTD.		AU	N5
 BANNER s. r. o.		CZ	N1
 Banner Towing & Transport Specialists, Inc		US	N3
-Banner Wholesale Grocers Inc		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 345918718 (2022); OSHA: 4 final violations, penalty $22,000, inspection 345885172 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345885172|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345918718
+Banner Wholesale Grocers Inc		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 345918718 (2022); OSHA: 4 final violations, penalty $22,000, inspection 345885172 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345885172|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345918718	85
 BANNERYEER SUPPLY HOUSE LTD		GB	N5
 Banneton Bakery Inc.		US	N3
 Bannier Beschichtungen GmbH		DE	N1
@@ -758,7 +711,7 @@ BANNING DENTAL GROUP LTD		GB	N5
 "BANNINGER-FORMTECHNIK" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BANNINGER-FORMTECHNIK" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Bänninger Gmbh	BANNINGER GMBH	CH	N1
 Bänninger Kunststoff-Produkte GmbH Reiskirchen	Banninger Kunststoff-Produkte GmbH Reiskirchen	DE	N1
-BANNING HTS. MUTUAL WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013155959
+BANNING HTS. MUTUAL WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013155959	90
 Bannister Electric of West Monroe LLC		US	N3
 BANNISTER FARMS LIMITED		GB	N5
 BANN MEDIA LIMITED		GB	N5
@@ -1054,7 +1007,7 @@ BANSURI INDUSTRIES		IN	N1
 BANSURI WEAVES		IN	N1
 BANSWARA SYNTEX LIMITED		IN	N1
 BANTAB INTERNATIONAL LIMITED		BS	N1
-BANTA & CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071355411
+BANTA & CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071355411	90
 Banta Electrical Contractors		US	N3
 BANTAM (GIBRALTAR) LIMITED		GI	N1
 BANTAM HOIST CO		US	N3
@@ -1137,7 +1090,7 @@ BAO Consulting Korlátolt Felelősségű Társaság	BAO Consulting Kft	HU	N1
 保德县慧融村镇银行股份有限公司	Baode HuiRong County Bank Co.,Ltd	CN	N1
 保定大正食品有限公司	BAODING DAZHENG FOOD CO., LTD.	CN	N1
 保定恩世包装有限公司	BAODING ENSHI PACK CO.,LTD	CN	N1
-Baoding LYSZD Trade and Business Co., Ltd.		CN	H1	On a US government restricted entity list as Baoding LYSZD Trade and Business Co., Ltd. / 保定市绿叶硕子岛商贸有限公司; US Customs withhold release order on forced labor as Baoding LYSZD Trade and Business Co., Ltd.	https://www.dhs.gov/uflpa-entity-list|https://www.cbp.gov/newsroom/stats/trade/withhold-release-orders-findings-dashboard
+Baoding LYSZD Trade and Business Co., Ltd.		CN	H1	On a US government restricted entity list as Baoding LYSZD Trade and Business Co., Ltd. / 保定市绿叶硕子岛商贸有限公司; US Customs withhold release order on forced labor as Baoding LYSZD Trade and Business Co., Ltd.	https://www.dhs.gov/uflpa-entity-list|https://www.cbp.gov/newsroom/stats/trade/withhold-release-orders-findings-dashboard	90
 保定市天马衬布有限公司	Baodingshi Tianma Interlining.Co.,Ltd	CN	N1
 保定市徐水区农村信用合作联社	Baoding Xushuiqu Rural Credit Cooperative	CN	N1
 浙江宝丰特材股份有限公司	BAOFENG STEEL GROUP CO., LTD	CN	N1
@@ -1146,7 +1099,7 @@ Baogang Zhan Bo International Trade Ltd.		HK	N1
 BAOHUA STEEL INTERNATIONAL PTE. LIMITED		SG	N1
 BAO, Inc		US	N3
 寶金企業有限公司	Bao-Island Enterprises Limited	HK	N1
-Baoji Jucheng Titanium Industry Co., Ltd.		CN	H1	On a US government restricted entity list as Baoji Jucheng Titanium Industry Co., Ltd.	https://www.dhs.gov/uflpa-entity-list
+Baoji Jucheng Titanium Industry Co., Ltd.		CN	H1	On a US government restricted entity list as Baoji Jucheng Titanium Industry Co., Ltd.	https://www.dhs.gov/uflpa-entity-list	85
 BAOLI		FR	N5
 Bao life Brand Inc.		CA	N5
 BAOMARC AUTOMOTIVE SOLUTIONS FRANCE		FR	N5
@@ -1166,7 +1119,7 @@ BAOS zastupanje u osiguranju d.o.o.		HR	N1
 BAOTAI POTTERY LIMITED		HK	N1
 BAOTIĆ AUTODUBRAVA d.o.o. za proizvodnju i popravak cestovnih, motornih i priključnih vozila, trgovinu i usluge	BAOTIC AUTODUBRAVA d.o.o. za proizvodnju i popravak cestovnih, motornih i prikljucnih vozila, trgovinu i usluge	HR	N1
 BAOTIĆ dioničko društvo za trgovinu, popravak i održavanje vozila	BAOTIC dionicko drustvo za trgovinu, popravak i odrzavanje vozila	HR	N1
-Baotou Meike Silicon Energy Co., Ltd.		CN	H1	On a US government restricted entity list as Baotou Meike Silicon Energy Co., Ltd.	https://www.dhs.gov/uflpa-entity-list
+Baotou Meike Silicon Energy Co., Ltd.		CN	H1	On a US government restricted entity list as Baotou Meike Silicon Energy Co., Ltd.	https://www.dhs.gov/uflpa-entity-list	85
 包钢集团财务有限责任公司	Bao Tou Steel Group Finance co.,Ltd	CN	N1
 Bao-Trans Enterprises Limited		HK	N1
 BAO VIET SECURITIES JOINT STOCK COMPANY		VN	N1
@@ -1245,11 +1198,11 @@ Baptist Health		US	N3
 Baptist Health Care, Inc		US	N3
 Baptist Health Care, Inc		US	N3
 Baptist Health Care, Inc		US	N3
-BAPTIST HEALTHCARE SYSTEM INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001237251
+BAPTIST HEALTHCARE SYSTEM INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001237251	90
 Baptist Health Corbin		US	N3
 Baptist Health Deaconess		US	N3
 Baptist Health Deaconess Medical Group		US	N3
-Baptist Health Nursing and Rehabilitation Center		US	M3	OSHA: 1 final violation, penalty $2,009, inspection 346735061 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346735061
+Baptist Health Nursing and Rehabilitation Center		US	M3	OSHA: 1 final violation, penalty $2,009, inspection 346735061 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346735061	90
 Baptist Health of South Florida		US	N3
 Baptist Health Rehabilitation Hospital Encompass Health		US	N3
 Baptist Health South Florida		US	N3
@@ -1309,7 +1262,7 @@ BAPU'S SHIPPING (JAMNAGAR) PRIVATE LIMITED		IN	N1
 Baqen B.V.		NL	N1
 BaqKyra OÜ		EE	N1
 BAQUEIRA BERET, S.A.		ES	N1
-BAR 17-17 LOUNGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053639915
+BAR 17-17 LOUNGE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053639915	90
 BAR 2064 LIMITED		GB	N5
 Bar 20 Dairy, LLC		US	N3
 Bar2 Technologies Korlátolt Felelősségű Társaság	Bar2 Technologies Kft.	HU	N1
@@ -1319,7 +1272,7 @@ Bar58		US	N3
 BAR 9 FARMS LTD.		CA	N5
 BARABASI LABS S.R.L.		RO	N1
 BARABÁS Mérnökiroda korlátolt felelősségü társaság		HU	N1
-Baraboo Tent & Awning		US	M3	OSHA: 2 final violations, penalty $603, inspection 348412156 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348412156
+Baraboo Tent & Awning		US	M3	OSHA: 2 final violations, penalty $603, inspection 348412156 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348412156	85
 BARA B.V.		NL	N1
 Baracaldo B.V.		NL	N1
 BARACKY s.r.o.		CZ	N1
@@ -1393,7 +1346,7 @@ BARÃO & COSTA LDA		PT	N1
 bara proffs i Göteborg AB	bara proffs i Goteborg AB	SE	N1
 Barata Garcia S.A.		PT	N1
 BARATA & RAMILO, S.A.		PT	N1
-BARATARIA TAVERN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070216023
+BARATARIA TAVERN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070216023	90
 BARAT CEIT		FR	N5
 Barathaven Memory Care		US	N3
 BARÁTI-CENTER Vendéglátó, Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
@@ -1470,7 +1423,7 @@ BARBEQUE INDIVINO		RO	N1
 مطعم باربيكيو نيشن ذ.م.م	BARBEQUE NATION RESTAURANT L.L.C	AE	N1
 BARBEQUES GALORE PTY LIMITED		AU	N5
 BARBERA CAROLINA E MAZZINI FABIO SOCIETA' AGRICOLA S.S.		IT	N1
-BARBERA CHEVROLET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006019851
+BARBERA CHEVROLET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006019851	90
 BARBERA GROUP SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 BARBERA SNACKS SL		ES	N1
 BARBERA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BARBERA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1492,7 +1445,7 @@ BARBERI RUBINETTERIE INDUSTRIALI - S.R.L.		IT	N1
 ΜΠΑΡΜΠΕΡΗΣ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	BARBERIS LTD	GR	N1
 Barber Klein Contractors		US	N3
 Barberline Oü	Barberline Ou	EE	N1
-BARBER MILK LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001713085
+BARBER MILK LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001713085	90
 Barber Motorsports Park		US	N3
 Barber National Institute		US	N3
 Barber-Nichols, Inc		US	N3
@@ -1504,10 +1457,10 @@ Barber RV		US	N3
 Barber Specialties Inc		US	N3
 Barber Spring Co, a Wabtec Company		US	N3
 Barber Station Assisted Living and Memory Care		US	N3
-BARBER STEEL FOUNDRY CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000411064
+BARBER STEEL FOUNDRY CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000411064	90
 Barberton Laundry & Cleaning, Inc		US	N3
 Barberton Post Acute		US	N3
-BARBERTON STEEL INDUSTRIES		US	M3	OSHA: 1 final violation, inspection 347573776 (2024); OSHA: 10 final violations, penalty $13,501, inspection 346196371 (2023); OSHA: 3 final violations, penalty $2,000, inspection 347044315 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347573776|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347044315|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346196371
+BARBERTON STEEL INDUSTRIES		US	M3	OSHA: 1 final violation, inspection 347573776 (2024); OSHA: 10 final violations, penalty $13,501, inspection 346196371 (2023); OSHA: 3 final violations, penalty $2,000, inspection 347044315 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347573776|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347044315|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346196371	85
 Barberton Tree Service Inc		US	N3
 Barber Trucking, Inc		US	N3
 BARBESIN S.R.L.		IT	N1
@@ -1526,16 +1479,16 @@ BARBLAND FARMS, INC		US	N3
 BARBO ENERGIAS RENOVABLES SA		ES	N1
 BARBON INSURANCE GROUP LIMITED		GB	N5
 Barborak s.r.o.		SK	N1
-Barbosa Cabinets, Inc		US	M3	OSHA: 1 final violation, penalty $2,700, inspection 345903991 (2022); OSHA: 3 final violations, penalty $1,905, inspection 347680837 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347680837|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345903991
+Barbosa Cabinets, Inc		US	M3	OSHA: 1 final violation, penalty $2,700, inspection 345903991 (2022); OSHA: 3 final violations, penalty $1,905, inspection 347680837 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347680837|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345903991	90
 BARBOSA GLOBAL A.O.G MANAGEMENT FZE		AE	N1
 BARBOSA WORLD BRASS, S.A.		PT	N1
 BARBO TOYS ApS		DK	N1
 BARBOTTI DUE - S.N.C. DI BARBOTTI PIETRO & C. POTRA' USARE IN ALTERNATIVA LA SIGLA: *ARREDAMENTI - BARBOTTI DUE		IT	N1
 BARBOUNAKI AG		CH	N1
-Barbour Corporation		US	M3	OSHA: 1 final violation, penalty $5,793, inspection 348261934 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348261934|https://echo.epa.gov/detailed-facility-report?fid=110002086867
+Barbour Corporation		US	M3	OSHA: 1 final violation, penalty $5,793, inspection 348261934 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348261934|https://echo.epa.gov/detailed-facility-report?fid=110002086867	90
 Barboursville Health Partners		US	N3
 Barboursville Winery, Inc		US	N3
-BARBOURSVILLE WV MHC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010131990
+BARBOURSVILLE WV MHC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010131990	90
 Barbour Vineyards Management, LLC		US	N3
 BARBREEK LOGISTIC PRIVATE LIMITED		IN	N1
 Barbro & Ingemar Holmlunds Lantbruk Aktiebolag		SE	N1
@@ -1580,14 +1533,14 @@ BARCELONA UNION LEGAL S.L.P.		ES	N1
 BARCELONA VISIO ECONOMICA S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 BARCELONESA DE METALES S.A.		ES	N1
 BARCELONESA DE RECUPERACION Y METALES SL		ES	N1
-BARCELONETA CONCRETE PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070919374
+BARCELONETA CONCRETE PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070919374	90
 BARCELOS GROUP INC		CA	N5
 BARCEL SA DE CV		MX	N1
-BARCEL USA LLC		US	M3	OSHA: 2 final violations, penalty $3,560, inspection 346539836 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346539836
+BARCEL USA LLC		US	M3	OSHA: 2 final violations, penalty $3,560, inspection 346539836 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346539836	90
 BARCEOL		FR	N5
 BARCEVALL SL		ES	N1
 BARCHAM SUPER PTY LIMITED		AU	N5
-Barchemy LLC		US	M3	OSHA: 8 final violations, penalty $38,000, inspection 347131575 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347131575
+Barchemy LLC		US	M3	OSHA: 8 final violations, penalty $38,000, inspection 347131575 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347131575	90
 BARCHESTER HEALTHCARE LIMITED		GB	N5
 BARCHESTER HELLENS LIMITED		GB	N5
 BARCHIP EMEA LIMITED		IE	N1
@@ -1607,7 +1560,7 @@ Barclay Enterprises Inc		US	N3
 BARCLAY EXPORTS PRIVATE LIMITED		IN	N1
 Barclay Friends		US	N3
 BARCLAY & MATHIESON LIMITED		GB	N5
-Barclay Mechanical Services, Inc		US	M3	OSHA: 4 final violations, penalty $17,403, inspection 345750475 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345750475
+Barclay Mechanical Services, Inc		US	M3	OSHA: 4 final violations, penalty $17,403, inspection 345750475 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345750475	90
 BARCLAY PHARMACEUTICALS LIMITED		GB	N5
 BARCLAYS 1CP LEASING LIMITED		GB	N5
 BARCLAYS 1CP PROPERTIES LIMITED		GB	N5
@@ -1646,7 +1599,7 @@ BARCO ELECTRONIC SYSTEMS PRIVATE LIMITED		IN	N1
 BARCO ENTERPRISES INC		US	N3
 주식회사 바코코리아	BARCO KOREA LTD.	KR	N1
 BARCO LIMPO LIMITED		GI	N1
-BARCO LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172748
+BARCO LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172748	90
 Barco Materials Handling Limited		CA	N5
 BARCOMATION PTY LTD		AU	N5
 BARCOM INDUSTRIES LIMITED		IN	N1
@@ -1691,7 +1644,7 @@ BARDELLI MAURO, LUCA E DANIELE SOCIETA' AGRICOLA - SOCIETA' SEMPLICE		IT	N1
 BARDEL (SK1) PRODUCTION SERVICES INC.		CA	N5
 Barden Electric		US	N3
 Bardenhagen Maschinenbau Berlin GmbH		DE	N1
-BARDEN'S BOAT YARD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069481055
+BARDEN'S BOAT YARD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069481055	90
 B.ardent Oy		FI	N1
 BARDEN TRADING PTY LIMITED		AU	N5
 Bar Dertien B.V.		NL	N1
@@ -1716,14 +1669,14 @@ BARDIYA INTERNATIONAL		IN	N1
 BAR DJUS A/S		DK	N1
 BARD LIMITED		GB	N5
 BARD & MAGNUS GROUP SL		ES	N1
-Bard Manufacturing Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000358719
+Bard Manufacturing Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000358719	90
 BARDOC LIMITED		GB	N5
 BARDOLIN ΙΚΕ	BARDOLIN PRIVATE COMPANY	GR	N1
 BARDOLIN ΙΚΕ	BARDOLIN PRIVATE COMPANY	GR	N1
 Bardoly-Küzmös & Associates AG		CH	N1
 BARDOMED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 BARDON DESIGN PTY LIMITED		AU	N5
-BARDON, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070159784
+BARDON, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070159784	90
 Bardon Management Group Inc.		CA	N5
 Bardons and Oliver		US	N3
 Bardon Supplies Limited		CA	N5
@@ -1733,7 +1686,7 @@ BARDOT BRUNCH		BE	N1
 BARD PHARMACEUTICALS LIMITED		GB	N5
 Bard Pharmaceuticals Limited		CA	N5
 BARD SHANNON LIMITED		IE	N1
-BARD SHANNON LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024258603
+BARD SHANNON LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024258603	90
 BÅRDSHAUG NORD AS		NO	N1
 BÅRDSHAUG SHELL AS		NO	N1
 BARDSLEY FRUIT ENTERPRISES LIMITED		GB	N5
@@ -1763,9 +1716,9 @@ Bare Feet AB		SE	N1
 Barefield Workplace Solutions		US	N3
 BARE FJ AS		NO	N1
 Barefoot International B.V.		NL	N1
-BAREFOOT LAKES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071824589
+BAREFOOT LAKES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071824589	90
 Barefoot Mosquito & Pest Control		US	N3
-Barefoot Pellet Company		US	M3	OSHA: 1 final violation, penalty $5,807, inspection 347163776 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347163776
+Barefoot Pellet Company		US	M3	OSHA: 1 final violation, penalty $5,807, inspection 347163776 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347163776	90
 BARE GOD MAD ApS		DK	N1
 Barehanded Solutions		US	N3
 Bare Hands GmbH		AT	N1
@@ -1824,7 +1777,7 @@ Bar Environmental Inc		US	N3
 BAR Environmental Supply Inc		US	N3
 BARESE		BE	N1
 Bare Skin GmbH		AT	N1
-BARE, S.L., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002341476
+BARE, S.L., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002341476	90
 BARE s. r. o.		SK	N1
 BARE STRESS AS		NO	N1
 Bäretofta AB	Baretofta AB	SE	N1
@@ -1864,10 +1817,10 @@ BARGALA SA		ES	N1
 BARGARA LAKES COMMERCIAL PTY LTD		AU	N5
 BARGARA LAKES TAVERN PTY LTD		AU	N5
 BARGARH RICE MILLERS CONSORTIUM PRIVATE LIMITED		IN	N1
-BARGATH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017690391
+BARGATH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017690391	90
 BARGE		FR	N5
 Barge Design Solutions		US	N3
-BARGE FOREST PRODUCTS COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022522965
+BARGE FOREST PRODUCTS COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022522965	90
 Bargemon Family B.V.		NL	N1
 Barger Leasing Inc		US	N3
 ברג'ט מוטורס בע"מ	Barget Motors Ltd	IL	N1
@@ -1907,11 +1860,11 @@ BARİKAT İNTERNET GÜVENLİĞİ BİLİŞİM TİCARET ANONİM ŞİRKETİ		TR	N1
 BARIKA-TRADE Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 Barikki Oy		FI	N1
 BARIK TECHNOLOGY COMPANY L.L.C		AE	N1
-Baril Coatings Usa		US	M3	OSHA: 2 final violations, penalty $4,650, inspection 346376437 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346376437
+Baril Coatings Usa		US	M3	OSHA: 2 final violations, penalty $4,650, inspection 346376437 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346376437	85
 Baril Engine Rebuilding, Inc		US	N3
 Baril Inc		US	N3
-Barilla America, Inc		US	M3	OSHA: 1 final violation, penalty $7,770, inspection 346725930 (2023); OSHA: 1 final violation, penalty $8,372, inspection 348019837 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348019837|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346725930
-Barilla America, NY Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039193440
+Barilla America, Inc		US	M3	OSHA: 1 final violation, penalty $7,770, inspection 346725930 (2023); OSHA: 1 final violation, penalty $8,372, inspection 348019837 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348019837|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346725930	90
+Barilla America, NY Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039193440	90
 Barilla Canada Inc		CA	N5
 Barilla Canada, Inc. and Catelli Montreal, Inc		CA	N5
 BARILLA FRANCE		FR	N5
@@ -1973,7 +1926,7 @@ BARIŞTIRAN BAHARAT VE KİMYEVİ MADDELER TİCARET ANONİM ŞİRKETİ		TR	N1
 BAR ITALIA S.R.L.		IT	N1
 BARITIM VEST S.R.L.		RO	N1
 B.A.R.I. TRASPORTI S.R.L.		IT	N1
-BARIUM & CHEMICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000384931
+BARIUM & CHEMICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000384931	90
 BÁRIUM Gépipari, Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	BARIUM Gepipari, Kereskedelmi es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
 BARIUM MINERALS INC.		BE	N1
 BARIWVER S.L.		ES	N1
@@ -2005,7 +1958,7 @@ BARKENE AUTOMATISME		FR	N5
 BARKENS HARD CHROME INC		US	N3
 Bark Enterprise GmbH		DE	N1
 BARKER CARE LIMITED		GB	N5
-BARKER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007730465
+BARKER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007730465	90
 BARKER COMPANY		US	N3
 Barker Contracting, Inc		US	N3
 BARKER FAMILY FARMS LLC		US	N3
@@ -2015,14 +1968,14 @@ Barker Motor Company		US	N3
 BARKER ROAD, LDA		PT	N1
 BARKER ROSS STAFFING SOLUTIONS LTD		GB	N5
 BARKERS ENGINEERING LIMITED		GB	N5
-BARKER'S FARM DAIRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012685718
+BARKER'S FARM DAIRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012685718	90
 BARKER'S JUNK COMPANY INC		US	N3
 BARKER STEEL COMPANY, INC		US	N3
 BARKER STEEL, LLC		US	N3
 BARKER & STONEHOUSE LIMITED		GB	N5
 BARKER & TAYLOR (AUSTRALIA) PTY. LIMITED		AU	N5
 BARKEVIKEN AS		NO	N1
-BARKEY BEAVER MULCH AND MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033142114
+BARKEY BEAVER MULCH AND MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033142114	90
 Barkholt Øko P/S		DK	N1
 BARKIN DEMİR SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 BARKING & DAGENHAM TRADING PARTNERSHIP LTD		GB	N5
@@ -2034,12 +1987,12 @@ BARKISLAND ECONOMICS LIMITED		GB	N5
 BarkKomeri Oy		FI	N1
 Barkley Ag Enterprises, LLC		US	N3
 Barkley Andross Corp		US	N3
-BARKLEY ASPHALT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046104498
+BARKLEY ASPHALT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046104498	90
 Barkley Construction, LLC		US	N3
 Barkley Landscapes Inc		US	N3
 Barkley Limited		VC	N1
 BARKLEY PROJECT GROUP LIMITED		CA	N5
-Barkley Seed Inc		US	M3	OSHA: 1 final violation, penalty $165, inspection 348559261 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348559261
+Barkley Seed Inc		US	M3	OSHA: 1 final violation, penalty $165, inspection 348559261 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348559261	90
 BARKLY RARE EARTHS LIMITED		AU	N5
 Barkman Concrete Ltd		CA	N5
 Barkman Honey		US	N3
@@ -2048,7 +2001,7 @@ Barko Hydraulics, LLC		US	N3
 Barko, s.r.o.		CZ	N1
 BARK SANDWICH PTY LTD		AU	N5
 BARKSDALE CONTRACTING & SUPPLY INC		US	N3
-BARKSDALE OIL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001894184
+BARKSDALE OIL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001894184	90
 BARKSDALE RESOURCES CORP.		CA	N5
 BARKVEIEN 4A AS		NO	N1
 BARKVEIEN HANDEL AS		NO	N1
@@ -2075,7 +2028,7 @@ BARLEY HILL NO.2 PLC		GB	N5
 BARLEYLANDS GLASSWORKS LTD.		GB	N5
 BARLEY (NO.1) LIMITED PARTNERSHIP		GB	N5
 Barleystone Ltd		IE	N1
-Barley Trucking & Excavating, Inc		US	M3	OSHA: 2 final violations, inspection 348457136 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348457136
+Barley Trucking & Excavating, Inc		US	M3	OSHA: 2 final violations, inspection 348457136 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348457136	90
 BARLINEK INWESTYCJE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BARLINEK INWESTYCJE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BARLINEK INWESTYCJE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BARLINEK INWESTYCJE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BARLINEK ROMÂNIA SA		RO	N1
@@ -2100,7 +2053,7 @@ Barlow Concrete Construction, Inc		US	N3
 BARLOWE LLP		GB	N5
 BARLOW MOTORS LIMITED		GB	N5
 BARLOWORLD EQUIPMENT UK LIMITED		GB	N5
-BARLOWORLD HANDLING LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002520040
+BARLOWORLD HANDLING LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002520040	90
 BARLOWORLD HOLDINGS LIMITED		GB	N5
 Barloworld Limited		ZA	N1
 BARLOWORLD MONGOLIA LIMITED		GB	N5
@@ -2108,7 +2061,7 @@ Barloworld South Africa (Pty) Ltd		ZA	N1
 BARLOWORLD UK LIMITED		GB	N5
 BARLOWS (U.K.) LIMITED		GB	N5
 BARLOWS USED PARTS INCORPORATED		US	N3
-BARLYN INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070096264
+BARLYN INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070096264	90
 BarMar B.V.		NL	N1
 BARMAR INC		US	N3
 BARMAR SIETE SL		ES	N1
@@ -2145,7 +2098,7 @@ Barnabas Behavioral Health		US	N3
 Barnabas Health Medical Group		US	N3
 BARNA BAU Építőipari Korlátolt Felelősségű Társaság		HU	N1
 BARNABY BAKER LTD		GB	N5
-BARNACLES / MAINSTAYS RESTAURANT-BARNACLE PHIL'S INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053682902
+BARNACLES / MAINSTAYS RESTAURANT-BARNACLE PHIL'S INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053682902	90
 Barna Design Kft.		HU	N1
 BARNA FOODS LLP		IN	N1
 Bärnagårdens Lantbruk AB		SE	N1
@@ -2177,7 +2130,7 @@ Barnbeers B.V.		NL	N1
 BARNCO PTY LTD		AU	N5
 BARNE ACCESSORIES LIMITED		IE	N1
 BARNEGAT AS		NO	N1
-BARNEGAT LIGHT YACHT BASIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009722167
+BARNEGAT LIGHT YACHT BASIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009722167	90
 BARNELA TUFF GLASS PRIVATE LIMITED		IN	N1
 BARNEM TECNOLOGIE PLASTICHE S.R.L.		IT	N1
 BARNEO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BARNEO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2191,11 +2144,11 @@ Barnes Buildings & management group, inc		US	N3
 Barnes Bullets - Mona, LLC		US	N3
 Barnes & Cone Inc		US	N3
 Barnes Drug Stores of Valdosta, Inc		US	N3
-BARNES FARMING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051007227
+BARNES FARMING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051007227	90
 Barnes Garage Co		CA	N5
 Barnes Greenhouses Inc		US	N3
 BARNES GROUP CANADA CORP.		CA	N5
-Barnes Group Inc		US	M3	OSHA: 1 final violation, penalty $2,400, inspection 347914665 (2025); OSHA: 10 final violations, penalty $13,550, inspection 347123895 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347914665|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347123895
+Barnes Group Inc		US	M3	OSHA: 1 final violation, penalty $2,400, inspection 347914665 (2025); OSHA: 10 final violations, penalty $13,550, inspection 347123895 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347914665|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347123895	90
 Barnes Group Inc		US	N3
 Barnes Group Inc		US	N3
 Barnes Group Inc		US	N3
@@ -2209,8 +2162,8 @@ Barnes Harley-Davidson South Edmonton		CA	N5
 Barnes Harley-Davidson Victoria		CA	N5
 BARNESH TEA PROCESSOR PRIVATE LIMITED		IN	N1
 Barnes, Inc		US	N3
-BARNES INTERNATIONAL INC		US	M3	OSHA: 11 final violations, penalty $69,998, inspection 348173212 (2025); OSHA: 6 final violations, penalty $20,000, inspection 347408783 (2024); OSHA: 9 final violations, penalty $14,522, inspection 347406324 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348173212|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347408783|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347406324
-BARNES INVESTMENTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071946996
+BARNES INTERNATIONAL INC		US	M3	OSHA: 11 final violations, penalty $69,998, inspection 348173212 (2025); OSHA: 6 final violations, penalty $20,000, inspection 347408783 (2024); OSHA: 9 final violations, penalty $14,522, inspection 347406324 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348173212|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347408783|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347406324	90
+BARNES INVESTMENTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071946996	90
 Barnes-Jewish Hospital		US	N3
 Barnes-Jewish St. Peters Hospital		US	N3
 BARNES RECYCLING, INC		US	N3
@@ -2223,20 +2176,20 @@ BARNET FINANCIAL LIMITED		GB	N5
 BARNET HOMES LIMITED		GB	N5
 BARNET LIGHTING SERVICES LIMITED		GB	N5
 BARNET PRODUCTS LLC		US	N3
-BARNETT AIR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071468205
+BARNETT AIR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071468205	90
 BARNETT COMPANIES, INC		US	N3
 Barnett Contracting, Inc		US	N3
 Barnett Longview Autos		US	N3
 Barnett Medical Services Inc		US	N3
-Barnett Millworks, Inc		US	M3	OSHA: 5 final violations, penalty $6,171, inspection 347374423 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347374423
-BARNETT PAVING & SEALING, LLC		US	M3	Wage and Hour: back wages $5,188; 5 violations, case 1971699 (2022)	https://dataportal.dol.gov/
+Barnett Millworks, Inc		US	M3	OSHA: 5 final violations, penalty $6,171, inspection 347374423 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347374423	90
+BARNETT PAVING & SEALING, LLC		US	M3	Wage and Hour: back wages $5,188; 5 violations, case 1971699 (2022)	https://dataportal.dol.gov/	90
 Barnett Signs Inc		US	N3
 Barnett Southern Corporation		US	N3
 Barnett Steel Erection Inc		US	N3
 Barnett Steel Fabrication, LLC		US	N3
 BARNETT SUPPLIER PRIVATE LIMITED		IN	N1
-Barnett Tool & Engineering		US	M3	OSHA: 2 final violations, penalty $525, inspection 346522584 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346522584
-BARNETT TRANSPORTATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065596135
+Barnett Tool & Engineering		US	M3	OSHA: 2 final violations, penalty $525, inspection 346522584 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346522584	85
+BARNETT TRANSPORTATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110065596135	90
 BARNETT WADDINGHAM ACTUARIES AND CONSULTANTS LIMITED		GB	N5
 BARNETT WADDINGHAM LLP		GB	N5
 Barney & Co. California, LLC		US	N3
@@ -2244,26 +2197,26 @@ Barney Davis, LLC		US	N3
 Barney & Dickenson Inc		US	N3
 Barney Hobson B.V.		NL	N1
 Barney Hospitality		US	N3
-BARNEY'S DOCK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070210776
+BARNEY'S DOCK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070210776	90
 Barney's Pumps, Inc		US	N3
-BARNEYS SERVICE CENTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029596024
+BARNEYS SERVICE CENTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029596024	90
 Barney Trucking		US	N3
 BARNFIN		BE	N1
 Barngrover & Son Glass Co Inc		US	N3
 BARNHAM DENTAL PRACTICE LIMITED		GB	N5
 Barnhardt Manufacturing Company		US	N3
-Barnhart Crane and Rigging LLC		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348169095 (2025); OSHA: 1 final violation, penalty $700, inspection 347444044 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008132822|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348169095|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347444044
+Barnhart Crane and Rigging LLC		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348169095 (2025); OSHA: 1 final violation, penalty $700, inspection 347444044 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008132822|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348169095|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347444044	85
 Barnhart Energy Co., LLC		US	N3
 Barnhart Northeast Inc		US	N3
 Barnhart Plant Services LLC		US	N3
-Barnhart-Reese Construction, Inc		US	M3	OSHA: 1 final violation, penalty $3,328, inspection 345950596 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345950596
+Barnhart-Reese Construction, Inc		US	M3	OSHA: 1 final violation, penalty $3,328, inspection 345950596 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345950596	90
 Barnhead B.V.		NL	N1
 Barnhill Contracting Company		US	N3
 BARNIGAD KRR POWER PRIVATE LIMITED		IN	N1
 BARNINI S.R.L.		IT	N1
 BARNIZADOS INDUSTRIALES SA		ES	N1
 Barn Light Electric		US	N3
-Barnmaster Supply LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070095325
+Barnmaster Supply LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070095325	90
 BARN - NETT AS		NO	N1
 BAR NOE SL		ES	N1
 BAR NONE DESIGNS INC.		CA	N5
@@ -2279,7 +2232,7 @@ BARNSLEY FOOTBALL CLUB LIMITED		GB	N5
 BARNSLEY HEALTHCARE FEDERATION CIC		GB	N5
 BARNSLEY NORSE LIMITED		GB	N5
 BARNSLEY PREMIER LEISURE		GB	N5
-BARNSTABLE MARINE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043919338
+BARNSTABLE MARINE SERVICE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043919338	90
 BARNSTON ISLAND HERB CORPORATION		CA	N5
 Barnstormers Inc		US	N3
 Barn Storm Media AB		SE	N1
@@ -2287,7 +2240,7 @@ BARNSWELL TIMBER LIMITED		GB	N5
 BARNT GREEN PHARMACY LIMITED		GB	N5
 BAR-NUL Fuvarozó és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 Barnum and Celillo Electric Inc		US	N3
-Barnum Inc		US	M3	OSHA: 2 final violations, penalty $5,860, inspection 347641227 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347641227
+Barnum Inc		US	M3	OSHA: 2 final violations, penalty $5,860, inspection 347641227 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347641227	90
 Barnum Mechanical Inc		US	N3
 Barnwell House of Tires		US	N3
 Barnwell of CT		US	N3
@@ -2296,7 +2249,7 @@ BARNYARDS FARM LIMITED		GB	N5
 BAROAN RIOJA SOCIEDAD LIMITADA		ES	N1
 B.A. Robinson Co. Ltd		CA	N5
 BAROCCO COFFEE CO. LTD.		CA	N5
-Baroco Corporation		US	M3	Wage and Hour: back wages $239; 4 violations, case 1987879 (2023)	https://dataportal.dol.gov/
+Baroco Corporation		US	M3	Wage and Hour: back wages $239; 4 violations, case 1987879 (2023)	https://dataportal.dol.gov/	90
 Baroco Electric Construction Co		US	N3
 BARO CORP.		VC	N1
 BARODA FREIGHT CARRIER		IN	N1
@@ -2359,7 +2312,7 @@ BARONI MARMI - S.R.L.		IT	N1
 Baron Industrial Projects		CA	N5
 BARON INSULATION PTY LTD		AU	N5
 Baron International Trading EOOD		BG	N1
-BARONI RECYCLING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019758127
+BARONI RECYCLING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019758127	90
 Baron NDT, LLC		US	N3
 Baron Oilfield Supply		CA	N5
 Baron Oilfield Supply, Paragon Oilfield Supply LP		CA	N5
@@ -2376,7 +2329,7 @@ BARON SHIPPING & LOGISTICS		IN	N1
 BARON SPICES PRIVATE LIMITED		IN	N1
 BARONS PUB COMPANY LTD		GB	N5
 BARONSVIEW LIMITED		GB	N5
-Baron Technology Inc		US	M3	OSHA: 2 final violations, penalty $3,227, inspection 347893943 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347893943
+Baron Technology Inc		US	M3	OSHA: 2 final violations, penalty $3,227, inspection 347893943 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347893943	90
 Baron USA, LLC		US	N3
 Baron Weather, Inc		US	N3
 BAROOAHS BEVERAGES PRIVATE LIMITED		IN	N1
@@ -2413,7 +2366,7 @@ BARPETA HOWLY AGRO INDUSTRIES		IN	N1
 BARPHONE ΨΗΦΙΑΚΗ ΑΝΩΝΥΜΟΣ ΕΜΠΟΡΙΚΗ KAI BIOMHXANIKH ΕΤΑΙΡΕΙΑ ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ ΚΑΙ ΣΥΣΤΗΜΑΤΩΝ ΤΗΛΕΠΙΚΟΙΝΩΝΙΑΣ	BARPHONE SA	GR	N1
 BARPHONE ΨΗΦΙΑΚΗ ΑΝΩΝΥΜΟΣ ΕΜΠΟΡΙΚΗ KAI BIOMHXANIKH ΕΤΑΙΡΕΙΑ ΗΛΕΚΤΡΟΝΙΚΟΥ ΕΞΟΠΛΙΣΜΟΥ ΚΑΙ ΣΥΣΤΗΜΑΤΩΝ ΤΗΛΕΠΙΚΟΙΝΩΝΙΑΣ	BARPHONE SA	GR	N1
 BAR PIZZERIA LA LUNA DI TORSELLINI ANTONELLA & C. - SOCIETA' IN ACCOMANDITA SEMPLICE		IT	N1
-BAR PROCESSING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070295778
+BAR PROCESSING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070295778	90
 Bár Produkció Szolgáltató Korlátolt Felelősségű Társaság.		HU	N1
 Barque AS		NO	N1
 BARQUERA ITXASO SOCIEDAD LIMITADA		ES	N1
@@ -2451,7 +2404,7 @@ BARRANQUILLA INTERNATIONAL TERMINAL COMPANY S.A.		CO	N1
 BARRAQUEIRO TRANSPORTES S.A.		PT	N1
 Barra Resources Limited		HK	N1
 BARRAS ELECTRICAS DE GALICIA SL		ES	N1
-Barrasso and Sons Inc		US	M3	OSHA: 5 final violations, penalty $7,374, inspection 346899792 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346899792
+Barrasso and Sons Inc		US	M3	OSHA: 5 final violations, penalty $7,374, inspection 346899792 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346899792	85
 BARRASS PTY LTD		AU	N5
 BARRA STEEL (VIC) PTY LTD		AU	N5
 Barraterra s.r.o.		CZ	N1
@@ -2465,7 +2418,7 @@ BAR-RAY PRODUCTS INC		US	N3
 Barraza Code Electric		US	N3
 Barraza Farm Service		US	N3
 Barr & Barr, Inc		US	N3
-Barrday Corporation		US	M3	OSHA: 2 final violations, penalty $11,188, inspection 345776330 (2022); OSHA: 2 final violations, penalty $5,594, inspection 345953814 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345953814|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345776330
+Barrday Corporation		US	M3	OSHA: 2 final violations, penalty $11,188, inspection 345776330 (2022); OSHA: 2 final violations, penalty $5,594, inspection 345953814 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345953814|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345776330	90
 BARRDS LIMITED		GB	N5
 BARRECO S.R.L.		RO	N1
 BARRE ENGRAVING CO		US	N3
@@ -2481,13 +2434,13 @@ BARREL BROKING LIMITED		GB	N5
 BARREL HOLDCO PTY LTD		AU	N5
 BARREL MEZZCO PTY LTD		AU	N5
 BARREL MIDCO PTY LTD		AU	N5
-BARREL O'FUN SNACK FOOD CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003760653
+BARREL O'FUN SNACK FOOD CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003760653	90
 Barrel Oil Corp		CA	N5
 Barrels Unlimited Inc		US	N3
 BARREME 17, S.L.		ES	N1
 Barreme B.V.		NL	N1
 BARR ENERGIES		FR	N5
-BARREN ISLAND OYSTER COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055368720
+BARREN ISLAND OYSTER COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055368720	90
 BARRENJOEY ADVISORY PTY LIMITED		AU	N5
 Barrenjoey Asia Limited		HK	N1
 BARRENJOEY CAPITAL PARTNERS GROUP HOLDINGS PTY LIMITED		AU	N5
@@ -2496,9 +2449,9 @@ BARRENJOEY CAPITAL PARTNERS PTY LIMITED		AU	N5
 BARRENJOEY MARKETS PTY LIMITED		AU	N5
 BARRENJOEY MARKETS SWAP DEALER PTY LIMITED		AU	N5
 BARRENJOEY SERVICES PTY LIMITED		AU	N5
-BARRENSHE COAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069996305
+BARRENSHE COAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069996305	90
 BARR ENVIRONMENTAL LIMITED		GB	N5
-BARRERA IMPORTS EXPORTS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071813419
+BARRERA IMPORTS EXPORTS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071813419	90
 BARRERA SOBERANIS & ASOCIADOS AGENTE DE SEGUROS SA DE CV		MX	N1
 BARRERO NOMINAS Y GESTION LABORAL SL		ES	N1
 Barret Consulting Aktiebolag		SE	N1
@@ -2508,33 +2461,33 @@ Barret FX Partnership		CA	N5
 Barreto Holding Co. LLC		US	N3
 Barreto Manufacturing, Inc		US	N3
 Barrett Animal Collection Services Ltd.		IE	N1
-BARRETT ASPHALT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016754190
+BARRETT ASPHALT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016754190	90
 Barrett Assisted Living Community INC		US	N3
 BARRETT BURSTON MALTING CO. PTY. LTD.		AU	N5
 Barrett Care Center		US	N3
-Barrett Distribution Centers		US	M3	OSHA: 1 final violation, penalty $175, inspection 345938203 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345938203
+Barrett Distribution Centers		US	M3	OSHA: 1 final violation, penalty $175, inspection 345938203 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345938203	85
 BarretteBois Inc		CA	N5
 Barrette-Chapais Ltée	BARRETTE-CHAPAIS LTEE	CA	N5
-BARRETTE FABRICATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056334872
-BARRETTE OUTDOOR LIVING, INC		US	M3	OSHA: 4 final violations, penalty $16,300, inspection 346576663 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006793443|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576663
+BARRETTE FABRICATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056334872	90
+BARRETTE OUTDOOR LIVING, INC		US	M3	OSHA: 4 final violations, penalty $16,300, inspection 346576663 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006793443|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576663	90
 Barrette Structural Inc		CA	N5
 BarretteWood Inc		CA	N5
 Barrett Farms Limited		IE	N1
-Barrett Firearms Manufacturing, Inc		US	M3	OSHA: 6 final violations, penalty $5,250, inspection 348507872 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348507872
-BARRETT FUEL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995689
+Barrett Firearms Manufacturing, Inc		US	M3	OSHA: 6 final violations, penalty $5,250, inspection 348507872 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348507872	90
+BARRETT FUEL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995689	90
 Barrett-Homes Contractors		US	N3
 Barrett Inc		US	N3
 BARRETT INDUSTRIAL LIMITED		GB	N5
-BARRETT LAKE MH AND RV LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013163263
+BARRETT LAKE MH AND RV LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013163263	90
 Barrett Machine, Inc		US	N3
-Barrett Paving Materials Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019486590
+Barrett Paving Materials Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019486590	90
 Barrett Petfood Innovations		US	N3
 BARRETT PLATING INC		US	N3
 BARRETTS FINANCIAL SOLUTIONS LIMITED		GB	N5
-BARRETTS MINERALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007654172
+BARRETTS MINERALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007654172	90
 BARRETTS OF CANTERBURY LIMITED		GB	N5
 BARRETT STEEL LIMITED		GB	N5
-BARRETT & STOKLEY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037268774
+BARRETT & STOKLEY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037268774	90
 BARRETT TECHNOLOGY LLC		US	N3
 BARRETT TRUCKING LLC		US	N3
 BARRHEAD TRAVEL SERVICE LIMITED		GB	N5
@@ -2561,20 +2514,20 @@ Barrick Staker Enterprise LLC		US	N3
 BARRI DAVIES ELECTRICAL LIMITED		GB	N5
 BARRIDIS		FR	N5
 Barrie City Centre Inc.		CA	N5
-BARRIE HOUSE COFFEE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004505312
+BARRIE HOUSE COFFEE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004505312	90
 BARRIE KNITWEAR LIMITED		GB	N5
 Barrie Lockhart Road LP		CA	N5
 Barrier Compliance Services		US	N3
-Barriere Construction Co., L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007024479
+Barriere Construction Co., L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007024479	90
 BARRIE RECREATION LTD.		CA	N5
 BARRIER GROUP PTY. LTD.		AU	N5
 BARRIER HEALTHCARE LTD		GB	N5
 BARRIER HENRIQUE, UNIPESSOAL LDA		PT	N1
-BARRIER REEF POOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043295984
+BARRIER REEF POOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043295984	90
 Barrier S.R.L.		RO	N1
 Barrier Technologies		US	N3
 BARRIERTEK INC.		CA	N5
-Barrilleaux Energy Services, LLC		US	M3	Wage and Hour: back wages $27,017; 56 violations, case 5093412 (2026)	https://dataportal.dol.gov/
+Barrilleaux Energy Services, LLC		US	M3	Wage and Hour: back wages $27,017; 56 violations, case 5093412 (2026)	https://dataportal.dol.gov/	90
 Barrilli Sociedad Anonima		AR	N1
 Barr, Inc		US	N3
 Barringer Construction		US	N3
@@ -2589,7 +2542,7 @@ Barrington Residential Inc		US	N3
 Barrington Terrace of Fort Myers		US	N3
 BARRIO CEO LLC		US	N3
 BARRIOSA3 SOCIEDAD LIMITADA		ES	N1
-Barrios Farms, Inc		US	M3	OSHA: 2 final violations, penalty $220, inspection 346919954 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346919954
+Barrios Farms, Inc		US	M3	OSHA: 2 final violations, penalty $220, inspection 346919954 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346919954	90
 Barrister's		US	N3
 BARRISTON INTERNATIONAL LIMITED		CA	N5
 BAR RISTORANTE EUROPA - SOCIETA' IN NOME COLLETTIVO DI LUCA E SALVATORE ARDOINO		IT	N1
@@ -2604,9 +2557,9 @@ BARROIDIS		FR	N5
 BARROLIVAS S.L.		ES	N1
 Barron Assisted Living		US	N3
 Barron Base Oil Corporation		CA	N5
-Barron County Cheese LLC		US	M3	OSHA: 2 final violations, penalty $7,500, inspection 346325053 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346325053
+Barron County Cheese LLC		US	M3	OSHA: 2 final violations, penalty $7,500, inspection 346325053 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346325053	90
 Barron Environmental, LP		US	N3
-Barron Fan Technology		US	M3	OSHA: 3 final violations, penalty $5,928, inspection 347649212 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347649212
+Barron Fan Technology		US	M3	OSHA: 3 final violations, penalty $5,928, inspection 347649212 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347649212	90
 Barron Heating ,AC, Electrical, and Plumbing		US	N3
 Barron Industries.com		US	N3
 Barron Lighting Group		US	N3
@@ -2616,8 +2569,8 @@ Barron Motor, Inc		US	N3
 Barron Pallets Inc		US	N3
 Barron River Marker #55, LLC		US	N3
 Barron's Concrete LLC		US	N3
-BARRON'S MARINE SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040372496
-Barrons Wholesale Tire LLC		US	M3	OSHA: 1 final violation, inspection 346158520 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346158520
+BARRON'S MARINE SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040372496	90
+Barrons Wholesale Tire LLC		US	M3	OSHA: 1 final violation, inspection 346158520 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346158520	85
 BARRON WOOD DISTRIBUTION LIMITED		GB	N5
 BARRON Y SISO INMUEBLES, S.L.		ES	N1
 BARROPEL - ARMAZENS DE COMPONENTES PARA CALÇADO LDA		PT	N1
@@ -2641,14 +2594,14 @@ Barr Plastics Inc		CA	N5
 Barr Pomeroy Limited		IE	N1
 BARR'S INDUSTRIAL LIMITED		GB	N5
 BARRS MARITIME LIMITED		GB	N5
-Barr Street Corporation		US	M3	OSHA: 2 final violations, inspection 346133606 (2022); Wage and Hour: back wages $4,939; 20 violations, case 1989455 (2024)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346133606
+Barr Street Corporation		US	M3	OSHA: 2 final violations, inspection 346133606 (2022); Wage and Hour: back wages $4,939; 20 violations, case 1989455 (2024)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346133606	85
 Barr Tech LLC		US	N3
 BARRUEL ET GIRAUD		FR	N5
 BARRUFET LIMITED		IE	N1
 BARRUFET SEAFOOD S.L.		ES	N1
 Barrus AG		CH	N1
 Barrus B.V.		NL	N1
-BARRUS CONSTRUCTION COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007115362
+BARRUS CONSTRUCTION COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007115362	90
 Barry and Kathy Routledge Farms Ltd		CA	N5
 BARRY ASSET FINANCIAL GROUP PTY LTD		AU	N5
 Barry Atsma B.V.		NL	N1
@@ -2701,11 +2654,11 @@ BARRY CALLEBAUT SOUTH AFRICA		ZA	N1
 BARRY CALLEBAUT (UK) LIMITED		GB	N5
 Barry Callebaut (UK) Ltd		CA	N5
 Barry Callebaut USA Holding Inc		CA	N5
-Barry Callebaut USA LLC		US	M7	OSHA: 1 final violation, penalty $5,000, inspection 348805722 (2026); OSHA: 2 final violations, penalty $12,413, inspection 349102475 (2026); OSHA: 3 final violations, penalty $12,000, inspection 348263377 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349102475|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348805722|https://echo.epa.gov/detailed-facility-report?fid=110024760150
-BARRY CALLEBAUT USANA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066221494
+Barry Callebaut USA LLC		US	M7	OSHA: 1 final violation, penalty $5,000, inspection 348805722 (2026); OSHA: 2 final violations, penalty $12,413, inspection 349102475 (2026); OSHA: 3 final violations, penalty $12,000, inspection 348263377 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349102475|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348805722|https://echo.epa.gov/detailed-facility-report?fid=110024760150	90
+BARRY CALLEBAUT USANA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066221494	90
 Barry Callebaut USA Service Company Inc		CA	N5
 Barry Company		US	N3
-Barry Concrete, Inc		US	M3	OSHA: 2 final violations, penalty $4,351, inspection 346380645 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064786156|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346380645
+Barry Concrete, Inc		US	M3	OSHA: 2 final violations, penalty $4,351, inspection 346380645 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064786156|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346380645	90
 Barry Cullen Chevrolet Cadillac Ltd		CA	N5
 Barry Electric Cooperative		US	N3
 BARRY ELECTRONICS LIMITED		IE	N1
@@ -2723,7 +2676,7 @@ Barry Roofing, Inc		US	N3
 BARRY'S FAMILY FARM LIMITED		IE	N1
 Barry Staines Linoleum Oy		FI	N1
 Barry's Tea Unlimited Company		IE	N1
-barry steel fabrication		US	M3	OSHA: 3 final violations, penalty $2,800, inspection 347291882 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347291882
+barry steel fabrication		US	M3	OSHA: 3 final violations, penalty $2,800, inspection 347291882 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347291882	85
 Barry Wehmiller		US	N3
 Barry-Wehmiller Group, Inc		US	N3
 BARRY-WEHMILLER INTERNATIONAL PRIVATE LIMITED		IN	N1
@@ -2742,16 +2695,16 @@ Barsebäcksföretagen AB	Barsebacksforetagen AB	SE	N1
 BARSEL GROUP PTY LTD		AU	N5
 Bar Selona B.V.		NL	N1
 BARSE TEKSTİL SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
-Bar-S Foods Co		US	M3	OSHA: 1 final violation, penalty $2,700, inspection 346243736 (2022); OSHA: 5 final violations, penalty $9,600, inspection 346218977 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032826066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346243736|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346218977
+Bar-S Foods Co		US	M3	OSHA: 1 final violation, penalty $2,700, inspection 346243736 (2022); OSHA: 5 final violations, penalty $9,600, inspection 346218977 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032826066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346243736|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346218977	90
 BAR-SGR, LLC		US	N3
 Barsh Company		US	N3
 "BARSKA PLOVIDBA" A.D. BAR		ME	N1
 Barsmart OÜ	Barsmart OU	EE	N1
 BARSON IMAGE SL		ES	N1
 BARSOS-MC d.o.o.		SI	N1
-Barsotti Juice Company		US	M3	OSHA: 14 final violations, penalty $28,180, inspection 348376377 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348376377
+Barsotti Juice Company		US	M3	OSHA: 14 final violations, penalty $28,180, inspection 348376377 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348376377	90
 BARS Production i Gråbo AB	BARS Production i Grabo AB	SE	N1
-BARS PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055526934
+BARS PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055526934	90
 Bårstad Lantbruks Aktiebolag	Barstad Lantbruks Aktiebolag	SE	N1
 BARSTAD & STRAND AS		NO	N1
 BARSTOCK - PRODUTOS ALIMENTARES LDA		PT	N1
@@ -2872,12 +2825,12 @@ Bartlein Barrels, Inc		US	N3
 BARTLE MANAGEMENT		FR	N5
 BARTLEN MANAGEMENT LIMITED		BZ	N1
 Bartlett Brainard Eacott		US	N3
-Bartlett Cocke General Contractors		US	M3	OSHA: 1 final violation, penalty $5,675, inspection 348197351 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197351
+Bartlett Cocke General Contractors		US	M3	OSHA: 1 final violation, penalty $5,675, inspection 348197351 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197351	85
 Bartlett Consolidated DE, LLC		US	N3
 Bartlett Cooperative Association		US	N3
 Bartlett Electric Cooperative, Inc		US	N3
-BARTLETT ENTERPRISE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006790124
-BARTLETT GRAIN		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031531849
+BARTLETT ENTERPRISE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006790124	90
+BARTLETT GRAIN		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031531849	90
 BARTLETT HILL LTD.		BS	N1
 Bartlett Homes & Roofing LLC		US	N3
 BARTLETT MILLING COMPANY		US	N3
@@ -2886,14 +2839,14 @@ Bartlett Reserve		US	N3
 Bartlett & Sons Remodeling LLC		US	N3
 BARTLETTS TRANSPORT & WAREHOUSE LTD		GB	N5
 BARTLETT TANK LINERS PTY LTD		AU	N5
-Bartlett Tree Experts		US	M3	OSHA: 1 final violation, penalty $4,965, inspection 348105115 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348105115
+Bartlett Tree Experts		US	M3	OSHA: 1 final violation, penalty $4,965, inspection 348105115 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348105115	90
 Bartlett Utilities Incorporated		US	N3
-BARTLEY CRUCIBLE & REFRACTORIES INC		US	M3	OSHA: 8 final violations, penalty $9,789, inspection 348600651 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348600651|https://echo.epa.gov/detailed-facility-report?fid=110009835081
+BARTLEY CRUCIBLE & REFRACTORIES INC		US	M3	OSHA: 8 final violations, penalty $9,789, inspection 348600651 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348600651|https://echo.epa.gov/detailed-facility-report?fid=110009835081	90
 Bartley Modular Group		US	N3
 BARTLEY OPERATOR		US	N3
 Bartley Trailers		US	N3
 bartl ventures GmbH		DE	N1
-BART MACHINE SHOP CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070102672
+BART MACHINE SHOP CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070102672	90
 Bartmann Maschinenbau GmbH		DE	N1
 Bartman van Ingen B.V.		NL	N1
 BART M. J. PEETERS BV		BE	N1
@@ -2922,24 +2875,24 @@ BARTOLUCCI S.R.L.		IT	N1
 Bartoň a Partner Group a.s.	Barton a Partner Group a.s.	CZ	N1
 BARTON BUSES LIMITED		GB	N5
 Barton & Co. GmbH		DE	N1
-BARTON COMMERCIAL PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053878489
+BARTON COMMERCIAL PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053878489	90
 Barton Cotton, LLC		US	N3
 بارتون انجينيرنج م م ح	BARTON ENGINEERING FZE	AE	N1
 BARTON FABRICATIONS LIMITED		GB	N5
 BARTON FARMS LIMITED(THE)		GB	N5
 BARTON FIRTOP ENGINEERING CO LIMITED		GB	N5
 Barton Healthcare		US	N3
-BARTON HILLS-LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013130520
+BARTON HILLS-LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013130520	90
 BARTON LILY		GB	N5
 BARTON LODGE LTD		GB	N5
-Barton Malow Builders, LLC		US	M3	OSHA: 1 final violation, inspection 347856981 (2024); OSHA: 1 final violation, inspection 348827130 (2026); OSHA: 4 final violations, inspection 347329245 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348827130|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347856981|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347329245
+Barton Malow Builders, LLC		US	M3	OSHA: 1 final violation, inspection 347856981 (2024); OSHA: 1 final violation, inspection 348827130 (2026); OSHA: 4 final violations, inspection 347329245 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348827130|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347856981|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347329245	90
 BARTON MALOW CANADA LTD.		CA	N5
-Barton Malow Company		US	M3	OSHA: 1 final violation, inspection 347611832 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347611832
+Barton Malow Company		US	M3	OSHA: 1 final violation, inspection 347611832 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347611832	90
 Barton Malow Holdings LLC		US	N3
 BARTON MARKETING CORPORATION		BS	N1
-BARTON MATERIALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071845476
-BARTON NELSON, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001455871
-BARTON PARK MHC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060148237
+BARTON MATERIALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071845476	90
+BARTON NELSON, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001455871	90
+BARTON PARK MHC LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110060148237	90
 BARTON PERREIRA LLC		CA	N5
 BARTON PETROLEUM (HOLDINGS) LIMITED		GB	N5
 BARTON PETROLEUM LIMITED		GB	N5
@@ -2948,7 +2901,7 @@ BARTON PRINTING INC		US	N3
 Barton Ranch		US	N3
 Barton Senior Residences of Chicago		US	N3
 Barton Senior Residences of Zion		US	N3
-Barton Solvents, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000415569|https://echo.epa.gov/detailed-facility-report?fid=110070540345
+Barton Solvents, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000415569|https://echo.epa.gov/detailed-facility-report?fid=110070540345	90
 Barton Staffing Solutions, Inc		US	N3
 Barton Supply		US	N3
 BARTONSVILLE ENERGY FACILITY		US	N3
@@ -2962,7 +2915,7 @@ BARTOŠEK s. r. o.	BARTOSEK s. r. o.	SK	N1
 Bartos Ft Worth		US	N3
 Bartosini s.r.o.		CZ	N1
 Bartos Ventures s.r.o.		CZ	N1
-BARTOW CITRUS PRODUCTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000588891
+BARTOW CITRUS PRODUCTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000588891	90
 Bartow Paving Company, Inc		US	N3
 Bartow Regional Medical Center (0101)		US	N3
 B-Art Oy		FI	N1
@@ -2982,7 +2935,7 @@ BartSand B.V.		NL	N1
 Bartsch Elektrotechnik GmbH.		DE	N1
 Bartscher GmbH		DE	N1
 Bart Schot B.V.		NL	N1
-Barts Electric Company Inc		US	M3	Wage and Hour: back wages $13,895; 4 violations, case 1988504 (2023)	https://dataportal.dol.gov/
+Barts Electric Company Inc		US	M3	Wage and Hour: back wages $13,895; 4 violations, case 1988504 (2023)	https://dataportal.dol.gov/	90
 Bart's Handelsonderneming B.V.		NL	N1
 Bart Smulders Produkties B.V.		NL	N1
 Barts Nieuwland B.V.		NL	N1
@@ -3175,7 +3128,7 @@ Basecamp B.V.		NL	N1
 BASECAMP - DESIGN & GESTÃO, LDA		PT	N1
 Basecamp Inc. AB		SE	N1
 BASECAMP RESORTS REVELSTOKE LTD.		CA	N5
-BASECAMP RV LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051159893
+BASECAMP RV LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051159893	90
 BASECAMP STRYN AS		NO	N1
 Base Carbon Inc.		CA	N5
 BASEC GROUP LIMITED		GB	N5
@@ -3210,7 +3163,7 @@ basekat naded trading company		SA	N1
 BASELECTRON S.R.L.		IT	N1
 BASELEG GmbH		AT	N1
 Baseline Contracting, Inc		US	N3
-BASELINE FITNESS		US	M3	OSHA: 5 final violations, penalty $750, inspection 346212467 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346212467
+BASELINE FITNESS		US	M3	OSHA: 5 final violations, penalty $750, inspection 346212467 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346212467	90
 Baseline Inc		US	N3
 BASELINE INDUSTRIAL OWNER, LLC		US	N3
 Base Line Terminal East Limited Partnership		CA	N5
@@ -3288,7 +3241,7 @@ BASF Agricultural Solutions Mexico S.A. de C.V.		MX	N1
 BASF Agricultural Solutions Operations India Private Limited		IN	N1
 BASF Agricultural Solutions Schwarzheide GmbH		DE	N1
 บริษัท บีเอเอสเอฟ อกริคัลเจอรัล โซลูชั่นส์ (ประเทศไทย) จำกัด	BASF AGRICULTURAL SOLUTIONS (THAILAND) Co., Ltd.	TH	N1
-BASF AGRICULTURAL SOLUTIONS US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070007514
+BASF AGRICULTURAL SOLUTIONS US LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070007514	90
 BASF AGRICULTURAL SPECIALITIES LIMITED		GB	N5
 BASF Agricultural Specialties Ltd.		CA	N5
 BASF AGRI PRODUCTION SAS		FR	N5
@@ -3306,7 +3259,7 @@ BASF Battery Materials Finland Oy		FI	N1
 巴斯夫电池材料（上海）有限公司	BASF Battery Materials (Shanghai) Co., Ltd.	CN	N1
 BASF BEAUTY CARE SOLUTIONS FRANCE SAS		FR	N5
 BASF Canada Inc		CA	N5
-BASF CATALYSTS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016680448|https://echo.epa.gov/detailed-facility-report?fid=110000462801
+BASF CATALYSTS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016680448|https://echo.epa.gov/detailed-facility-report?fid=110000462801	90
 BASF CATALYSTS SOUTH AFRICA		ZA	N1
 บริษัท บีเอเอสเอฟ เคมแคท (ประเทศไทย) จำกัด	BASF Chemcat (Thailand) Co., Ltd.	TH	N1
 BASF CHEMICALS COMPANY LTD.		CN	N1
@@ -3320,7 +3273,7 @@ BASF COATINGS COLOMBIA S.A.S		CO	N1
 BASF COATINGS FRANCE SAS		FR	N5
 BASF Coatings Inc		CA	N5
 BASFコーティングスジャパン合同会社	BASF Coatings Japan LLC	JP	N1
-BASF COATINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069459259
+BASF COATINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069459259	90
 BASF COATINGS MEXICANA S.A de C.V.		MX	N1
 BASF COATINGS PTY LTD		AU	N5
 BASF COATINGS services		BE	N1
@@ -3332,7 +3285,7 @@ BASF Coatings Services s.r.o.		SK	N1
 BASF COATINGS UK LIMITED		GB	N5
 CÔNG TY TNHH BASF COATINGS VIỆT NAM	BASF COATINGS VIETNAM COMPANY LIMITED	VN	N1
 كولورز آند إيفيكت م م ح	BASF COLORS AND EFFECTS FZE	AE	N1
-BASF COLORS AND EFFECTS USA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041998005
+BASF COLORS AND EFFECTS USA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041998005	90
 BASF COLORS & EFFECTS KIMYEVI MADDELER LTD. SIRKET		TR	N1
 컬러스앤이펙츠코리아(주)	BASF COLORS & EFFECTS KOREA LTD.	KR	N1
 BASF COLORS & EFFECTS SINGAPORE PTE. LTD.		SG	N1
@@ -3343,7 +3296,7 @@ BASF Construction Chemicals Europe AG		CH	N1
 BASF CONSTRUCTION CHEMICALS LLC		US	N3
 BASF Construction Chemicals South Africa (Pty.) Ltd		ZA	N1
 BASF Construction Chemicals UAE (L.L.C)		AE	N1
-BASF Corporation		US	M3	OSHA: 1 final violation, penalty $10,938, inspection 346545734 (2023); OSHA: 1 final violation, penalty $2,000, inspection 347193609 (2024); OSHA: 1 final violation, penalty $8,040, inspection 348359449 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494019|https://echo.epa.gov/detailed-facility-report?fid=110000360378|https://echo.epa.gov/detailed-facility-report?fid=110000329056
+BASF Corporation		US	M3	OSHA: 1 final violation, penalty $10,938, inspection 346545734 (2023); OSHA: 1 final violation, penalty $2,000, inspection 347193609 (2024); OSHA: 1 final violation, penalty $8,040, inspection 348359449 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494019|https://echo.epa.gov/detailed-facility-report?fid=110000360378|https://echo.epa.gov/detailed-facility-report?fid=110000329056	90
 BASF CROP PROTECTION (JIANGSU) CO. LTD		CN	N1
 BASF de Costa Rica Sociedad Anonima		CR	N1
 BASF DE GUATEMALA SOCIEDAD ANONIMA		GT	N1
@@ -3389,7 +3342,7 @@ BASF Metals Sweden AB		SE	N1
 BASF Mexicana S.A. de C.V.		MX	N1
 بي ايه اس اف الشرق الاوسط للكيماويات ذ.م.م	BASF MIDDLE EAST CHEMICALS L.L.C.	AE	N1
 BASF MIDDLE EAST L.L.C		AE	N1
-BASF MOBILE EMISSIONS CATALYSTS LLC		US	M3	OSHA: 2 final violations, penalty $22,109, inspection 347735920 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347735920
+BASF MOBILE EMISSIONS CATALYSTS LLC		US	M3	OSHA: 2 final violations, penalty $22,109, inspection 347735920 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347735920	90
 BASF NEW ZEALAND LIMITED		NZ	N1
 Basford Brands Pty Ltd		AU	N5
 BASFOUR 3773 (PTY) LTD		ZA	N1
@@ -3429,7 +3382,7 @@ BASF TAIWAN LTD.		TW	N1
 บริษัท บีเอเอสเอฟ (ไทย) จำกัด	BASF (Thai) Limited	TH	N1
 BASF TODA AMERICA LLC		US	N3
 ＢＡＳＦ戸田バッテリーマテリアルズ合同会社	BASF TODA Battery Materials LLC	JP	N1
-BASF TOTALENERGIES PETROCHEMICALS LLC		US	M3	OSHA: 1 final violation, penalty $13,711, inspection 346962533 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006134691|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346962533
+BASF TOTALENERGIES PETROCHEMICALS LLC		US	M3	OSHA: 1 final violation, penalty $13,711, inspection 346962533 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006134691|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346962533	90
 BASF Treuhand GmbH & Co. KG		DE	N1
 BASF Türk Kimya Sanayi ve Ticaret Limited Şirketi	BASF Turk Kimya Sanayi ve Ticaret Limited Sirketi	TR	N1
 BASF UAB		LT	N1
@@ -3455,9 +3408,9 @@ Bashiba ApS		DK	N1
 BashirBoyz LLC		US	N3
 BASHIR CARPET		IN	N1
 Bashir Group B.V.		NL	N1
-BASHISTA CONSTRUCTION CORPORATION		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467857
+BASHISTA CONSTRUCTION CORPORATION		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467857	90
 Bashivo OÜ	Bashivo OU	EE	N1
-Bashlin Industries Inc		US	M3	OSHA: 1 final violation, penalty $5,578, inspection 346673924 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346673924
+Bashlin Industries Inc		US	M3	OSHA: 1 final violation, penalty $5,578, inspection 346673924 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346673924	90
 Bashview Limited		IE	N1
 Báshylur ehf.	Bashylur ehf.	IS	N1
 BASIA AS		NO	N1
@@ -3479,17 +3432,17 @@ BASIC & COMPANY LIMITED		HK	N1
 BASIC COMPONENTS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BASIC COMPONENTS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BASIC COMPONENTS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BASIC COMPONENTS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Basic Construction Co		US	N3
-Basic Convenience Foods, Inc		US	M3	OSHA: 2 final violations, penalty $2,500, inspection 345744122 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345744122
+Basic Convenience Foods, Inc		US	M3	OSHA: 2 final violations, penalty $2,500, inspection 345744122 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345744122	85
 BASIC & CO. SRL		IT	N1
-Basic Crating & Packaging, Inc		US	M3	OSHA: 4 final violations, penalty $13,000, inspection 348895608 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348895608
+Basic Crating & Packaging, Inc		US	M3	OSHA: 4 final violations, penalty $13,000, inspection 348895608 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348895608	90
 Basic Drilling Company		US	N3
 Basic Electrical Services, Inc		US	N3
 Basic Electronics Co Ltd		SA	N1
-BASIC ELECTRONICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002923070
+BASIC ELECTRONICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002923070	90
 Basic Engineering General Contracting Company		SA	N1
 Basic-Fashion Oy		FI	N1
-BASIC FIBERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070087923
-Basic Fibres Inc		US	M3	OSHA: 4 final violations, penalty $3,020, inspection 348310848 (2025); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348310848|https://echo.epa.gov/detailed-facility-report?fid=110070414161
+BASIC FIBERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070087923	90
+Basic Fibres Inc		US	M3	OSHA: 4 final violations, penalty $3,020, inspection 348310848 (2025); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348310848|https://echo.epa.gov/detailed-facility-report?fid=110070414161	90
 BASIC-FIT FRANCE		FR	N5
 Basic-Fit Germany GmbH		DE	N1
 Basic Fitness Club		SA	N1
@@ -3503,7 +3456,7 @@ Basic IT OÜ	Basic IT OU	EE	N1
 BASIC LINE 2 LTD		GB	N5
 BASICLINE INTERNATIONAL LIMITED		HK	N1
 Basic Management, Inc		US	N3
-Basic Metals, Inc		US	M3	OSHA: 9 final violations, penalty $1,450, inspection 348942624 (2026); OSHA: 9 final violations, penalty $3,200, inspection 348970096 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348970096|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348942624
+Basic Metals, Inc		US	M3	OSHA: 9 final violations, penalty $1,450, inspection 348942624 (2026); OSHA: 9 final violations, penalty $3,200, inspection 348970096 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348970096|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348942624	90
 Basico International Oy		FI	N1
 BASIC ONE S.R.L.		IT	N1
 Základní organizace OS KOVO ArcelorMittal Česká republika	Basic organization OS KOVO ArcelorMittal Czech Republic	CZ	N1
@@ -3554,7 +3507,7 @@ BASIL KNIPE ELECTRICS LIMITED		GB	N5
 BASIL NATURAL TECHNICALLY SPECIFIED RUBBER PRIVATE LIMITED		IN	N1
 BASIL PRODUCTIONS LTD		GB	N5
 Basimor - Importação e Exportação Lda		PT	N1
-Basimos LLC		US	M3	Wage and Hour: back wages $800; 6 violations, case 1992562 (2024)	https://dataportal.dol.gov/
+Basimos LLC		US	M3	Wage and Hour: back wages $800; 6 violations, case 1992562 (2024)	https://dataportal.dol.gov/	90
 BAS, Inc		US	N3
 BASIN CO-OP, INC		US	N3
 Basin Coop, Inc		US	N3
@@ -3571,15 +3524,15 @@ BASIN HEIGHTS COMMUNITY LIMITED PARTNERSHIP		CA	N5
 Basin Hydraulic		US	N3
 Basin I&E Inc		US	N3
 Basin Industrial Supply Inc		US	N3
-Basin Material Handling		US	M3	OSHA: 2 final violations, penalty $1,250, inspection 347538068 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055447155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347538068
-BASIN PIPE AND METAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067018596
+Basin Material Handling		US	M3	OSHA: 2 final violations, penalty $1,250, inspection 347538068 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055447155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347538068	90
+BASIN PIPE AND METAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067018596	90
 Basin Precast, Inc		US	N3
-Basin Precision Machining LLC		US	M3	OSHA: 1 final violation, inspection 346821721 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346821721
+Basin Precision Machining LLC		US	M3	OSHA: 1 final violation, inspection 346821721 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346821721	85
 BASIN RECYCLING INC		US	N3
 Basin Refrigeration & Heating, Inc		US	N3
 Basin Safety Consulting Corporation		US	N3
-BASIN TRANSPORTATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066951150
-Basin Trucking and Oilfield Services		US	M3	OSHA: 7 final violations, penalty $12,767, inspection 348803545 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348803545
+BASIN TRANSPORTATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066951150	90
+Basin Trucking and Oilfield Services		US	M3	OSHA: 7 final violations, penalty $12,767, inspection 348803545 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348803545	85
 Basin Western, Inc		US	N3
 Basiq Dental B.V.		NL	N1
 BASIRA CONSULTANCY LTD		GB	N5
@@ -3609,7 +3562,7 @@ BASKET SANTARCANGELO SOCIETA' SPORTIVA DILETTANTISTICA A R.L.		IT	N1
 Baskets Trading B.V.		NL	N1
 BASKIAN BREWERY SL		ES	N1
 Bask, Inc		US	N3
-Baskin Livestock Inc		US	M3	OSHA: 2 final violations, penalty $4,965, inspection 348198763 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348198763
+Baskin Livestock Inc		US	M3	OSHA: 2 final violations, penalty $4,965, inspection 348198763 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348198763	85
 Baskins Machined Products, LLC		US	N3
 BASKIVILLE.COM LIMITED		NZ	N1
 Baskloofs Stone, Inc		US	N3
@@ -3619,7 +3572,7 @@ Baslangic B.V.		NL	N1
 BAS LASTİK OTOMOTİV SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 Basler AG		GB	N5
 Basler Electric Ciompany		US	N3
-Basler Electric Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041215743
+Basler Electric Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041215743	90
 BASLER PAPER SRL		RO	N1
 Basler Turbo Conversions		US	N3
 BASL GmbH		AT	N1
@@ -3679,7 +3632,7 @@ BASSAT PARTNERS S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
 BASSBRIGHT PTY. LIMITED		AU	N5
 BASS COAST HEALTH		AU	N5
 Bass Computers, Inc		US	N3
-BASS CONCRETE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007304363
+BASS CONCRETE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007304363	90
 Bass Corrosion Service Inc		US	N3
 Bass Crane Service LLC		US	N3
 BASSE CONSULTING FZE		AE	N1
@@ -3698,10 +3651,10 @@ Bassett Home Furnishings		US	N3
 BASSETT HYLAND ENERGY CO		US	N3
 BASSETTI		FR	N5
 Bassett Industries Inc		US	N3
-BASSETT MIRROR COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064119877
+BASSETT MIRROR COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064119877	90
 Bassett Salon Solutions		US	N3
 Bassett Upholstery		US	N3
-Bass Farms Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071341837
+Bass Farms Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071341837	90
 BASS GROUP AS		NO	N1
 Bassham Foods		US	N3
 BAS SHIPPING PRIVATE LIMITED		IN	N1
@@ -3767,7 +3720,7 @@ BASTARDI F.LLI ENZO E VILLIAM S.S.- SOCIETA' AGRICOLA-		IT	N1
 Basta Savings Trading Est		SA	N1
 BAŞTAŞ-BAŞKENT ÇİMENTO SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 BASTEC AS		NO	N1
-Bastech, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002215077
+Bastech, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002215077	90
 BASTED, svetovanje in storitve, d.o.o.		SI	N1
 BASTEELOS, s.r.o.		CZ	N1
 BASTEK COFFEE & TEA SPÓŁKA JAWNA	BASTEK COFFEE & TEA SPOLKA JAWNA	PL	N1
@@ -3775,7 +3728,7 @@ BASTEK COFFEE & TEA SPÓŁKA JAWNA	BASTEK COFFEE & TEA SPOLKA JAWNA	PL	N1
 BASTE LTD		GB	N5
 BASTER NEVIS PRODUCTS, S.L.U.		ES	N1
 BAST FIBRE TECHNOLOGIES INC.		CA	N5
-Bast Hatfield Construction, Llc		US	M3	OSHA: 3 final violations, penalty $43,395, inspection 346356751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356751
+Bast Hatfield Construction, Llc		US	M3	OSHA: 3 final violations, penalty $43,395, inspection 346356751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356751	90
 Bastiaanse Maritiem B.V.		NL	N1
 Bastiaan Timmers 's-Gravenzande B.V.		NL	N1
 BASTIA DISCOUNT		FR	N5
@@ -3784,7 +3737,7 @@ Bastian Construction of Ky LLC		US	N3
 BASTIANICH S.R.L. - SOCIETA' AGRICOLA		IT	N1
 Bastian Metall- und Maschinenbau GmbH		DE	N1
 Bastian Shipping Co.		LR	N1
-Bastian Solutions LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070527214
+Bastian Solutions LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070527214	90
 Bastian Solutions, LLC		CA	N5
 BASTIDA S A		FR	N5
 BASTIDE DIFFUSION		FR	N5
@@ -3798,16 +3751,17 @@ Bastion 2025-1 NHG B.V.		NL	N1
 Bastion Bay Limited		GI	N1
 بيستونيكس لتقنية المعلومات ذ.م.م	BASTIONEX INFORMATION TECHNOLOGY L.L.C	AE	N1
 Bastion Group Oy		FI	N1
+Общество с ограниченной ответственностью "Бастион"	Bastion, Limited liability Company	RU	M1	Has a parent on a list: Sistema PJSFC (OFAC - SDN List). OFAC's 50 percent rule may apply		90
 BASTION MINERALS LIMITED		AU	N5
 Bastion Pacific Pty Ltd		AU	N5
-Bastion Technologies, Inc		US	M3	OSHA: 5 final violations, penalty $31,110, inspection 346860042 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346860042
+Bastion Technologies, Inc		US	M3	OSHA: 5 final violations, penalty $31,110, inspection 346860042 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346860042	90
 BASTIONTIER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BASTIONTIER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BASTIONTIER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BASTIONTIER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Bastique B.V.		NL	N1
 BASTIRAM NARAYANDAS SARDA PRIVATE LIMITED		IN	N1
 BASTLER AS		NO	N1
 Bäst Omsorg i Stockholm AB	Bildningsagenten 6330 AB	SE	N1
-BASTON MONUMENTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071176298
+BASTON MONUMENTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071176298	90
 Bastos Almeida LDA		PT	N1
 BASTOS MOTA - SERVIÇOS E TURISMO, LDA		PT	N1
 BASTRO LIMITED		IE	N1
@@ -3884,9 +3838,9 @@ BAT AUSTRALIA OVERSEAS PTY LTD		AU	N5
 BAT Automation Oy		FI	N1
 Batavia		US	N3
 Batavia Business Company B.V.		NL	N1
-BATAVIA CONCRETE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010008268
+BATAVIA CONCRETE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010008268	90
 Batavia Container, Inc		US	N3
-BATAVIA FOUNDRY & MACHINE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001385581
+BATAVIA FOUNDRY & MACHINE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001385581	90
 BATAVIA INDUSTRIES PRIVATE LIMITED		IN	N1
 BATAVIA PROSPERINDO PTE. LTD.		SG	N1
 BATAVIA PROSPERINDO SEKURITAS		ID	N1
@@ -3926,7 +3880,7 @@ BAT ELITE		FR	N5
 BATELI TEA CO LTD		IN	N1
 BATEMAN		CA	N5
 BATEMAN CONTRACTING, LLP		US	N3
-BATEMAN-HALL INC		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 345920714 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345920714
+BATEMAN-HALL INC		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 345920714 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345920714	90
 Bateman Manufacturing inc		CA	N5
 BATEMANS CARPETS LIMITED		GB	N5
 BATEMAT S.A.		ES	N1
@@ -3944,27 +3898,27 @@ BATERO GOLD CORP.		CA	N5
 Baterpol Spółka Akcyjna	Baterpol Spolka Akcyjna	PL	N1
 Baterpol Spółka Akcyjna	Baterpol Spolka Akcyjna	PL	N1
 Bates Air Conditioning & Svc Co LLC		US	N3
-BATES AUTO & FAB LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071864725
+BATES AUTO & FAB LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071864725	90
 Bates Bros Nut Farm		US	N3
-Bates Electric Inc		US	M3	Wage and Hour: back wages $6,388; 36 violations, case 1973540 (2022)	https://dataportal.dol.gov/
+Bates Electric Inc		US	M3	Wage and Hour: back wages $6,388; 36 violations, case 1973540 (2022)	https://dataportal.dol.gov/	90
 BATES ENGINEERS/CONTRACTORS INC		US	N3
 BATES FINANCE (SOUTHEND) LIMITED		GB	N5
 Bates & Free Construction Inc		US	N3
 Bates Mechanical, Inc		US	N3
-Bates Metal Products, Inc		US	M3	OSHA: 7 final violations, penalty $5,626, inspection 346771710 (2023); OSHA: 9 final violations, penalty $27,346, inspection 346610751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346771710|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610751
+Bates Metal Products, Inc		US	M3	OSHA: 7 final violations, penalty $5,626, inspection 346771710 (2023); OSHA: 9 final violations, penalty $27,346, inspection 346610751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346771710|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610751	90
 Bates Paving & Sealing, Inc		US	N3
 Bates precast Concrete inc		US	N3
-BATES RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071292381|https://echo.epa.gov/detailed-facility-report?fid=110046252817
+BATES RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071292381|https://echo.epa.gov/detailed-facility-report?fid=110046252817	90
 Bates Roofing LLC		US	N3
 Bates Security		US	N3
 Bates Troy, Inc		US	N3
 BATES UTILITY COMPANY, INC		US	N3
 Batesville		US	N3
-Batesville Manufacturing LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000371455|https://echo.epa.gov/detailed-facility-report?fid=110072197341|https://echo.epa.gov/detailed-facility-report?fid=110001471951
+Batesville Manufacturing LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000371455|https://echo.epa.gov/detailed-facility-report?fid=110072197341|https://echo.epa.gov/detailed-facility-report?fid=110001471951	90
 Batesville Mfg LLC		US	N3
-Batesville Products		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 348960451 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348960451
-Batesville Services LLC		US	M3	OSHA: 3 final violations, penalty $18,900, inspection 347656944 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347656944
-Batesville Tool & Die		US	M3	Wage and Hour: 1 violation, case 2008235 (2026)	https://dataportal.dol.gov/
+Batesville Products		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 348960451 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348960451	85
+Batesville Services LLC		US	M3	OSHA: 3 final violations, penalty $18,900, inspection 347656944 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347656944	90
+Batesville Tool & Die		US	M3	Wage and Hour: 1 violation, case 2008235 (2026)	https://dataportal.dol.gov/	90
 BATES WELLS & BRAITHWAITE LONDON LLP		GB	N5
 BATEXT		FR	N5
 BATEY SUBSEA SERVICES LIMITED		GB	N5
@@ -3985,7 +3939,7 @@ Bathco AG		CH	N1
 BATHCO CERAMIC LLP		IN	N1
 Bath Community Hospital		US	N3
 Bathco Resources AG		CH	N1
-BATHCRAFT, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000360779
+BATHCRAFT, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000360779	90
 Bath Creek Estates		US	N3
 Bath Deluxe s.r.o.		CZ	N1
 BATHERO SANITARY LLP		IN	N1
@@ -3998,3 +3952,49 @@ Bath Fitter Holdings Inc		CA	N5
 Bath Fitter Manufacturing Inc		US	N3
 Bath Fitter Manufacturing inc		CA	N5
 Bath Group, LLC		US	N3
+BATH HMA PLANT FKA EASTERN INDUSTRIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064206194	90
+Bathica Corporation		CA	N5
+BATHI CONSEIL		FR	N5
+BATHI MANUFACTURING AND RETAIL PRIVATE LIMITED		IN	N1
+Bath Inc		US	N3
+BATHINDA LUDHIANA HIGHWAY PRIVATE LIMITED		IN	N1
+BATH ISLAND TRADING LTD		GB	N5
+BATHKER CERAMIC LLP		IN	N1
+BATHLA AGRO INDUSTRIES		IN	N1
+BATHLA ALUMINIUM PRIVATE LIMITED		IN	N1
+BATHLA HOSPITAL		IN	N1
+BATHLA MINERALS PRIVATE LIMITED		IN	N1
+BATHLA TELETECH PRIVATE LIMITED		IN	N1
+BATHLA TRADING AGENCY PRIVATE LIMITED		IN	N1
+Bath Makeover by Shugarmans Inc		US	N3
+B A THOMPSON LTD		GB	N5
+Báthory 2015 Korlátolt Felelősségű Társaság	BARTHORY Kft	HU	N1
+Báthory Utca Korlátolt Felelősségű Társaság		HU	N1
+Bathow Dach GmbH		DE	N1
+BATHROOM DESIGN WIDMER END LIMITED		GB	N5
+BATHROOM ELEVEN LIMITED		GB	N5
+باثرست للتجارة ذ م م	Bathrust Trading LLC	AE	N1
+Bath Saver, Inc		US	N3
+Baths For Less LLC		US	M3	OSHA: 2 final violations, penalty $14,064, inspection 346429137 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346429137	90
+BATHSHA MARINE EXPORTS PRIVATE LIMITED		IN	N1
+BATH STL LIMITED		GB	N5
+Bath Systems NY LLC		US	N3
+BATH TOUCH METALS PRIVATE LIMITED		IN	N1
+BATHURST METALS CORP.		CA	N5
+BATHURST RESOURCES LIMITED		NZ	N1
+BATHURST TYRE WHOLESALE PTY LTD		AU	N5
+باثويك إنترناشيونال ش.م.ح	BATHWICK INTERNATIONAL FZCO	AE	N1
+BathWraps - RHT, Inc		US	N3
+BATHYSPHERE PRODUCTIONS		FR	N5
+Batibeek B.V.		NL	N1
+BATIBOIS		FR	N5
+BATICICLONE B.V.		NL	N1
+BATIÇİM BATI ANADOLU ÇİMENTO SANAYİİ ANONİM ŞİRKETİ		TR	N1
+BATIDEAU		BE	N1
+BATI DENİZCİLİK VE TİCARET ANONİM ŞİRKETİ		TR	N1
+BATI EGE MERMER SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
+BATIFREN BATI FREN SİSTEMLERİ OTOMOTİV TİCARET VE SANAYİ ANONİM ŞİRKETİ		TR	N1
+BATIGERE GIE		FR	N5
+BatiGoal Korlátolt Felelősségű Társaság	BatiGoal Kft.	HU	N1
+BatiGoal Korlátolt Felelősségű Társaság	BatiGoal Kft.	HU	N1
+Batijm B.V.		NL	N1

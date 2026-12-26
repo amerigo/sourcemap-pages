@@ -1,59 +1,3 @@
-비엔피파리바카디프생명보험 주식회사	BNP PARIBAS CARDIF LIFE INSURANCE CO., LTD.	KR	N1
-BNP Paribas Cardif Livförsäkring AB		SE	N1
-BNP Paribas Cardif Nordic AB		SE	N1
-BNP PARIBAS CARDIF POISŤOVŇA, A.S.		SK	N1
-BNP PARIBAS CARDIF POJIŠŤOVNA, A.S.		CZ	N1
-BNP PARIBAS CARDIF S.A. COMPAÑIA DE SEGUROS Y REASEGUROS	BNP PARIBAS CARDIF S.A. COMPANIA DE SEGUROS Y REASEGUROS	PE	N1
-BNP PARIBAS CARDIF SEGUROS DE VIDA S.A.		CL	N1
-BNP PARIBAS CARDIF SEGUROS GENERALES S.A.		CL	N1
-BNP PARIBAS CARDIF SERVICES S.R.O.		CZ	N1
-BNP PARIBAS CARDIF SERVICIOS S.A.C.		PE	N1
-BNP PARIBAS CARDIF SERVICIOS Y ASISTENCIAS LIMITADA		CL	N1
-BNP PARIBAS CARDIF SİGORTA ANONİM ŞİRKETİ		TR	N1
-法巴信息服务（南京）有限公司	BNP PARIBAS CENTER OF EXPERTISE (NANJING) CO LTD	CN	N1
-法国巴黎银行（中国）有限公司	BNP PARIBAS (CHINA) CO., LTD.	CN	N1
-BNP PARIBAS COLOMBIA CORPORACION FINANCIERA S.A.		CO	N1
-BNP PARIBAS COMMERCIAL FINANCE LIMITED		GB	N5
-法巴商贸（上海）有限公司	BNP PARIBAS COMMODITIES TRADING (SHANGHAI) CO., LTD.	CN	N1
-BNP PARIBAS EL DJAZAÏR	BNPP ED	DZ	N1
-BNP Paribas Emissions- und Handelsgesellschaft mbH		DE	N1
-BNP Paribas Energy Trading Canada Corp.		CA	N5
-BNP PARIBAS FACTOR		FR	N5
-BNP PARIBAS FACTOR A/S		DK	N1
-BNP Paribas Factor Deutschland B.V.		NL	N1
-BNP Paribas Factor GmbH		DE	N1
-BNP Paribas Factoring Support N.V.		NL	N1
-BNP PARIBAS FACTOR - SOCIEDADE FINANCEIRA DE CRÉDITO, S.A.		PT	N1
-BNP PARIBAS FAKTORING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS FAKTORING SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BNP PARIBAS FAKTORING SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS FAKTORING SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-法國巴黎財務(香港)有限公司	BNP PARIBAS FINANCE (HONG KONG) LIMITED	HK	N1
-BNP PARIBAS FINANCIAL MARKETS		FR	N5
-BNP PARİBAS FİNANSAL KİRALAMA ANONİM ŞİRKETİ		TR	N1
-BNP Paribas Fortis Factor		BE	N1
-BNP Paribas Fortis Film Finance		BE	N1
-BNP PARIBAS FUND ADMINISTRATION SERVICES (IRELAND) LIMITED		IE	N1
-BNP PARIBAS FUND SERVICES AUSTRALASIA PTY LTD		AU	N5
-BNP PARIBAS GROUP SERVICE CENTER SPÓŁKA AKCYJNA	BNP PARIBAS GROUP SERVICE CENTER SPOLKA AKCYJNA	PL	N1
-BNP PARIBAS GROUP SERVICE CENTER SPÓŁKA AKCYJNA	BNP PARIBAS GROUP SERVICE CENTER SPOLKA AKCYJNA	PL	N1
-BNP PARIBAS IMMOBILIER PROMOTION		FR	N5
-BNP PARIBAS I.P. LAT AM S.A. DE C.V.		MX	N1
-BNP PARIBAS IRELAND UNLIMITED COMPANY		IE	N1
-BNP Paribas IT Solutions Canada Inc.		CA	N5
-BNP PARIBAS LEASE GROUP		FR	N5
-BNP Paribas Lease Group Javak Bérbeadása Korlátolt Felelősségű Társaság		HU	N1
-BNP PARIBAS LEASE GROUP Lízing Zárkörűen Működő Részvénytársaság		HU	N1
-BNP PARIBAS LEASE GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS LEASE GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BNP PARIBAS LEASE GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS LEASE GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BNP PARIBAS LEASING SERVICES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS LEASING SERVICES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BNP PARIBAS LEASING SERVICES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BNP PARIBAS LEASING SERVICES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BNP Paribas Leasing Solutions A/S		DK	N1
-BNP PARIBAS LEASING SOLUTIONS CANADA INC.		CA	N5
-BNP Paribas Leasing Solutions GmbH		AT	N1
-BNP PARIBAS LEASING SOLUTIONS IFN S.A.		RO	N1
-BNP PARIBAS LEASING SOLUTIONS LIMITED		GB	N5
-BNP Paribas Leasing Solutions Suisse SA		CH	N1
-BNP PARIBAS LONDON BRANCH		GB	N5
-BNP PARIBAS MALAYSIA BERHAD		MY	N1
 BNP PARIBAS MEDITERRANEE BUSINESS PROCESS		MA	N1
 BNP PARIBAS MEDITERRANEE INNOVATION & TECHNOLOGIES		MA	N1
 BNP PARIBAS MEXICO SA INSTITUCION DE BANCA MULTIPLE		MX	N1
@@ -109,8 +53,8 @@ BNS AGRI PTE. LTD.		SG	N1
 BNS ASIA LIMITED		SG	N1
 BNS Berners-Nutzfahrzeug-Service GmbH		DE	N1
 BNS CONTAINER AS		NO	N1
-BNSF RAILWAY COMPANY		US	M3	OSHA: 1 final violation, inspection 346636368 (2023); OSHA: 1 final violation, penalty $10,151, inspection 345704282 (2022); OSHA: 2 final violations, penalty $5,958, inspection 348726159 (2026); Wage and Hour: 1 violation, case 1962148 (2022); Wage and Hour: 1 violation, case 1962254 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348726159|https://echo.epa.gov/detailed-facility-report?fid=110024465489|https://echo.epa.gov/detailed-facility-report?fid=110025355201
-BNSF RAILYWAY COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072111783
+BNSF RAILWAY COMPANY		US	M3	OSHA: 1 final violation, inspection 346636368 (2023); OSHA: 1 final violation, penalty $10,151, inspection 345704282 (2022); OSHA: 2 final violations, penalty $5,958, inspection 348726159 (2026); Wage and Hour: 1 violation, case 1962148 (2022); Wage and Hour: 1 violation, case 1962254 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348726159|https://echo.epa.gov/detailed-facility-report?fid=110024465489|https://echo.epa.gov/detailed-facility-report?fid=110025355201	85
+BNSF RAILYWAY COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072111783	90
 BNS GIDA VE TURİZM HİZMETLERİ ANONİM ŞİRKETİ		TR	N1
 B&N Sheet Metal, Inc		US	N3
 BNS INTERNATIONAL (BARBADOS) LIMITED		BB	N1
@@ -159,7 +103,7 @@ BNY MELLON SECURITIES SERVICES (IRELAND) LIMITED		IE	N1
 BNY Spółka z ograniczoną odpowiedzialnością	BNY Spolka z ograniczona odpowiedzialnoscia	PL	N1
 BNY Spółka z ograniczoną odpowiedzialnością	BNY Spolka z ograniczona odpowiedzialnoscia	PL	N1
 BNZ LUXURY WORLD LLP		IN	N1
-BNZ Materials Inc		US	M3	OSHA: 1 final violation, penalty $9,200, inspection 346985161 (2023); OSHA: 4 final violations, penalty $5,785, inspection 347707226 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001065114|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347707226|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346985161
+BNZ Materials Inc		US	M3	OSHA: 1 final violation, penalty $9,200, inspection 346985161 (2023); OSHA: 4 final violations, penalty $5,785, inspection 347707226 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001065114|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347707226|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346985161	90
 B NØRREGAARD ApS		DK	N1
 B & N ΕΠΑΓΓΕΛΜΑΤΙΚΟ ΕΠΙΠΛΟ ΑΝΩΝΥΜΗ ΒΙΟΤΕΧΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΙΑ ΚΑΤΑΣΚΕΥΗΣ ΕΠΙΠΛΩΝ	B & N CONTRACT FURNITURE S.A.	GR	N1
 BO		BE	N1
@@ -206,7 +150,7 @@ BOARD ITALIA S.R.L.		IT	N1
 BOARDLINK Executive Consultants International GmbH		DE	N1
 BOARD MANAGEMENT INTELLIGENCE FRANCE		FR	N5
 Boardman Foods, Inc		US	N3
-BOARDMAN, LLC		US	M3	OSHA: 3 final violations, penalty $12,000, inspection 346481146 (2023); OSHA: 7 final violations, penalty $14,000, inspection 346527302 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057935301|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346481146|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346527302
+BOARDMAN, LLC		US	M3	OSHA: 3 final violations, penalty $12,000, inspection 346481146 (2023); OSHA: 7 final violations, penalty $14,000, inspection 346527302 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057935301|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346481146|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346527302	85
 BOARD OF CYBER		FR	N5
 Board of Directors of The Rouse Estate		US	N3
 Board of Governors of The Banff Centre		CA	N5
@@ -217,15 +161,15 @@ BOARDROOM PTY LIMITED		AU	N5
 Boards & More GmbH		AT	N1
 Board Sport Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
 Boardwalk Enterprises, LLC		CA	N5
-BOARDWALK ETHANE PIPELINE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071961517
+BOARDWALK ETHANE PIPELINE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071961517	90
 BOARDWALK LA MIDSTREAM LLC		US	N3
-BOARDWALK LOUISIANA MIDSTREAM LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064517232
+BOARDWALK LOUISIANA MIDSTREAM LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064517232	90
 Boardwalk Pictures, Inc		US	N3
 博維資訊系統有限公司	BOARDWARE INFORMATION SYSTEM LIMITED	MO	N1
 Boardwise GmbH		DE	N1
 BOARD WORKS LIMITED		IE	N1
 BOARINI & PARTNERS S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
-Boar's Head Provisions Co., Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001846637|https://echo.epa.gov/detailed-facility-report?fid=110000452242
+Boar's Head Provisions Co., Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001846637|https://echo.epa.gov/detailed-facility-report?fid=110000452242	90
 BOARSTALL FARMS LTD		GB	N5
 BOART LONGYEAR AUSTRALIA PTY LTD		AU	N5
 Boart Longyear Australia Pty Ltd		CA	N5
@@ -240,8 +184,8 @@ BOA SAFRA SEMENTES S.A		BR	N1
 BOAS ÇELİK ENERJİ SANAYİ VE TİCARET YÖNETİM HİZMETLERİ ANONİM ŞİRKETİ		TR	N1
 BOA Securities Limited		HK	N1
 BOAS Oy		FI	N1
-BOASSO AMERICA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876520|https://echo.epa.gov/detailed-facility-report?fid=110000788407
-BOASSO CLEAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005008605
+BOASSO AMERICA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876520|https://echo.epa.gov/detailed-facility-report?fid=110000788407	90
+BOASSO CLEAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005008605	90
 Boasso Global Inc		US	N3
 Boataround.com, a.s.		SK	N1
 BOAT ehf.		IS	N1
@@ -258,7 +202,7 @@ Boat Import Holland B.V.		NL	N1
 Boating International Sucursal Colombia S.A.		CO	N1
 BOAT INVESTMENTS LIMITED		GB	N5
 BOATIZE PTY LTD		AU	N5
-Boatmate Trailers, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018902847
+Boatmate Trailers, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018902847	90
 Boatmove Finland Oy		FI	N1
 BOATO COSTRUZIONI EDILI DI ZANE & C. S.R.L.		IT	N1
 Boats Limited		GB	N5
@@ -281,7 +225,7 @@ BOAVISTA SUN SANTA VITÓRIA , UNIPESSOAL LDA		PT	N1
 BOAVISTA SUN SERRA DO ANEL, UNIPESSOAL LDA		PT	N1
 BOAVIT NUTRITION S.L.		ES	N1
 BOAZ		FR	N5
-BOAZ, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070382578
+BOAZ, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070382578	90
 BOB2 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BOB2 SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BOB2 SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BOB2 SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BOBACH ApS		DK	N1
@@ -289,8 +233,8 @@ BOBA COMMODITIES LIMITED		GB	N5
 BO BAHNE ApS		DK	N1
 广西博白县民族编织工艺厂	Bobai National Weaving Crafts Factory. Guangxi, China	CN	N1
 博白县日鑫工艺品有限公司	BOBAI RIXIN CRAFT PRODUCT CO.,LTD.	CN	N1
-Bobak Sausage Company		US	M3	OSHA: 3 final violations, penalty $14,000, inspection 347662231 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347662231
-Bobalee Hydraulics		US	M3	OSHA: 1 final violation, penalty $3,885, inspection 346119290 (2022); OSHA: 1 final violation, penalty $7,000, inspection 346553308 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110013693039|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346553308|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346119290
+Bobak Sausage Company		US	M3	OSHA: 3 final violations, penalty $14,000, inspection 347662231 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347662231	90
+Bobalee Hydraulics		US	M3	OSHA: 1 final violation, penalty $3,885, inspection 346119290 (2022); OSHA: 1 final violation, penalty $7,000, inspection 346553308 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110013693039|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346553308|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346119290	90
 BOBAL JEWELLERS		IN	N1
 Bobal NV		BE	N1
 BOBÁLY MŰVEK 1910 Fémmegmunkáló Ipari Korlátolt Felelősségű Társaság	BOBALY MUVEK 1910 Femmegmunkalo Ipari Korlatolt Felelossegu Tarsasag	HU	N1
@@ -316,27 +260,27 @@ Bob Brink Inc		US	N3
 Bob Brooks motor Company		US	N3
 Bob Brown Buick GMC		US	N3
 Bob Brown Chevrolet Inc		US	N3
-Bobby Alvarez Inc		US	M3	OSHA: 1 final violation, penalty $4,375, inspection 346952328 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346952328
+Bobby Alvarez Inc		US	M3	OSHA: 1 final violation, penalty $4,375, inspection 346952328 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346952328	90
 BOBBY BEBE PTY LTD		AU	N5
 Bobby Crabtree Chevrolet		US	N3
 BOBBY ECOSYSTEM, S. L.		ES	N1
-BOBBY FRITZS SNACK BAR LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050016790
+BOBBY FRITZS SNACK BAR LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050016790	90
 Bobby Henard, Inc		US	N3
 Bobby Hotel Nashville		US	N3
 BOBBY International Vagyonvédelmi, Biztonságszolgálati és Kereskedelmi Korlátolt Felelősségű Társaság	BOBBY International Vagyonvedelmi, Biztonsagszolgalati es Kereskedelmi Korlatolt Felelossegu Tarsasag	HU	N1
 Bobby Lashley Corporation		US	N3
 Bobby Luttrell and Sons		US	N3
-BOBBY LYNN'S MARINA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032820776
+BOBBY LYNN'S MARINA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032820776	90
 BOBBYSBARCRAWL LTD		GB	N5
 Bobby Shelton & Sons Logging Inc		US	N3
 BOBBY'S INDUSTRIAL SERVICES, INC		US	N3
-BOBBY'S LANDING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033637919
+BOBBY'S LANDING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110033637919	90
 BOBBYS TOWING INC		US	N3
 Bobby Wilson Electric Co. Inc		US	N3
 Bobby Wilt Plumbing & Electrical LLC		US	N3
 Bob Caldwell Automotive		US	N3
 BOBCARD LIMITED		IN	N1
-Bobcat		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070033084
+Bobcat		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070033084	90
 BOBCAT CONTRACTING LLC		US	N3
 Bobcat Crane LLC		US	N3
 Bobcat CZ, a.s.		CZ	N1
@@ -345,7 +289,7 @@ Bobcat Enterprises Inc		US	N3
 Bobcat Finance GmbH		DE	N1
 Bobcat of Boston		US	N3
 Bobcat of Cape Cod		US	N3
-Bobcat of New York Inc		US	M3	OSHA: 2 final violations, penalty $10,500, inspection 345711543 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345711543
+Bobcat of New York Inc		US	M3	OSHA: 2 final violations, penalty $10,500, inspection 345711543 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345711543	90
 Bobcat of South Shore		US	N3
 Bobcat Plus Inc		US	N3
 Bobcat Power		US	N3
@@ -354,7 +298,7 @@ Bob Dale Gloves & Imports Ltd.		CA	N5
 Bob & Dave's Towing Inc		US	N3
 Bobdent Fogászati Korlátolt Felelősségű Társaság	Bobdent Kft.	HU	N1
 Bobdent Fogászati Korlátolt Felelősségű Társaság	Bobdent Kft.	HU	N1
-BOB DUDLEY LUMBER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067432790
+BOB DUDLEY LUMBER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067432790	90
 BO BEDRE ESBJERG A/S		DK	N1
 BoBeHe B.V.		NL	N1
 Boberg Engineering		US	N3
@@ -362,11 +306,11 @@ Bobergs Bygg AB		SE	N1
 Bobe Speditions-GmbH		DE	N1
 BOBET MATERIEL		FR	N5
 B O BETONG LEVANGER AS		NO	N1
-BO BEUCKMAN FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003954463
-Bob Evans Farms, Inc		US	M3	OSHA: 2 final violations, penalty $12,676, inspection 347180937 (2024); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063143156|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347180937
+BO BEUCKMAN FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003954463	90
+Bob Evans Farms, Inc		US	M3	OSHA: 2 final violations, penalty $12,676, inspection 347180937 (2024); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063143156|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347180937	90
 Bob Evans Foods		US	N3
 Bob Evans Transportation		US	N3
-BOB FEIL BOATS & MOTORS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071180524
+BOB FEIL BOATS & MOTORS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071180524	90
 Bob Fisher Chevrolet Inc		US	N3
 Bob Florence Contractor, inc		US	N3
 BOB GRAHAM LIMITED		GB	N5
@@ -399,14 +343,14 @@ Bobmarkets Global Limited		GH	N1
 BOB MARK NEW HOLLAND SALES LIMITED		CA	N5
 BOB MAURAU		BE	N1
 Bob Maxey Ford, Inc		US	N3
-BOB MAXEY LINCOLN		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003599106
+BOB MAXEY LINCOLN		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003599106	90
 Bob McGrath Construction, LLC		US	N3
 Bob McKiness Excavating & Grading, Inc		US	N3
 Bob Meijer B.V.		NL	N1
 BOB MERLIN AS		NO	N1
 Bob Miller Masonry Inc		US	N3
-Bob Mills Furniture Co., LLC		US	M3	Wage and Hour: back wages $2,783; 6 violations, case 1969394 (2022)	https://dataportal.dol.gov/
-BOB MONNIG INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011085048
+Bob Mills Furniture Co., LLC		US	M3	Wage and Hour: back wages $2,783; 6 violations, case 1969394 (2022)	https://dataportal.dol.gov/	85
+BOB MONNIG INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011085048	90
 Bob Moody Construction		US	N3
 Bob Moore Construction, Inc		US	N3
 Bob Morrow Construction Company		US	N3
@@ -422,7 +366,7 @@ Boboli Retail Group Inc.		CA	N5
 BOBOLI S.A.		ES	N1
 BOBOLON GRUPP OÜ		EE	N1
 Bobo Moseley Company		US	N3
-BO BO POULTRY MARKET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070220010
+BO BO POULTRY MARKET INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070220010	90
 BOBOPS		ZA	N1
 BOBOREDDU S.R.L. - IN LIQUIDAZIONE		IT	N1
 BOBO'S PALACE LLC		US	N3
@@ -443,7 +387,7 @@ Bob Ray Co., Inc		US	N3
 Bob Ray Co., Inc		US	N3
 Bobr C.T FZE		AE	N1
 Bobrick Washroom Equipment, Inc		US	N3
-BOB RILEY DISTRIBUTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009744820
+BOB RILEY DISTRIBUTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009744820	90
 Bob Ross Buick Inc		US	N3
 Bobrovská, a.s.	Bobrovska, a.s.	CZ	N1
 BOBROWSKI GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BOBROWSKI GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -453,14 +397,14 @@ Bob's Barricades, Inc		US	N3
 Bob's Bodega AB		SE	N1
 BOB'S BUSINESS LIMITED		GB	N5
 BOBS B.V.		NL	N1
-Bob's Cash Fuel, Inc		US	M3	OSHA: 15 final violations, penalty $23,311, inspection 346876634 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346876634
-Bob's Discount Furniture		US	M3	OSHA: 3 final violations, penalty $17,430, inspection 345894539 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345894539
+Bob's Cash Fuel, Inc		US	M3	OSHA: 15 final violations, penalty $23,311, inspection 346876634 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346876634	90
+Bob's Discount Furniture		US	M3	OSHA: 3 final violations, penalty $17,430, inspection 345894539 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345894539	90
 Bobs farmaceuter AB		SE	N1
 BOBS FOODLINER, INC		US	N3
-Bob's Furnace Service LLC		US	M3	OSHA: 2 final violations, penalty $200, inspection 349186601 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349186601
-BOB'S GUN AND TACKLE SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070766494
-BOBSLED EXTRACTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071843379
-BOBS MARKET & DINER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051272706
+Bob's Furnace Service LLC		US	M3	OSHA: 2 final violations, penalty $200, inspection 349186601 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349186601	90
+BOB'S GUN AND TACKLE SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070766494	90
+BOBSLED EXTRACTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071843379	90
+BOBS MARKET & DINER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051272706	90
 Bob's Metals Inc		US	N3
 Bob's Moraine Trucking, Inc		US	N3
 Bob's Oilfield Service, Inc		US	N3
@@ -479,9 +423,9 @@ BOBST ITALIA S.P.A.		IT	N1
 BOBST LYON		FR	N5
 BOBST MANCHESTER LTD		GB	N5
 BOBST MEX SA		CH	N1
-BOBST NORTH AMERICA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673325
+BOBST NORTH AMERICA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673325	90
 BOBSTR AS		NO	N1
-BOBS TREES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049448503
+BOBS TREES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049448503	90
 Bob Sumerel Tire Co Inc		US	N3
 Bobtail Nordic Pharma AB		SE	N1
 Bob the Robot Oy		FI	N1
@@ -510,7 +454,7 @@ Boca Circle Rehabilitation Center (Previous Heartland)		US	N3
 BOCA DA VERDADE-EXPLORAÇÃO DE RESTAURANTES LDA		PT	N1
 BOCA DENTAL DOCTORS S.R.L.		RO	N1
 BOCAGE		FR	N5
-BOCAGE CRAWFISH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070159762
+BOCAGE CRAWFISH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070159762	90
 BOCAGE DISTRIBUTIONBOCADIS		FR	N5
 Boca Grande Resort Inn, LLC		US	N3
 Boca Grandi B.V.		NL	N1
@@ -523,7 +467,7 @@ Bocar Group		US	N3
 BOCAR LERMA SA DE CV		MX	N1
 BOCAR SA DE CV		MX	N1
 BOCAR SERVICIOS SA DE CV		MX	N1
-BOCAR US, INC		US	M3	OSHA: 10 final violations, penalty $22,770, inspection 346496169 (2023); OSHA: 3 final violations, penalty $7,396, inspection 345999825 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346496169|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345999825
+BOCAR US, INC		US	M3	OSHA: 10 final violations, penalty $22,770, inspection 346496169 (2023); OSHA: 3 final violations, penalty $7,396, inspection 345999825 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346496169|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345999825	90
 BOCASA		FR	N5
 BOC AVIATION LIMITED		GB	N5
 BOC AVIATION LIMITED		SG	N1
@@ -576,7 +520,7 @@ Boci Csokoládé Korlátolt Felelősségű Társaság	Boci Csokolade Korlatolt F
 BOCI Global Commodities Limited		HK	N1
 BOCI GLOBAL COMMODITIES (UK) LIMITED		GB	N5
 中银国际杠杆及结构融资有限公司	BOCI Leveraged & Structured Finance Limited	HK	N1
-BOCILLA UTILITIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016520861
+BOCILLA UTILITIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016520861	90
 Boc Information Technologies Consulting		FR	N5
 BOC Information Technologies Consulting GmbH		CH	N1
 BOC INFORMATION TECHNOLOGIES CONSULTING LIMITED		IE	N1
@@ -622,7 +566,7 @@ BOCOM BBM CORRETORA DE CAMBIO E VALORES MOBILIARIOS S.A.		BR	N1
 Bocom Leasing Management Hong Kong Company Limited		HK	N1
 BOCOMM AVIATION LEASING IRELAND COMPANY LIMITED		IE	N1
 BOCONCEPT A/S		DK	N1
-BOCONCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006794950
+BOCONCO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006794950	90
 B-O CONSULTING AS		NO	N1
 BO CONSULTING družba za revidiranje, davčno svetovanje in ocenjevanje podjetij, d.o.o.		SI	N1
 BOCO PARDUBICE machines, s.r.o.		CZ	N1
@@ -662,7 +606,7 @@ BODD ApS		DK	N1
 BODDCO AS		NO	N1
 BODDINGTONS PLASTICS LIMITED		GB	N5
 BODDINGTONS SHIPPING LIMITED		GB	N5
-BODEAN CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070087269
+BODEAN CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070087269	90
 BoDeans		US	N3
 BODE AS		NO	N1
 Bode Bleiswijk B.V.		NL	N1
@@ -934,11 +878,11 @@ Bodens Energi Aktiebolag		SE	N1
 Boden Senior Living		US	N3
 Bodén Solutions AB	Visionsbolaget 5764 AB	SE	N1
 Bodensteiner Implement Company - Decorah Location		US	N3
-BODENSTEINER IMPLEMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053907082
+BODENSTEINER IMPLEMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053907082	90
 "BODEN-VIN" BORÁSZATI, KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	"BODEN-VIN" KFT.	HU	N1
 "BODEN-VIN" BORÁSZATI, KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	"BODEN-VIN" KFT.	HU	N1
 BodenWerk GmbH		AT	N1
-BODE PRECAST INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059661502
+BODE PRECAST INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059661502	90
 BODESA S A P I DE CV		MX	N1
 Bodet-Horst textiles GmbH		DE	N1
 BODET SA		FR	N5
@@ -957,13 +901,13 @@ BODHYA SOLUTIONS PRIVATE LIMITED		IN	N1
 Bodia Ferðir ehf.		IS	N1
 BODIAM PTY. LTD.		AU	N5
 B & O DI BIONDI MICHEL SNC		IT	N1
-BODIE-HOOVER PETROLEUM CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000432826
+BODIE-HOOVER PETROLEUM CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000432826	90
 BODI ENTERPRISES PTY LTD		AU	N5
 BODIL FROM ApS		DK	N1
 Bodil Husgrupp 2 AB		SE	N1
 Bodil Husgrupp AB		SE	N1
 BODILSENS SKOVSELSKAB ApS		DK	N1
-Bodin Concrete, L.P		US	M3	OSHA: 1 final violation, inspection 346694631 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346694631
+Bodin Concrete, L.P		US	M3	OSHA: 1 final violation, inspection 346694631 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346694631	90
 Bodine Electric Company		US	N3
 Bodine Electric of Decatur		US	N3
 Bodin Försäkringskonsult AB	Bodin Forsakringskonsult AB	SE	N1
@@ -994,7 +938,7 @@ Bodo Möller Chemie GmbH	Bodo Moller Chemie GmbH	DE	N1
 BODO MOLLER CHEMIE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BODO MOLLER CHEMIE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BODO MOLLER CHEMIE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BODO MOLLER CHEMIE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BODØ PENSJONSKASSE	BODO PENSJONSKASSE	NO	N1
-BODOR CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040990032
+BODOR CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040990032	90
 BODorganize Pénzügyi Tanácsadó Korlátolt Felelősségű Társaság		HU	N1
 Bodorlaser Inc		US	N3
 BODOR TRANS Szállító Korlátolt Felelősségű Társaság		HU	N1
@@ -1026,9 +970,9 @@ BODYCOTE		FR	N5
 BODYCOTE FINANCE LIMITED		GB	N5
 BODYCOTE HEAT TREATMENTS LIMITED		GB	N5
 Bodycote IMT, Inc		US	N3
-BODYCOTE SURFACE TECHNOLOGY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001233255
-BODYCOTE SYRACUSE HEAT TREATING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071081758
-Bodycote Thermal Processing		US	M3	OSHA: 2 final violations, penalty $175, inspection 348503640 (2025); OSHA: 5 final violations, penalty $1,225, inspection 348464397 (2025); OSHA: 6 final violations, penalty $17,627, inspection 345733901 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000474816|https://echo.epa.gov/detailed-facility-report?fid=110071408068|https://echo.epa.gov/detailed-facility-report?fid=110070013528
+BODYCOTE SURFACE TECHNOLOGY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001233255	90
+BODYCOTE SYRACUSE HEAT TREATING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071081758	90
+Bodycote Thermal Processing		US	M3	OSHA: 2 final violations, penalty $175, inspection 348503640 (2025); OSHA: 5 final violations, penalty $1,225, inspection 348464397 (2025); OSHA: 6 final violations, penalty $17,627, inspection 345733901 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000474816|https://echo.epa.gov/detailed-facility-report?fid=110071408068|https://echo.epa.gov/detailed-facility-report?fid=110070013528	90
 BODY FACTORY ALMOZARA SL		ES	N1
 BODY FACTORY FRANQUICIAS, S.L.		ES	N1
 BODY FACTORY GESTION, S.L.		ES	N1
@@ -1043,7 +987,7 @@ BODY&MIND FACTORY, S.L.		ES	N1
 BODYNOV		FR	N5
 BODY PRODUCTS RELAX Pharma und Kosmetik GmbH		DE	N1
 BodyResults B.V.		NL	N1
-BODYRITE REPAIR COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001539693
+BODYRITE REPAIR COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001539693	90
 Body Safety Ltd		IE	N1
 BODY'S BY BROWN, INC		US	N3
 Body Shop Supply Co., Inc		US	N3
@@ -1061,13 +1005,13 @@ Boecker Stahl-Service GmbH		DE	N1
 Boeckmans Shipping		BE	N1
 Boedeker Plastics, Inc		US	N3
 Boeden Handels-und Betriebsges.mbH		DE	N1
-BOE EXPLORATION & PRODUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070601331
+BOE EXPLORATION & PRODUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070601331	90
 "Bö-Fi" Transport und Bau GmbH	"Boe-Fi" Transport und Bau GmbH	DE	N1
 Bøgballe Friskole og Bøgehaven S/I	Boegballe Friskole og Boegehaven S/I	DK	N1
 BØGEBJERGVEJ 18 ApS	BOEGEBJERGVEJ 18 ApS	DK	N1
 BØGELUND ApS	BOEGELUND ApS	DK	N1
 Boegoe B.V.		NL	N1
-BOE-G TRUCK SERVICE & REPAIR, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072110311
+BOE-G TRUCK SERVICE & REPAIR, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072110311	90
 ベーガン通商株式会社	BOEHGAN CORPORATION	JP	N1
 BOEHLERIT GmbH & Co.KG.		AT	N1
 Boehlerit Sert Metal ve Takım Sanayi ve Ticaret Anonim Şirketi		TR	N1
@@ -1076,7 +1020,7 @@ BOEHLI		FR	N5
 Boehmer Box LP		CA	N5
 Boehmert & Boehmert		DE	N1
 Böhmfelder Pauleser GmbH	Boehmfelder Pauleser GmbH	DE	N1
-Boehm Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014907306
+Boehm Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014907306	90
 BOEHM-MADISEN LUMBER CO., INC		US	N3
 BØHN GRUPPEN AS	BOEHN GRUPPEN AS	NO	N1
 BOEHNING FAMILY FARMS, LLC		US	N3
@@ -1089,7 +1033,7 @@ BOEHRINGER INGELHEIM ANIMAL HEALTH FRANCE		FR	N5
 Boehringer Ingelheim Animal Health International GmbH		DE	N1
 BOEHRINGER INGELHEIM ANIMAL HEALTH MÉXICO S.A. DE C.V.	BOEHRINGER INGELHEIM ANIMAL HEALTH MEXICO S.A. DE C.V.	MX	N1
 BOEHRINGER INGELHEIM ANIMAL HEALTH UK LIMITED		GB	N5
-Boehringer Ingelheim Animal Health USA Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006089954
+Boehringer Ingelheim Animal Health USA Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006089954	90
 Boehringer Ingelheim Animal Healts France		FR	N5
 Boehringer Ingelheim (Canada) Ltd		CA	N5
 Boehringer Ingelheim (Canada) Ltd/ltée Boehringer Ingelheim Animal Health Canada Inc./Boehringer Ingelheim Santé Animale Canada inc		CA	N5
@@ -1100,24 +1044,24 @@ Boehringer Ingelheim Fremont, Inc		US	N3
 BOEHRINGER INGELHEIM LIMITED		GB	N5
 BOEHRINGER INGELHEIM MEXICO SA DE CV		MX	N1
 BOEHRINGER INGELHEIM N Z LIMITED		NZ	N1
-BOEHRINGER INGELHEIM PHARMACEUTICALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000317611
+BOEHRINGER INGELHEIM PHARMACEUTICALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000317611	90
 Boehringer Ingelheim Pharmaceutics Inc		US	N3
 Boehringer Ingelheim Pharma Gesellschaft m.b.H.		AT	N1
 Boehringer Ingelheim Pharma GmbH & Co. KG		DE	N1
 Boehringer Ingelheim Promeco S.A. de C.V.		MX	N1
 BOEHRINGER INGELHEIM PTY LTD		AU	N5
 Boehringer Ingelheim RCV GmbH & Co KG		AT	N1
-BOEHRINGER INGELHEIM VETMEDICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000747149
+BOEHRINGER INGELHEIM VETMEDICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000747149	90
 Boehringer Laboratories		US	N3
 BOEING AUSTRALIA HOLDINGS PROPRIETARY LIMITED		AU	N5
 Boeing Australia Holdings Pty Ltd		CA	N5
 Boeing Canada Operations Ltd		CA	N5
 BOEING COMMERCIAL AVIATION SERVICES EUROPE LIMITED		GB	N5
 BOEING DEFENCE UK LIMITED		GB	N5
-BOEING DISTRIBUTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245125
+BOEING DISTRIBUTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070245125	90
 Boeing Distribution Services Inc		US	N3
 BOEING DISTRIBUTION SERVICES SAS		FR	N5
-BOEING ELECTRON DYNAMIC DEVICES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002423235
+BOEING ELECTRON DYNAMIC DEVICES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002423235	90
 Boeing Encore Interiors, LLC		US	N3
 BOEING IRELAND LIMITED		IE	N1
 BOEING UNITED KINGDOM LIMITED		GB	N5
@@ -1185,7 +1129,7 @@ BOERO LINO E IVANO S.R.L.		IT	N1
 Boerrigter BIO B.V.		NL	N1
 boerse.de Finanzportal GmbH		DE	N1
 boerse.de Gold GmbH		DE	N1
-BOERSEN FARMS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041271236
+BOERSEN FARMS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041271236	90
 boersenreport.de Aktiengesellschaft		DE	N1
 Boerse Stuttgart Commodities GmbH		DE	N1
 Boerse Stuttgart Digital Broker GmbH		DE	N1
@@ -1193,12 +1137,12 @@ Boersma-Falkena B.V.		NL	N1
 Boer's Transfer & Storage, Inc		US	N3
 Boertrans Shipping B.V.		NL	N1
 BOESE AGRI VENTURES LTD.		CA	N5
-BOESEL CONSTRUCTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041616276
+BOESEL CONSTRUCTION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041616276	90
 Boes LLC		US	N3
 boesner GmbH distribution + logistics		DE	N1
 Boes Transport-Service GmbH & Co. Spedition KG		DE	N1
 Boesveld Groep B.V.		NL	N1
-Boething Treeland Farms, Inc		US	M3	OSHA: 1 final violation, penalty $425, inspection 347570699 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347570699
+Boething Treeland Farms, Inc		US	M3	OSHA: 1 final violation, penalty $425, inspection 347570699 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347570699	85
 Boëthius B.V.		NL	N1
 BOET STOPSON		FR	N5
 Boettger Food Ingredients GmbH		DE	N1
@@ -1250,7 +1194,7 @@ BOGANIS AG		CH	N1
 Bogan Tree Service		US	N3
 Bogár-Alexy Kft		HU	N1
 BOGARDAN, UNIPESSOAL LDA		PT	N1
-Bogard Construction Inc		US	M3	OSHA: 1 final violation, penalty $335, inspection 348046137 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348046137
+Bogard Construction Inc		US	M3	OSHA: 1 final violation, penalty $335, inspection 348046137 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348046137	90
 Bogärde Management Advisory AB		SE	N1
 BOGAR GESTION SL		ES	N1
 BOGARIS AGRICULTURE, S.L.U.		ES	N1
@@ -1290,7 +1234,7 @@ Boge Industriepräzision Gesellschaft mit beschränkter Haftung		DE	N1
 BOGENS AS		NO	N1
 Bogensperger-Bau GmbH		AT	N1
 bogenus GmbH		DE	N1
-BOGER CONCRETE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094914
+BOGER CONCRETE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094914	90
 Boger Dental		US	N3
 boger electronics gmbh		DE	N1
 BØGER & PAPIR NYKØBING MORS ApS	BOGER & PAPIR NYKOBING MORS ApS	DK	N1
@@ -1308,14 +1252,14 @@ Boggabri Coal Pty Limited		AU	N5
 BOGGARI INDUSTRIES		IN	N1
 Boggess Inc		US	N3
 BOGGES, spol. s r.o.		CZ	N1
-BOGG EXPRESS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071261906
+BOGG EXPRESS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071261906	90
 BOGGI FRANCE		FR	N5
 BOGGIO CCM - SG		FR	N5
 BOGGOB Sweden AB		SE	N1
-BOGGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052706032
+BOGGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052706032	90
 Boggs Material Inc		US	N3
-BOGGS MATERIALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056428361
-BOGGS PAVING INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040507626
+BOGGS MATERIALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056428361	90
+BOGGS PAVING INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040507626	90
 Boggs Transport Inc		US	N3
 BOGGY PLAINS PTY LTD		AU	N5
 BOGHOLDERGAARDEN ApS		DK	N1
@@ -1333,7 +1277,7 @@ BOGIGRAIN		FR	N5
 BOGINO & PARTNERS SOCIETA' TRA PROFESSIONISTI A RESPONSABILITA' LIMITATA		IT	N1
 Boglan Development LLC		US	N3
 BOGLAR CHAMP SRL		RO	N1
-BOGLE FAMILY LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049727275
+BOGLE FAMILY LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049727275	90
 Bogle Vineyards		US	N3
 BOGLIOLI AGOSTINO, FRANCO E FABIO S.S. SOCIETA' AGRICOLA		IT	N1
 Bögl Planungs-GmbH		DE	N1
@@ -1366,7 +1310,7 @@ Bogside OÜ		EE	N1
 Bogsnan Consulting AB		SE	N1
 BOGSTAVHUSET ApS		DK	N1
 BOGUC CONSTRUCTION Sp. z o.o.		PL	N1
-BOGUE BANKS WATER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006707509
+BOGUE BANKS WATER CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006707509	90
 Bogue Systems, Inc		US	N3
 Bogum Pharma Oy		FI	N1
 Bogus Basin		US	N3
@@ -1382,11 +1326,11 @@ BOHAGI TEA CO PVT LTD		IN	N1
 Böhaker & Partner Steuerberatungs-gesellschaft mbH & Co KG	Bohaker & Partner Steuerberatungs-gesellschaft mbH & Co KG	AT	N1
 BOHANNON CLEANERS INC		US	N3
 Bohannon Masonry Corporation		US	N3
-BOHANNON USED AUTO TRUCK PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070024744
+BOHANNON USED AUTO TRUCK PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070024744	90
 BOHARR GLOBAL IFSC PRIVATE LIMITED		IN	N1
 BOHATEC s.r.o.		CZ	N1
 BO H. BJAARSTAD AS		NO	N1
-Boh Bros. Construction Co., L.L.C		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064426447
+Boh Bros. Construction Co., L.L.C		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064426447	90
 Bohdan Bolzano, s.r.o.		CZ	N1
 Böhe Elektrotechnik GmbH		DE	N1
 BOH ELECTRONICS		US	N3
@@ -1413,7 +1357,7 @@ BOHEMIA-HOTWORK s.r.o.		CZ	N1
 BOHEMIA INTERACTIVE a.s.		CZ	N1
 Bohemia Interactive Simulations k.s.		CZ	N1
 BOHEMIAKOMBI, spol. s r.o.		CZ	N1
-BOHEMIA LAUNDRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009825984
+BOHEMIA LAUNDRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009825984	90
 Bohemia - lázně a. s.	Bohemia - lazne a. s.	CZ	N1
 Bohemia Müller s.r.o.	Bohemia Muller s.r.o.	CZ	N1
 BOHEMIAN BIOTECH S.R.O.		CZ	N1
@@ -1443,19 +1387,19 @@ BOHEMILK, a.s.		CZ	N1
 BO-HER Szolgáltató Kft	BO-HER Szolgaltato Kft	HU	N1
 BOHEXIM GLASS s.r.o.		CZ	N1
 渤海（新加坡）贸易有限公司	BOHI (SINGAPORE) TRADING PTE. LTD.	SG	N1
-BOHL 10 RIVER CEMENT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069557349
+BOHL 10 RIVER CEMENT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069557349	90
 BOHL 11 RIVER CEMENT COMPANY		US	N3
 Bohland Neumayer KG		AT	N1
 Bohl Crane Inc		US	N3
 Bohle Metallbau GmbH		DE	N1
 BOHLEN INDUSTRIE Gesellschaft mit beschränkter Haftung		DE	N1
-Bohl Equipment Co		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 346554140 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346554140
+Bohl Equipment Co		US	M3	OSHA: 1 final violation, penalty $4,000, inspection 346554140 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346554140	85
 BOHLER & ASSOCIATES LIMITED		GB	N5
 Böhler Elektrotechnik GmbH & Co KG		AT	N1
 Bohler Fishing & Rental Tools, Inc		US	N3
 Böhler GmbH	Bohler GmbH	AT	N1
 博乐特殊钢（上海）有限公司	BOHLER Special Steels (Shanghai) Co., Ltd.	CN	N1
-BOHLER UDDEHOLM SPECIALTY METALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000620230
+BOHLER UDDEHOLM SPECIALTY METALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000620230	90
 Böhler und Sohn GmbH		AT	N1
 Bohling Steel Inc		US	N3
 Bohl & Proulx Plumbing Inc		US	N3
@@ -1483,7 +1427,7 @@ BOHNEN FARMS, INC		US	N3
 Bohnenkamp s. r. o.		SK	N1
 Bohn Holz + Logistik GmbH		DE	N1
 BOHNIMAN TEA PRIVATE LIMITED		IN	N1
-Bohning Company, Ltd		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070770576
+Bohning Company, Ltd		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070770576	90
 BOHN Mélyépítő, Szakértő, Tervező, Kivitelező Korlátolt Felelősségű Társaság	BOHN Melyepito, Szakerto, Tervezo, Kivitelezo Korlatolt Felelossegu Tarsasag	HU	N1
 BOHN PRODUCTION		FR	N5
 BØHNSDALEN AS	BOHNSDALEN AS	NO	N1
@@ -1534,7 +1478,7 @@ Boilerroom Equipment Inc		CA	N5
 Boiler Supply Company, Inc		US	N3
 BOILERTECH AS		NO	N1
 Boiler Tube Company of America		US	N3
-BOILING SPRING CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050692069
+BOILING SPRING CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050692069	90
 BOIMATIC S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 BO - IMPORT s.r.o.		CZ	N1
 Boinami OÜ		EE	N1
@@ -1547,7 +1491,7 @@ Böing Carpet GmbH		DE	N1
 Bo Ing Mar AB		SE	N1
 Boingo Graphics		US	N3
 Boingo Wireless		US	N3
-BOING US HOLDCO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070893032
+BOING US HOLDCO INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070893032	90
 Boink Inc		CA	N5
 BOIRA VESTA DESARROLLO DE NEGOCIO, S.L.		ES	N1
 BOIRO ENERGIA SA		ES	N1
@@ -1585,20 +1529,20 @@ BOISE 2 DC, LLC		US	N3
 BOISE AIRPORT OWNER 131 LLC		US	N3
 Boise Airport Owner 133 LLC		US	N3
 Boise Alljoist Ltd		CA	N5
-Boise Cascade Co		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348617291 (2026); OSHA: 2 final violations, penalty $3,617, inspection 348067638 (2025); OSHA: 2 final violations, penalty $5,627, inspection 347885329 (2025); US Justice Department: Boise Cascade Pleads Guilty and Is Sentenced for Violating the Lacey Act for Its Role in a Timber Trafficking Scheme (2026-04-27); Wage and Hour: 1 violation, case 1975235 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348617291|https://www.justice.gov/opa/pr/boise-cascade-pleads-guilty-and-sentenced-violating-lacey-act-its-role-timber-trafficking|https://echo.epa.gov/detailed-facility-report?fid=110028077257
-Boise Cascade Company		CA	M5	US Justice Department: Boise Cascade Pleads Guilty and Is Sentenced for Violating the Lacey Act for Its Role in a Timber Trafficking Scheme (2026-04-27)	https://www.justice.gov/opa/pr/boise-cascade-pleads-guilty-and-sentenced-violating-lacey-act-its-role-timber-trafficking
-BOISE CASCADE WOOD PRODUCTS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070835086|https://echo.epa.gov/detailed-facility-report?fid=110016952421|https://echo.epa.gov/detailed-facility-report?fid=110064122649
+Boise Cascade Co		US	M3	OSHA: 1 final violation, penalty $14,895, inspection 348617291 (2026); OSHA: 2 final violations, penalty $3,617, inspection 348067638 (2025); OSHA: 2 final violations, penalty $5,627, inspection 347885329 (2025); US Justice Department: Boise Cascade Pleads Guilty and Is Sentenced for Violating the Lacey Act for Its Role in a Timber Trafficking Scheme (2026-04-27); Wage and Hour: 1 violation, case 1975235 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348617291|https://www.justice.gov/opa/pr/boise-cascade-pleads-guilty-and-sentenced-violating-lacey-act-its-role-timber-trafficking|https://echo.epa.gov/detailed-facility-report?fid=110028077257	90
+Boise Cascade Company		CA	M5	US Justice Department: Boise Cascade Pleads Guilty and Is Sentenced for Violating the Lacey Act for Its Role in a Timber Trafficking Scheme (2026-04-27)	https://www.justice.gov/opa/pr/boise-cascade-pleads-guilty-and-sentenced-violating-lacey-act-its-role-timber-trafficking	95
+BOISE CASCADE WOOD PRODUCTS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070835086|https://echo.epa.gov/detailed-facility-report?fid=110016952421|https://echo.epa.gov/detailed-facility-report?fid=110064122649	90
 Boise Consumer Cooperative		US	N3
 BOISE DOWNTOWN LODGING ASSOCIATES, LLC		US	N3
 Boise Endoscopy Center		US	N3
 Boise Floor Covering & Design, Inc		US	N3
 BOISE FRANCE		FR	N5
 Boise Grocery Outlet		US	N3
-Boise Hunter Homes		US	M3	OSHA: 2 final violations, penalty $8,342, inspection 348409996 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409996
+Boise Hunter Homes		US	M3	OSHA: 2 final violations, penalty $8,342, inspection 348409996 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409996	85
 Boise Labor Services, LLC		US	N3
 Boisé Lebourgneuf-Nord Limited Partnership	Boise Lebourgneuf-Nord Limited Partnership	CA	N5
 BOISE MALL, LLC		US	N3
-Boise Metal Works		US	M3	OSHA: 6 final violations, penalty $15,649, inspection 347550402 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347550402
+Boise Metal Works		US	M3	OSHA: 6 final violations, penalty $15,649, inspection 347550402 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347550402	85
 Boisen and Company ApS		DK	N1
 BOIS-ENERGIE		FR	N5
 BOIS ENERGIE DISTRIBUTION		FR	N5
@@ -1616,7 +1560,7 @@ BOIS ET SOLUTIONS MARKETING SPEC INC.		CA	N5
 BOISE VALLEY FEEDERS, LLC		US	N3
 BOIS EVEREST INC.		CA	N5
 Boise West of Cascadia LLC		US	N3
-BOISE WHITE PAPER LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005312713|https://echo.epa.gov/detailed-facility-report?fid=110000427501
+BOISE WHITE PAPER LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005312713|https://echo.epa.gov/detailed-facility-report?fid=110000427501	90
 Boise Window & Door LLC		US	N3
 BOIS EXPANSION		FR	N5
 BOIS EXPO DISTRIBUTION (BED)		FR	N5
@@ -1784,10 +1728,10 @@ Boland Building, LLC		CA	N5
 Boland B.V.		NL	N1
 BOLANDER, VOJENS ApS		DK	N1
 Boland Marine & Industrial		US	N3
-BOLAND MARINE & MFG CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003274769
+BOLAND MARINE & MFG CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003274769	90
 Boland Mountains SubCo Ltd		ZA	N1
-BOLAND OIL AND LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009889184
-Boland's Excavating & Topsoil		US	M3	OSHA: 1 final violation, penalty $3,985, inspection 346644610 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346644610
+BOLAND OIL AND LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009889184	90
+Boland's Excavating & Topsoil		US	M3	OSHA: 1 final violation, penalty $3,985, inspection 346644610 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346644610	90
 Bo Lång AB		FI	N1
 BOLAÑOS TECNIMETAL SL	BOLANOS TECNIMETAL SL	ES	N1
 Bolanta LLC		US	N3
@@ -1800,7 +1744,7 @@ BOLA SOL PRODUCTIONS LIMITED		GB	N5
 BOLATEJA SL		ES	N1
 BOLBAM INDUSTRIES		IN	N1
 BOL BAM PADDY PRODUCT		IN	N1
-BOLB INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070146799
+BOLB INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070146799	90
 BOLBRO KIRKE		DK	N1
 BOL-Buchhaltung-Organisation-Lohnverrechnung Wirtschaftsprüfungs-gesellschaft m.b.H.	BOL-Buchhaltung-Organisation-Lohnverrechnung Wirtschaftsprufungs-gesellschaft m.b.H.	AT	N1
 BOLBY ApS		DK	N1
@@ -1810,7 +1754,7 @@ BOLÇİ ÇİKOLATA ANONİM ŞİRKETİ		TR	N1
 bol.com B.V.		NL	N1
 Bolcomer Bolsa de Comercio Sociedad Anonima		CR	N1
 BOLD		BE	N1
-Bold +		US	M3	OSHA: 1 final violation, inspection 348933987 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348933987|https://echo.epa.gov/detailed-facility-report?fid=110000604631
+Bold +		US	M3	OSHA: 1 final violation, inspection 348933987 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348933987|https://echo.epa.gov/detailed-facility-report?fid=110000604631	90
 شركة بولد للدعايه	Bold Advertising Company	SA	N1
 BOLD ADVERTISING S.R.L.		IT	N1
 Bold Agile Traders (Pty) Ltd		ZA	N1
@@ -1828,12 +1772,12 @@ BOLD.CO S.A.S		CO	N1
 Bolde Advisory s.r.o.		CZ	N1
 BOLDEN - LIČI AD s.r.o.	BOLDEN - LICI AD s.r.o.	SK	N1
 Bolder Analytics Oy		FI	N1
-Bolder Contractors, Inc		US	M3	OSHA: 3 final violations, penalty $7,144, inspection 346399660 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346399660
-Bolder Industries Maryville, LLC		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 346576614 (2023); OSHA: 1 final violation, penalty $6,775, inspection 347637175 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069709863|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347637175|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576614
-BOLDER INDUSTRIES TERRE HAUTE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070072175
+Bolder Contractors, Inc		US	M3	OSHA: 3 final violations, penalty $7,144, inspection 346399660 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346399660	90
+Bolder Industries Maryville, LLC		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 346576614 (2023); OSHA: 1 final violation, penalty $6,775, inspection 347637175 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069709863|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347637175|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576614	85
+BOLDER INDUSTRIES TERRE HAUTE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070072175	90
 בולדר בע"מ	BOLDER LTD	IL	N1
 BOLDEVIN AS		NO	N1
-BOLD FORMULATORS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000361251
+BOLD FORMULATORS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000361251	90
 BOLDHAVEN MANAGEMENT LLP		GB	N5
 BOLD HIGHLIGHT HK LIMITED		HK	N1
 BOLD INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -1865,11 +1809,11 @@ BOLDRINI S.R.L.		IT	N1
 BOLDRIN MANCIN S.R.L.		IT	N1
 Bold Rock Partners LP		US	N3
 BOLDRUP ApS		DK	N1
-BOLD TEAM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070376534
+BOLD TEAM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070376534	90
 BOLD TEHNOLOGIES SRL		RO	N1
 Boldt Eisenbau- und Montagegesellschaft mit beschränkter Haftung		DE	N1
 BOLD TRADING PTY LIMITED		AU	N5
-BOLDUC AUTO SALVAGE, INC		US	M3	OSHA: 2 final violations, penalty $398, inspection 347936098 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347936098
+BOLDUC AUTO SALVAGE, INC		US	M3	OSHA: 2 final violations, penalty $398, inspection 347936098 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347936098	90
 BOLD VALUABLE TECHNOLOGY SPAIN S.L.		ES	N1
 Bold Ventures Limited		TT	N1
 Bold Ventures Sàrl		CH	N1
@@ -1911,7 +1855,7 @@ BOLEN ASPHALT PAVING, INC		US	N3
 Bölény Befektetési Alapkezelő Zártkörűen Működő Részvénytársaság	Boleny Befektetesi Alapkezelo Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 Bölény Zrt.		HU	N1
 Vasaåsen Konsult AB	BOLE-Produkter Aktiebolag	SE	N1
-BOLER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014348287
+BOLER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014348287	90
 Boler Equipment Service, Inc		US	N3
 BOLERO-1 Kereskedelmi és Szolgáltató Korlátolt Felelőssségű Társaság		HU	N1
 BOLERO ΖΑΧΑΡΩΔΗ ΘΡΑΚΗΣ Α.Ε.	BOLERO CONFECTIONERY OF THRACE SA	GR	N1
@@ -1977,15 +1921,15 @@ Bolinder Information AB		SE	N1
 Bo Lindgren i Dyltabruk Aktiebolag		SE	N1
 BOLINE ApS		DK	N1
 Bolingbrook Residence Inn		US	N3
-BOLINGREEN MINING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995546
+BOLINGREEN MINING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995546	90
 Bolin Orchards Inc		US	N3
 BOLISETTY RICH PROTEIN SHRIMPS PRIVATE LIMITED		IN	N1
 BOLIVA INDUSTRIES PRIVATE LIMITED		IN	N1
 BOLIVAR BANK N.V.		SX	N1
 Bolivar Farmers Exchange		US	N3
-BOLIVAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214548
+BOLIVAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214548	90
 Bolivar Insulation Company of Camdenton		US	N3
-BOLIVAR INVESTORS GROUP LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045514396
+BOLIVAR INVESTORS GROUP LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045514396	90
 BOLIVAR LIMITED		GI	N1
 BOLIVAR READY MIX AND MATERIALS INC		US	N3
 BOLIVAR READY MIX, LLC		US	N3
@@ -1999,13 +1943,13 @@ BOLJAT GREEN društvo s ograničenom odgovornošću za elektroinstalacijske rado
 BOLJAT GREEN društvo s ograničenom odgovornošću za elektroinstalacijske radove i usluge	BOLJAT GREEN d.o.o.	HR	N1
 „Bolkan Active Assistance“ JSC		BG	N1
 BOLKAN LAST AS		NO	N1
-BOLKEMA FUEL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030506566
+BOLKEMA FUEL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030506566	90
 Bolke Miller Company		US	N3
 BOLKO LIMITED		BS	N1
 BOLKO-PRINT Dekorációs és Szolgáltató Korlátolt Felelősségű Társaság	BOLKO-PRINT Dekoracios es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
 BOLLAM SAMPATH KUMAR JEWELLERS PRIVATE LIMITED		IN	N1
 BOLLANO PLUMBERS LIMITED		GB	N5
-BOLLA OPERATING CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072192342
+BOLLA OPERATING CORP		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072192342	90
 Boll & Branch LLC		CA	N5
 BOLLE BRANDS (FRANCE)		FR	N5
 Bolle Drik 65 B.V.		NL	N1
@@ -2023,7 +1967,7 @@ Boller Lawn Care LLC		US	N3
 BOLLERO AUTOTRASPORTI DI BOLLERO ELIO & FIGLI - S.N.C.		IT	N1
 BOLLER OG BRUS AS		NO	N1
 BOLLE SAFETY AU PTY LIMITED		AU	N5
-BOLLES MOTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070780662
+BOLLES MOTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070780662	90
 BOLLE S.R.L.		IT	N1
 BOLLHOFF FASTENINGS PRIVATE LIMITED		IN	N1
 Böllhoff GmbH	Bollhoff GmbH	DE	N1
@@ -2033,18 +1977,18 @@ BOLLHOFF SNEP		FR	N5
 Bollig and Sons Inc		US	N3
 BOLLIGER & MABILLARD INGENIEURS CONSEILS SA		CH	N1
 BOLLINENI CASTINGS AND STEEL LIMITED		IN	N1
-BOLLINGER AMELIA OPERATIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062413080
+BOLLINGER AMELIA OPERATIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062413080	90
 Bollinger Electric, Inc		US	N3
 Bollinger + Fehlig Architekten GmbH		DE	N1
-BOLLINGER FOURCHON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008393452
-BOLLINGER GULFPORT SHIPBUILDING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002224147
-BOLLINGER HOUMA SHIPYARDS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071131881
-BOLLINGER LAROSE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012383349
-Bollinger Mississippi Repair, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041031594
+BOLLINGER FOURCHON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008393452	90
+BOLLINGER GULFPORT SHIPBUILDING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002224147	90
+BOLLINGER HOUMA SHIPYARDS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071131881	90
+BOLLINGER LAROSE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012383349	90
+Bollinger Mississippi Repair, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041031594	90
 Bollinger Mississippi Shipbuilding, LLC		US	N3
-BOLLINGER QUICK REPAIR LLC		US	M3	OSHA: 3 final violations, penalty $24,862, inspection 345704779 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001309931|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345704779
-BOLLINGER SHIPYARDS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045512584
-BOLLINGER SHIPYARDS LOCKPORT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000606559
+BOLLINGER QUICK REPAIR LLC		US	M3	OSHA: 3 final violations, penalty $24,862, inspection 345704779 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001309931|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345704779	90
+BOLLINGER SHIPYARDS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045512584	90
+BOLLINGER SHIPYARDS LOCKPORT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000606559	90
 BOLLINGER TECHNOLOGY LIMITED		NZ	N1
 Bollinger und Grohmann interdisziplinäre GmbH mit ZT für Bauingenieurwesen, Bauwesen, Architektur		AT	N1
 Böllinghaus Steel GmbH		DE	N1
@@ -2057,7 +2001,7 @@ bollish GmbH		DE	N1
 Bollman Hat Company		US	N3
 BOLLO NATURAL FRUIT SOCIEDAD LIMITADA		ES	N1
 BOLLORE ENERGY		FR	N5
-Bollore Inc		US	M3	OSHA: 1 final violation, inspection 346268675 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346268675
+Bollore Inc		US	M3	OSHA: 1 final violation, inspection 346268675 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346268675	90
 Bollore Logistics		US	N3
 BOLLORE LOGISTICS AUSTRALIA PTY LTD		AU	N5
 BOLLORÉ LOGISTICS BELGIUM	SDV Belgium NV	BE	N1
@@ -2119,7 +2063,7 @@ BolsWerkt B.V.		NL	N1
 BOLT 35 COMPRESSOR STATION (EOG RESOURCES, INC		US	N3
 Bolt App Services AS		EE	N1
 BOLT ApS		DK	N1
-BOLTA US INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067378714
+BOLTA US INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067378714	90
 BOLTAX GESTION S.L.		ES	N1
 BOLTCO		FR	N5
 Boltco AB		SE	N1
@@ -2147,7 +2091,7 @@ BOLTON AT HOME LIMITED		GB	N5
 BOLTON CARES (A) LIMITED		GB	N5
 BOLTON CARES (B) LIMITED		GB	N5
 BOLTON CARES LIMITED		GB	N5
-BOLTON CONCRETE PRODUCTS INC		US	M3	OSHA: 1 final violation, penalty $300, inspection 346338684 (2022); OSHA: 15 final violations, penalty $5,063, inspection 348054172 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070000977|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348054172|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346338684
+BOLTON CONCRETE PRODUCTS INC		US	M3	OSHA: 1 final violation, penalty $300, inspection 346338684 (2022); OSHA: 15 final violations, penalty $5,063, inspection 348054172 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070000977|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348054172|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346338684	90
 Bolton Construction and Service LLC		US	N3
 Bolton Construction and Service of WNC		US	N3
 Bolton Construction, LLC		US	N3
@@ -2155,7 +2099,7 @@ BOLTON CZECHIA, spol. s r. o.		CZ	N1
 BOLTON FOOD		FR	N5
 BOLTON FOOD SL		ES	N1
 BOLTON FOOD S.P.A.		IT	N1
-BOLTON FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009454919
+BOLTON FORD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009454919	90
 BOLTON FUNDCO 1 LIMITED		GB	N5
 BOLTON HILL LIMITED		BS	N1
 BOLT-ON INDUSTRIAL TRADE SUPPLIES LIMITED		IE	N1
@@ -2214,9 +2158,9 @@ Bo-Mac Contractors, Ltd		US	N3
 BOMAD FINANCE LTD		GB	N5
 BOMA ENERGY LIMITED		GB	N5
 BOMAFA SPECIAL VALVE SOLUTIONS PRIVATE LIMITED		IN	N1
-BOMAG AMERICAS INC		US	M3	US Justice Department: Fayat Group to Pay $11M For Violations of the Clean Air Act for Sale of Nonroad Equipment Containing Noncompliant Diesel Engines, settled (2025-01-16); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063843676|https://www.justice.gov/archives/opa/pr/fayat-group-pay-11m-violations-clean-air-act-sale-nonroad-equipment-containing-noncompliant
+BOMAG AMERICAS INC		US	M3	US Justice Department: Fayat Group to Pay $11M For Violations of the Clean Air Act for Sale of Nonroad Equipment Containing Noncompliant Diesel Engines, settled (2025-01-16); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063843676|https://www.justice.gov/archives/opa/pr/fayat-group-pay-11m-violations-clean-air-act-sale-nonroad-equipment-containing-noncompliant	90
 BOMAG APAC PTE. LTD.		SG	N1
-BOMAG GmbH		DE	M1	US Justice Department: Fayat Group to Pay $11M For Violations of the Clean Air Act for Sale of Nonroad Equipment Containing Noncompliant Diesel Engines, settled (2025-01-16)	https://www.justice.gov/archives/opa/pr/fayat-group-pay-11m-violations-clean-air-act-sale-nonroad-equipment-containing-noncompliant
+BOMAG GmbH		DE	M1	US Justice Department: Fayat Group to Pay $11M For Violations of the Clean Air Act for Sale of Nonroad Equipment Containing Noncompliant Diesel Engines, settled (2025-01-16)	https://www.justice.gov/archives/opa/pr/fayat-group-pay-11m-violations-clean-air-act-sale-nonroad-equipment-containing-noncompliant	95
 BOMAK MAKİNA İMALATI ÇELİK KONSTRÜKSİYON MÜHENDİSLİK METALURJİ İNŞAAT TAAHHÜT SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 B & O Management Consulting GmbH		AT	N1
 Boman Gardhage Spedition AB		SE	N1
@@ -2230,13 +2174,13 @@ BOMAR 2 MAREK DZIEKAN SPÓŁKA JAWNA	BOMAR 2 MAREK DZIEKAN SPOLKA JAWNA	PL	N1
 BOMAR GROUP s.r.o.		SK	N1
 BOMARK AMBALAŽA društvo s ograničenom odgovornošću za proizvodnju, trgovinu i usluge	BOMARK AMBALAZA drustvo s ogranicenom odgovornoscu za proizvodnju, trgovinu i usluge	HR	N1
 BOMARKET Kereskedelmi Termelő és Szolgáltató Korlátolt Felelősségu Társaság		HU	N1
-Bomarko, Inc		US	M3	OSHA: 1 final violation, penalty $4,200, inspection 348778432 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348778432
+Bomarko, Inc		US	M3	OSHA: 1 final violation, penalty $4,200, inspection 348778432 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348778432	90
 BOMARK PAK društvo s ograničenom odgovornošću za proizvodnju i trgovinu	BOMARK PAK d.o.o.	HR	N1
 BOMARK PAK društvo s ograničenom odgovornošću za proizvodnju i trgovinu	BOMARK PAK d.o.o.	HR	N1
 Bomarli B.V.		NL	N1
 B.O. MARMI SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA		IT	N1
 BOMAR, S.L.		ES	N1
-BOMAR SPECIALTIES, LLC		US	M3	OSHA: 4 final violations, penalty $6,668, inspection 346607583 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002089695|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346607583
+BOMAR SPECIALTIES, LLC		US	M3	OSHA: 4 final violations, penalty $6,668, inspection 346607583 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002089695|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346607583	90
 Bomarzo B.V.		NL	N1
 (주)봄에셋	Bom Asset. Co., Ltd.	KR	N1
 Bomatec Holding AG		CA	N5
@@ -2255,12 +2199,12 @@ BOMBARD ELECTRIC		US	N3
 Bombardier Inc		CA	N5
 BOMBARDIERI SOCIETA' PER AZIONI		IT	N1
 BOMBARDIER (MALAYSIA) SDN. BHD.		MY	N1
-BOMBARDIER MASS TRANSIT CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006103439
+BOMBARDIER MASS TRANSIT CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006103439	90
 BOMBARDIER MOTOR CORPORATION		US	N3
 Bombardier Produits récréatifs Inc	BOMBARDIER PRODUITS RECREATIFS INC.	CA	N5
 Bombardier Recreational Products		US	N3
 Bombardier Recreational Products Inc		CA	N5
-BOMBARDIER SERVICES CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000830263
+BOMBARDIER SERVICES CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000830263	90
 BOMBARDIER SERVICES (UK) LIMITED		GB	N5
 BOMBARDIER TRANSPORTATION AUSTRALIA PTY LTD		AU	N5
 "Bombardier Transportation Baltics" SIA		LV	N1
@@ -2351,20 +2295,20 @@ B.O.M BUILDING SUPPLIES PTY LTD		AU	N5
 BOMBUS Aİ YAPAY ZEKA TEKNOLOJİLERİ ANONİM ŞİRKETİ		TR	N1
 BOMBY LTD		GB	N5
 BOMCAR - AUTOMOVEIS S.A.		PT	N1
-Bomco		US	M3	OSHA: 3 final violations, penalty $4,000, inspection 345806905 (2022); OSHA: 6 final violations, penalty $21,800, inspection 345806764 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345806764|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345806905
+Bomco		US	M3	OSHA: 3 final violations, penalty $4,000, inspection 345806905 (2022); OSHA: 6 final violations, penalty $21,800, inspection 345806764 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345806764|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345806905	90
 BOMEAD LIMITED		GB	N5
 BoMed Advies B.V.		NL	N1
 Bomel Construction Co., Inc		US	N3
 BØMELHUK AS	BOMELHUK AS	NO	N1
 Bomeo Operations Oy		FI	N1
-Bo-Mer Plastics		US	M3	OSHA: 2 final violations, penalty $6,172, inspection 347391518 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347391518
+Bo-Mer Plastics		US	M3	OSHA: 2 final violations, penalty $6,172, inspection 347391518 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347391518	85
 BOME SRL		IT	N1
 BoMetals		US	N3
 BOME Unternehmensberatung Gesellschaft mit beschränkter Haftung	BOME Unternehmensberatung Gesellschaft mit beschrankter Haftung	DE	N1
 BOMEWOOD s.r.o.		CZ	N1
 Bomfin, poslovno in finančno svetovanje, d.o.o.		SI	N1
 Bom Futuro Agricola Ltda		BR	N1
-Bomgaars Supply Inc		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347137028 (2024); OSHA: 2 final violations, penalty $4,000, inspection 348447137 (2026); OSHA: 3 final violations, penalty $12,054, inspection 346817257 (2023); OSHA: 3 final violations, penalty $4,341, inspection 348500562 (2026); OSHA: 4 final violations, penalty $8,707, inspection 347227373 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348447137|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348500562|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347227373
+Bomgaars Supply Inc		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347137028 (2024); OSHA: 2 final violations, penalty $4,000, inspection 348447137 (2026); OSHA: 3 final violations, penalty $12,054, inspection 346817257 (2023); OSHA: 3 final violations, penalty $4,341, inspection 348500562 (2026); OSHA: 4 final violations, penalty $8,707, inspection 347227373 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348447137|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348500562|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347227373	90
 BOM GIM COURIERS AND LOGISTICS		IN	N1
 BOMHOLTZ-LARSEN ApS		DK	N1
 BO MICHELSEN A/S		DK	N1
@@ -2390,11 +2334,11 @@ BOMMI		BE	N1
 BOM-MOČKA, gradbeni inženiring, d.o.o.		SI	N1
 Bom Negócio Indústria e Comércio de Rações LTDA		BR	N1
 BOMO GMBH		AT	N1
-BOMOR CONSTRUCTION CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071076820
+BOMOR CONSTRUCTION CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071076820	90
 BO.MO. S.R.L.		IT	N1
 BOMPAN S.R.L.		IT	N1
 BOM PEIXE - INDUSTRIA E COMERCIO LTDA.		BR	N1
-BOM PETROLEUM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051680409
+BOM PETROLEUM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051680409	90
 BOMPIERI ALLEVAMENTI S.S. SOCIETA' AGRICOLA		IT	N1
 BOMPORTO ENERGY S.R.L.		IT	N1
 BOM QOZ 1, LLC		US	N3
@@ -2415,8 +2359,8 @@ BON ACCORD ACCOUNTANCY LIMITED		GB	N5
 BON ACCORD CARE LIMITED		GB	N5
 Bon Accord OÜ	Bon Accord OU	EE	N1
 BONACINA S.R.L.		IT	N1
-Bonacio Construction, Inc		US	M3	OSHA: 1 final violation, penalty $3,907, inspection 346356967 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356967
-BONACKER FARMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071142315
+Bonacio Construction, Inc		US	M3	OSHA: 1 final violation, penalty $3,907, inspection 346356967 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346356967	90
+BONACKER FARMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071142315	90
 BONACLARA GROUP LTD		KN	N1
 BONA COMPANY		BE	N1
 Bona Dea OÜ	Bona Dea OU	EE	N1
@@ -2430,7 +2374,7 @@ Bonafarm Zártkörűen működő részvénytársaság	Bonafarm Zartkoruen mukodo
 Bonaf Finance a.s.		CZ	N1
 Bona Fide ApS		DK	N1
 BONAFIDE EXPORTS		IN	N1
-BONA FIDES LABORATORY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070119453
+BONA FIDES LABORATORY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070119453	90
 BONAFIDE Treuhand- und Revisions- gesellschaft m.b.H.		AT	N1
 Bonafin OÜ	Bonafin OU	EE	N1
 Bona Fit, a.s.		CZ	N1
@@ -2447,7 +2391,7 @@ BONAIR BG Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		H
 Bonaire Blue Energy B.V.		BQ	N1
 Bonaire Windsurf Place NV		BQ	N1
 BONAK COIL PROCESSING LINES SL		ES	N1
-BonaKemi USA, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024825858|https://echo.epa.gov/detailed-facility-report?fid=110001402278
+BonaKemi USA, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024825858|https://echo.epa.gov/detailed-facility-report?fid=110001402278	90
 Bóna LABELS s.r.o.	Bona LABELS s.r.o.	SK	N1
 BONALDO ORLANDO S.R.L.		IT	N1
 Bonan AB		SE	N1
@@ -2455,15 +2399,15 @@ Bonan Brothers LLC		US	N3
 Bonan B.V.		NL	N1
 BONANDER AUTO, TRUCK & TRAILER GROUP		US	N3
 (주)본엔젤스벤처파트너스	BonAngels Venture Partners, Inc.	KR	N1
-Bonanno Concrete Inc		US	M3	OSHA: 1 final violation, penalty $3,256, inspection 348421645 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348421645
+Bonanno Concrete Inc		US	M3	OSHA: 1 final violation, penalty $3,256, inspection 348421645 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348421645	90
 BONANNO FUTURES PTY LTD		AU	N5
-BONANNO TRUCK SERVICE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009834046
+BONANNO TRUCK SERVICE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009834046	90
 BONANOMI SAULLE S.P.A.		IT	N1
 Bonanza BioEnergy, LLC		US	N3
 Bonanza Dominicana, S.A.		DO	N1
-BONANZA EQPT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007788019
+BONANZA EQPT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007788019	90
 BONANZA EXPORTS		IN	N1
-BONANZA FUEL PAD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071280202
+BONANZA FUEL PAD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071280202	90
 BONANZA GLOBAL DMCC		AE	N1
 Bonanza Pines III LP		US	N3
 Bonanza Pines LP		US	N3
@@ -2472,13 +2416,13 @@ Bonanza RMP OÜ	Bonanza RMP OU	EE	N1
 Bonanza Trailers Pty Ltd		AU	N5
 Bonanza View Dairy		US	N3
 Bonaparte CS AG		CH	N1
-BONAPARTES RETREAT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013130405
+BONAPARTES RETREAT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013130405	90
 BONAP - ICCZ s.r.o.		CZ	N1
 ΜΠΟΝΑΠΛΑΣΤ - ΑΝΩΝΥΜΟΣ ΕΜΠΟΡΙΚΗ ΚΑΙ ΒΙΟΤΕΧΝΙΚΗ ΕΤΑΙΡΕΙΑ ΠΛΑΣΤΙΚΩΝ ΠΡΟΪΟΝΤΩΝ	BONAPLAST AE	GR	N1
 BONA, podjetje za svetovanje in storitve Kranj, d.o.o.		SI	N1
 BONAPOL, a.s.		CZ	N1
 BONAPP.ECO S.R.L.		RO	N1
-Bon Appetit Danish Inc		US	M3	OSHA: 2 final violations, penalty $1,310, inspection 346049752 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346049752
+Bon Appetit Danish Inc		US	M3	OSHA: 2 final violations, penalty $1,310, inspection 346049752 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346049752	90
 BONAR AS		NO	N1
 BONAR a.s.		CZ	N1
 Bonaria Oy		FI	N1
@@ -2523,7 +2467,7 @@ BONAVITA SERVIS spol. s r.o.		SK	N1
 BONAVITA, spol. s r.o.		CZ	N1
 BONAX s.r.o.		SK	N1
 Bonbadener Maschinenbaugesellschaft mbH.		DE	N1
-BON BIHM EQUIPMENT CO., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066893455
+BON BIHM EQUIPMENT CO., INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066893455	90
 Bon Bini B.V.		NL	N1
 株式会社凡美社	BONBISHA Company Limited	JP	N1
 BONBLOC TECHNOLOGIES LIMITED		IN	N1
@@ -2534,7 +2478,7 @@ BONBONS BARNIER SA		FR	N5
 Bonbons & St Francis S.A.S.		CO	N1
 BONBON ΕΤΕΡΟΡΡΥΘΜΗ ΕΤΑΙΡΕΙΑ	BONBON E.E.	GR	N1
 Bonbou GmbH		DE	N1
-Bon Breads Baking Company Inc		US	M3	OSHA: 1 final violation, penalty $3,985, inspection 346947401 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346947401
+Bon Breads Baking Company Inc		US	M3	OSHA: 1 final violation, penalty $3,985, inspection 346947401 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346947401	85
 Bonbright Distributors		US	N3
 Bonbytes Oy		FI	N1
 bonCaffé noir Korlátolt Felelősségű Társaság		HU	N1
@@ -2583,14 +2527,14 @@ BOND DİJİTAL İLETİŞİM TEKNOLOJİLERİ VE REKLAMCILIK TİCARET ANONİM Şİ
 Bond Distributing, LLC		US	N3
 BONDE ApS		DK	N1
 Bondebo Lantbruk AB		SE	N1
-BONDED APPLICATORS INC		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 345844146 (2022); OSHA: 1 final violation, penalty $2,400, inspection 348292673 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348292673|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345844146
-BONDED CARRIERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005553436
+BONDED APPLICATORS INC		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 345844146 (2022); OSHA: 1 final violation, penalty $2,400, inspection 348292673 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348292673|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345844146	85
+BONDED CARRIERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005553436	90
 Bonded Concrete, Inc		US	N3
 Bonded Fibers Midwest, Inc		US	N3
-Bonded Filter Co. LLC		US	M3	Wage and Hour: back wages $2,646; 11 violations, case 1981604 (2023)	https://dataportal.dol.gov/
+Bonded Filter Co. LLC		US	M3	Wage and Hour: back wages $2,646; 11 violations, case 1981604 (2023)	https://dataportal.dol.gov/	85
 Bonded Inspections, Inc		US	N3
 Bonded Lightning Protection		US	N3
-Bonded Logic Inc		US	M3	OSHA: 15 final violations, penalty $220,000, inspection 346174402 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346174402
+Bonded Logic Inc		US	M3	OSHA: 15 final violations, penalty $220,000, inspection 346174402 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346174402	90
 Bonded Logistics, INC		US	N3
 Bonded PAC, LLC		US	N3
 BONDEE ENTERPRISES, INC		US	N3
@@ -2667,7 +2611,7 @@ BONDUELLE FRAIS TRAITEUR		FR	N5
 BONDUELLE (PORTUGAL) AGROINDUSTRIA S.A.		PT	N1
 BONDUELLE RE		FR	N5
 BONDUELLE TRAITEUR INTERNATIONAL		FR	N5
-BONDUELLE USA, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000918286
+BONDUELLE USA, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000918286	90
 BONDURANT LUMBER & HARDWARE INC		US	N3
 Bond Ventures AB		SE	N1
 BONDWISE INTERNATIONAL LIMITED		HK	N1
@@ -2680,11 +2624,11 @@ Boneal, Inc		US	N3
 BONEASET LIMITED		IE	N1
 BONE CONSULTANT (KENT) LIMITED		GB	N5
 BONE CORPORATION PTY. LTD.		AU	N5
-Bone Dry Commercial Roofing, Inc		US	M3	OSHA: 1 final violation, penalty $10,938, inspection 347031643 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347031643
+Bone Dry Commercial Roofing, Inc		US	M3	OSHA: 1 final violation, penalty $10,938, inspection 347031643 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347031643	90
 Bone Dry Home Solutions		US	N3
-Bone Dry Roofing		US	M3	OSHA: 1 final violation, penalty $13,675, inspection 346333487 (2023); OSHA: 2 final violations, penalty $2,340, inspection 346451594 (2023); OSHA: 2 final violations, penalty $6,250, inspection 346758006 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758006|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346451594|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346333487
-Bone Dry Roofing, Colorado, Inc		US	M3	OSHA: 2 final violations, penalty $6,250, inspection 346595523 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346595523
-Bone Dry Roofing Florida, Inc		US	M3	OSHA: 1 final violation, penalty $5,469, inspection 346744139 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346744139
+Bone Dry Roofing		US	M3	OSHA: 1 final violation, penalty $13,675, inspection 346333487 (2023); OSHA: 2 final violations, penalty $2,340, inspection 346451594 (2023); OSHA: 2 final violations, penalty $6,250, inspection 346758006 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758006|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346451594|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346333487	90
+Bone Dry Roofing, Colorado, Inc		US	M3	OSHA: 2 final violations, penalty $6,250, inspection 346595523 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346595523	90
+Bone Dry Roofing Florida, Inc		US	M3	OSHA: 1 final violation, penalty $5,469, inspection 346744139 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346744139	90
 BoneDry Services		US	N3
 Bonefly AB		SE	N1
 B-ONE FZ-LLC		AE	N1
@@ -2710,7 +2654,7 @@ BONESELECT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BONESELECT SPOLKA Z OGRA
 Bonesmith Oy		FI	N1
 Boneso Brothers Construction Inc		US	N3
 Bone Studio L.L.C-FZ		AE	N1
-Bones Welding and Fabrication LLC		US	M3	US Labor Department: child labor penalty USD 140,254 in 1 case(s), 4 minors (2023-03-21); Wage and Hour: penalty $140,254; 12 violations, case 1979042 (2023)	https://dataportal.dol.gov/
+Bones Welding and Fabrication LLC		US	M3	US Labor Department: child labor penalty USD 140,254 in 1 case(s), 4 minors (2023-03-21); Wage and Hour: penalty $140,254; 12 violations, case 1979042 (2023)	https://dataportal.dol.gov/	90
 BONETAR XXI S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 BONET CONSULTING SL		ES	N1
 BONETE PRODUCCION SL		ES	N1
@@ -2741,21 +2685,21 @@ BONFECT DISTRIBUTOR PTY LTD		AU	N5
 BONFERRARO - S.P.A.		IT	N1
 BONFIGLIO & C. SRL		IT	N1
 Bonfiglioli Transmission (Aust) Pty Ltd		AU	N5
-BONFIGLIOLI USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070062305
+BONFIGLIOLI USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070062305	90
 BONFIGLIO S.R.L.		IT	N1
 Bonfire Engineering & Consulting Inc		US	N3
 Bonfire Entertainment		US	N3
 Bonfire Medical Oy		FI	N1
 Bonfire PA		US	N3
 Bon Food Pty Ltd		AU	N5
-BONFOUCA MARINA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015660827
+BONFOUCA MARINA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015660827	90
 BON FRESH FOODS PRIVATE LIMITED		IN	N1
 BONG		FR	N5
 BONGADO - SOCIEDADE PRODUTORA DE RAÇÕES, S.A.		PT	N1
 BONGAIGAON ROLLER FLOUR MILLS		IN	N1
 BONGARD		FR	N5
 BONGARDEN SA		UY	N1
-Bongards' Creameries		US	M3	Wage and Hour: 3 violations, case 1975522 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000427477|https://dataportal.dol.gov/
+Bongards' Creameries		US	M3	Wage and Hour: 3 violations, case 1975522 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000427477|https://dataportal.dol.gov/	90
 Bongard Trading GmbH & Co. KG		DE	N1
 Bongartz Consult GmbH		DE	N1
 Bongás Energias S.A.		PT	N1
@@ -2787,7 +2731,7 @@ Bonica Precision (Canada) Inc.		CA	N5
 BONICAR S.N.C. DI BONIFAZI MAURO & C.		IT	N1
 Bonick Landscaping		US	N3
 BONICOMM S.R.L.		IT	N1
-BONIDE PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004563918
+BONIDE PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004563918	90
 BONIFACIO E HIJOS S.L.		ES	N1
 BONIFAY		FR	N5
 BONIFICA AMIANTO S.R.L.		IT	N1
@@ -2843,7 +2787,7 @@ Bonjwa UG (Haftungsbeschränkt)	BONJWA UG (HAFTUNGSBESCHRANKT)	DE	N1
 Bonke-Baulogistik GmbH		DE	N1
 BONKERS AS		NO	N1
 BONK OÜ		EE	N1
-BONK'S CUSTOM MIX CONCRETE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071377326
+BONK'S CUSTOM MIX CONCRETE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071377326	90
 Bonky B.V.		NL	N1
 BONLAM SA DE CV		MX	N1
 BONLLOGUER SL		ES	N1
@@ -2875,7 +2819,7 @@ Bonne Juomat Oy		FI	N1
 Bonné Klus-Dakonderhoud B.V.		NL	N1
 Bonnell Aluminum (Clearfield), Inc		US	N3
 Bonnell Aluminum (Elkhart), Inc		US	N3
-BONNELL ALUMINUM, INC		US	M3	OSHA: 5 final violations, penalty $4,480, inspection 347211302 (2024); OSHA: 7 final violations, penalty $5,671, inspection 347210288 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000357300|https://echo.epa.gov/detailed-facility-report?fid=110056961328|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347210288
+BONNELL ALUMINUM, INC		US	M3	OSHA: 5 final violations, penalty $4,480, inspection 347211302 (2024); OSHA: 7 final violations, penalty $5,671, inspection 347210288 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000357300|https://echo.epa.gov/detailed-facility-report?fid=110056961328|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347210288	90
 Bonnell Aluminum (Niles), LLC		US	N3
 Bonnell Industries Inc		US	N3
 BONNELL'S SUPPLY PTY LTD		AU	N5
@@ -2895,7 +2839,7 @@ Bonnet House Inc		US	N3
 BONNETIER INC.		CA	N5
 BONNET MASKINFABRIK A/S		DK	N1
 BONNET STORES DECORATION		FR	N5
-Bonnette, Page & Stone Corp		US	M3	OSHA: 1 final violation, penalty $2,344, inspection 346620594 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346620594
+Bonnette, Page & Stone Corp		US	M3	OSHA: 1 final violation, penalty $2,344, inspection 346620594 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346620594	90
 BONNEUIL ELECTRIC		FR	N5
 BONNEUIL EXPLOITATION		FR	N5
 BONNEUX MACHINERY		BE	N1
@@ -2904,12 +2848,12 @@ Bonneville Builders LC		US	N3
 BONNEVILLE EQUIPMENT COMPANY		US	N3
 BONNEVILLE & FILS INC.		CA	N5
 LES INDUSTRIES BONNEVILLE LTÉE	BONNEVILLE INDUSTRIES LTD.	CA	N5
-Bonneville Machine		US	M3	OSHA: 1 final violation, penalty $250, inspection 349026757 (2026); OSHA: 3 final violations, penalty $3,500, inspection 348880063 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349026757|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348880063
+Bonneville Machine		US	M3	OSHA: 1 final violation, penalty $250, inspection 349026757 (2026); OSHA: 3 final violations, penalty $3,500, inspection 348880063 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349026757|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348880063	90
 Bonneville Meats		US	N3
 Bonneville Power Administration		US	N3
 BONNEVILLE SRL		IT	N1
 BONNEVILLE TRANSLOADERS INC		US	N3
-BONNEY BRIGHT SAND COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071710617
+BONNEY BRIGHT SAND COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071710617	90
 BONNEY ENERGY GROUP PTY LTD		AU	N5
 BONNEY ENERGY VICTORIA PTY LTD		AU	N5
 Bonney Forge Corporation		US	N3
@@ -2924,9 +2868,9 @@ Bonnie Relocation LLC		US	N3
 Bonnier News AB		SE	N1
 Bonnier News Finland Ab		FI	N1
 Bonnier Waldvogel & Cie AG		CH	N1
-BONNIE'S LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059699009
+BONNIE'S LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059699009	90
 BONNIE VIEW LG LLC		US	N3
-BONNIEVILLE STONE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032834226
+BONNIEVILLE STONE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032834226	90
 BONN INDUSTRIES PRIVATE LIMITED		IN	N1
 BONNINGTON PLASTICS LIMITED		GB	N5
 BONNIN SEBASTIEN PLATRERIE		FR	N5
@@ -2987,11 +2931,11 @@ Bonsai Design LLC		US	N3
 Bonsai Labs OÜ		EE	N1
 BONSAI LTD.		TC	N1
 Bonsai Ventures Hong Kong Limited		HK	N1
-BONSAL AMERICAN INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012707712|https://echo.epa.gov/detailed-facility-report?fid=110018547893|https://echo.epa.gov/detailed-facility-report?fid=110001570130
+BONSAL AMERICAN INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012707712|https://echo.epa.gov/detailed-facility-report?fid=110018547893|https://echo.epa.gov/detailed-facility-report?fid=110001570130	90
 Bonsana AG		CH	N1
 BON SAUVEUR DE LA MANCHE		FR	N5
 BONS BAISERS DE PANAME		FR	N5
-Bon Secour Fisheries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006549020
+Bon Secour Fisheries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006549020	90
 Bon Secours Chester Emergency Center		US	N3
 Bon Secours Community Hospital		US	N3
 Bon Secours Mercy Health		US	N3
@@ -3024,7 +2968,7 @@ Bonterra Energy Corp		CA	N5
 Bonterra Rehabilitation and Health		US	N3
 Bontexgeo Korlátolt Felelősségű Társaság	Bontexgeo Kft.	HU	N1
 Bontexgeo Korlátolt Felelősségű Társaság	Bontexgeo Kft.	HU	N1
-BONTEX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001888244
+BONTEX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001888244	90
 Bontje Kaas B.V.		NL	N1
 \"Bontó\" BT		HU	N1
 Filmové laboratoře Zlín, a.s.	Bonton a.s.	CZ	N1
@@ -3048,7 +2992,7 @@ BONUA LTD.		VC	N1
 BoNu i Stockholm AB		SE	N1
 bonum4 GmbH		AT	N1
 Bonum Aucupium B.V.		SG	N1
-BONUM CAPITAL (CYPRUS) LIMITED		CY	H1	On the US Treasury list of blocked persons (SDN List) as BONUM CAPITAL CYPRUS LTD	https://sanctionssearch.ofac.treas.gov/
+BONUM CAPITAL (CYPRUS) LIMITED		CY	H1	On the US Treasury list of blocked persons (SDN List) as BONUM CAPITAL CYPRUS LTD	https://sanctionssearch.ofac.treas.gov/	100
 BONUM ENTERPRISE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Bonum Enterprise Sp zoo	PL	N1
 BONUM ENTERPRISE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	Bonum Enterprise Sp zoo	PL	N1
 Bonum Livsmedel Aktiebolag		SE	N1
@@ -3168,7 +3112,7 @@ Bookme OÜ		EE	N1
 BOOK ME TICKETS (SMC-PVT.) LIMITED		PK	N1
 BOOKONE, CONSULTORIA E GESTÃO, LDA		PT	N1
 부국증권(주)	Bookook securities Co. Ltd.	KR	N1
-BOOKOUT AUTO PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006790115
+BOOKOUT AUTO PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006790115	90
 Bookout Commercial, LLC		US	N3
 BOOKRE SPÓŁKA AKCYJNA	BOOKRE SPOLKA AKCYJNA	PL	N1
 BOOKRE SPÓŁKA AKCYJNA	BOOKRE SPOLKA AKCYJNA	PL	N1
@@ -3201,20 +3145,20 @@ BOOMA-IMPORT EXPORT LIMITED		HK	N1
 BOOMA MANUFACTURING PRIVATE LIMITED		IN	N1
 BoomBit Spółka Akcyjna	BoomBit Spolka Akcyjna	PL	N1
 BoomBit Spółka Akcyjna	BoomBit Spolka Akcyjna	PL	N1
-Boom Boom, LLC		US	M3	OSHA: 1 final violation, penalty $3,973, inspection 348847062 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348847062
+Boom Boom, LLC		US	M3	OSHA: 1 final violation, penalty $3,973, inspection 348847062 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348847062	90
 BOOM BUST GROUP PROSTA SPÓŁKA AKCYJNA	BOOM BUST GROUP PROSTA SPOLKA AKCYJNA	PL	N1
 BOOM BUST GROUP PROSTA SPÓŁKA AKCYJNA	BOOM BUST GROUP PROSTA SPOLKA AKCYJNA	PL	N1
 BOOM CLOTHING PRIVATE LIMITED		IN	N1
 BoomCO Decor Inc.		CA	N5
 Boom Country Tire LLC		US	N3
 BOOMERANG		FR	N5
-BOOMERANG COAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069996669
+BOOMERANG COAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069996669	90
 Boomerang Corp		US	N3
 BOOMERANG ENERGY LIMITED		GB	N5
 Boomerang Media GmbH		AT	N1
-Boomerang Rubber Inc		US	M3	OSHA: 1 final violation, penalty $6,384, inspection 347870420 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347870420
+Boomerang Rubber Inc		US	M3	OSHA: 1 final violation, penalty $6,384, inspection 347870420 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347870420	90
 MEDARD SPÓŁKA AKCYJNA	BOOMERANG S.A.	PL	N1
-BOOMERANGS BAR & GRILLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051778590
+BOOMERANGS BAR & GRILLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051778590	90
 Boomerang Tools Inc.		CA	N5
 BOOMERANG TRANSPORTE URGENTE S.L.		ES	N1
 BOOMERANG XPORT IMPORT .SL		ES	N1
@@ -3287,12 +3231,12 @@ BOONE READY MIX INC		US	N3
 Boone REMC		US	N3
 Boone Ridge Retirement		US	N3
 Boone Ridge Senior Living		US	N3
-Boone's Abattoir, Inc		US	M3	Wage and Hour: 3 violations, case 1965823 (2022)	https://dataportal.dol.gov/
+Boone's Abattoir, Inc		US	M3	Wage and Hour: 3 violations, case 1965823 (2022)	https://dataportal.dol.gov/	90
 BOONES BLIJK		BE	N1
-BOONES LANDING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040045910
-BOONES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070604126
+BOONES LANDING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040045910	90
+BOONES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070604126	90
 Boone's Pumping and Portables		US	N3
-Boone Supported Living		US	M3	Wage and Hour: back wages $92,602; 81 violations, case 1955555 (2021)	https://dataportal.dol.gov/
+Boone Supported Living		US	M3	Wage and Hour: back wages $92,602; 81 violations, case 1955555 (2021)	https://dataportal.dol.gov/	85
 Boone Tavern		US	N3
 Boonliver International Pte Ltd		SG	N1
 BOON LOGISTICS AND INDUSTRIAL LLP		IN	N1
@@ -3326,8 +3270,8 @@ BOORSGREEN FARM LIMITED		GB	N5
 BOORTMALT ASIA PACIFIC PTY LTD		AU	N5
 BOORTMALT MAGYARORSZÁG TERMELŐ ÉS KERESKEDELMI KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
 BOOS & CO. Kleiderfabrik Gesellschaft m.b.H.		AT	N1
-Boose Aluminum Foundry Co		US	M3	OSHA: 1 final violation, inspection 347398265 (2024); OSHA: 2 final violations, penalty $5,000, inspection 347397044 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347397044|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347398265
-BOOSE AT CORNWALL INC		US	M3	OSHA: 1 final violation, penalty $4,800, inspection 348179722 (2025); OSHA: 1 final violation, penalty $7,448, inspection 348654427 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348654427|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179722
+Boose Aluminum Foundry Co		US	M3	OSHA: 1 final violation, inspection 347398265 (2024); OSHA: 2 final violations, penalty $5,000, inspection 347397044 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347397044|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347398265	85
+BOOSE AT CORNWALL INC		US	M3	OSHA: 1 final violation, penalty $4,800, inspection 348179722 (2025); OSHA: 1 final violation, penalty $7,448, inspection 348654427 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348654427|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179722	90
 BOOSH PLANT-BASED BRANDS INC.		CA	N5
 Boos Resourse and Technology		US	N3
 BOOST		FR	N5
@@ -3344,7 +3288,7 @@ BOOSTCO REMAPS LIMITED		IE	N1
 BOOST DRINKS LIMITED		GB	N5
 Boosted Media OÜ		EE	N1
 BOOSTER21		FR	N5
-Booster Fuels Inc		US	M3	Wage and Hour: 2 violations, case 1996998 (2024)	https://dataportal.dol.gov/
+Booster Fuels Inc		US	M3	Wage and Hour: 2 violations, case 1996998 (2024)	https://dataportal.dol.gov/	90
 Booster It Services B.V.		NL	N1
 Booster Limited		HK	N1
 BOOSTER PRECISION COMPONENTS MEXICALI S DE RL DE CV		MX	N1
@@ -3386,8 +3330,8 @@ BOOTHEEL COTTON CO		US	N3
 BOOTHEEL LOCATION INC		US	N3
 BOOTHE'S HEATING AIR & PLUMBING, LLC		US	N3
 Booth Mercantile Services (ACT) Pty Ltd		AU	N5
-BOOTH MOVERS LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070215916
-Booth Ranches LLC		US	M3	OSHA: 1 final violation, penalty $5,400, inspection 348248600 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348248600|https://echo.epa.gov/detailed-facility-report?fid=110070777186
+BOOTH MOVERS LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070215916	90
+Booth Ranches LLC		US	M3	OSHA: 1 final violation, penalty $5,400, inspection 348248600 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348248600|https://echo.epa.gov/detailed-facility-report?fid=110070777186	90
 Boot IT B.V.		NL	N1
 Bootlab B.V.		NL	N1
 Bootlegger Clothing Inc		CA	N5
@@ -3409,7 +3353,7 @@ Bootswerft Hartmann GmbH & Co KG		AT	N1
 BOOT TRUCKING LTD.		CA	N5
 BOOT'Z Elektronik Service GmbH		DE	N1
 Bootz Manufacturing Co, BMC		US	N3
-BOOTZ MANUFACTURING COMPANY LLC		US	M3	OSHA: 1 final violation, penalty $585, inspection 347907867 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907867
+BOOTZ MANUFACTURING COMPANY LLC		US	M3	OSHA: 1 final violation, penalty $585, inspection 347907867 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907867	90
 BOOXI INC.		CA	N5
 Booz Allen Hamilton		US	N3
 BOOZ & COMPANY (M.E.) LTD		AE	N1
@@ -3429,14 +3373,14 @@ BOPARAN HOLDINGS LIMITED		GB	N5
 BOPA TRUST		AU	N5
 BOPA Trust		CA	N5
 BOPCO LP		US	N3
-BOP CONTROLS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003362815
+BOP CONTROLS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003362815	90
 Bopec GmbH		AT	N1
 BOPE Steel s.r.o.		SK	N1
 Boplan Aktiebolag		SE	N1
 BOP LLC		US	N3
 BOP mon artisan		BE	N1
 Bop Oy		FI	N1
-Bopp-Busch Manufacturing Company		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 346180110 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346180110
+Bopp-Busch Manufacturing Company		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 346180110 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346180110	90
 Boppell Wintringham Inc		US	N3
 Boppeslach Trading B.V.		NL	N1
 Boppe Veterinaire Diensten B.V.		NL	N1
@@ -3449,7 +3393,7 @@ BOPUBCO LIMITED		GB	N5
 BOQ CREDIT PTY LIMITED		AU	N5
 BOQ EQUIPMENT FINANCE LIMITED		AU	N5
 BOQ FINANCE (AUST) LIMITED		AU	N5
-B.O.Q. INVESTMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049941747
+B.O.Q. INVESTMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049941747	90
 BOQ Specialist (AUST) Limited		AU	N5
 BoqTeq AB		SE	N1
 BOR2MER		FR	N5
@@ -3469,7 +3413,7 @@ BORA INT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BORA INT SPOLKA Z OGRANICZ
 BO-RA-KEM Natura Műszaki Szakértői és Kivitelezői Zártkörűen Működő Részvénytársaság		HU	N1
 BORA KNITWEAR PRIVATE LTD		IN	N1
 BORA LABS, informacijske tehnologije d.o.o.		SI	N1
-BORAL BRICKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000355981
+BORAL BRICKS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000355981	90
 BORAL BUILDING MATERIALS PTY LIMITED		AU	N5
 BORAL CEMENT LIMITED		AU	N5
 BORAL COMPOSITES INC		US	N3
@@ -3503,7 +3447,7 @@ BORAL RESOURCES (QLD) PTY. LIMITED		AU	N5
 BORAL RESOURCES (SA) LIMITED		AU	N5
 BORAL RESOURCES (VIC.) PTY. LIMITED		AU	N5
 BORAL RESOURCES (W.A.) LTD		AU	N5
-BORAL ROOFING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000365088|https://echo.epa.gov/detailed-facility-report?fid=110000470758
+BORAL ROOFING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000365088|https://echo.epa.gov/detailed-facility-report?fid=110000470758	90
 BORAL TRANSPORT LIMITED		AU	N5
 BOR ALÜMİNYUM ANONİM ŞİRKETİ		TR	N1
 BORA MARITIME AS		NO	N1
@@ -3593,7 +3537,7 @@ BORDELAISE DES GRANDS VINS		FR	N5
 BORDELAISE INFORMATIQ PERIPHERIQ TESSI		FR	N5
 Bordelone Marine, LLC		US	N3
 Bordelon Marine		US	N3
-BORDEN CHEMICAL INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000351155|https://echo.epa.gov/detailed-facility-report?fid=110000458692|https://echo.epa.gov/detailed-facility-report?fid=110000416764
+BORDEN CHEMICAL INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000351155|https://echo.epa.gov/detailed-facility-report?fid=110000458692|https://echo.epa.gov/detailed-facility-report?fid=110000416764	90
 Borden Ladner Gervais LLP		CA	N5
 Borden & Remington		US	N3
 Borden Waste Away Service, LLC		US	N3
@@ -3627,7 +3571,7 @@ Border Sheet Metal & Heating Hvac LLC		US	N3
 Border States Paving, Inc		US	N3
 Border TM Ind. Inc		US	N3
 Borderview Rehabilitation & Living Center		US	N3
-Borderworx Logistics LLC		US	M3	OSHA: 2 final violations, penalty $3,698, inspection 345786313 (2022); OSHA: 4 final violations, penalty $7,030, inspection 346403041 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346403041|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345786313
+Borderworx Logistics LLC		US	M3	OSHA: 2 final violations, penalty $3,698, inspection 345786313 (2022); OSHA: 4 final violations, penalty $7,030, inspection 346403041 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346403041|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345786313	85
 BORDE SAS		FR	N5
 BORDES DISTRIBUTION		FR	N5
 Bordesholmer Sparkasse Aktiengesellschaft		DE	N1
@@ -3669,7 +3613,7 @@ BOREAL GOLD INC.		CA	N5
 Boreal Industrial Azurite SNC		FR	N5
 Borealis		US	N3
 Borealis Agricolum Europe B.V.		NL	N1
-Borealis Compounds Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001538097
+Borealis Compounds Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001538097	90
 Borealis Data Center ehf.		IS	N1
 Borealis Denizcilik A.S.		TR	N1
 Borealis DMC ApS		DK	N1
@@ -3765,10 +3709,10 @@ BØRGE OLSEN RACING AS	BORGE OLSEN RACING AS	NO	N1
 BORGERENGA AS		NO	N1
 Borger I Enterprises, LLC		US	N3
 Borger in Zaken B.V.		NL	N1
-BORGER MANAGEMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002503568
+BORGER MANAGEMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002503568	90
 Borger Mgmt		US	N3
 BORGERS CONSULTING		BE	N1
-Borgers Ohio Inc		US	M3	OSHA: 5 final violations, penalty $36,920, inspection 345852735 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345852735
+Borgers Ohio Inc		US	M3	OSHA: 5 final violations, penalty $36,920, inspection 345852735 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345852735	90
 BORGES AGRICULTURAL & INDUSTRIAL EDIBLE OILS SA		ES	N1
 BORGES AGRICULTURAL & INDUSTRIAL NUTS SA		ES	N1
 BORGES ASIA PTE. LTD.		SG	N1
@@ -3795,7 +3739,7 @@ BORGHI SEBASTIEN		FR	N5
 BORGHI SOCIETA' AGRICOLA		IT	N1
 BORGHI S.R.L.		IT	N1
 BORGHI TIZIANO SOCIETA' AGRICOLA		IT	N1
-Borghi USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002350296
+Borghi USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002350296	90
 Borgholm Inter Tourist Aktiebolag		SE	N1
 BORGHS		BE	N1
 Borgh Trading B.V.		NL	N1
@@ -3811,7 +3755,7 @@ Borglin och Karlsson Förmedling AB	Borglin och Karlsson Formedling AB	SE	N1
 BORG LISMOEN SKOG AS		NO	N1
 BØRGLUM ApS	BORGLUM ApS	DK	N1
 Borgmanagement B.V.		NL	N1
-BORGMAN COAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995820
+BORGMAN COAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069995820	90
 Borgn Consult		BE	N1
 BORGO CA' MURA SOCIETA' AGRICOLA SEMPLICE		IT	N1
 BORGO DEI MASTRI S.R.L.		IT	N1
@@ -3863,7 +3807,7 @@ BorgWarner Ithaca LLC		US	N3
 BORGWARNER LIMITED		GB	N5
 BorgWarner Mexico S. de R.L. de C.V.		MX	N1
 보그워너 모빌리티 코리아 LLC	BorgWarner Mobility Korea LLC	KR	N1
-BORGWARNER MORSE TEC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000328510
+BORGWARNER MORSE TEC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000328510	90
 ボルグワーナー・モールスシステムズ・ジャパン株式会社	BorgWarner Morse TEC Japan K.K.	JP	N1
 BorgWarner Morse Tec Mexico S.A. de C.V.		MX	N1
 BorgWarner Oroszlány Korlátolt Felelősségű Társaság	BorgWarner Turbo Systems Alkatreszgyarto Korlatolt felelossegu tarsasag	HU	N1
@@ -3887,7 +3831,7 @@ BorgWarner Oroszlány Korlátolt Felelősségű Társaság	BorgWarner Turbo Syst
 BorgWarner Turbo Systems Worldwide Headquarters GmbH		DE	N1
 BorgWarner United Transmission Systems Co. Ltd.		CN	N1
 BORGY CZ, a. s.		CZ	N1
-Borgzinner Inc		US	M3	OSHA: 13 final violations, penalty $35,585, inspection 347865297 (2025); OSHA: 2 final violations, penalty $2,483, inspection 348137340 (2025); OSHA: 7 final violations, penalty $22,344, inspection 348137035 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348137035|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348137340|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347865297
+Borgzinner Inc		US	M3	OSHA: 13 final violations, penalty $35,585, inspection 347865297 (2025); OSHA: 2 final violations, penalty $2,483, inspection 348137340 (2025); OSHA: 7 final violations, penalty $22,344, inspection 348137035 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348137035|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348137340|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347865297	90
 BORHULA (S) TEA INDUSTRIES		IN	N1
 BORIA společnost s r.o.		CZ	N1
 БОРИКА АД	BORICA AD	BG	N1
@@ -3905,7 +3849,7 @@ Boring Motors OÜ		EE	N1
 Boring Thing GmbH & Co. KG		DE	N1
 Boring & Tunneling Co. of America, LLC		US	N3
 BORINI CHABLAIS		FR	N5
-BORINQUEN CONTAINER CORP		US	M3	OSHA: 36 final violations, penalty $47,817, inspection 348107343 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064855349|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348107343
+BORINQUEN CONTAINER CORP		US	M3	OSHA: 36 final violations, penalty $47,817, inspection 348107343 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064855349|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348107343	90
 Borins Location AB		SE	N1
 BORIOLI SRL		IT	N1
 Borisales Oy		FI	N1
@@ -3950,7 +3894,7 @@ BORKUTIME Szolgáltató és Kereskedelmi Korlátolt Felelősségü Társaság	BO
 Borlalin		SE	N1
 Borland Groover Holdings - Allergy		US	N3
 Borlänge Hälsokost AB	Borlange Halsokost AB	SE	N1
-Borla Performance Industries		US	M3	OSHA: 1 final violation, penalty $500, inspection 347907602 (2025); OSHA: 4 final violations, penalty $8,100, inspection 345903884 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345903884
+Borla Performance Industries		US	M3	OSHA: 1 final violation, penalty $500, inspection 347907602 (2025); OSHA: 4 final violations, penalty $8,100, inspection 345903884 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907602|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345903884	85
 Borlase Plumbing Company		US	N3
 BORLEASE OTOMOTİV ANONİM ŞİRKETİ		TR	N1
 BORLE HOSPITALS PRIVATE LIMITED		IN	N1
@@ -3998,3 +3942,59 @@ BORNHOLMS BRØNDBORING ApS	BORNHOLMS BRONDBORING ApS	DK	N1
 Bornholms El-Produktion A/S		DK	N1
 Bornholms Landbrug		DK	N1
 Bornholms Oliemølle A/S		DK	N1
+Bornholms Produkthandel ApS		DK	N1
+Bornholms Webbureau ApS		DK	N1
+Bornia		BE	N1
+Bornita B.V.		NL	N1
+Bornit Baltic OÜ		EE	N1
+BORN LAW LIMITED		GB	N5
+Born Metall GmbH		DE	N1
+Bornoj Reinsurance Company, Limited		TC	N1
+BORNO LTD		GB	N5
+Bornor Restoration Inc		US	M3	OSHA: 2 final violations, penalty $1,000, inspection 346775752 (2023); OSHA: 2 final violations, penalty $200, inspection 347055915 (2023); OSHA: 3 final violations, penalty $2,400, inspection 347241002 (2024); OSHA: 4 final violations, penalty $950, inspection 345911317 (2022); OSHA: 5 final violations, penalty $5,000, inspection 348298225 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348298225|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347241002|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347055915	90
+Born Primitive, LLC		US	N3
+Bornquist, Inc		US	N3
+BornSafe Logistics LLC		US	N3
+BORN S.A.S.		IT	N1
+Born Stahlberg & Partner GmbH		CH	N1
+bornstein seafood		US	N3
+BORNSTEIN SEA FOODS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015415031	90
+Born To be I GmbH		DE	N1
+BORN TO LIVE FREE PTY LTD		AU	N5
+BORN TO ORGANIZE LDA		PT	N1
+BORN TO TRANSPORT SOCIEDAD LIMITADA		ES	N1
+BORO AS		NO	N1
+BOROCARE S.L.		ES	N1
+Boro Developers, Inc		US	N3
+Boro Hotel Partners LLC		US	N3
+Boroka AB		SE	N1
+BOR-OLE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BOR-OLE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+BOR-OLE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BOR-OLE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+BOROM GOLD JEWELLERY TRADING LLC		AE	N1
+BOROMIR IND SRL		RO	N1
+BOROMIR PROD S.A.		RO	N1
+BORONA 93 Földmüvelő Korlátolt Felelősségü Társaság	BORONA 93 Foldmuvelo Korlatolt Felelossegu Tarsasag	HU	N1
+BORONIA BOOKS PTY LTD		AU	N5
+BORON RUBBERS INDIA		IN	N1
+BOROO PTE. LTD.		SG	N1
+Boro Park Home Center LLC		US	N3
+Boro Park Mktg. & Mfg. Co., Inc		US	N3
+BOROPTİK MÜHENDİSLİK AR-GE İMALAT VE TİCARET ANONİM ŞİRKETİ		TR	N1
+BORO SAND & STONE CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002017932	90
+BOROSE INICIATIVAS INDUSTRIALES ANDALUZAS,SL		ES	N1
+Borosi Rosita Siuna SA		CA	N5
+Boros Jenő	Boros Levente	HU	N1
+Boros Jenő	Boros Levente	HU	N1
+BORO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWO-AKCYJNA	BORO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWO-AKCYJNA	PL	N1
+BORO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWO-AKCYJNA	BORO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWO-AKCYJNA	PL	N1
+BOROSTYÁNKŐ ÚT Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
+BOROS UNITED, RAZVOJ IN STORITVE, D.O.O.		SI	N1
+BOROTAI-LASKA Gombatermelő Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	BOROTAI-LASKA KFT.	HU	N1
+BOROTAI-LASKA Gombatermelő Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	BOROTAI-LASKA KFT.	HU	N1
+Borota i Trollhättan AB		SE	N1
+Boro-Trans Kft.		HU	N1
+BOROUGE 4 L.L.C.		AE	N1
+Borouge Future Trading Est		SA	N1
+BOROUGE GROUP INTERNATIONAL AG		AT	N1
+Borouge Group International AG		CA	N5
+BOROUGE PLC		AE	N1

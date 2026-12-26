@@ -1,45 +1,4 @@
-AUDEVAL		FR	N5
-AUDHATAAM PHARMACEUTICALS PRIVATE LIMITED		IN	N1
-Audia		US	N3
-Audia International, Inc		CA	N5
-Audials AG		DE	N1
-AUDI ALTERAM s. r. o.		SK	N1
-Audia Plastics Holdings, Inc		CA	N5
-Audia Plastics, s. r. o.		SK	N1
-AUDI AUSTRALIA PTY LTD		AU	N5
-Audi Australia Retail Operations Pty Ltd		AU	N5
-AUDIBENE GMBH		FR	N5
-AUDIBLE AUSTRALIA PTY LTD		AU	N5
-AUDI BRUSSELS S.A/N.V.		BE	N1
-Audi Canada Inc		CA	N5
-AUDI CERAMIC LLP		IN	N1
-AUDICONSULTING S.A		ES	N1
-AUDICOS		FR	N5
-AUDICO Varahalduse OÜ	AUDICO Varahalduse OU	EE	N1
-AUDIELEC		BE	N1
-AudienceProject A/S		DK	N1
-AUDIENTIA HELLAS ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.		GR	N1
-Audients OÜ		EE	N1
-AUDIERNE DISTRIBUTION		FR	N5
-Audi Fort Lauderdale		US	N3
-欧迪嘉建材江苏有限公司	Audiga Building Material Jiangsu Co., Ltd	CN	N1
-Audi Hilton Head		US	N3
-AUDI HUNGÁRIA FÜGGETLEN SZAKSZERVEZET		HU	N1
-AUDI HUNGARIA Zártkörűen Működő Részvénytársaság		HU	N1
-AUDI HUNT VALLEY		US	N3
-Audiitorbüroo PL OÜ		EE	N1
-Audiitor.ee OÜ		EE	N1
-Audiitor Mihkel Tammaru OÜ		EE	N1
-Audika		BE	N1
-AUDIKA AUSTRALIA PTY LTD		AU	N5
-AUDIKA GROUPE		FR	N5
-AUDIKA HEARING CARE LTD		GB	N5
-AUDILAB RESSOURCES		FR	N5
-Audi Lubbock		US	N3
-Audi Mercedes Benz Porsche of Albuquerque		US	N3
-AUDI MEXICO SA DE CV		MX	N1
-Audi Mohammed Al-Harbi and Partners Exchange Company		SA	N1
-Audimute Inc		US	M3	OSHA: 12 final violations, penalty $16,128, inspection 347253635 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347253635
+Audimute Inc		US	M3	OSHA: 12 final violations, penalty $16,128, inspection 347253635 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347253635	85
 Audina Hearing Instruments, Inc		US	N3
 AUDINCODIS		FR	N5
 AUDINGMEX SA DE CV		MX	N1
@@ -222,7 +181,7 @@ AUDUBON		BE	N1
 Audubon Area Community Services		US	N3
 Audubon Construction Solutions, LLC		US	N3
 Audubon Environmental Inc		US	N3
-AUDUBON LAKE (M-O) OWNER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012807329
+AUDUBON LAKE (M-O) OWNER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012807329	90
 AUDUBON METALS LLC		US	N3
 Audubon Nature Institute		US	N3
 AUDUBON READY MIX LLC		US	N3
@@ -232,7 +191,7 @@ AudVid Electronics AB		SE	N1
 Aue-Geest-Agrar GmbH		DE	N1
 AU Energiateenus OÜ		EE	N1
 Auenland Productions UG (haftungsbeschränkt)		DE	N1
-AU Enterprises Inc		US	M3	OSHA: 6 final violations, penalty $2,200, inspection 348522160 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522160
+AU Enterprises Inc		US	M3	OSHA: 6 final violations, penalty $2,200, inspection 348522160 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522160	90
 Auerbach Consulting GmbH		AT	N1
 Auerbach Maritime GmbH & Co. KG		DE	N1
 Auerbach-Prado Senior Living/Foothill LLC		US	N3
@@ -364,14 +323,14 @@ August		BE	N1
 AUGUSTA		FR	N5
 AUGUSTA 5001 LA PALMA ANAHEIM, LLC		US	N3
 AUGUSTA ADVISORY MANAGEMENT LIMITED		GB	N5
-AUGUSTA ASPHALT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038661329
+AUGUSTA ASPHALT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038661329	90
 Augusta Avenue Productions Inc.		CA	N5
 Augusta-Brauerei Gesellschaft mit beschränkter Haftung		DE	N1
 AUGUST A. BUSCH & CO. OF MASSACHUSETTS, INC		US	N3
 Augusta Centers for Health and rehabilitation		US	N3
-Augusta Coating and Manufacturing LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059088026
+Augusta Coating and Manufacturing LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059088026	90
 AUGUSTA COMPRESSOR FACILITY- UTICA GAS SERVICES, L.L.C		US	N3
-Augusta Cooperative Farm Bureau, Inc		US	M3	OSHA: 5 final violations, penalty $13,419, inspection 346519093 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346519093
+Augusta Cooperative Farm Bureau, Inc		US	M3	OSHA: 5 final violations, penalty $13,419, inspection 346519093 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346519093	85
 AUGUSTA CSG LLC		US	N3
 Augusta Distillery		US	N3
 Augusta Eisenwaren AG		CH	N1
@@ -379,17 +338,17 @@ Augusta Endoscopy Center		US	N3
 أوغوستا إنيرجي م.د.م.س	Augusta Energy DMCC	AE	N1
 Augusta Energy SA		CH	N1
 AUGUSTA FACTORY SYSTEMS, S.L.		ES	N1
-AUGUSTA FIBERGLASS COATINGS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002178884
-Augusta Fuel Company		US	M3	OSHA: 1 final violation, penalty $3,321, inspection 346322456 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346322456
+AUGUSTA FIBERGLASS COATINGS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002178884	90
+Augusta Fuel Company		US	M3	OSHA: 1 final violation, penalty $3,321, inspection 346322456 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346322456	90
 AUGUSTA GROUP PTY LTD		AU	N5
 Augusta Health		US	N3
 Augusta Health		US	N3
 Augusta Health and Rehabilitation		US	N3
 Augusta Health Center by Harborview		US	N3
 Augusta Iron & Stee		US	N3
-AUGUSTA IRON & STEEL WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039577320
+AUGUSTA IRON & STEEL WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039577320	90
 AUGUSTA KEDRON PARTNERS PTY LTD		AU	N5
-AUGUSTA LIFE SCIENCES US OPCO I LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071261522
+AUGUSTA LIFE SCIENCES US OPCO I LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071261522	90
 AUGUSTA LUMBER LLC		US	N3
 AUGUSTA MOORE HOUSE UK LIMITED		GB	N5
 AUGUSTA MOTOR GROUP INC		CA	N5
@@ -404,7 +363,7 @@ AUGUSTA-PEBBLE BEACH COMPRESSOR STATION (PRONGHORN MIDSTREAM LLC		US	N3
 AUGUSTA PROGRESS		FR	N5
 AUGUSTA RATIO S.P.A.		IT	N1
 AUGUSTA READY MIX INC		US	N3
-AUGUSTA READY MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070006943
+AUGUSTA READY MIX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070006943	90
 Augusta Sash & Door Sales of GA Inc		US	N3
 Augustas Forlag ApS		DK	N1
 AUGUSTA SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
@@ -412,19 +371,19 @@ Augusta Sportswear Brands		US	N3
 Augusta Sportswear Canada Inc		CA	N5
 Augusta Sportswear, Inc		CA	N5
 August Associates Oy		FI	N1
-AUGUSTA STEEL AND METAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070014415
+AUGUSTA STEEL AND METAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070014415	90
 AUGUSTA TBO (SINGAPORE) PTE. LTD.		SG	N1
 AUGUSTA TRADING LLC		US	N3
 AUGUSTA VIET PTE. LTD.		SG	N1
-AUGUSTA WATER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051565258
+AUGUSTA WATER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051565258	90
 August Baumgärtner GmbH & Co. KG		DE	N1
 August Berger Metallwarenfabrik GmbH		DE	N1
 August Berghaus GmbH & Co. KG		DE	N1
-August Bioservices, LLC		US	M3	OSHA: 7 final violations, penalty $11,700, inspection 347785131 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347785131
+August Bioservices, LLC		US	M3	OSHA: 7 final violations, penalty $11,700, inspection 347785131 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347785131	90
 August Construction Solutions, Inc		US	N3
 August Construction Solutions, Inc		US	N3
 AUGUST CORPORATE PARTNERS INC.		CA	N5
-August Corso Sons Inc		US	M3	OSHA: 5 final violations, penalty $13,000, inspection 346821390 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346821390
+August Corso Sons Inc		US	M3	OSHA: 5 final violations, penalty $13,000, inspection 346821390 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346821390	90
 AUGUSTE		FR	N5
 Augustea Atlantica S.R.L.		IT	N1
 AUGUSTEA OCEANBULK MARITIME LDA		PT	N1
@@ -554,8 +513,8 @@ AULA TECNICA DE ARQUITECTURA SL		ES	N1
 Aulbach Land USA, LLC		US	N3
 Aulcorp Food Marketers & Distributors Inc.		CA	N5
 AULD REEKIE PTY LTD		AU	N5
-AULDS FAMILY LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050538753
-AULD TECHNOLOGIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063921289
+AULDS FAMILY LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050538753	90
+AULD TECHNOLOGIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063921289	90
 Auld & White Constructors, LLC		US	N3
 Aulejas pagasta zemnieku saimniecība "LĪVA"		LV	N1
 Auletti Limited		KN	N1
@@ -586,7 +545,7 @@ AUM AGRO ASSOCIATES PRIVATE LIMITED		IN	N1
 AUMA IBERIA SL		ES	N1
 Aumaje		BE	N1
 AUMAJESTE		FR	N5
-Aumakua Holdings LLC		US	M3	OSHA: 5 final violations, penalty $7,316, inspection 349050542 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349050542
+Aumakua Holdings LLC		US	M3	OSHA: 5 final violations, penalty $7,316, inspection 349050542 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349050542	90
 AUMALIA		FR	N5
 au management ehf.		IS	N1
 Aumann AG		DE	N1
@@ -687,9 +646,9 @@ Auno Group, UAB		LT	N1
 AUNO S.R.L.		IT	N1
 AUNSBJERG TRADING ApS		DK	N1
 Auntastic OÜ		EE	N1
-AUNT DHARMA'S SANDBAR ON THE WAPSI LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053947431
+AUNT DHARMA'S SANDBAR ON THE WAPSI LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053947431	90
 沪上阿姨（上海）实业股份有限公司	Auntea Jenny (Shanghai) Industrial Company Limited	CN	N1
-AUNT KITTYS FOODS INC		US	M3	OSHA: 7 final violations, penalty $300,000, inspection 346954860 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954860
+AUNT KITTYS FOODS INC		US	M3	OSHA: 7 final violations, penalty $300,000, inspection 346954860 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954860	90
 aunts&uncles design GmbH		DE	N1
 AUOD PTY LTD		AU	N5
 友達光電股份有限公司	AU Optronics Corporation	TW	N1
@@ -738,7 +697,7 @@ AURA APPARELS		IN	N1
 AURA ARGENTA AG in Liquidation		CH	N1
 AURA BUILD		BE	N1
 AURACAB INDUSTRIES LLP		IN	N1
-AURA CACIA A DIVISION OF COUNTRY LIFE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043870102
+AURA CACIA A DIVISION OF COUNTRY LIFE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043870102	90
 AURAC AG		CH	N1
 AURA CHEMICALS		IN	N1
 AURACIOUS JEWELS PRIVATE LIMITED		IN	N1
@@ -767,7 +726,7 @@ AURA GOLD KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		H
 AURA GROUP (SINGAPORE) PTE. LTD.		SG	N1
 AURA HEXAA LLP		GB	N5
 AURAIA		FR	N5
-AURA II INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005418075
+AURA II INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005418075	90
 AURA INDUSTRIES		IN	N1
 AURA Insulators		US	N3
 AURA INTERNET SERVICES LIMITED		IE	N1
@@ -796,7 +755,7 @@ AURA MINERALS & ENERGY PRIVATE LIMITED		IN	N1
 Auramo Oy		FI	N1
 Auramo Web Productions Oy		FI	N1
 Auranda C.V.		NL	N1
-AURAND POULTRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071357950
+AURAND POULTRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071357950	90
 AURA (NEWCASTLE) PROJECT COMPANY PHASE 2 LTD		GB	N5
 AURANGABAD ALLOYS PRIVATE LIMITED		IN	N1
 AURANGABAD CARBON PRODUCTS PRIVATE LIMITED		IN	N1
@@ -990,11 +949,11 @@ AURHINOL		BE	N1
 AURIA		US	N3
 AURIA ALIMENTACION SL		ES	N1
 AURIA CRL SL		ES	N1
-Auria Holmesville LLC		US	M3	OSHA: 1 final violation, penalty $6,164, inspection 346179534 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011015864|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346179534
+Auria Holmesville LLC		US	M3	OSHA: 1 final violation, penalty $6,164, inspection 346179534 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011015864|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346179534	90
 Auria M Kft		HU	N1
 Auriant Mining AB		SE	N1
 Auria Sidney LLC		US	N3
-Auria Solutions		US	M3	OSHA: 2 final violations, penalty $3,150, inspection 347338261 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347338261
+Auria Solutions		US	M3	OSHA: 2 final violations, penalty $3,150, inspection 347338261 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347338261	90
 Auria Solutions USA, Inc		US	N3
 Auria St Clair LLC		US	N3
 AURIC ALLOYS INC.		CA	N5
@@ -1024,7 +983,7 @@ AURIGANE		FR	N5
 Auriga Partners SA		CH	N1
 AURIGA POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AURIGA POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AURIGA POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AURIGA POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AURIGA POLYMERS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070828215
+AURIGA POLYMERS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070828215	90
 AURIGA - SOCIETA' COOPERATIVA		IT	N1
 AURIGA S.P.A.		IT	N1
 AURIGA TECHNOLOGY PTY. LIMITED		AU	N5
@@ -1098,7 +1057,7 @@ Aurobindo Pharma		US	N3
 Aurobindo Pharmaceuticals USA		US	N3
 AUROBINDO PHARMA LIMITED		IN	N1
 AUROBINDO PHARMA (PROPRIETARY) LIMITED		ZA	N1
-Aurobindo Pharma USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071784737
+Aurobindo Pharma USA		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071784737	90
 AUROBLISS DESIGNER JEWELS PRIVATE LIMITED		IN	N1
 AURO-BUDAPEST ARMATURA ÉS CSŐKERESKEDELMI KFT.		HU	N1
 AUROCHEM PHARMACEUTICALS (INDIA) PRIVATE LIMITED		IN	N1
@@ -1121,7 +1080,7 @@ AURO INDUSTRIES LTD		IN	N1
 اورولاب انترناشونال - ش م ح	AUROLAB INTERNATIONAL - FZCO	AE	N1
 AUROLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUROLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AUROLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUROLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AUROLIFE PHARMA LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006088125
+AUROLIFE PHARMA LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006088125	90
 AUROMA COKE LTD		IN	N1
 AUROMANE		FR	N5
 AURO METAL REFINERY PRIVATE LIMITED		IN	N1
@@ -1151,7 +1110,7 @@ Aurora Behavioral Health		US	N3
 Aurora Behavioral Health Tempe		US	N3
 AURORA BIOFARMA S.R.L.		IT	N1
 Aurora Borealis Solution Oy		FI	N1
-AURORA CAD CAM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043187814
+AURORA CAD CAM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043187814	90
 Aurora Cannabis Enterprises Inc		CA	N5
 Aurora Cannabis Inc		CA	N5
 AURORA CARE AND EDUCATION HOLDINGS LIMITED		GB	N5
@@ -1159,22 +1118,22 @@ AURORA CARE AND EDUCATION MIDCO LIMITED		GB	N5
 AURORA CARE AND EDUCATION OPCO LIMITED		GB	N5
 AURORA CARNI 2015 S.R.L.		IT	N1
 Aurora Charter Oak-Los Angeles,LLC		US	N3
-AURORA CIRCUITS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000772717
+AURORA CIRCUITS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000772717	90
 Aurora Commodities B.V.		NL	N1
 AURORA CONSULTANTS LIMITED		IE	N1
 Aurora Consulting AG		CH	N1
 Aurora Contractors, LLC		US	N3
-Aurora Cooperative Elevator Company		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 347748063 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347748063|https://echo.epa.gov/detailed-facility-report?fid=110043754130
+Aurora Cooperative Elevator Company		US	M3	OSHA: 2 final violations, penalty $11,000, inspection 347748063 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347748063|https://echo.epa.gov/detailed-facility-report?fid=110043754130	85
 AURORA DAIRIES HOLDINGS PTY LTD		AU	N5
 AURORA DAIRIES PTY LTD		AU	N5
 AURORA DAIRY FARMS, LLC		US	N3
 บริษัท ออโรร่า ดีไซน์ จำกัด (มหาชน)	AURORA DESIGN PUBLIC COMPANY LIMITED	TH	N1
 Aurora Development OÜ		EE	N1
 AURORA DIŞ TİCARET ANONİM ŞİRKETİ		TR	N1
-AURORA DREAM LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070826731
+AURORA DREAM LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070826731	90
 Aurora Drilling and Consulting LLC		US	N3
-AURORA EAST, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448329
-Aurora Energy		US	M3	OSHA: 2 final violations, penalty $2,000, inspection 347425233 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347425233
+AURORA EAST, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448329	90
+Aurora Energy		US	M3	OSHA: 2 final violations, penalty $2,000, inspection 347425233 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347425233	90
 AURORA ENERGY LIMITED		NZ	N1
 AURORA ENERGY LTD		US	N3
 AURORA ENERGY METALS LIMITED		AU	N5
@@ -1187,7 +1146,7 @@ AURORA FACTORY		FR	N5
 Aurora Farms, LlC		US	N3
 AURORA FE LIMITED		GB	N5
 Aurora Flight Sciences		US	N3
-Aurora Flight Sciences of WV		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005563194
+Aurora Flight Sciences of WV		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005563194	90
 Aurora velgerðarsjóður	Aurora foundation	IS	N1
 Aurora Gent-Ninove		BE	N1
 Aurora Gio, s.r.o.		CZ	N1
@@ -1200,7 +1159,7 @@ AURORA GOLD (W.A.) PTY LTD		AU	N5
 AURORA GROUP CORP.		BZ	N1
 AURORA-Handels GmbH		AT	N1
 Aurora Handels KG		DE	N1
-AURORA HARDWOODS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004983992
+AURORA HARDWOODS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004983992	90
 Aurora hár ehf.	Aurora har ehf.	IS	N1
 Aurora Health Care		US	N3
 Aurora Health Care		US	N3
@@ -1213,7 +1172,7 @@ Aurora Health Care		US	N3
 Aurora Health Care		US	N3
 Aurora Health Care		US	N3
 Aurora Health Care		US	N3
-AURORA HEATING & AIR CONDITIONING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071679769
+AURORA HEATING & AIR CONDITIONING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071679769	90
 Aurora Hotel ehf.		IS	N1
 AURORA IBERICA S.A.		ES	N1
 AURORA II TOPCO LIMITED		GB	N5
@@ -1242,14 +1201,14 @@ AURORA MEDICAL AS		NO	N1
 Aurora Medical Center Mt. Pleasant		US	N3
 AURORA MELDRETH LIMITED		GB	N5
 AURORA METALLI SPA		IT	N1
-Aurora Metals Division, L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040863081
-AURORA METALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054850158
+Aurora Metals Division, L.L.C		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040863081	90
+AURORA METALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054850158	90
 AURORA MORSTON AS		NO	N1
 AURORA NETWORKS INTERNATIONAL (UK) LIMITED		GB	N5
 Aurora Networks Oy		FI	N1
 أورورا إن آر جي م.د.م.س	AURORA NRG DMCC	AE	N1
 Aurora - Oakwood Dairy, LLC		US	N3
-Aurora Organic Dairy		US	M3	OSHA: 1 final violation, penalty $14,502, inspection 345874374 (2022); OSHA: 1 final violation, penalty $8,287, inspection 345936108 (2022); OSHA: 2 final violations, penalty $12,535, inspection 346049927 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070261805|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346049927|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345936108
+Aurora Organic Dairy		US	M3	OSHA: 1 final violation, penalty $14,502, inspection 345874374 (2022); OSHA: 1 final violation, penalty $8,287, inspection 345936108 (2022); OSHA: 2 final violations, penalty $12,535, inspection 346049927 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070261805|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346049927|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345936108	90
 AURORA ORGANIC FARMS, INC		US	N3
 Aurora Packing Company		US	N3
 Aurora Parts & Accessories, LLC		US	N3
@@ -1261,7 +1220,7 @@ AURORA POWER PRIVATE LIMITED		IN	N1
 AURORA PRECIOUS METAL HK LIMITED		HK	N1
 AURORA PRECIOUS METAL INTERNATIONAL PTE. LTD.		SG	N1
 AURORA PRODUCTIONS		BE	N1
-Aurora Products, Inc		US	M3	OSHA: 2 final violations, penalty $9,127, inspection 347288631 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347288631
+Aurora Products, Inc		US	M3	OSHA: 2 final violations, penalty $9,127, inspection 347288631 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347288631	90
 AURORA R AND R AUTO SALVAGE INC		US	N3
 AURORA REJSER ApS		DK	N1
 Aurora Retail Corp.		CA	N5
@@ -1315,9 +1274,9 @@ AURORE PHARMACEUTICALS PRIVATE LIMITED		IN	N1
 AURORIAL, S.L.		ES	N1
 AURORIQ EDTECH PRIVATE LIMITED		IN	N1
 Aurorium Austria GmbH		AT	N1
-AURORIUM INDIANAPOLIS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000397516
-AURORIUM LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172466|https://echo.epa.gov/detailed-facility-report?fid=110071157869|https://echo.epa.gov/detailed-facility-report?fid=110071812732
-AURORIUM ZEELAND LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000411206
+AURORIUM INDIANAPOLIS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000397516	90
+AURORIUM LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172466|https://echo.epa.gov/detailed-facility-report?fid=110071157869|https://echo.epa.gov/detailed-facility-report?fid=110071812732	90
+AURORIUM ZEELAND LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000411206	90
 Aurorus 2023 B.V.		NL	N1
 Aurorus 2026 B.V.		NL	N1
 AURORY AGENCY		FR	N5
@@ -1348,7 +1307,7 @@ AURUA, S.L.		ES	N1
 AURUBIS BEERSE		BE	N1
 Aurubis Buffalo, Inc		US	N3
 АУРУБИС БЪЛГАРИЯ	AURUBIS BULGARIA	BG	N1
-Aurubis Richmond		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344637
+Aurubis Richmond		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344637	90
 Aurubis Slovakia, s. r. o.		SK	N1
 Aurubis Switzerland SA		CH	N1
 AURUM ALBERGHI S.R.L.		IT	N1
@@ -1411,7 +1370,7 @@ AURYS INDUSTRIES		FR	N5
 AUS1433 PTY LTD		AU	N5
 AUS1 ENERGIS PTY LTD		AU	N5
 AUSA ApS		DK	N1
-AUSABLE CHASM COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051360601
+AUSABLE CHASM COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051360601	90
 AUSABLE PRODUCE CO. LTD.		CA	N5
 AUSAB PTY LTD		AU	N5
 AUSA HOOPS PTY LTD		AU	N5
@@ -1497,7 +1456,7 @@ AUSHAD PHARMACIES PRIVATE LIMITED		IN	N1
 AUSHAD PHARMA DISTRIBUTORS PRIVATE LIMITED		IN	N1
 AUSHA EXPORTS (OPC) PRIVATE LIMITED		IN	N1
 AUSHELL PTY. LTD.		AU	N5
-AUSHERMAN PAINTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071517526
+AUSHERMAN PAINTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071517526	90
 AUS HOME COLLECTION GROUP PTY LTD		AU	N5
 AUSHTA CONSULTING ENGINEERS (INDIA) PRIVATE LIMITED		IN	N1
 AUSIAM		FR	N5
@@ -1602,7 +1561,7 @@ AustAkamai Technologies Canada, Inc		CA	N5
 AUSTAL AUSTRALASIA PTY LTD		AU	N5
 AUSTAL LIMITED		AU	N5
 AUSTAL SHIPS PTY LTD		AU	N5
-Austal USA LLC		US	M3	OSHA: 1 final violation, inspection 347233835 (2024); OSHA: 2 final violations, penalty $4,823, inspection 349194191 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349194191|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347233835
+Austal USA LLC		US	M3	OSHA: 1 final violation, inspection 347233835 (2024); OSHA: 2 final violations, penalty $4,823, inspection 349194191 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349194191|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347233835	85
 AUSTAMÅNE AS	AUSTAMANE AS	NO	N1
 AUSTANCO PTY. LIMITED		AU	N5
 AUSTA PTY LTD		AU	N5
@@ -1622,7 +1581,7 @@ AUSTECH CHEMICALS PTY LTD		AU	N5
 AUSTECH INDUSTRIES PTY LTD		AU	N5
 AUSTECH INSTRUMENTS PTY LIMITED		AU	N5
 AUSTECH WIRE & CABLE PTY LTD		AU	N5
-AUSTEEL STAMPING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001066328
+AUSTEEL STAMPING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001066328	90
 AUSTEIN MASKIN AS		NO	N1
 Austemper Inc		US	N3
 Austen Brothers Pty Limited		AU	N5
@@ -1637,7 +1596,7 @@ AUSTER		KM	N1
 AUSTER ENGINEERING SL		ES	N1
 AUSTERE SYSTEMS LIMITED		IN	N1
 AUSTERMAN INC		US	N3
-Auster Rubber Co.,Inc		US	M3	OSHA: 1 final violation, penalty $549, inspection 348179342 (2025); OSHA: 6 final violations, penalty $7,944, inspection 348179458 (2025); Wage and Hour: back wages $1,451; 3 violations, case 1990713 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179458|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179342|https://dataportal.dol.gov/
+Auster Rubber Co.,Inc		US	M3	OSHA: 1 final violation, penalty $549, inspection 348179342 (2025); OSHA: 6 final violations, penalty $7,944, inspection 348179458 (2025); Wage and Hour: back wages $1,451; 3 violations, case 1990713 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179458|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179342|https://dataportal.dol.gov/	90
 AUSTER-SOLAR Korlátolt Felelősségű Társaság	AUSTER-SOLAR Kft	HU	N1
 AUSTER-SOLAR Korlátolt Felelősségű Társaság	AUSTER-SOLAR Kft	HU	N1
 AUSTEVOLL ASFALT AS		NO	N1
@@ -1649,12 +1608,12 @@ Austi ehf.		IS	N1
 AUSTIN AAC INFRATECH		IN	N1
 Austin Air Repair, LLC		US	N3
 AUSTIN AIR RESCUE, L.L.C		US	N3
-Austin Air Systems, Limited		US	M3	OSHA: 5 final violations, penalty $16,317, inspection 346152416 (2022)	https://echo.epa.gov/detailed-facility-report?fid=110071399251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346152416
+Austin Air Systems, Limited		US	M3	OSHA: 5 final violations, penalty $16,317, inspection 346152416 (2022)	https://echo.epa.gov/detailed-facility-report?fid=110071399251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346152416	85
 AUSTIN ALLOY CAST PRIVATE LIMITED		IN	N1
-Austin Aquarium		US	M3	OSHA: 1 final violation, penalty $5,594, inspection 346175193 (2022); Wage and Hour: back wages $108; 4 violations, case 1982253 (2023)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346175193
+Austin Aquarium		US	M3	OSHA: 1 final violation, penalty $5,594, inspection 346175193 (2022); Wage and Hour: back wages $108; 4 violations, case 1982253 (2023)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346175193	85
 Austin Armature Works, LP		US	N3
-Austin & Bednash Construction, Inc		US	M3	OSHA: 1 final violation, penalty $9,625, inspection 346420185 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346420185
-Austin Bridge & Road, LP		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347149411 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347149411
+Austin & Bednash Construction, Inc		US	M3	OSHA: 1 final violation, penalty $9,625, inspection 346420185 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346420185	90
+Austin Bridge & Road, LP		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347149411 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347149411	85
 AUSTINBROOK LIMITED		IE	N1
 AUSTIN BROS. FISHERIES INC		US	N3
 AUSTIN CARROLL POOL CONSTRUCTION LTD.		CA	N5
@@ -1670,14 +1629,14 @@ Austin Detonator s.r.o.		CZ	N1
 AUSTIN DISTRIBUTORS PRIVATE LIMITED		IN	N1
 Austin Door and Hardware		US	N3
 Austin Electric Services LLC		US	N3
-Austin Elements Inc		US	M3	OSHA: 1 final violation, penalty $2,766, inspection 346975196 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346975196
+Austin Elements Inc		US	M3	OSHA: 1 final violation, penalty $2,766, inspection 346975196 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346975196	90
 Austin Engineering		US	N3
 Austin Engineering		US	N3
 AUSTIN ENGINEERING CO., INC		US	N3
 AUSTIN ENGINEERING LIMITED		AU	N5
 AUSTIN ENGINEERING LIMITED		AU	N5
 Austin Engineering Limited		AU	N5
-AUSTIN ENGINEERING USA SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055209028
+AUSTIN ENGINEERING USA SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055209028	90
 Austin Europe GmbH		AT	N1
 Austin Foam/Sealed Air Corp		US	N3
 AUSTIN FOODS AND BEVERAGES PRIVATE LIMITED		IN	N1
@@ -1705,7 +1664,7 @@ AUSTIN LEDER GARMENTS PRIVATE LIMITED		IN	N1
 AUSTIN LOGISTICS PRIVATE LIMITED		IN	N1
 Austin Mac Haik Ford LTD		US	N3
 Austin Machine Co		US	N3
-AUSTIN MASTER SERVICES, LLC		US	M3	OSHA: 5 final violations, penalty $7,813, inspection 346610801 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610801
+AUSTIN MASTER SERVICES, LLC		US	M3	OSHA: 5 final violations, penalty $7,813, inspection 346610801 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346610801	90
 Austin MC Care Propertiies LLC		US	N3
 Austin Millwork and Carpentry		US	N3
 Austin Mohawk and Company LLC		US	N3
@@ -1717,7 +1676,7 @@ AUSTIN PALMS LLP		IN	N1
 AUSTIN PAPER PRIVATE LIMITED		IN	N1
 Austin Perry, Inc		US	N3
 Austin Powder Central States LLC		US	N3
-Austin Powder Company		US	M3	OSHA: 7 final violations, penalty $50,835, inspection 348304361 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070507473|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348304361|https://echo.epa.gov/detailed-facility-report?fid=110010870245
+Austin Powder Company		US	M3	OSHA: 7 final violations, penalty $50,835, inspection 348304361 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070507473|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348304361|https://echo.epa.gov/detailed-facility-report?fid=110010870245	90
 Austin Powder Great Lakes, LLC		US	N3
 Austin Powder Mining LLC		US	N3
 Austin Powder Southeast LLC		US	N3
@@ -1732,14 +1691,14 @@ Austin Sign Works dba Super Cheap Signs		US	N3
 Austin's Painting and Decorating, LLC		US	N3
 Austintown Dairy		US	N3
 AUSTIN TRADING		FR	N5
-Austin Traffic Signal Construction Company, Inc		US	M3	OSHA: 1 final violation, penalty $8,067, inspection 347418733 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347418733
+Austin Traffic Signal Construction Company, Inc		US	M3	OSHA: 1 final violation, penalty $8,067, inspection 347418733 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347418733	85
 Austin Travis County Sobriety Center Local Government Corporation		US	N3
 AUSTIN TRIHAWK AUTOMOTIVE INC		US	N3
 Austin Trucking LLC		US	N3
 AUSTIN TX UMS LLC		US	N3
 AUSTIN TYLER CONSTRUCTION, INC		US	N3
 Austin Underground Inc		US	N3
-Austin Urethane, LLC		US	M3	OSHA: 4 final violations, penalty $7,397, inspection 345813497 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813497
+Austin Urethane, LLC		US	M3	OSHA: 4 final violations, penalty $7,397, inspection 345813497 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813497	85
 Austinuts Wholesale		US	N3
 Austin Veterinary Care		US	N3
 AUSTIN WAREHOUSE, LLC		US	N3
@@ -2170,7 +2129,7 @@ AUSTRALIE		FR	N5
 AUSTRAL IMPORT		FR	N5
 أوسترال إنترناشيونال ش.م.ح	AUSTRAL INTERNATIONAL FZCO	AE	N1
 AUSTRALIS 78 LIMITED		HK	N1
-AUSTRALIS AQUACULTURE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006648832
+AUSTRALIS AQUACULTURE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006648832	90
 AUSTRALIS A SPA		CL	N1
 AUSTRALIS BOTANICALS PTY LTD		AU	N5
 Australis B SpA		CL	N1
@@ -2268,7 +2227,7 @@ AUSTVOLD SHIPPING AS		NO	N1
 AUSTWAVE SEAFOOD PRODUCTS PTY LTD		AU	N5
 AUSTWAY EXPRESS PTY LTD		AU	N5
 AUSTWEL BUILDING MATERIALS PTY LTD		AU	N5
-AUSTWELL AQUA FARM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071942543
+AUSTWELL AQUA FARM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071942543	90
 AUSTWIDE COMMUNICATIONS PTY LTD		AU	N5
 AUSTWIDE CONSUMER PRODUCTS PTY LTD		AU	N5
 AUSTWIDE PAPER PRODUCTS PTY. LTD.		AU	N5
@@ -2307,7 +2266,7 @@ AUTAJON SERVICES		FR	N5
 AUTALCON S.L.		ES	N1
 AUTALENT SOLUTIONS PTY LTD		AU	N5
 AUTA MAROCCHI transportne storitve d.o.o.		SI	N1
-Autana Composites, LLC		US	M3	OSHA: 3 final violations, penalty $6,620, inspection 348116567 (2025); OSHA: 9 final violations, penalty $30,280, inspection 348041641 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348116567|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348041641
+Autana Composites, LLC		US	M3	OSHA: 3 final violations, penalty $6,620, inspection 348116567 (2025); OSHA: 9 final violations, penalty $30,280, inspection 348041641 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348116567|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348041641	90
 AUTATLANTIS-AUTOMOVEIS DE ALUGUER SEM CONDUTOR LDA		PT	N1
 Autavia AG Therwil		CH	N1
 AUTEC AUTOMOTIVE GmbH		DE	N1
@@ -2345,8 +2304,8 @@ Autex Spedition- und Autohandels-GmbH		DE	N1
 AutForce Automations-GmbH		AT	N1
 AUTHANTIQUE FURNITURE		IN	N1
 أوثيكت - ش م ح	AUTHECT - FZCO	AE	N1
-AUTHEMENT ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027986892
-AUTHEMENT PARKS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070381847
+AUTHEMENT ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027986892	90
+AUTHEMENT PARKS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070381847	90
 Authencia Consult B.V.		NL	N1
 Authense Micronesia Inc		FM	N1
 Authentic8 OÜ		EE	N1
@@ -2407,7 +2366,7 @@ Autism Behavior Consultants		US	N3
 AUTISME & FAMILLES		FR	N5
 AUTISME HUSET ApS		DK	N1
 Autism Intervention Milwaukee, LLC		US	N3
-Autism Matters Inc		US	M3	Wage and Hour: back wages $13,297; 29 violations, case 1961846 (2022)	https://dataportal.dol.gov/
+Autism Matters Inc		US	M3	Wage and Hour: back wages $13,297; 29 violations, case 1961846 (2022)	https://dataportal.dol.gov/	90
 Autism Outreach of Washington, Inc		US	N3
 Autism Outreach Southern California, LLC		US	N3
 AUTISM PLUS LIMITED		GB	N5
@@ -2457,7 +2416,7 @@ Autó Bartex Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság
 AUTOBAST SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOBAST SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AUTOBAST SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOBAST SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AUTOBAT ACCUMULATOR PRIVATE LIMITED		IN	N1
-AUTO BATH OF RAYMOND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037937481
+AUTO BATH OF RAYMOND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037937481	90
 AutoBaumgartner GmbH		AT	N1
 Autobazar AutoDEL s.r.o.		CZ	N1
 Autobedarf Deibel GmbH		AT	N1
@@ -2491,7 +2450,7 @@ AUTO BRINDISI S.R.L.		IT	N1
 AUTO BSO		FR	N5
 Autobud Pickup & Delivery Visby AB		SE	N1
 Auto Bugatti Inc		CA	N5
-AUTO BUMPER HOUSE & PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018163850
+AUTO BUMPER HOUSE & PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018163850	90
 Autobus Dionne Inc.		CA	N5
 AUTOBUSES BARREDO SL		ES	N1
 AUTOBUSES BUÑOL SOCIEDAD LIMITADA	AUTOBUSES BUNOL SOCIEDAD LIMITADA	ES	N1
@@ -2514,9 +2473,9 @@ AUTOCABEL S.A.S. DI COSSA RAFFAELE		IT	N1
 AUTO-CABLE SARL		FR	N5
 AUTOCAL		NC	N1
 AUTO CALIBRAGEM SILVAR LDA		PT	N1
-Autocam Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002118690
+Autocam Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002118690	90
 AUTOCAMION NORTE.S.L.		ES	N1
-AUTOCAM MEDICAL MANUFACTURING LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044815091
+AUTOCAM MEDICAL MANUFACTURING LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044815091	90
 AUTOCAM POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOCAM POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AUTOCAM POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOCAM POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AUTOCAM PRECISION COMPONENTS A DIVISION OF NN INC		US	N3
@@ -2542,7 +2501,7 @@ AUTOCARES SAMAR BUIL SA		ES	N1
 AUTOCARES YUSTE SL		ES	N1
 AUTO CAR GRUP 1 SERVICE SRL		RO	N1
 AUTOCAR JEANNOIS INC.		CA	N5
-AUTOCAR, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070113559
+AUTOCAR, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070113559	90
 Autocar Parts, LLC		US	N3
 AUTOCARPET SRL		RO	N1
 Auto car rental company		SA	N1
@@ -2582,7 +2541,7 @@ AUTOCARS VAILLS ASPERI		FR	N5
 Autocars Vandermeersch Henri - Reizen Bell Tours BV		BE	N1
 AUTO CAR & TRUCKS TECHNOLOGY SRL		RO	N1
 AUTOCASSE BOUVIER		FR	N5
-Auto Cast, INC		US	M3	OSHA: 1 final violation, penalty $600, inspection 347743155 (2025); OSHA: 2 final violations, penalty $1,200, inspection 347292369 (2024); OSHA: 2 final violations, penalty $1,300, inspection 346048515 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347743155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347292369|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346048515
+Auto Cast, INC		US	M3	OSHA: 1 final violation, penalty $600, inspection 347743155 (2025); OSHA: 2 final violations, penalty $1,200, inspection 347292369 (2024); OSHA: 2 final violations, penalty $1,300, inspection 346048515 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347743155|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347292369|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346048515	90
 AUTOCENTAR AGRAM dioničko društvo za popravak i održavanje cestovnih motornih vozila	AUTOCENTAR AGRAM d.d.	HR	N1
 AUTOCENTAR AGRAM dioničko društvo za popravak i održavanje cestovnih motornih vozila	AUTOCENTAR AGRAM d.d.	HR	N1
 AUTOCENTAR-MERKUR dioničko društvo za proizvodnju, vanjsku i unutarnju trgovinu	ACM d.d.	HR	N1
@@ -2596,7 +2555,7 @@ AUTO CENTER S.A.		RO	N1
 Autocenter Snoodijk		NL	N1
 Autocenter Stevens		BE	N1
 AUTÓCENT Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
-AUTO CENTRAL ANTIOCH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071192941
+AUTO CENTRAL ANTIOCH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071192941	90
 AUTOCENTRI BALDUINA - S.R.L.		IT	N1
 "AUTOCENTRUM AAA AUTO" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AUTOCENTRUM AAA AUTO" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "AUTOCENTRUM AAA AUTO" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AUTOCENTRUM AAA AUTO" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2618,8 +2577,8 @@ Autocesta Zagreb-Macelj društvo s ograničenom odgovornošću za upravljanje, g
 Auto Šaldova a.s.	AUTO CHAROUZ a.s.	CZ	N1
 AUTOCHIAVARI SRL		IT	N1
 Auto-Chlor Services LLC		US	N3
-AUTO CHLOR SYSTEM OF DENVER, INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110011603345
-AUTO-CHLOR SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015213357
+AUTO CHLOR SYSTEM OF DENVER, INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110011603345	90
+AUTO-CHLOR SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015213357	90
 AUTO CHRISTOL SA		FR	N5
 AUTO CITY, INC		US	N3
 AUTO CLAIMS		BG	N1
@@ -2653,7 +2612,7 @@ AUTOCORA SRL		RO	N1
 AUTO CORNER PTY LTD		AU	N5
 AUTOCRACY MACHINERY PRIVATE LIMITED		IN	N1
 Auto Crafters		US	N3
-AUTO CRUSHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069707525
+AUTO CRUSHERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069707525	90
 Auto Custom Carpets, Inc		US	N3
 AUTODANIA BILCENTER ApS		DK	N1
 " Autó-Danubia " Autókereskedelmi és Forgalmazó Korlátolt Felelősségű Társaság		HU	N1
@@ -2711,7 +2670,7 @@ AUTOEDICION GRAFICA SA		ES	N1
 AUTO ELECTRICAL DR INC		US	N3
 AUTO ELECTRICAL IMPORTS PTY. LTD.		AU	N5
 AUTO ELECTRICIDAD GENARO SANCHEZ SL		ES	N1
-Auto Electric International		US	M3	OSHA: 5 final violations, penalty $1,400, inspection 348155003 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348155003
+Auto Electric International		US	M3	OSHA: 5 final violations, penalty $1,400, inspection 348155003 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348155003	85
 Auto Electric Service Ltd.		CA	N5
 AUTOELEKTRO Gépjárműipari és elektronikai egységeket gyártó korlátolt felelősségű társaság		HU	N1
 Auto-Elektro Noël DE SMET		BE	N1
@@ -2989,7 +2948,7 @@ AUTO ITALIA IMPEX SRL		RO	N1
 Auto IT A/S		DK	N1
 Auto ja Kone Lepistö AKL Oy		FI	N1
 AUTO JAROV, s.r.o.		CZ	N1
-AUTOJECTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003128570
+AUTOJECTORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003128570	90
 Autojenkuljetus SE Mäkinen Oy		FI	N1
 Autojeřáby Cáb, s.r.o.	Autojeraby Cab, s.r.o.	CZ	N1
 Autojeřáby Maivald s.r.o.	Autojeraby Maivald s.r.o.	CZ	N1
@@ -3006,7 +2965,6 @@ Auto KC ApS		DK	N1
 Autokeidas Järvi Oy		FI	N1
 Autokeskus Haapala Oy		FI	N1
 Autokillarna AB		SE	N1
-Autokiniton		US	M3	OSHA: 1 final violation, inspection 349156901 (2026); OSHA: 3 final violations, inspection 345845077 (2022); OSHA: 3 final violations, penalty $1,000, inspection 346768294 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349156901|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346768294|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345845077
 Autokiniton US Holdings, Inc		US	N3
 AUTOKLASS CENTER SRL		RO	N1
 AUTO KLIMAT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTO KLIMAT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3065,7 +3023,7 @@ Auto Line Express, Inc		US	N3
 AUTOLINE INDUSTRIES LIMITED		IN	N1
 AUTOLINK CONCESSIONAIRES (M6) PLC		GB	N5
 AUTOLITE MANUFACTURING LIMITED		IN	N1
-AUTOLIV ASP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072152877
+AUTOLIV ASP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072152877	90
 Autoliv Canada Inc		CA	N5
 오토리브 유한회사	Autoliv Corporation	KR	N1
 AUTOLIV FRANCE		FR	N5
@@ -3098,7 +3056,7 @@ Auto-Maijala Oy		FI	N1
 AUTOMAIR IBÉRICA - APLICAÇÕES INDÚSTRIAIS, LDA		PT	N1
 Auto Make-Up B.V.		NL	N1
 AUTO MAKSIMIR VOZILA d.o.o. za zastupanje u osiguranju		HR	N1
-AUTOMALL IMPORTS LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004511270
+AUTOMALL IMPORTS LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004511270	90
 Auto Mall, Inc		US	N3
 AUTOMANA D.O.O.		HR	N1
 AUTOMANAGER		BE	N1
@@ -3134,16 +3092,16 @@ automated controls		US	N3
 AUTOMATED CONTROL SOLUTIONS LIMITED		GB	N5
 Automated Controls & Power LLC		US	N3
 Automated Controls Systems, Inc		US	N3
-AUTOMATED CONTROL SYSTEMS, INC		US	M3	OSHA: 4 final violations, penalty $950, inspection 347523714 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347523714
+AUTOMATED CONTROL SYSTEMS, INC		US	M3	OSHA: 4 final violations, penalty $950, inspection 347523714 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347523714	90
 Automated Conveyance Tech LLC		US	N3
-Automated Conveyor Systems Incorporated		US	M3	OSHA: 1 final violation, penalty $126,980, inspection 348064833 (2025); OSHA: 1 final violation, penalty $14,270, inspection 346578339 (2023); OSHA: 2 final violations, inspection 346620719 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348064833|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346620719|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346578339
+Automated Conveyor Systems Incorporated		US	M3	OSHA: 1 final violation, penalty $126,980, inspection 348064833 (2025); OSHA: 1 final violation, penalty $14,270, inspection 346578339 (2023); OSHA: 2 final violations, inspection 346620719 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348064833|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346620719|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346578339	90
 AUTOMATED CUTTING TECHNOLOGIES INC		US	N3
 Automated Dairy		US	N3
 AUTOMATED DATA LIMITED		GB	N5
 Automated Door Ways LLC		US	N3
 Automated Electric, LLC		US	N3
 Automated Emblem Supplies, Inc		US	N3
-AUTOMATED ENGINEERING SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072039191
+AUTOMATED ENGINEERING SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072039191	90
 Automated Gate Services		US	N3
 Automated HarvestingLLC		US	N3
 AUTOMATED INDUSTRIAL MACHINERY INC		US	N3
@@ -3156,10 +3114,10 @@ AUTOMATED PACKAGING SYSTEMS, INC		US	N3
 AUTOMATED PACKAGING SYSTEMS LIMITED		GB	N5
 Automated Packaging Systems of Sealed Air		US	N3
 Automated Pet Care Products, LLC		CA	N5
-AUTOMATED PETROLEUM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072348952
+AUTOMATED PETROLEUM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072348952	90
 Автоматизация производств OOO	Automated Production Control Systems LLC	RU	N1
-Automated Production, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022290377
-AUTOMATED PRODUCTION SPECIALTIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070265358
+Automated Production, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022290377	90
+AUTOMATED PRODUCTION SPECIALTIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070265358	90
 AUTOMATED PRODUCTION SYS CORP		US	N3
 Automated Products, Inc		US	N3
 Automated Products International LLC		US	N3
@@ -3171,7 +3129,7 @@ AUTOMATED SELF STORAGE OZ, LLC		US	N3
 Automated SEO OÜ	Automated SEO OU	EE	N1
 AUTOMATED SOLUTIONS AUSTRALIA PTY LTD		AU	N5
 Automated Solutions Group		US	N3
-Automated Solutions, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066858699
+Automated Solutions, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066858699	90
 AUTOMATED SOLUTIONS, SIA		LV	N1
 Automated Support Company Limited		SA	N1
 AUTOMATED SYSTEMS & CONTROLS LIMITED		IE	N1
@@ -3204,7 +3162,7 @@ Automatic Fire Control		US	N3
 Automatic Fire Protection, Inc		US	N3
 Automatic Fire Sprinkler, LLC		US	N3
 Automatic Fire Systems, Inc		US	N3
-Automatic Handling International, Inc		US	M3	OSHA: 1 final violation, penalty $750, inspection 346199912 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346199912
+Automatic Handling International, Inc		US	M3	OSHA: 1 final violation, penalty $750, inspection 346199912 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346199912	85
 AUTOMATIC HEATING PTY LTD		AU	N5
 AUTOMATIC HUNGARY Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Automatic Hungary	HU	N1
 AUTOMATIC HUNGARY Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Automatic Hungary	HU	N1
@@ -3213,24 +3171,24 @@ AUTOMATIC MACHINERY & ELECTRONICS INC		US	N3
 AUTOMATICOS IRULE SL		ES	N1
 AUTOMATICOS LANTIGUA S.L.		ES	N1
 Automatic Parts		US	N3
-AUTOMATIC PLATING, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071883627
+AUTOMATIC PLATING, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071883627	90
 AUTOMATIC ROLLS OF NORTH CAROLINA		US	N3
 AUTOMATIC SOFTWARE PRIVATE LIMITED		IN	N1
 Automatic Solutions International OÜ		EE	N1
 AUTOMATIC SPRING PDTS CORP		US	N3
-Automatic Spring Products Corporation		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347622946 (2024); OSHA: 2 final violations, penalty $2,400, inspection 347507329 (2024); OSHA: 5 final violations, penalty $17,000, inspection 346930910 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001680235|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347507329|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347622946
+Automatic Spring Products Corporation		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347622946 (2024); OSHA: 2 final violations, penalty $2,400, inspection 347507329 (2024); OSHA: 5 final violations, penalty $17,000, inspection 346930910 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001680235|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347507329|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347622946	90
 Automatic-Systeme Dreher GmbH		DE	N1
 AUTOMATIC SYSTEMS		FR	N5
 Automatic Systems Group, LLC		US	N3
-Automatic Systems, Inc		US	M3	OSHA: 3 final violations, penalty $15,487, inspection 347457152 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011085173|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347457152
+Automatic Systems, Inc		US	M3	OSHA: 3 final violations, penalty $15,487, inspection 347457152 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011085173|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347457152	90
 AUTOMATIC TILES AND MARBLES INDUSTRIES PRIVATE LIMITED		IN	N1
 Automatic Trading Systems B.V.		NL	N1
-AUTOMATIC TRANSMISSION SPECIALISTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071737768
+AUTOMATIC TRANSMISSION SPECIALISTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071737768	90
 AUTOMATIC TRANSMISSION SPEC INC		US	N3
 Automatic Valve Industrial, LLC		US	N3
 AUTOMATIC VENDING SPECIALISTS PTY LTD		AU	N5
 AUTOMATIC VENTURES LTD		GB	N5
-AUTOMATIC WILBERT VAULT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071886896
+AUTOMATIC WILBERT VAULT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071886896	90
 Automatiktür24 GmbH		DE	N1
 Automatindustrier i Hille Aktiebolag		SE	N1
 AUTOMAT INDUSTRIES		IN	N1
@@ -3251,16 +3209,16 @@ Automation-Elektro Kreutzpointner -AEK- GmbH		DE	N1
 AUTOMATION ENGINEERING S.R.L. (AUTOMAZIONE INDUSTRIALE E D'UFFICI O)		IT	N1
 AUTOMATION EXPERTS S.R.L.		RO	N1
 Automation Factory GmbH		DE	N1
-Automation Guarding Systems		US	M3	OSHA: 8 final violations, penalty $2,000, inspection 347044661 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347044661
-Automation Ideas, Inc		US	M3	OSHA: 30 final violations, penalty $14,300, inspection 345846752 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345846752
+Automation Guarding Systems		US	M3	OSHA: 8 final violations, penalty $2,000, inspection 347044661 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347044661	85
+Automation Ideas, Inc		US	M3	OSHA: 30 final violations, penalty $14,300, inspection 345846752 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345846752	90
 Automation IG		US	N3
 Automation Installation Mechanical Electrical		US	N3
 Automation International, Inc		US	N3
 AUTOMATION MECANISATION GESTION		FR	N5
-Automation & Modular Components		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 347437584 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347437584
+Automation & Modular Components		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 347437584 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347437584	90
 Automation Personnel Services, INC		US	N3
 Automation Plastics		US	N3
-Automation Plating Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000476654
+Automation Plating Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000476654	90
 Automation, Press and Tooling, A.P.& T. Aktiebolag		SE	N1
 AUTOMATION & PROCESS DEVELOPMENT LIMITED		IE	N1
 Automation Products Group, Inc		US	N3
@@ -3271,7 +3229,7 @@ Automationstechnik Gesellschaft m.b.H.		AT	N1
 AUTOMATION-TECHNIQUE-INDUSTRIE		BE	N1
 Automation to Automation Systems Inc.		CA	N5
 Automation Tool Company		CA	N5
-Automation Tool & Die		US	M3	OSHA: 2 final violations, penalty $5,700, inspection 348574765 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348574765
+Automation Tool & Die		US	M3	OSHA: 2 final violations, penalty $5,700, inspection 348574765 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348574765	90
 Automation Werx LLC		US	N3
 AutomationWise OÜ		EE	N1
 AUTOMATIQUE ET INDUSTRIE		FR	N5
@@ -3317,7 +3275,7 @@ AUTOMECH ΙΚΕ		GR	N1
 AUTOMEC VEICOLI INDUSTRIALI S.R.L.		IT	N1
 AUTOMEDIO EUROPE OÜ	AUTOMEDIO EUROPE OU	EE	N1
 AUTOMEDITERRANEO SOCIEDAD ANONIMA		ES	N1
-AUTOMEDX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070650111
+AUTOMEDX, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070650111	90
 AUTOMEGA24 H.Kozikowski, R.Januszkiewicz		PL	N1
 AUTOMEHANIKA, dioničko društvo za servisno-remontnu i trgovačku djelatnost	AUTOMEHANIKA d.d.	HR	N1
 AUTOMEHANIKA, dioničko društvo za servisno-remontnu i trgovačku djelatnost	AUTOMEHANIKA d.d.	HR	N1
@@ -3328,7 +3286,7 @@ AUTOMEHANIKA SERVISI ZASTUPANJE društvo s ograničenom odgovornošću za zastup
 ÁÜTŐ Menver Általános Üzletviteli Tanácsadó Korlátolt Felelősségű Társaság	Auto Menver General Management Consulting Limited Liability Company	HU	N1
 Auto MERCIA a.s.		CZ	N1
 AUTO MERIDIAN LIMITED		NG	N1
-Auto Metal Craft		US	M3	OSHA: 3 final violations, penalty $4,800, inspection 346676992 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346676992
+Auto Metal Craft		US	M3	OSHA: 3 final violations, penalty $4,800, inspection 346676992 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346676992	85
 Auto Metall EST OÜ	Aktsiaselts Auto Metall EST	EE	N1
 Autometal, spol. s r.o.		CZ	N1
 Auto Meter Products		US	N3
@@ -3413,7 +3371,7 @@ Automotive Components Floby AB		SE	N1
 AUTOMOTIVE COMPONENTS HOLDINGS, LLC		US	N3
 AUTOMOTIVE COMPUTER DIAGNOSTIC CENTRE (ACDC) PTY LTD		AU	N5
 AUTOMOTIVE CORE RECYCLING, LLC		US	N3
-AUTOMOTIVE CORE SUPPLY OF GA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070011706
+AUTOMOTIVE CORE SUPPLY OF GA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070011706	90
 AUTOMOTIVE DISTRIBUTION CENTRE LIMITED		GB	N5
 AUTOMOTIVE DISTRIBUZIONE RICAMBI S.R.L. IN FORMA ABBREVIATA ADR S .R.L.		IT	N1
 AUTOMOTIVE DLP		FR	N5
@@ -3453,10 +3411,10 @@ AUTOMOTIVE PARTS LTD S.R.L. IN LIQUIDAZIONE		IT	N1
 Automotive Passion GmbH		DE	N1
 AUTOMOTIVE PERFECT SOLUTION		IN	N1
 AUTOMOTIVE PERFORMANCE DISTRIBUTORS PTY LTD		AU	N5
-AUTOMOTIVE PERFORMANCE TUNING, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070945249
+AUTOMOTIVE PERFORMANCE TUNING, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070945249	90
 AUTOMOTIVE POWER TECHNOLOGY S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
-AUTOMOTIVE RACING PRODUCT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088611
-Automotive Racing Products		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014377290
+AUTOMOTIVE RACING PRODUCT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088611	90
+Automotive Racing Products		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014377290	90
 Automotive Rentals Inc		US	N3
 Automotive Retail Systems N.V.		CZ	N1
 AUTOMOTIVE ROBOTICS (INDIA) PRIVATE LIMITED		IN	N1
@@ -3607,7 +3565,6 @@ AUTONATION NISSAN LAS VEGAS		US	N3
 AUTONATION NISSAN MARIETTA		US	N3
 AUTONATION NISSAN MEMPHIS		US	N3
 AUTONATION NISSAN MIAMI		US	N3
-AUTONATION NISSAN TEMPE		US	M3	OSHA: 10 final violations, penalty $10,938, inspection 346930548 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346930548
 AUTONATIONPARTS.COM		US	N3
 AUTONATION SUBARU CARSLBAD		US	N3
 Autonation Subaru Hilton Head		US	N3
@@ -3659,7 +3616,7 @@ AUTONEUM FRANCE		FR	N5
 AUTONEUM GREAT BRITAIN LIMITED		GB	N5
 Autoneum Holding AG		CA	N5
 AUTONEUM NITTOKU SOUND PROOF PRODUCTS INDIA PRIVATE LIMITED		IN	N1
-Autoneum North America, Inc		US	M3	OSHA: 1 final violation, penalty $12,500, inspection 348793498 (2026); OSHA: 2 final violations, penalty $1,500, inspection 347836223 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348793498|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347836223
+Autoneum North America, Inc		US	M3	OSHA: 1 final violation, penalty $12,500, inspection 348793498 (2026); OSHA: 2 final violations, penalty $1,500, inspection 347836223 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348793498|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347836223	90
 AUTÓ-NEXUS Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	AUTO-NEXUS Kereskedelmi es Szolgaltato Korlatolt Felelossegu Tarsasag	HU	N1
 AUTONICS MACHINES INDIA PRIVATE LIMITED		IN	N1
 AUTONIQ LLC		US	N3
@@ -3699,7 +3656,7 @@ AUTO OPONY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTO OPONY SPOLKA Z OGRA
 Autoorienteerumine OÜ		EE	N1
 Auto-Origo Oy		FI	N1
 Auto-Oswald GmbH		DE	N1
-AUTO OWNERS INSURANCE CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008444433
+AUTO OWNERS INSURANCE CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008444433	90
 AUTOPACIFIC AUSTRALIA PTY LTD		AU	N5
 AUTOPACIFIC GROUP BIDCO PTY LTD		AU	N5
 AUTOPACIFIC GROUP HOLDCO PTY LTD		AU	N5
@@ -3712,7 +3669,7 @@ AUTOPACK S.R.L.		IT	N1
 AUTOPAC SYSTEMS PTY. LTD.		AU	N5
 AUTOPACT HOLDINGS PTY LTD		AU	N5
 AUTOPACT PTY LTD		AU	N5
-AutoPak Engineering Corporation		US	M3	OSHA: 8 final violations, penalty $7,875, inspection 347200750 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347200750
+AutoPak Engineering Corporation		US	M3	OSHA: 8 final violations, penalty $7,875, inspection 347200750 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347200750	85
 AUTOPAK-VETLAB GROUP PTY. LIMITED		AU	N5
 Auto Palace Brno s.r.o.		CZ	N1
 AUTO PALACE BUDA KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
@@ -3739,14 +3696,14 @@ Autopartners eG		DE	N1
 AUTO PARTNER SPÓŁKA AKCYJNA	AUTO PARTNER SPOLKA AKCYJNA	PL	N1
 AUTO PARTNER SPÓŁKA AKCYJNA	AUTO PARTNER SPOLKA AKCYJNA	PL	N1
 Autoparts24 ApS		DK	N1
-AUTO PARTS CITY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013297869
+AUTO PARTS CITY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013297869	90
 AUTOPARTS & DIAGNOSTICS LIMITED		GB	N5
 AUTOPARTS-EXPRESS24 SL		ES	N1
 AUTO PARTS GROUP PTY LTD		AU	N5
 Auto Parts Group Southwest, LLC		US	N3
-AUTO PARTS MANUFACTURING MISSISSIPPI, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043311626
+AUTO PARTS MANUFACTURING MISSISSIPPI, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043311626	90
 Auto Parts Manufacturing MS, Inc		US	N3
-AUTO PARTS OF SHELBY INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006719097
+AUTO PARTS OF SHELBY INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006719097	90
 "AUTOPART" SPÓŁKA AKCYJNA	"AUTOPART" SPOLKA AKCYJNA	PL	N1
 "AUTOPART" SPÓŁKA AKCYJNA	"AUTOPART" SPOLKA AKCYJNA	PL	N1
 AUTOPARTS SOLUTIONS PRIVATE LIMITED		IN	N1
@@ -3797,7 +3754,7 @@ AUTOPOLYGON s.r.o.		CZ	N1
 AUTOPOOL PACKAGING SOLUTION		IN	N1
 AUTOPORTAL AS		NO	N1
 Autoport Limited		CA	N5
-AUTOPORT, LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784616
+AUTOPORT, LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784616	90
 Autoport (MI) Limited		US	N3
 AUTOPOWER NORGE AS		NO	N1
 AUTOPRATICHE S.R.L.		IT	N1
@@ -3830,15 +3787,15 @@ Autorace Automotive LLP		IN	N1
 AUTO RACEK a.s.		CZ	N1
 AUTO RECAMBIO SEGORBE SL		ES	N1
 AUTO RECAMBIOS IRUN, S.L.		ES	N1
-AUTO RECLAIM SCRAP CENTER, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110046327113
-AUTO RECYCLERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876460
-AUTO RECYCLING OF BALTIMORE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070930767
-AUTO RECYCLING OF MONTGOMERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010101512
+AUTO RECLAIM SCRAP CENTER, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110046327113	90
+AUTO RECYCLERS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876460	90
+AUTO RECYCLING OF BALTIMORE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070930767	90
+AUTO RECYCLING OF MONTGOMERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010101512	90
 AUTO ReFAIRent Autókölcsönző és Szolgáltató Korlátolt Felelősségű Társaság	AUTO ReFAIRent KFT	HU	N1
 AUTO ReFAIRent Autókölcsönző és Szolgáltató Korlátolt Felelősségű Társaság	AUTO ReFAIRent KFT	HU	N1
 Auto Reiss GmbH		AT	N1
 Auto Reiss GmbH & Co KG		AT	N1
-AUTO RELATED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070646450
+AUTO RELATED INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070646450	90
 Auto Related Reinsurance Company, Ltd.		TC	N1
 AUTO-REMETINEC dioničko društvo za autoservisne i remontne usluge, promet auto dijelova i vozila, ispitivanje tehničke ispravnosti, registraciju vozila i zastupanje u obaveznom osiguranju od automobilske odgovornosti i u osiguranju vozača i putnika od posljedica nesretnog slučaja-nezgode	AUTO-REMETINEC D.D.	HR	N1
 AUTO-REMETINEC dioničko društvo za autoservisne i remontne usluge, promet auto dijelova i vozila, ispitivanje tehničke ispravnosti, registraciju vozila i zastupanje u obaveznom osiguranju od automobilske odgovornosti i u osiguranju vozača i putnika od posljedica nesretnog slučaja-nezgode	AUTO-REMETINEC D.D.	HR	N1
@@ -3849,7 +3806,7 @@ autoren(werk) GmbH & Co. KG		DE	N1
 Auto RepairZone GmbH		DE	N1
 AUTO REPARADORA DA MUNA LDA		PT	N1
 AUTORE PEARLS PTY LIMITED		AU	N5
-AUTO RESTORATION DEPOT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027955247
+AUTO RESTORATION DEPOT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027955247	90
 AUTORETURN S.R.L.		RO	N1
 AUTORICAMBI D'EPOCA S.R.L.		IT	N1
 AUTORICAMBI DORICO & CO. S.R.L.		IT	N1
@@ -3896,7 +3853,7 @@ Auto-Salomo Oy		FI	N1
 AUTO SALON IMPORTACIONES SA		ES	N1
 Autosalon Klokočka Centrum s.r.o.	Autosalon Klokocka Centrum s.r.o.	CZ	N1
 AUTO SALVAGE COMPANY		US	N3
-AUTO SALVAGE TECHNOLOGIES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035857463
+AUTO SALVAGE TECHNOLOGIES INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035857463	90
 AUTOS AS		NO	N1
 AUTO ŠATRAK d.o.o. za trgovinu i usluge	AUTO SATRAK d.o.o. za trgovinu i usluge	HR	N1
 AUTOSAT s.r.o.		CZ	N1
@@ -3998,3 +3955,46 @@ AUTO-STAR COMPUSYSTEMS INC.		CA	N5
 AUTOSTARKE ENERGY PRIVATE LIMITED		IN	N1
 AUTOSTAR Š & F, s.r.o.	AUTOSTAR S & F, s.r.o.	CZ	N1
 AUTOSTAZIONE DI BOLOGNA S.R.L.		IT	N1
+AUTO STEEL AND RUBBER INDUSTRIES PRIVATE LIMITED		IN	N1
+Auto Štěpánek, a.s.	Auto Stepanek, a.s.	CZ	N1
+AUTO-STOP DI INTRIERI DOMENICO E C. SAS		IT	N1
+AUTOSTORE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOSTORE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AUTOSTORE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOSTORE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+"AUTOSTRADA WIELKOPOLSKA II" SPÓŁKA AKCYJNA	"AUTOSTRADA WIELKOPOLSKA II" SPOLKA AKCYJNA	PL	N1
+"AUTOSTRADA WIELKOPOLSKA II" SPÓŁKA AKCYJNA	"AUTOSTRADA WIELKOPOLSKA II" SPOLKA AKCYJNA	PL	N1
+"AUTOSTRADA WIELKOPOLSKA" SPÓŁKA AKCYJNA	"AUTOSTRADA WIELKOPOLSKA" SPOLKA AKCYJNA	PL	N1
+"AUTOSTRADA WIELKOPOLSKA" SPÓŁKA AKCYJNA	"AUTOSTRADA WIELKOPOLSKA" SPOLKA AKCYJNA	PL	N1
+AUTOSTRADE PER L'ITALIA S.P.A.		IT	N1
+AUTOSTRADE & STRADE ENGINEERING S.P.A.		IT	N1
+AUTO STRAKONICE spol. s r.o.		CZ	N1
+Auto Strasser Gesellschaft m.b.H.		AT	N1
+Auto Strasser Gesellschaft m.b.H. & Co.KG		AT	N1
+AUTOSTREIT ApS		DK	N1
+AUTO - STUDIO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTO - STUDIO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AUTO - STUDIO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTO - STUDIO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AUTO STYL a.s.		CZ	N1
+AUTOSTYL a.s.		CZ	N1
+AUTOŠTÝL, a.s.	AUTOSTYL, a.s.	SK	N1
+Auto Styles, Inc		US	N3
+AUTO STYLING TRUCKMAN GROUP LIMITED		GB	N5
+AUTOSÚČIASTKY IMPORT - EXPORT, s.r.o.	AUTOSUCIASTKY IMPORT - EXPORT, SRO	SK	N1
+AUTOSUPPLY HOLDINGS UK LIMITED		GB	N5
+AUTOSUR SA DE CV		MX	N1
+AUTOS USAGEES YVES LETOURNEAU LTEE		CA	N5
+Auto Suture do Brasil Ltda.		BR	N1
+AUTOS VELASCO SL		ES	N1
+AUTO SWEDEN GANDIA SOCIEDAD LIMITADA		ES	N1
+Autosystems America Inc		US	M3	OSHA: 14 final violations, penalty $9,900, inspection 346829716 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346829716	90
+Autó Sz&B Kft.		HU	N1
+AUTO-SZOFT Automatizálási és Gépgyártó Korlátolt Felelősségű Társaság	AUTO-SZOFT Automatizalasi es Gepgyarto Korlatolt Felelossegu Tarsasag	HU	N1
+AUTOSZYBY.PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOSZYBY.PL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AUTOSZYBY.PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AUTOSZYBY.PL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+AUTO TALENT GROUP LIMITED		NZ	N1
+AUTO-TALLERES ORIHUELA SL		ES	N1
+AUTOTALLER MAÇANET SL	AUTOTALLER MACANET SL	ES	N1
+AUTO TANGENTA d.o.o. za zastupanje u osiguranju		HR	N1
+AUTOTANQUES NIETO SA DE CV		MX	N1
+AUTOTAU AUTOPREKYBA, UAB		LT	N1
+AUTO TAXIS NEVELINA, LIMITADA		PT	N1
+AUTO TAXIS TORREENSE LDA		PT	N1
+AUTOTEAM S.R.L.		IT	N1

@@ -1,105 +1,3 @@
-DOKTER GUY ORYE		BE	N1
-DOKTER G. VANLERBERGHE		BE	N1
-DOKTER HAELTERMAN CONRAD		BE	N1
-Dokter Halewijn Swannet, huisarts”		BE	N1
-DOKTER HALLYN		BE	N1
-DOKTER HANS FEYS		BE	N1
-Dokter H. Casteur en Dokter H. Heulens		BE	N1
-Dokter Heidi Van Den Bulck		BE	N1
-DOKTER HENK LOUAGIE		BE	N1
-Dokter Hiel Danny		BE	N1
-DOKTER HILDE DECLERCK		BE	N1
-Dokter Hilde Deldycke		BE	N1
-DOKTER HOORNAERT VIRGINIE		BE	N1
-Dokter Ian Michiels		BE	N1
-Dokter Ignace Huybrechts		BE	N1
-DOKTER IGOR CROKAERTS		BE	N1
-DOKTER JACOBS PATRICK		BE	N1
-Dokter Jacqueline de Rooij		BE	N1
-DOKTER JACQUES PEETERS		BE	N1
-Dokter Jan Bongers		BE	N1
-DOKTER JAN NIMMEGEERS		BE	N1
-DOKTER JAN VAN DER BAUWHEDE		BE	N1
-DOKTER JAROSZ CORA		BE	N1
-DOKTER JASPER HOLVOET, HUISARTS		BE	N1
-DOKTER J. DE WACHTER		BE	N1
-DOKTER JEAN PIERRE LACQUET		BE	N1
-DOKTER JEHOUL ALFONS		BE	N1
-Dokter Jens Deckers,neurochirurgie		BE	N1
-Dokter Jeroen Regeer mond-, kaak- en aangezichtschirurgie BV		BE	N1
-Dokter JH van Dijk, Uroloog		BE	N1
-DOKTER JOHAN AUGUSTINUS		BE	N1
-Dokter Johan Orye		BE	N1
-dokter Johan Ponette		BE	N1
-DOKTER JOKE PERSYN		BE	N1
-Dokter Joost De Ganck - Urologie		BE	N1
-Dokter J. Opheide		BE	N1
-Dokter Jozef Depla		BE	N1
-Dokter Juna Peeters		BE	N1
-DOKTER KAREL D'HOORE		BE	N1
-Dokter Karen Vandensteen, huisarts		BE	N1
-Dokter Karen Vanslambrouck		BE	N1
-Dokter Karolien Baeyens		BE	N1
-DOKTER KATRIEN VANDEWEGHE		BE	N1
-Dokter Kinoo L.		BE	N1
-Dokter Klaas Callens		BE	N1
-DOKTER KOENRAAD DE RIDDER		BE	N1
-DOKTER KRISTIEN ORYE		BE	N1
-Dokter Kristin Adams, huisarts		BE	N1
-DOKTER KRISTOF FRANCOIS		BE	N1
-DOKTER LAMORAL YVES		BE	N1
-Dokter Laurence Goethals		BE	N1
-Dokter Laurence Trappeniers, Medische Beeldvorming		BE	N1
-Dokter Laurens Zelderloo		BE	N1
-Dokter Levi Van Winckel		BE	N1
-DOKTER LIEN VANDEKERKHOF		BE	N1
-Dokter Lies Knippenberg		BE	N1
-DOKTER LIEVE DIERICK		BE	N1
-DOKTER LODE NUYTTEN		BE	N1
-DOKTER LOUIS FLAMÉE		BE	N1
-DOKTER LOYENS J.		BE	N1
-Dokter Lubos Fedora - pediatrie		BE	N1
-Dokter Maes Bart		BE	N1
-DOKTER MAGALIE DE KEZEL		BE	N1
-Dokter Marc Coenen Gynaecologie		BE	N1
-Dokter Marie Van Remoortere		BE	N1
-DOKTER MARTINE MALLET, PNEUMOLOOG		BE	N1
-DOKTER MARTIN MAERTENS		BE	N1
-DOKTER MATTHIAS BEERENS, HUISARTS		BE	N1
-Dokter Matthias Vandoorne		BE	N1
-DOKTER MAXIME CALLANT		BE	N1
-Dokter M.C. De Poorter, Neurologie		BE	N1
-DOKTER MICHEL BOEVE		BE	N1
-DOKTER MICHEL DE WITTE		BE	N1
-Dokter Michel Snoecx		BE	N1
-DOKTER MICHIEL MARCHAU EN DOKTER VéRONIQUE JACOBS	DOKTER MICHIEL MARCHAU EN DOKTER VeRONIQUE JACOBS	BE	N1
-Dokter Morren Marjolein		BE	N1
-DOKTER MORTELMANS		BE	N1
-DOKTER MOTMANS-DOKTER JACOBS		BE	N1
-Dokter M. Van den Berghe		BE	N1
-DOKTER NANCY VAN DEN BOSSCHE-REUMATOLOGIE		BE	N1
-Dokter Nathalie Saeys		BE	N1
-DOKTER NIKOLAAS DE NEVE, ANESTHESIST		BE	N1
-DOKTER N. NADJMI		BE	N1
-DOKTER PALMERS		BE	N1
-DOKTER PATRICK VANDEPUT		BE	N1
-Dokter Patrick Watripont, Pneumoloog		BE	N1
-DOKTER PAUL VAN HAVERBEKE-DOKTER GRIET STOFFELS		BE	N1
-Dokter P Bernaert		BE	N1
-Dokter P. Bernaerts		BE	N1
-DOKTER PEETERS HEIDI		BE	N1
-DOKTER PETER PEYTCHEV		BE	N1
-Dokter Peter Van Eygen		BE	N1
-Dokter Philip Loquet		BE	N1
-Dokter Philippe Dejaegher		BE	N1
-DOKTER PHILIPPE SNAUWAERT		BE	N1
-Dokter Philippe Van Acker		BE	N1
-Dokter Pieter Ceulemans BV		BE	N1
-Dokter Pieter D'hulst		BE	N1
-DOKTER P. VERTONGEN		BE	N1
-DOKTER QUINTELIER JAN		BE	N1
-Dokter Raf Brouns		BE	N1
-Dokter Rani Peeters Huisarts		BE	N1
 Dokter R. CLAEYS, klinische biologie		BE	N1
 Dokter Roel Verschooten		BE	N1
 Dokter R. Vanhoudt		BE	N1
@@ -208,7 +106,7 @@ Dokus B.V.		NL	N1
 DokVis B.V.		NL	N1
 DOLADELA COMPANY SRL		RO	N1
 דולן פיתוח עסקי בע"מ	DOLAN 2001 BUSINESS DEVELOPMENT LTD	IL	N1
-Dolan Concrete Construction		US	M3	OSHA: 2 final violations, penalty $1,525, inspection 346863947 (2023); OSHA: 4 final violations, penalty $12,500, inspection 347123705 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347123705|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346863947
+Dolan Concrete Construction		US	M3	OSHA: 2 final violations, penalty $1,525, inspection 346863947 (2023); OSHA: 4 final violations, penalty $12,500, inspection 347123705 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347123705|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346863947	90
 Dolan Construction Inc		US	N3
 Dolan Contractors, Inc		US	N3
 DOLAN ENGINEERING SERVICES LIMITED		IE	N1
@@ -269,9 +167,9 @@ DOLCIARIA ROVELLI S.R.L.		IT	N1
 DOLCIARIA SARDA INDUSTRIALE S.R.L.		IT	N1
 DOLCI PALMISANO S.R.L.		IT	N1
 DOLCISAPORI S.R.L.		IT	N1
-DOLCO PACKAGING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000546632
+DOLCO PACKAGING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000546632	90
 Dolder AG		CH	N1
-DOLD FOODS, LLC		US	M3	OSHA: 1 final violation, penalty $8,275, inspection 348055443 (2025); OSHA: 1 final violation, penalty $8,275, inspection 348343369 (2025); OSHA: 1 final violation, penalty $8,275, inspection 348478652 (2025); OSHA: 2 final violations, penalty $24,890, inspection 347248577 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348478652|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348343369|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348055443
+DOLD FOODS, LLC		US	M3	OSHA: 1 final violation, penalty $8,275, inspection 348055443 (2025); OSHA: 1 final violation, penalty $8,275, inspection 348343369 (2025); OSHA: 1 final violation, penalty $8,275, inspection 348478652 (2025); OSHA: 2 final violations, penalty $24,890, inspection 347248577 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348478652|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348343369|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348055443	90
 DOLDIS		FR	N5
 Doldrum B.V.		NL	N1
 DOLEAD		FR	N5
@@ -301,14 +199,14 @@ DOLEMN TRADE SRL		RO	N1
 DOLENJSKI LIST Novo mesto, d.o.o., časopisno založniška družba		SI	N1
 DOLE OCEAN TRANSPORT EXPRESS LIMITED		IE	N1
 DOLE PACKAGED FOODS EUROPE B.V.		NL	N1
-Dole Packaged Foods, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000525325
+Dole Packaged Foods, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000525325	90
 Dole Philippines, Inc.		PH	N1
 DOLE PUBLIC LIMITED COMPANY		IE	N1
-DOLE REFRIGERATING COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110021037359
+DOLE REFRIGERATING COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110021037359	90
 DOLE SHARED SERVICES LIMITED		CR	N1
 DOLESHWOR PHARMACEUTICALS PRIVATE LIMITED		IN	N1
 DOLETA WINDOWS, UAB		LT	N1
-DOLET HILLS LIGNITE CO.,LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011152974
+DOLET HILLS LIGNITE CO.,LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011152974	90
 DOLETIME TECHNOLOGY LIMITED		HK	N1
 DOLE UK LIMITED		GB	N5
 DOLEY CRAW ASSOCIATS S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
@@ -326,8 +224,8 @@ DOLFOS FARM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOLFOS FARM SPOLKA Z OG
 DOLFOS FARM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOLFOS FARM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOLFOS PETS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOLFOS PETS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOLFOS PETS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOLFOS PETS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-DOLGENCORP, LLC		US	M3	Wage and Hour: 4 violations, case 1975815 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071924252|https://echo.epa.gov/detailed-facility-report?fid=110063759972|https://dataportal.dol.gov/
-DOLGENCORP OF TEXAS, INC.		US	M3	OSHA: final penalty USD 280,308, inspection 346298979 in TX (2023-04-13); Wage and Hour: 1 violation, case 1992048 (2024)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346298979
+DOLGENCORP, LLC		US	M3	Wage and Hour: 4 violations, case 1975815 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071924252|https://echo.epa.gov/detailed-facility-report?fid=110063759972|https://dataportal.dol.gov/	90
+DOLGENCORP OF TEXAS, INC.		US	M3	OSHA: final penalty USD 280,308, inspection 346298979 in TX (2023-04-13); Wage and Hour: 1 violation, case 1992048 (2024)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346298979	90
 Dolger B.V.		NL	N1
 Dolge Systemtechnik GmbH Planung und Vertrieb industrieller Systeme		DE	N1
 DOL Group GmbH		AT	N1
@@ -359,13 +257,13 @@ DOLLAR APPARELS PRIVATE LIMITED		IN	N1
 DOLLAR AS		NO	N1
 Dollar Concrete Construction Company		US	N3
 Dollar ehf.		IS	N1
-DOLLAR EMPIRE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059755803
+DOLLAR EMPIRE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059755803	90
 DOLLAR EXPORTSS		IN	N1
 DOLLAR GARMENTS PRIVATE LIMITED		IN	N1
-DOLLAR GENERAL 25290, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071767926
-DOLLAR GENERAL - BIRCHWOOD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071223397
+DOLLAR GENERAL 25290, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071767926	90
+DOLLAR GENERAL - BIRCHWOOD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071223397	90
 DOLLAR GENERAL-BROADWAY GROUP, LLC		US	N3
-DOLLAR GENERAL CORPORATION		US	M3	OSHA: final penalty USD 280,308, inspection 345864425 (2022-08-11); OSHA: final penalty USD 555,235, inspection 345932495 (2022-10-26)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345932495|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345864425
+DOLLAR GENERAL CORPORATION		US	M3	OSHA: final penalty USD 280,308, inspection 345864425 (2022-08-11); OSHA: final penalty USD 555,235, inspection 345932495 (2022-10-26)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345932495|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345864425	95
 DOLLAR GENERAL - HIBBYMO PROPERTIES PLEASANT VALLEY LLC		US	N3
 DOLLAR GENERAL - MEEKER, CO		US	N3
 DOLLARHANE LTD		GB	N5
@@ -374,31 +272,31 @@ DOLLAR SHAVE CLUB LIMITED		GB	N5
 DOLLARSMART GLOBAL PTE. LTD		SG	N1
 Dollar Tree, Inc		CA	N5
 Dollar Tree Stores Canada, Inc		CA	N5
-DOLLAR TREE STORES INC		US	M3	OSHA: 1 final violation, inspection 347948176 (2025); OSHA: 1 final violation, penalty $10,000, inspection 346357460 (2023); OSHA: 1 final violation, penalty $35,465, inspection 348665019 (2026); OSHA: 1 final violation, penalty $6,261, inspection 346853617 (2023); OSHA: 1 final violation, penalty $7,235, inspection 348599846 (2026); OSHA: 1 final violation, penalty $7,977, inspection 345929582 (2022); OSHA: 1 final violation, penalty $70,000, inspection 346421126 (2023); OSHA: 1 final violation, penalty $875, inspection 346083033 (2022); OSHA: 2 final violations, penalty $1,382, inspection 347300337 (2024); OSHA: 2 final violations, penalty $154,700, inspection 346379563 (2023); OSHA: 2 final violations, penalty $50,000, inspection 345974349 (2022); OSHA: 2 final violations, penalty $64,000, inspection 345867949 (2022); OSHA: 2 final violations, penalty $73,656, inspection 346313273 (20	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348665019|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348599846|https://echo.epa.gov/detailed-facility-report?fid=110044247598
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://echo.epa.gov/detailed-facility-report?fid=110037948442|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
-Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911
+DOLLAR TREE STORES INC		US	M3	OSHA: 1 final violation, inspection 347948176 (2025); OSHA: 1 final violation, penalty $10,000, inspection 346357460 (2023); OSHA: 1 final violation, penalty $35,465, inspection 348665019 (2026); OSHA: 1 final violation, penalty $6,261, inspection 346853617 (2023); OSHA: 1 final violation, penalty $7,235, inspection 348599846 (2026); OSHA: 1 final violation, penalty $7,977, inspection 345929582 (2022); OSHA: 1 final violation, penalty $70,000, inspection 346421126 (2023); OSHA: 1 final violation, penalty $875, inspection 346083033 (2022); OSHA: 2 final violations, penalty $1,382, inspection 347300337 (2024); OSHA: 2 final violations, penalty $154,700, inspection 346379563 (2023); OSHA: 2 final violations, penalty $50,000, inspection 345974349 (2022); OSHA: 2 final violations, penalty $64,000, inspection 345867949 (2022); OSHA: 2 final violations, penalty $73,656, inspection 346313273 (20	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348665019|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348599846|https://echo.epa.gov/detailed-facility-report?fid=110044247598	90
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://echo.epa.gov/detailed-facility-report?fid=110037948442|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	90
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
+Dollar Tree Stores, Inc		US	M3	OSHA: final penalty USD 255,262, inspection 346005911 (2022-11-30)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346005911	95
 DOLLARVALE PTY LTD		AU	N5
-DOLLAR VARIETY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023141116
+DOLLAR VARIETY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023141116	90
 Doll Besitz Gesellschaft m.b.H.		AT	N1
 Doll Distributing LLC		US	N3
 DOLLE A/S		DK	N1
@@ -456,7 +354,7 @@ DOLOMITE MINING CORPORATION		IN	N1
 Dolomiten-Apotheke Mag. pharm. Wirnsperger KG		AT	N1
 DolomitenBank Osttirol-Westkärnten eG	DolomitenBank Osttirol-Westkarnten eG	AT	N1
 Dolomitenfinanz GmbH		AT	N1
-DOLOMITE PROD CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019490264
+DOLOMITE PROD CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019490264	90
 DOLOMITES INFISSI SRL		IT	N1
 DOLOMITES MILK SRL		IT	N1
 DOLOMITES SKI TOURS PTY LTD		AU	N5
@@ -488,7 +386,7 @@ DOLPHIN DRILLING LIMITED		GB	N5
 Dolphin Drilling Offshore AS		NO	N1
 DOLPHIN DRILLING OFFSHORE LIMITED		GB	N5
 DOLPHIN ECCO RESORT HOTELS		IN	N1
-DOLPHIN ENERGY EQUIPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041249574
+DOLPHIN ENERGY EQUIPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041249574	90
 دولفين للطاقة المحدودة - ذ م م	DOLPHIN ENERGY LIMITED - LLC	AE	N1
 DOLPHIN ENGINEERS		IN	N1
 Dolphin events		US	N3
@@ -616,14 +514,14 @@ DOMALEO FINANCE LIMITED		IE	N1
 DOMALI		FR	N5
 DOM AMODEO PRODUCE LTD.		CA	N5
 Doman Building Materials Group Ltd		CA	N5
-DOMANGUE CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071178863
+DOMANGUE CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071178863	90
 Domani		US	N3
 Domani AB		SE	N1
 Domaniecki Carpetence GmbH		DE	N1
 Domaniecki Dental Center GmbH		DE	N1
 Domani Healthcare		US	N3
 DOMANIS		FR	N5
-DOMAN LUMBER COMPANY (ESTILL), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674992
+DOMAN LUMBER COMPANY (ESTILL), LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674992	90
 DOMANO		SK	N1
 DOMANOWO SOLAR SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 DOMAŃSKI ZAKRZEWSKI PALINKA SPÓŁKA KOMANDYTOWA	DOMANSKI ZAKRZEWSKI PALINKA SPOLKA KOMANDYTOWA	PL	N1
@@ -739,7 +637,7 @@ Domestic Fabrics & Blankets, Corp		US	N3
 DOMESTIC & GENERAL INSURANCE PLC		AU	N5
 DOMESTIC & GENERAL SERVICES LIMITED		GB	N5
 Domestic Linen Supply and Laundry Co		US	N3
-DOMESTIC LINEN SUPPLY CO. INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001218227
+DOMESTIC LINEN SUPPLY CO. INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001218227	90
 Domestic Uniform		US	N3
 Domestic Uniform Rental		US	N3
 Domestic Violence Services of Southwestern Pennsylvania		US	N3
@@ -747,7 +645,7 @@ Domestique Consulting		BE	N1
 Domestore Gazdasági és Üzletviteli Tanácsadó Kft.	Domestore Gazdasagi es Uzletviteli Tanacsado Kft.	HU	N1
 Dometal Oy		FI	N1
 Dometál Préstechnikai Korlátolt Felelősségű Társaság		HU	N1
-Dometic		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057765182|https://echo.epa.gov/detailed-facility-report?fid=110063895888
+Dometic		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110057765182|https://echo.epa.gov/detailed-facility-report?fid=110063895888	90
 DOMETIC ASIA CO., LIMITED		HK	N1
 DOMETIC AUSTRALIA PTY LTD		AU	N5
 Dometic Group AB		CA	N5
@@ -834,7 +732,7 @@ Dominguez Snacks		US	N3
 DOMINI AGRO INDUSTRIES PRIVATE LIMITED		IN	N1
 Dominica Cooperative Societies League Ltd.		DM	N1
 DOMINICAN EDUCATION AUSTRALIA LTD		AU	N5
-Dominican Village Inc		US	M3	OSHA: 4 final violations, penalty $19,500, inspection 347207862 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347207862
+Dominican Village Inc		US	M3	OSHA: 4 final violations, penalty $19,500, inspection 347207862 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347207862	90
 Dominic Fleming Electrical Accessories Ltd		IE	N1
 DOMINICI & ASSOCIATI SOCIETA' TRA PROFESSIONISTI A R.L.		IT	N1
 DOMINICI - S.R.L.		IT	N1
@@ -855,7 +753,7 @@ DOMINIO DE MERCADOS SL		ES	N1
 DOMÍNIO DETERMINANTE - CONSTRUÇÃO CIVIL, UNIPESSOAL LDA		PT	N1
 Dominion Anderson, LLC		US	N3
 Dominion Athens, LLC		US	N3
-Dominion Block LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061178504
+Dominion Block LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061178504	90
 Dominion Bristol, LLC		US	N3
 DOMINION CARE DAY TREATMENT, LLC		US	N3
 dominion ceramic tile inc		US	N3
@@ -883,10 +781,10 @@ Dominion Energy		US	N3
 Dominion Energy		US	N3
 Dominion Energy		US	N3
 Dominion Energy		US	N3
-DOMINION ENERGY COVE POINT LNG, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001255150
+DOMINION ENERGY COVE POINT LNG, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001255150	90
 DOMINION ENERGY NUCLEAR CONNECTICUT, INC		US	N3
-DOMINION ENERGY SC INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063023730
-DOMINION ENERGY SOUTH CAROLINA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017127811
+DOMINION ENERGY SC INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063023730	90
+DOMINION ENERGY SOUTH CAROLINA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017127811	90
 Dominion Enterprises Limited		AE	N1
 DOMINION FIDUCIARY SERVICES (SWITZERLAND) SA		CH	N1
 DOMINION FINANCIAL MANAGEMENT LIMITED		GB	N5
@@ -903,19 +801,19 @@ Dominion Group		US	N3
 Dominion Group LLC		US	N3
 Dominion Hixson, LLC		US	N3
 DOMINIONI ANGELO S.R.L.		IT	N1
-DOMINION KINCAID GENERATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000602125
+DOMINION KINCAID GENERATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000602125	90
 Dominion Leasing Inc		CA	N5
-Dominion Liquid Technologies		US	M3	OSHA: 6 final violations, penalty $23,100, inspection 348473646 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348473646
+Dominion Liquid Technologies		US	M3	OSHA: 6 final violations, penalty $23,100, inspection 348473646 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348473646	85
 Dominion Maryville, LLC		US	N3
 DOMINION MIDWEST ENERGY, INC		US	N3
 dominion newenergy inc.		CA	N5
-Dominion Packaging Inc		US	M3	OSHA: 2 final violations, penalty $15,462, inspection 347016594 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347016594
+Dominion Packaging Inc		US	M3	OSHA: 2 final violations, penalty $15,462, inspection 347016594 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347016594	90
 Dominion Richmond, LLC		US	N3
 Dominion Sample Limited		CA	N5
 利順金融有限公司	DOMINION SECURITIES TRADITION (ASIA) LIMITED	HK	N1
 Dominion Senior Living, LLC		US	N3
 Dominion Senior Living of Louisville		US	N3
-Dominion Technologies Group, Inc		US	M3	OSHA: 3 final violations, penalty $4,300, inspection 345915417 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345915417
+Dominion Technologies Group, Inc		US	M3	OSHA: 3 final violations, penalty $4,300, inspection 345915417 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345915417	90
 Dominion Terminal Associates		US	N3
 DOMINION TRANS INC		US	N3
 DOMINION TRANSMISSION INC		US	N3
@@ -973,7 +871,6 @@ Domino’s Pizza Germany (Holdings) Limited		GB	N5
 Domino’s Pizza Germany Limited		GB	N5
 DOMINO'S PIZZA GROUP PLC		GB	N5
 Domino’s Pizza (Isle of Man) Limited		GB	N5
-Dominos Pizza LLC		US	M3	OSHA: 1 final violation, inspection 348315441 (2025); OSHA: 1 final violation, penalty $3,125, inspection 347520223 (2024); OSHA: 1 final violation, penalty $4,018, inspection 346774235 (2023); OSHA: 12 final violations, penalty $15,000, inspection 348025271 (2025); OSHA: 2 final violations, penalty $16,550, inspection 348042946 (2025); OSHA: 2 final violations, penalty $980, inspection 345963417 (2022); OSHA: 3 final violations, penalty $1,000, inspection 346818826 (2024); OSHA: 3 final violations, penalty $2,025, inspection 348839663 (2026); Wage and Hour: 1 violation, case 1983592 (2023); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348839663|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348315441|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348042946
 Domino’s Pizza NS Co		CA	N5
 DOMINO'S PIZZA UK & IRELAND LIMITED		GB	N5
 DOMINO'S PIZZA WEST COUNTRY LIMITED		GB	N5
@@ -1142,12 +1039,12 @@ DOMSTEIN FISH AS		NO	N1
 DOMSTEIN SEAFOOD AG		CH	N1
 DOM SUNCA jednostavno društvo s ograničenom odgovornošću za usluge	DOM SUNCA j.d.o.o.	HR	N1
 DOM SUNCA jednostavno društvo s ograničenom odgovornošću za usluge	DOM SUNCA j.d.o.o.	HR	N1
-DOMTAR A. W. LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040877619
-DOMTAR A.W. LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000756352
+DOMTAR A. W. LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040877619	90
+DOMTAR A.W. LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000756352	90
 Domtar A.W.LLC		US	N3
-DOMTAR CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031973238|https://echo.epa.gov/detailed-facility-report?fid=110000422141
+DOMTAR CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110031973238|https://echo.epa.gov/detailed-facility-report?fid=110000422141	90
 Domtar Corporation		CA	N5
-Domtar Paper Company LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 348225780 (2025); OSHA: 2 final violations, penalty $7,305, inspection 346770449 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000372329|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348225780|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346770449
+Domtar Paper Company LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 348225780 (2025); OSHA: 2 final violations, penalty $7,305, inspection 346770449 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000372329|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348225780|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346770449	85
 Domtar Paper Mill		US	N3
 Domtech Inc		CA	N5
 DOM-TITAN, varnostni sistemi zaklepanja d.d.		SI	N1
@@ -1230,9 +1127,9 @@ DONACO PTY LIMITED		AU	N5
 DONADELLO RUOTE S.R.L.		IT	N1
 DonaDöme Zártkörűen Működő Részvénytársaság	DonaDome Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 Dona ehf.		IS	N1
-Donaghy Sales		US	M3	OSHA: 5 final violations, penalty $5,435, inspection 346143167 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346143167
+Donaghy Sales		US	M3	OSHA: 5 final violations, penalty $5,435, inspection 346143167 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346143167	85
 DONAGHY SHOES LIMITED		GB	N5
-DONAHUE CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017448047
+DONAHUE CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017448047	90
 DonahueFavret Contractors, Inc		US	N3
 Donahues Greenhouses Inc		US	N3
 DONAKONDA INDUSTRIAL PARK PRIVATE LIMITED		IN	N1
@@ -1244,14 +1141,14 @@ DONALBA ELECTRONICA SL		ES	N1
 Donald Beeman		US	N3
 DONALD B. MURPHY CONTRACTORS (DBM)		US	N3
 Donald Bond Construction, Inc		US	N3
-Donald B Remmey Inc		US	M3	OSHA: 3 final violations, penalty $15,490, inspection 348432618 (2025); OSHA: 4 final violations, penalty $13,956, inspection 348363060 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348363060|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348432618
+Donald B Remmey Inc		US	M3	OSHA: 3 final violations, penalty $15,490, inspection 348432618 (2025); OSHA: 4 final violations, penalty $13,956, inspection 348363060 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348363060|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348432618	90
 Donald B. Rice Tire Co., Inc		US	N3
 Donald Currie Trucks Inc.		CA	N5
-Donald Excavating, Inc		US	M3	OSHA: 1 final violation, inspection 345958615 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345958615
+Donald Excavating, Inc		US	M3	OSHA: 1 final violation, inspection 345958615 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345958615	90
 DONALD-GORDON'S TARTANTOWN LTD.		CA	N5
 Donald Holm Construction Co., Inc		US	N3
 Donald L. Keeney Gen Contr Inc		US	N3
-Donald L. Mooney Enterprises LLC		US	M3	Wage and Hour: back wages $240,470; 5 violations, case 1981842 (2023)	https://dataportal.dol.gov/
+Donald L. Mooney Enterprises LLC		US	M3	Wage and Hour: back wages $240,470; 5 violations, case 1981842 (2023)	https://dataportal.dol.gov/	90
 Donald Martens & Sons Ambulance Service		US	N3
 DONALD MCGREGOR LIMITED		IE	N1
 Donald R Frantz Concrete Construction, LLC		US	N3
@@ -1265,9 +1162,9 @@ Donald Smith Company, Inc		US	N3
 DONALDSON		FR	N5
 DONALDSON AUSTRALASIA PTY LTD		AU	N5
 Donaldson Bros. Ready Mix, Inc		US	N3
-DONALDSON BROTHERS READY MIX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011049061
+DONALDSON BROTHERS READY MIX INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011049061	90
 DONALDSON CO - BALDWIN		US	N3
-Donaldson Company, Inc		US	M7	OSHA: 1 final violation, penalty $3,589, inspection 345750566 (2022); OSHA: 2 final violations, penalty $6,384, inspection 348756602 (2026); OSHA: 4 final violations, penalty $21,698, inspection 346343650 (2023); Wage and Hour: back wages $18,042; 2 violations, case 1975590 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000436467|https://echo.epa.gov/detailed-facility-report?fid=110000396205|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348756602
+Donaldson Company, Inc		US	M7	OSHA: 1 final violation, penalty $3,589, inspection 345750566 (2022); OSHA: 2 final violations, penalty $6,384, inspection 348756602 (2026); OSHA: 4 final violations, penalty $21,698, inspection 346343650 (2023); Wage and Hour: back wages $18,042; 2 violations, case 1975590 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000436467|https://echo.epa.gov/detailed-facility-report?fid=110000396205|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348756602	85
 DONALDSON CZECH REPUBLIC s.r.o.		CZ	N1
 DONALDSON DEVELOPMENTS STRATEGIES PTY LTD		AU	N5
 DONALDSON DOOR SYSTEMS LIMITED		GB	N5
@@ -1286,7 +1183,7 @@ DONALDSON ITALIA S.R.L.		IT	N1
 Donaldson Polska Spółka Z Ograniczoną Odpowiedzialnością		PL	N1
 Donaldson, S.A. de C.V.		MX	N1
 Donaldson Schweiz GmbH		CH	N1
-DONALDSON SUPPLY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001054956
+DONALDSON SUPPLY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001054956	90
 Donaldson Taiwan Ltd		TW	N1
 โดนัลด์สัน (ประเทศไทย) บจก	DONALDSON (THAILAND) CO.,LTD.	TH	N1
 DONALDSON TIMBER ENGINEERING LIMITED		GB	N5
@@ -1364,7 +1261,7 @@ Don Bell Signs, LLC		US	N3
 Don Beyer Motors, Inc		US	N3
 DON BOSCO		FR	N5
 Don & Branco Oy		FI	N1
-Don Brandel Plumbing, Inc		US	M3	OSHA: 2 final violations, penalty $1,200, inspection 346260359 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346260359
+Don Brandel Plumbing, Inc		US	M3	OSHA: 2 final violations, penalty $1,200, inspection 346260359 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346260359	90
 DON-BUR (BODIES AND TRAILERS) LIMITED		GB	N5
 DONCA		BE	N1
 Don Carlos Ltd.		HU	N1
@@ -1379,7 +1276,7 @@ DONCASTER ORTHOPAEDICS LIMITED		GB	N5
 Doncaster Overseas Ltd.		BZ	N1
 DONCASTERS GROUP LIMITED		GB	N5
 Doncasters Group Ltd		US	N3
-Doncasters Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008053774
+Doncasters Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008053774	90
 DONCASTERS LIMITED		GB	N5
 Doncasters Trucast		US	N3
 Don Chapman Farms Limited		CA	N5
@@ -1435,7 +1332,7 @@ DONELLI IMPIANTI S.R.L.		IT	N1
 "DONELLI VINI S.P.A." ENUNCIABILE ANCHE COME "G.L. & F. S.P.A.", "GAVIOLI S.P.A.", "GAVIOLI ANTICA CANTINA S.P.A.", "LA MODENESE S.P.A.", "PRIMAD ONNA S.P.A.", "DEL PALIO VINEYARDS S.P.A.", "AZ. AGR. IL FAGIANO S.P.A.", "VI.MO S.P.A.", "MO.VA S.P.A.", "VINICOLA SANT'ILARIO S.P.A.", "MONTICELLI S.P.A.", "PR		IT	N1
 DONEL S.R.L.		IT	N1
 DON ENTERPRISE LTD		GB	N5
-DONE RIGHT RECLAMATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071506159
+DONE RIGHT RECLAMATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071506159	90
 DONER KEBAB AL SULTÃO, LDA		PT	N1
 DONER PUNTO SOCIEDAD LIMITADA		ES	N1
 Done Service Group, LLC		US	N3
@@ -1458,7 +1355,7 @@ DONGARRA LIMITED		LC	N1
 동아탱커주식회사	DONG-A TANKER CORPORATION	KR	N1
 DONG-A USA INC		US	N3
 Don G. Averill Recycling, Inc		US	N3
-Don G. Averill Trucking, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071661776
+Don G. Averill Trucking, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071661776	90
 DONGA YARNS		IN	N1
 东宝国际贸易无锡有限公司	DONGBAO INTERNATIONAL LIMITED	CN	N1
 青岛东宝链条有限公司	DONGBO CHAIN IND.CO.,LTD	CN	N1
@@ -1518,7 +1415,7 @@ DONGGUAN CLS ELECTRONICS LTD.		CN	N1
 东莞市一港贸易有限公司	DONGGUAN YIGANG TRADING CO.,LTD	CN	N1
 东莞市翼辉家具有限公司	DONGGUAN YIHUI FURNITURE CO LTD	CN	N1
 江苏东海张农商村镇银行有限责任公司	DongHai County Bank	CN	N1
-Donghai JA Solar Technology Co., Ltd.		CN	H1	On a US government restricted entity list as Donghai JA Solar Technology Co., Ltd. / 东海晶澳太阳能科技有限公司	https://www.dhs.gov/uflpa-entity-list
+Donghai JA Solar Technology Co., Ltd.		CN	H1	On a US government restricted entity list as Donghai JA Solar Technology Co., Ltd. / 东海晶澳太阳能科技有限公司	https://www.dhs.gov/uflpa-entity-list	90
 Donghee America Inc		US	N3
 (주)동희하이테크	DONGHEE HI-TECH CO., LTD.	KR	N1
 DON GHOST SL		ES	N1
@@ -1674,11 +1571,11 @@ Doniss OÜ		EE	N1
 DONIVER LIMITED		BS	N1
 DON JACOBS IMPORTS, INC		US	N3
 DONJON MARINE CO INC		US	N3
-Donjon Shipbuilding & Repair LLC		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 348885443 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348885443
+Donjon Shipbuilding & Repair LLC		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 348885443 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348885443	85
 Don Jorge SpA		CL	N1
 DON JOSE' ALIMENTARIA S.R.L.		IT	N1
 Don J. Pestell Limited		CA	N5
-Don Kennedy Roofing LLC		US	M3	OSHA: 1 final violation, penalty $9,600, inspection 348582933 (2025); OSHA: 3 final violations, penalty $9,000, inspection 346894751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348582933|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346894751
+Don Kennedy Roofing LLC		US	M3	OSHA: 1 final violation, penalty $9,600, inspection 348582933 (2025); OSHA: 3 final violations, penalty $9,000, inspection 346894751 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348582933|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346894751	85
 Donkersloot Ridderkerk B.V.		NL	N1
 Donkers Paul en Els		BE	N1
 DONKEY BUSINESS AS		NO	N1
@@ -1697,7 +1594,7 @@ Donlar Construction Company		US	N3
 Don Lawrence Collection B.V.		NL	N1
 Don Lee Distributors Inc		US	N3
 Donley Companies		US	N3
-DONLEY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007547146
+DONLEY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007547146	90
 Donley's Inc		US	N3
 Don Limon GmbH		DE	N1
 DON LOPE SL		ES	N1
@@ -1707,7 +1604,7 @@ DON LUGANI GESTIONE. SOCIETA' COOPERATIVA SOCIALE PER AZIONI, ONLUS. ABBREVIABIL
 Don Martin Corporation		US	N3
 DON MARTIN FINANCIALS PTY LTD		AU	N5
 DON MASHBURN INC		US	N3
-Don M Barron Contractor Inc		US	M3	OSHA: 1 final violation, penalty $22,583, inspection 347697120 (2025); OSHA: 2 final violations, penalty $7,500, inspection 347034068 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347697120|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347034068
+Don M Barron Contractor Inc		US	M3	OSHA: 1 final violation, penalty $22,583, inspection 347697120 (2025); OSHA: 2 final violations, penalty $7,500, inspection 347034068 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347697120|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347034068	90
 DÖNMEZLER LİSANS KIRTASİYE OYUNCAK SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 DÖNMEZ MOTORLU ARAÇLAR SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 Dönmez Sondermaschinenbau GmbH		DE	N1
@@ -1719,7 +1616,7 @@ Don Mills Surgical Unit Limited		CA	N5
 Don Moorhead Construction, Inc		US	N3
 Don Morin, Inc		US	N3
 Donnandale Farms Inc		CA	N5
-DONNAN FARMS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010803023
+DONNAN FARMS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010803023	90
 DONNA RICCA BIOENERGIA S.R.L. SOCIETA' AGRICOLA		IT	N1
 DONNAVIVA ApS		DK	N1
 DonnDIY OÜ		EE	N1
@@ -1740,13 +1637,13 @@ Donnelly Ford Lincoln Ltd		CA	N5
 Donnelly Fruit & Veg Unlimited Company		IE	N1
 Donnelly GOBM Inc		US	N3
 Donnelly Industries Inc		US	N3
-Donnelly Mechanical Corp		US	M3	OSHA: 1 final violation, penalty $2,900, inspection 345853907 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345853907
+Donnelly Mechanical Corp		US	M3	OSHA: 1 final violation, penalty $2,900, inspection 345853907 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345853907	90
 Donnelly Service Group Inc		US	N3
 DONNELLY & TAGGART (BALLYMENA) LTD		GB	N5
 DONNELLY & TAGGART LIMITED		GB	N5
 DONNER ApS		DK	N1
 Donnermalm Shipping AB		SE	N1
-DONNER MINE CAMP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049550785
+DONNER MINE CAMP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049550785	90
 Donner Plumbing and Heating Inc		US	N3
 Donner Productions Oy		FI	N1
 DONNER & REUSCHEL Vorratsgesellschaft mbH		DE	N1
@@ -1756,7 +1653,7 @@ DONNHOFF FOLIE GMBH SA DE CV		MX	N1
 DONNINI AUTOTRASPORTI SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 DONNISON INTERNATIONAL PTY. LTD.		AU	N5
 Donnybrook Assetco Limited		IE	N1
-DONNY'S AUTOMOTIVE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=
+DONNY'S AUTOMOTIVE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=	90
 DoNoDaBe B.V.		NL	N1
 DONO DARE - SERVIÇOS DE CONSULTADORIA E GESTÃO, UNIPESSOAL LDA		PT	N1
 D'ONOFRIO CARMELA E FIGLIE SOCIETA' SEMPLICE AGRICOLA		IT	N1
@@ -1781,12 +1678,12 @@ DONOVAN AND JORGENSON		US	N3
 DONOVAN APPARELS PRIVATE LIMITED		IN	N1
 Donovan Contracting INC		US	N3
 Donovan Equipment Co Inc		US	N3
-Donovan Farmers Co-op Elevator		US	M3	OSHA: 3 final violations, penalty $6,373, inspection 347874083 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874083
+Donovan Farmers Co-op Elevator		US	M3	OSHA: 3 final violations, penalty $6,373, inspection 347874083 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874083	85
 Donovan Marine		US	N3
 Donovan Marine Propeller & Supply		US	N3
 Donovan Marine Service and Repair		US	N3
 Donovan Operations LLC		US	N3
-Donovan Salvage Works		US	M3	OSHA: 12 final violations, penalty $51,411, inspection 346091747 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040491615|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346091747
+Donovan Salvage Works		US	M3	OSHA: 12 final violations, penalty $51,411, inspection 346091747 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040491615|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346091747	90
 Donovan's Painting & Drywall LLC		US	N3
 DONOVAN'S SHOP		FR	N5
 Don Owen Tire Service, Inc		US	N3
@@ -1795,25 +1692,25 @@ Don Pacos Co		US	N3
 DONPAK PACKAGING LIMITED		IE	N1
 Don Park Manufacturing Inc		CA	N5
 Don Park USA		US	N3
-Don Pedro Pump LLC		US	M3	OSHA: 1 final violation, penalty $14,400, inspection 347507162 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347507162
+Don Pedro Pump LLC		US	M3	OSHA: 1 final violation, penalty $14,400, inspection 347507162 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347507162	90
 DON PENNER SEEDS LTD.		CA	N5
 Don Pepe Coffee S.A. de C.V.		MX	N1
 DoN Pharma AB		SE	N1
-DON QUIJOTE USA CO LTD		US	M3	OSHA: 3 final violations, penalty $17,611, inspection 346384571 (2023); OSHA: 4 final violations, penalty $4,220, inspection 349021923 (2026); OSHA: 5 final violations, penalty $23,930, inspection 346384605 (2023); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349021923|https://echo.epa.gov/detailed-facility-report?fid=110071234901|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346384571
+DON QUIJOTE USA CO LTD		US	M3	OSHA: 3 final violations, penalty $17,611, inspection 346384571 (2023); OSHA: 4 final violations, penalty $4,220, inspection 349021923 (2026); OSHA: 5 final violations, penalty $23,930, inspection 346384605 (2023); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349021923|https://echo.epa.gov/detailed-facility-report?fid=110071234901|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346384571	90
 DON RASMUSSEN CO		US	N3
 Donray Printing Inc		US	N3
 Don R. Fruchey, Inc		US	N3
-Don Rhyne Painting Co		US	M3	Wage and Hour: back wages $6,080; 29 violations, case 1963394 (2022)	https://dataportal.dol.gov/
-DON ROGERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070219410
+Don Rhyne Painting Co		US	M3	Wage and Hour: back wages $6,080; 29 violations, case 1963394 (2022)	https://dataportal.dol.gov/	90
+DON ROGERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070219410	90
 Don Sanderson Ford Inc		US	N3
 Don's Appliance		US	N3
-DONS BODY SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003164940
+DONS BODY SHOP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003164940	90
 Don Schimmels Electric, Inc		US	N3
 Don Schmidt Contracting & Roofing, Inc		US	N3
 Don Schnieders Excavating Company Inc		US	N3
 Don Schumacher Motorsports		US	N3
-DONSCO INC		US	M3	OSHA: 1 final violation, penalty $9,600, inspection 346325897 (2023); OSHA: 10 final violations, penalty $62,000, inspection 348850538 (2026); OSHA: 2 final violations, inspection 347343634 (2024); OSHA: 2 final violations, penalty $4,800, inspection 346321185 (2023); OSHA: 3 final violations, penalty $14,000, inspection 347343683 (2024); OSHA: 4 final violations, penalty $12,000, inspection 348923103 (2026); OSHA: 6 final violations, penalty $34,000, inspection 348850561 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850538|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850561|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348923103
-Don's Cold Storage and Transportation		US	M3	OSHA: 1 final violation, penalty $8,438, inspection 346157779 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346157779
+DONSCO INC		US	M3	OSHA: 1 final violation, penalty $9,600, inspection 346325897 (2023); OSHA: 10 final violations, penalty $62,000, inspection 348850538 (2026); OSHA: 2 final violations, inspection 347343634 (2024); OSHA: 2 final violations, penalty $4,800, inspection 346321185 (2023); OSHA: 3 final violations, penalty $14,000, inspection 347343683 (2024); OSHA: 4 final violations, penalty $12,000, inspection 348923103 (2026); OSHA: 6 final violations, penalty $34,000, inspection 348850561 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850538|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850561|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348923103	90
+Don's Cold Storage and Transportation		US	M3	OSHA: 1 final violation, penalty $8,438, inspection 346157779 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346157779	85
 Don Sebastiani & Sons		US	N3
 Donselaar Maritime Services B.V.		NL	N1
 DON Services		US	N3
@@ -1823,16 +1720,16 @@ DONS-HANSEN AS		NO	N1
 Donskoi Music B.V.		NL	N1
 DONSLUND FÆLLESVANDVÆRK AMBA	DONSLUND FAELLESVANDVAERK AMBA	DK	N1
 DONSLUND FÆLLESVANDVÆRK AMBA	DONSLUND FAELLESVANDVAERK AMBA	DK	N1
-Don's Machine Shop, Inc		US	M3	OSHA: 4 final violations, penalty $3,800, inspection 348033481 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348033481
+Don's Machine Shop, Inc		US	M3	OSHA: 4 final violations, penalty $3,800, inspection 348033481 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348033481	90
 Don Small and Sons Oil Dist. Co		US	N3
 Dons Masonry Inc		US	N3
-DON'S MCNEESE EXPRESS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070794137
+DON'S MCNEESE EXPRESS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070794137	90
 Don's Mobile Glass, Inc		US	N3
 Don Snow Trucking, Inc		US	N3
 Donson Machine		US	N3
 Donsö Shipping AB	Donso Shipping AB	SE	N1
 DONS SPECIALTY MEATS		US	N3
-Donsuemor Incorporated		US	M3	OSHA: 3 final violations, penalty $19,575, inspection 346387533 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346387533
+Donsuemor Incorporated		US	M3	OSHA: 3 final violations, penalty $19,575, inspection 346387533 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346387533	90
 Don Taco Mexican Food GmbH		DE	N1
 东台百地医用制品有限公司	DONTAI BIOMED INDUSTRIAL CO.,LTD	CN	N1
 Don Tankersley Construction		US	N3
@@ -1852,16 +1749,16 @@ Don´t Stop Believin´ AB	Dont Stop Believin AB	SE	N1
 Don't Waste Culture B.V.		NL	N1
 DONT WORRY PRODUCCION GRAFICA S.L.(SOCIEDAD UNIPERSONAL)		ES	N1
 Donum Schönes Schenken GmbH		DE	N1
-DONUT HOLE PLUS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070688170
+DONUT HOLE PLUS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070688170	90
 DONUT RAINBOWS PTY LTD		AU	N5
 Donut Time		CA	N5
 Donut Trading AB		SE	N1
-DONUT TWIST LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071768943
+DONUT TWIST LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071768943	90
 Donview Farms Limited		CA	N5
 Don Virta Oy		FI	N1
 Donvito Oy		FI	N1
 Don Wartko Construction, Inc		US	N3
-Donwell		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000858028
+Donwell		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000858028	90
 Don Wheaton Chevrolet Buick GMC Cadillac Ltd		CA	N5
 Don Wheaton Ltd		CA	N5
 Don Wood Plumbing Company, Inc		US	N3
@@ -1872,7 +1769,7 @@ DONZALDI SL		ES	N1
 DONZELLI ZAYCO SL		ES	N1
 DONZE LTD		GI	N1
 Dooaghs LIMITED		IE	N1
-DOOALL CONSTRUCTION		US	M3	OSHA: 3 final violations, penalty $12,501, inspection 347455529 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347455529
+DOOALL CONSTRUCTION		US	M3	OSHA: 3 final violations, penalty $12,501, inspection 347455529 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347455529	90
 DOOARS DAIRY PRODUCTS PRIVATE LIMITED		IN	N1
 DOOARSDIANA TEA INDUSTRY PRIVATE LIMITED		IN	N1
 DOOARS JUTE TEXTILE PRIVATE LIMITED		IN	N1
@@ -1884,7 +1781,7 @@ DOO BB MINAQUA ZA PROIZVODNJU PRIRODNE MINERALNE VODE I BEZALKOHOLNIH PIĆA, NOV
 DOOBLECHECK ApS		DK	N1
 D.O.O. "Coinis" Podgorica		ME	N1
 Doodad, Inc		US	N3
-Doodad Printing, LLC		US	M3	OSHA: 2 final violations, inspection 346139892 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064374305|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346139892
+Doodad Printing, LLC		US	M3	OSHA: 2 final violations, inspection 346139892 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064374305|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346139892	90
 Doodie Calls LLC		US	N3
 Doodle Deliveries		US	N3
 DOO DOŽA ĐERĐ ZA RATARSKU - STOČARSKU PROIZVODNJU I TRGOVINU BAČKA TOPOLA		RS	N1
@@ -1899,13 +1796,13 @@ DOOGOOD POWDER COATING PTY. LTD.		AU	N5
 Doo HK ETF Series OFC		HK	N1
 Dooley and Mack Constructors of Georgia, Inc		US	N3
 Dooley Center Inc		US	N3
-DOOLEY CHEMICAL LLC		US	M3	OSHA: 8 final violations, penalty $1,150, inspection 347208639 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347208639
+DOOLEY CHEMICAL LLC		US	M3	OSHA: 8 final violations, penalty $1,150, inspection 347208639 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347208639	90
 Dooley Gasket and Seal, Inc		US	N3
-Dooley & Kretschman, Inc		US	M3	OSHA: 3 final violations, penalty $6,250, inspection 346573736 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346573736
+Dooley & Kretschman, Inc		US	M3	OSHA: 3 final violations, penalty $6,250, inspection 346573736 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346573736	90
 DooleyMack Constructors of South Carolina, LLC		US	N3
 Dooley's Petroleum		US	N3
 Doolittle construction llc		US	N3
-DOOLITTLE OIL COMPANY, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071862412
+DOOLITTLE OIL COMPANY, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071862412	90
 Doolittle Trailer Mfg		US	N3
 Doolittle Utvikling AS		NO	N1
 Dooly County Gin LLC		US	N3
@@ -1913,7 +1810,7 @@ DOOMI JOLOF		BE	N1
 Doominoefekt OÜ		EE	N1
 Doomwatch Oy		FI	N1
 DOONA FARMING PTY LTD		AU	N5
-Doonan Specialized Trailer, LLC		US	M3	OSHA: 3 final violations, penalty $14,904, inspection 346758303 (2023); OSHA: 3 final violations, penalty $5,958, inspection 348935818 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008352086|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348935818|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758303
+Doonan Specialized Trailer, LLC		US	M3	OSHA: 3 final violations, penalty $14,904, inspection 346758303 (2023); OSHA: 3 final violations, penalty $5,958, inspection 348935818 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008352086|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348935818|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758303	90
 Dooney & Bourke		US	N3
 DOON LOGISTICS PRIVATE LIMITED		IN	N1
 DOON POLYMERS PRIVATE LIMITED		IN	N1
@@ -1922,17 +1819,17 @@ Door2Door Enterprises, LLC		US	N3
 DOOR4FUTURE LDA		PT	N1
 DOORAWARRAH PTY LTD		AU	N5
 DOOR CASA CHIUSURE S.R.L.		IT	N1
-DOOR CO BREWING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070769744
-DOOR CO COFFEE & TEA CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050880169
+DOOR CO BREWING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070769744	90
+DOOR CO COFFEE & TEA CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050880169	90
 Door Components Inc		US	N3
 Door Concept Korlátolt Felelősségű Társaság	Door Concept Kft.	HU	N1
 Door Concept Korlátolt Felelősségű Társaság	Door Concept Kft.	HU	N1
 Door Control Inc		US	N3
-Door Controls USA		US	M3	OSHA: 1 final violation, penalty $9,041, inspection 346739964 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346739964
-Door County Coffee & Tea Company		US	M3	OSHA: 3 final violations, penalty $10,000, inspection 347025173 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347025173
+Door Controls USA		US	M3	OSHA: 1 final violation, penalty $9,041, inspection 346739964 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346739964	90
+Door County Coffee & Tea Company		US	M3	OSHA: 3 final violations, penalty $10,000, inspection 347025173 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347025173	90
 Door Creek Construction of Illinois, LLC		US	N3
-DoorDash Essentials LLC		US	M3	OSHA: 1 final violation, inspection 347674442 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347674442
-DoorDash, Inc		US	M3	Wage and Hour: back wages $4,604; 37 violations, case 1945932 (2022)	https://dataportal.dol.gov/
+DoorDash Essentials LLC		US	M3	OSHA: 1 final violation, inspection 347674442 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347674442	90
+DoorDash, Inc		US	M3	Wage and Hour: back wages $4,604; 37 violations, case 1945932 (2022)	https://dataportal.dol.gov/	90
 DoorDash Kitchens, Inc		US	N3
 DoorDash Labs		US	N3
 DOORDASH TECHNOLOGIES AUSTRALIA PTY LTD		AU	N5
@@ -1950,7 +1847,7 @@ DOORLAND 2000 INC.		CA	N5
 DOORLAND Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	DOORLAND Kft.	HU	N1
 Door Landscape & Nursery		US	N3
 DOORLAND Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	DOORLAND Kft.	HU	N1
-doorLink Manufacturing, Inc		US	M3	OSHA: 6 final violations, penalty $27,970, inspection 346059173 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346059173
+doorLink Manufacturing, Inc		US	M3	OSHA: 6 final violations, penalty $27,970, inspection 346059173 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346059173	90
 DOOR & more GmbH		AT	N1
 Doornink Fruit Ranch, Inc		US	N3
 DOORNITE a.s.		CZ	N1
@@ -1964,7 +1861,7 @@ Door Services Corporation		US	N3
 Door Services Inc		US	N3
 DOORS & MORE WOOD PRODUCTS LIMITED		IN	N1
 Door Specialties		US	N3
-DOORS PLUS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000862861
+DOORS PLUS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000862861	90
 DOORS PLUS TRADING PTY. LIMITED		AU	N5
 DOORS, proizvodnja in trgovina, d.o.o.		SI	N1
 Doorstep Deliveries		US	N3
@@ -2038,7 +1935,7 @@ Doppelmayr International GmbH		CA	N5
 DOPPELMAYR lanové dráhy, spol. s r.o.	DOPPELMAYR lanove drahy, spol. s r.o.	CZ	N1
 Doppelmayr Seilbahnen GmbH		AT	N1
 Doppelmayr Transport Technology GmbH		AT	N1
-Doppelmayr USA Inc		US	M3	OSHA: 6 final violations, penalty $1,875, inspection 345817282 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070316052|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345817282
+Doppelmayr USA Inc		US	M3	OSHA: 6 final violations, penalty $1,875, inspection 345817282 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070316052|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345817282	90
 Doppel Metals GmbH		DE	N1
 Doppelplus Consulting GmbH		CH	N1
 Doppelt Spółka z Ograniczoną Odpowiedzialnością	Doppelt Spolka z Ograniczona Odpowiedzialnoscia	PL	N1
@@ -2087,7 +1984,7 @@ Dora & Company AB		SE	N1
 DORACO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DORACO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DORACO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DORACO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DORADA APP SOFTWARE LTD		GB	N5
-Dorada Foods		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 345856314 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345856314
+Dorada Foods		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 345856314 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345856314	90
 Doradca Komplex spółka z ograniczoną odpowiedzialnością	Doradca Komplex spolka z ograniczona odpowiedzialnoscia	PL	N1
 Doradca Komplex spółka z ograniczoną odpowiedzialnością	Doradca Komplex spolka z ograniczona odpowiedzialnoscia	PL	N1
 DORADEM		BE	N1
@@ -2137,7 +2034,7 @@ DORAN Verzum Korlátolt Felelősségű Társaság		HU	N1
 Dora P B.V.		NL	N1
 DORAS		FR	N5
 DORA SOCIETA' AGRICOLA SEMPLICE		IT	N1
-DORASON ESTATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015660462
+DORASON ESTATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015660462	90
 Dorat Al Amal Furniture Company		SA	N1
 DORAT ARAM FOR TRAINING CO		SA	N1
 Dorata Trading GmbH		DE	N1
@@ -2148,15 +2045,15 @@ Dorazio Enterprises, inc		US	N3
 DORBOR UNLIMITED COMPANY		IE	N1
 DORÇE PREFABRİK YAPI VE İNŞAAT SANAYİİ TİCARET ANONİM ŞİRKETİ		TR	N1
 DORCHESTER BIOMASS LLC		US	N3
-DORCHESTER CRAB COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002084501
+DORCHESTER CRAB COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002084501	90
 DORCHESTER HOTEL LIMITED		GB	N5
 DORCHESTER OPERATIONS (NO.1) LIMITED		GB	N5
 DORCHESTER TRADING CORP.		LR	N1
 DORCHESTER WORLDWIDE LIMITED		BS	N1
 DOR.COM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOR.COM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOR.COM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOR.COM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-DORCUS CONSTRUCTION COMPANY, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071293500
-DORDAL FARM EQUIPMENT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008838614
+DORCUS CONSTRUCTION COMPANY, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071293500	90
+DORDAL FARM EQUIPMENT INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008838614	90
 DORDA Rechtsanwälte GmbH	DORDA Rechtsanwalte GmbH	AT	N1
 Dördelmann & Co. Finanzmanagement GmbH	Dordelmann & Co. Finanzmanagement GmbH	DE	N1
 DORDIV SL		ES	N1
@@ -2168,7 +2065,7 @@ DORE HOLD CO LIMITED		GB	N5
 DORE INTERNATIONAL S.A.		WS	N1
 DOREL AUSTRALIA PTY LTD		AU	N5
 DOREL FRANCE		FR	N5
-Dorel Home Furnishings		US	M3	OSHA: 1 final violation, penalty $5,065, inspection 348834078 (2026); OSHA: 1 final violation, penalty $840, inspection 347157257 (2024); OSHA: 2 final violations, inspection 346472061 (2023); OSHA: 2 final violations, penalty $1,244, inspection 347656605 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348834078|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347656605|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347157257
+Dorel Home Furnishings		US	M3	OSHA: 1 final violation, penalty $5,065, inspection 348834078 (2026); OSHA: 1 final violation, penalty $840, inspection 347157257 (2024); OSHA: 2 final violations, inspection 346472061 (2023); OSHA: 2 final violations, penalty $1,244, inspection 347656605 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348834078|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347656605|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347157257	90
 Dorel Industries Inc		CA	N5
 Dorel Juvenile Chile S.A.		CL	N1
 DORELLA OLEIFICIO CANDELA S.R.L.		IT	N1
@@ -2176,12 +2073,12 @@ DORELLA s.r.o.		CZ	N1
 DOREL PORTUGAL - ARTIGOS PARA BÉBÉ, UNIPESSOAL LDA		PT	N1
 Dórem ehf	Dorem ehf	IS	N1
 DOREMUSIC MÜZİK ALETLERİ TİCARET ANONİM ŞİRKETİ		TR	N1
-Doren, Inc		US	M3	OSHA: 1 final violation, inspection 346957327 (2024); OSHA: 1 final violation, penalty $2,500, inspection 346954555 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346957327|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954555
+Doren, Inc		US	M3	OSHA: 1 final violation, inspection 346957327 (2024); OSHA: 1 final violation, penalty $2,500, inspection 346954555 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346957327|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954555	90
 Dorens & De Waal B.V.		NL	N1
 Dörentrup Feuerfestprodukte GmbH & Co. KG		DE	N1
 Dorestav, s.r.o.		CZ	N1
-DO-REST COURT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049400634
-Doreva Produce Co. Inc		US	M3	OSHA: 9 final violations, penalty $19,030, inspection 346477136 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346477136
+DO-REST COURT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049400634	90
+Doreva Produce Co. Inc		US	M3	OSHA: 9 final violations, penalty $19,030, inspection 346477136 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346477136	85
 DORFA S.R.L.		IT	N1
 Dorf ehf		IS	N1
 DORFE INTERNATIONAL CONSULTANTS LTD.		BZ	N1
@@ -2224,9 +2121,9 @@ DORIC 10 LABUAN LIMITED COMPANY		MY	N1
 Doric 11 Labuan Limited Company		MY	N1
 Doric Flugzeugfonds Sechste GmbH & Co. KG		DE	N1
 Doric Flugzeugfonds Vierte GmbH & Co. KG		DE	N1
-DORIC MANUFACTURING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792444
+DORIC MANUFACTURING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792444	90
 DORIC PRODUCTS PTY LIMITED		AU	N5
-DORIC SOUTH, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010107954
+DORIC SOUTH, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010107954	90
 DORIDA GmbH		AT	N1
 dorida handelsbolag		SE	N1
 DORIE		BE	N1
@@ -2281,7 +2178,7 @@ DORLING COTTRELL LIMITED		GB	N5
 DORLING KINDERSLEY LIMITED		GB	N5
 DORLING MARITIME S.A.		LR	N1
 DORMACE PTY. LIMITED		AU	N5
-Dor Mae Industries, Inc		US	M3	OSHA: 2 final violations, penalty $4,800, inspection 346571557 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004876251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346571557
+Dor Mae Industries, Inc		US	M3	OSHA: 2 final violations, penalty $4,800, inspection 346571557 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004876251|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346571557	90
 Dormakaba		US	N3
 DORMAKABA AUSTRALIA PTY LTD		AU	N5
 dormakaba Austria GmbH		AT	N1
@@ -2308,7 +2205,7 @@ DOR-MAR MIECZYSŁAW ZACHARZEWSKI SPÓŁKA KOMANDYTOWA	DOR-MAR MIECZYSLAW ZACHARZ
 DOR-MAR MIECZYSŁAW ZACHARZEWSKI SPÓŁKA KOMANDYTOWA	DOR-MAR MIECZYSLAW ZACHARZEWSKI SPOLKA KOMANDYTOWA	PL	N1
 DOR MECANIZADOS SL		ES	N1
 Dormer Finishing Systems Ltd.		CA	N5
-Dormer King		US	M3	Wage and Hour: 1 violation, case 1993584 (2024)	https://dataportal.dol.gov/
+Dormer King		US	M3	Wage and Hour: 1 violation, case 1993584 (2024)	https://dataportal.dol.gov/	85
 DORMEUIL MANUFACTURING LIMITED		GB	N5
 DORMEXA		BE	N1
 DORMEZ KOLLY SA		CH	N1
@@ -2406,18 +2303,18 @@ Dorry Kordahi Management Pty Ltd		AU	N5
 DORSAN MÉXICO S.A. DE C.V.		MX	N1
 DORSEL INTERNATIONAL LTD.		BS	N1
 DORSET AUSTRALIA (VIC) PTY LTD		AU	N5
-Dor-Set Corporation		US	M3	OSHA: 2 final violations, penalty $4,220, inspection 348075185 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348075185
+Dor-Set Corporation		US	M3	OSHA: 2 final violations, penalty $4,220, inspection 348075185 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348075185	90
 DORSET GLASS COMPANY LIMITED(THE)		GB	N5
 DORSET HEART DOCTOR LIMITED		GB	N5
 DORSET INDUSTRIES PRIVATE LIMITED		IN	N1
 Dorset Place		US	N3
 DORSET SQUARE HOTEL (LEASEHOLD) LTD		GB	N5
 Dorsett Heating and Air		US	N3
-Dorsett Industries		US	M3	OSHA: 5 final violations, penalty $3,450, inspection 346560642 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346560642
+Dorsett Industries		US	M3	OSHA: 5 final violations, penalty $3,450, inspection 346560642 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346560642	85
 DORSETT INVESTMENTS PTY LTD		AU	N5
 DORSETT RETAIL PTY LTD		AU	N5
 Dorsey Excavating Inc		US	N3
-Dorsey Trailer LLC		US	M3	OSHA: 10 final violations, inspection 346523996 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346523996
+Dorsey Trailer LLC		US	M3	OSHA: 10 final violations, inspection 346523996 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346523996	90
 Dorshese Hoeve B.V.		NL	N1
 Dorsia OÜ		EE	N1
 Dorsoduro SA		CH	N1
@@ -2448,7 +2345,7 @@ DORUK PAMUK İHRACAT İTHALAT TEKSTİL TARIM TİCARET VE SANAYİ LİMİTED ŞİR
 DORUM SPÓŁKA AKCYJNA	DORUM SPOLKA AKCYJNA	PL	N1
 DORUM SPÓŁKA AKCYJNA	DORUM SPOLKA AKCYJNA	PL	N1
 Dorvan Global Limited		BZ	N1
-Dorvin D. Leis Co., Inc		US	M3	OSHA: 1 final violation, inspection 347096398 (2023); OSHA: 1 final violation, inspection 347674285 (2024); OSHA: 3 final violations, inspection 346270937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347674285|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347096398|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346270937
+Dorvin D. Leis Co., Inc		US	M3	OSHA: 1 final violation, inspection 347096398 (2023); OSHA: 1 final violation, inspection 347674285 (2024); OSHA: 3 final violations, inspection 346270937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347674285|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347096398|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346270937	90
 DORX EDUCATION PTE. LTD.		SG	N1
 Doryfera s.r.o.		CZ	N1
 DORYS CZ, s.r.o.		CZ	N1
@@ -2473,9 +2370,9 @@ DOSCADESA DE MEXICO SA DE CV		MX	N1
 Dos Cañas B.V.		NL	N1
 DOSCHEM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOSCHEM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOSCHEM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOSCHEM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Doscher's Candies LLC		US	M3	OSHA: 2 final violations, penalty $5,358, inspection 346853112 (2023); OSHA: 3 final violations, penalty $5,000, inspection 347653404 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347653404|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346853112
+Doscher's Candies LLC		US	M3	OSHA: 2 final violations, penalty $5,358, inspection 346853112 (2023); OSHA: 3 final violations, penalty $5,000, inspection 347653404 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347653404|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346853112	85
 DOSCHERS DORCHESTER ROAD INC		US	N3
-DOSCH - KING EMULSIONS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007138935
+DOSCH - KING EMULSIONS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007138935	90
 DOSCH PHARMACEUTICALS PRIVATE LIMITED		IN	N1
 Dosco Unlimited Company		IE	N1
 D O S Doubkova obchodní společnost s r.o.	D O S Doubkova obchodni spolecnost s r.o.	CZ	N1
@@ -2502,7 +2399,7 @@ DOSIS		BE	N1
 DOSI Transport s.r.o.		CZ	N1
 DOSKASDE S.A.		ES	N1
 Dosker Consultancy@Communications B.V.		NL	N1
-Doskocil Manufacturing Company, Inc		US	M3	OSHA: 1 final violation, penalty $5,500, inspection 347174385 (2024); OSHA: 8 final violations, penalty $124,000, inspection 347174484 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174484
+Doskocil Manufacturing Company, Inc		US	M3	OSHA: 1 final violation, penalty $5,500, inspection 347174385 (2024); OSHA: 8 final violations, penalty $124,000, inspection 347174484 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174484	85
 Dos Krausos Logistic GmbH		DE	N1
 Dos Matas S. de P.R. de R.L.		MX	N1
 DOS M C INSTALACIONES SL		ES	N1
@@ -2566,7 +2463,7 @@ Doswell Limited		US	N3
 dot11 gmbh		CH	N1
 Dot24 OÜ		EE	N1
 DOTACIONES Y SERVICIOS S.A.		ES	N1
-D. Otani Produce, Inc		US	M3	OSHA: 5 final violations, penalty $2,589, inspection 346319445 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346319445
+D. Otani Produce, Inc		US	M3	OSHA: 5 final violations, penalty $2,589, inspection 346319445 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346319445	90
 Dotaris I B.V.		NL	N1
 DOTART, s.r.o.		CZ	N1
 DOT A/S		DK	N1
@@ -2602,12 +2499,12 @@ DOTEK REAL s.r.o.		CZ	N1
 Dótel ehf.	Dotel ehf.	IS	N1
 DOTEMU		FR	N5
 DOTENERGO Energetikai és Épületgépészeti Zártkörű Részvénytársaság		HU	N1
-doTERRA International, LLC		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 346011349 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346011349
+doTERRA International, LLC		US	M3	OSHA: 2 final violations, penalty $2,250, inspection 346011349 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346011349	85
 DOTEST SL		ES	N1
 DOT ETHICALLY LIMITED		IE	N1
 Dotex Business Corp.		KN	N1
 Dot Foods Canada, Inc		CA	N5
-Dot Foods, Inc		US	M3	OSHA: 1 final violation, penalty $10,050, inspection 347927683 (2025); Wage and Hour: back wages $4,450; 2 violations, case 1976077 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347927683|https://dataportal.dol.gov/
+Dot Foods, Inc		US	M3	OSHA: 1 final violation, penalty $10,050, inspection 347927683 (2025); Wage and Hour: back wages $4,450; 2 violations, case 1976077 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347927683|https://dataportal.dol.gov/	90
 D.O.T. FURNITURE LIMITED		CA	N5
 Dotfusion Technology, Inc.		CA	N5
 Dothan Glass Company, Inc		US	N3
@@ -2708,8 +2605,8 @@ Double 3 Transporatation		US	N3
 Double A and D Inc		US	N3
 DOUBLE ACT PRODUCTIONS LIMITED		GB	N5
 Double A Dairy, LLC		US	N3
-DOUBLE A FARM & LIVESTOCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071988784
-DOUBLE A MOLDING INC		US	M3	OSHA: 1 final violation, penalty $3,387, inspection 347221756 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015316843|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347221756
+DOUBLE A FARM & LIVESTOCK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071988784	90
+DOUBLE A MOLDING INC		US	M3	OSHA: 1 final violation, penalty $3,387, inspection 347221756 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015316843|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347221756	90
 Double Arrow LLC		US	N3
 DOUBLE A S.R.L.		IT	N1
 Double Aught Lumber		US	N3
@@ -2723,7 +2620,7 @@ DOUBLE BLESSINGS LIMITED		BS	N1
 Double Bogey ApS		DK	N1
 Double Bond Pharmaceutical AB		SE	N1
 Double Bond Pharmaceutical International AB (publ)		SE	N1
-DOUBLE BRANCH ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069571537
+DOUBLE BRANCH ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069571537	90
 DOUBLE B SQUARED PTY LTD		AU	N5
 Double B Weert B.V.		NL	N1
 Doublebyte B.V.		NL	N1
@@ -2738,17 +2635,17 @@ DOUBLEDALE FARM LLC		US	N3
 DOUBLE DAMAGE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOUBLE DAMAGE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOUBLE DAMAGE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DOUBLE DAMAGE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DOUBLE D CONSTRUCTION & EXCAVATION LLC		US	N3
-DOUBLE - DD BAR AND GRILL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053844042
+DOUBLE - DD BAR AND GRILL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053844042	90
 Double D Delivers LLC		US	N3
 DOUBLE DECKER ADVERTISING PTY LTD		AU	N5
-DOUBLE D FOODS/TONY DOWNS FOOD COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110030912966
+DOUBLE D FOODS/TONY DOWNS FOOD COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110030912966	90
 Double D Gravel, Inc		US	N3
 Double Diamond B.V.		NL	N1
 DOUBLE DIAMOND DELIVERY LIMITED		GB	N5
 Double Diamond Insulation		US	N3
 DOUBLE D - IMPORT		FR	N5
 DOUBLE D MAINTENANCE INC		US	N3
-Double D Meat Company, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009021557
+Double D Meat Company, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009021557	90
 Double Down AB		SE	N1
 주식회사 더블다운인터액티브	DoubleDown Interactive Co., Ltd.	KR	N1
 Double "D" Products Australia Pty Ltd		AU	N5
@@ -2763,18 +2660,18 @@ Double Eagle Alloys Inc		US	N3
 Double Eagle Construction Co, Inc		US	N3
 Double Eagle Electric		US	N3
 Double Eagle Paving, LLC		US	N3
-DOUBLE EAGLE STEEL COATING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000405598
+DOUBLE EAGLE STEEL COATING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000405598	90
 DOUBLE EE CONTRACTORS LLC		US	N3
 DOUBLE EIGHT LTD.		GB	N5
 DOUBLE ELEVEN LIMITED		GB	N5
-DOUBLE ENVELOPE COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007317812
+DOUBLE ENVELOPE COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007317812	90
 Double E OÜ		EE	N1
 DOUBLE ESPRESSO PTY LTD		AU	N5
 DOUBLE ESS AGRO FRESH		IN	N1
 Double Factorial AB		SE	N1
 Double F Farms (2015) Ltd		CA	N5
-Double G Coatings Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056956487
-DOUBLE G ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043729034
+Double G Coatings Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056956487	90
+DOUBLE G ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043729034	90
 Double Good		US	N3
 Double Good		US	N3
 Double H Ag Services Inc		US	N3
@@ -2791,36 +2688,36 @@ Double Hung LLC		US	N3
 DOUBLE INDEX LIMITED		GB	N5
 Double Iron Car Care LLC		US	N3
 Double Jay B.V.		NL	N1
-DOUBLE J COLLISON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072070771
+DOUBLE J COLLISON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072070771	90
 Double J Concrete and Masonry, Inc		US	N3
 Double J Enterprises		US	N3
-DOUBLE J ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041245195
+DOUBLE J ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041245195	90
 Double J Excavating		US	N3
 DOUBLE J. FASHION GROUP (2013) INC.		CA	N5
 Double J Harvesting, Inc		US	N3
 Double J & K Equipment Rentals, LLC		US	N3
 Double J Lamb, Inc		US	N3
-Double J Meat Packing Inc		US	M3	OSHA: 6 final violations, penalty $14,465, inspection 346765787 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346765787
+Double J Meat Packing Inc		US	M3	OSHA: 6 final violations, penalty $14,465, inspection 346765787 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346765787	90
 Double K Art Production GmbH		DE	N1
 Double Kay AG		CH	N1
-DOUBLE L COUNTRY STORE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067318432
-Double L Enterprises Inc		US	M3	OSHA: 7 final violations, penalty $1,400, inspection 346617459 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346617459
-DOUBLE L FARMS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071255577
+DOUBLE L COUNTRY STORE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067318432	90
+Double L Enterprises Inc		US	M3	OSHA: 7 final violations, penalty $1,400, inspection 346617459 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346617459	90
+DOUBLE L FARMS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071255577	90
 DOUBLE LINE SPORTS PTY LTD		AU	N5
 Double Lion Group SA		CH	N1
 Double LL Farms		CA	N5
 Double L Management		US	N3
 DOUBLE LUCKY ENTERPRISE CORP		WS	N1
-double lucky inc		US	M3	OSHA: 3 final violations, penalty $19,270, inspection 346084429 (2022); Wage and Hour: back wages $10,800; penalty $14,517; 22 violations, case 1967288 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346084429|https://dataportal.dol.gov/
+double lucky inc		US	M3	OSHA: 3 final violations, penalty $19,270, inspection 346084429 (2022); Wage and Hour: back wages $10,800; penalty $14,517; 22 violations, case 1967288 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346084429|https://dataportal.dol.gov/	90
 DOUBLE MAESTRO PTY. LTD		AU	N5
 Double "M" B.V.		NL	N1
 株式会社ダブルムーンジャパン	Double Moon Japan Co., Ltd.	JP	N1
-DOUBLE MOUNTAIN MINING, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056398385
+DOUBLE MOUNTAIN MINING, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056398385	90
 DOUBLE MOUNTAIN MINING, LLC		US	N3
 DOUBLE NEGATIVE LIMITED		GB	N5
 DOUBLE "O" AG VENTURES LTD.		CA	N5
-DOUBLE OAK RESORT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050721242
-DOUBLE OAK WATER RECLAMATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012335543
+DOUBLE OAK RESORT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050721242	90
+DOUBLE OAK WATER RECLAMATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012335543	90
 Double O Inc		US	N3
 Double One Oy		FI	N1
 Double Pavilion Inc.		BS	N1
@@ -2835,11 +2732,11 @@ DOUBLE P S.R.L.		IT	N1
 Double R Brand Foods		US	N3
 DOUBLE R COMPANY		FR	N5
 Double R Deliveries LLC		US	N3
-DOUBLE R DIESEL LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071860920
+DOUBLE R DIESEL LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071860920	90
 DOUBLE REEL INVESTMENTS, INC		US	N3
 DOUBLE R PTY LTD		AU	N5
 Double "R" Trading B.V.		NL	N1
-DOUBLE R TRADING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070097519
+DOUBLE R TRADING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070097519	90
 Double R Trailer Mfg., Inc		US	N3
 Double S Dairies		US	N3
 doubleshot s.r.o.		CZ	N1
@@ -2853,9 +2750,9 @@ Double Sunday IV AB		SE	N1
 DOUBLET		FR	N5
 Double Take Carpet Cleaning		US	N3
 Double Tap Electric, LLC		US	N3
-DOUBLETAP INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071659355
+DOUBLETAP INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071659355	90
 DOUBLE T AS		NO	N1
-DOUBLE T AUTOMOTIVE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071710947
+DOUBLE T AUTOMOTIVE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071710947	90
 DOUBLETIME SOCIETA' A RESPONSABILITA' LIMITATA SEMPLIFICATA		IT	N1
 BØLGESIGT ApS	DOUBLET RECORD HOLDING ApS	DK	N1
 DOUBLETREE		US	N3
@@ -2890,7 +2787,7 @@ DOUBLE WINNER VENTURES LIMITED		WS	N1
 Double X Corporate Finance GmbH		AT	N1
 Double Yields (HK) Limited		HK	N1
 Double Zero (Chinook) Pizza Inc		CA	N5
-DOUBLE Z MOTORS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038441273
+DOUBLE Z MOTORS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038441273	90
 Doubl-Kold		US	N3
 Doubovski B.V.		NL	N1
 DOUBRAVA OPTIKA s.r.o.		CZ	N1
@@ -2902,7 +2799,7 @@ Doucet Machineries Inc.		CA	N5
 Doucet Plumbing Inc		US	N3
 DOUCETTE		FR	N5
 Doucha Šikola advokáti s.r.o.		CZ	N1
-DOUDS PROPERTIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070928653
+DOUDS PROPERTIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070928653	90
 DOUEDARI LIMITED		GB	N5
 DOUENIAS CONSULTING & TRADING		BE	N1
 DOUET		FR	N5
@@ -2921,40 +2818,40 @@ DOUGHERTY CATTLE CO		US	N3
 Dougherty Company		US	N3
 Dougherty Manufacturing		US	N3
 Dougher Ventures, LLC		US	N3
-DOUGH GIRLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069304238
+DOUGH GIRLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069304238	90
 Dough Nation LLC		US	N3
 Doug Holmes Construction, LLC		US	N3
-Doughtronics, Inc		US	M3	OSHA: 4 final violations, penalty $975, inspection 347577827 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347577827
+Doughtronics, Inc		US	M3	OSHA: 4 final violations, penalty $975, inspection 347577827 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347577827	90
 Dough Works Co., Corp		US	N3
 DOUGH ZONE USA INC		US	N3
-Doug Ingram & Son's Nursery LLC		US	M3	Wage and Hour: 1 violation, case 1995832 (2024)	https://dataportal.dol.gov/
+Doug Ingram & Son's Nursery LLC		US	M3	Wage and Hour: 1 violation, case 1995832 (2024)	https://dataportal.dol.gov/	85
 Douglah Designs		US	N3
 Doug Lamb Construction Inc		US	N3
 Douglas 601 LLC		US	N3
 Douglas and Sons, Inc		US	N3
-Douglas Autotech Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003218349
+Douglas Autotech Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003218349	90
 DOUGLAS BAKER PLASTICS LIMITED		GB	N5
 DOUGLAS BELL (ALLOA) LIMITED		GB	N5
 DOUGLASBRIDGE INTERNATIONAL INC.		CA	N5
 "ДЪГЛАС-БЪЛГАРИЯ" ЕООД	Douglas-Bulgaria EOOD	BG	N1
-Douglas Care Center LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346105810 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346105810
+Douglas Care Center LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346105810 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346105810	90
 Douglas Companies		US	N3
 DOUGLAS CONSTRUCTION & ENGINEERING PTY LTD		AU	N5
-Douglas Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000424951
+Douglas Corporation		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000424951	90
 Douglas County Farmers Co-op		US	N3
-DOUGLAS COUNTY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058164533
+DOUGLAS COUNTY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058164533	90
 DOUGLAS DAILEY CONSTRUCTION, LLC		US	N3
-Douglas Dynamics		US	M3	OSHA: 1 final violation, penalty $582, inspection 346779630 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346779630
+Douglas Dynamics		US	M3	OSHA: 1 final violation, penalty $582, inspection 346779630 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346779630	85
 Douglas Dynamics		US	N3
 DOUGLAS DYNAMICS, LLC		US	N3
-Douglas Dynamics LLC		US	M3	OSHA: 8 final violations, penalty $31,308, inspection 346861560 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861560
+Douglas Dynamics LLC		US	M3	OSHA: 8 final violations, penalty $31,308, inspection 346861560 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861560	85
 Douglas Dynamics LLC		US	N3
 Douglas Electric Cooperative, Inc		US	N3
 Douglas Electronics Systems Limited		IE	N1
 DOUGLAS FLOOR COVERING		US	N3
-DOUGLAS FRUIT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056339662
+DOUGLAS FRUIT CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056339662	90
 DOUGLAS & GRAHAME LIMITED		GB	N5
-Douglas Holdings LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448061
+Douglas Holdings LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448061	90
 DOUGLAS INSURANCE (GIBRALTAR) LIMITED		GI	N1
 Douglas Island Pink and Chum Inc		US	N3
 Douglas Jewellers Ltd		IE	N1
@@ -2964,8 +2861,8 @@ DOUGLAS LAWN-MOWER CENTRE LIMITED		IE	N1
 Douglas-Machat & CIE. GmbH		AT	N1
 Douglas Machine & Engineering		US	N3
 Douglas Machine Inc		CA	N5
-Douglas Machines Corp		US	M3	OSHA: 1 final violation, penalty $10,641, inspection 347991077 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347991077
-DOUGLAS MANAGEMENT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039224504
+Douglas Machines Corp		US	M3	OSHA: 1 final violation, penalty $10,641, inspection 347991077 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347991077	90
+DOUGLAS MANAGEMENT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039224504	90
 Douglas Manufacturing Co., Inc		US	N3
 Douglas MI opco LLC		US	N3
 Douglas N. Higgins Inc		US	N3
@@ -2975,8 +2872,8 @@ DOUGLAS PARK LIMITED		GB	N5
 DOUGLAS PARTNERS PTY LTD		AU	N5
 Douglas Peanut Services, LLC		US	N3
 Douglas Pipeline		US	N3
-Douglas Press Inc		US	M3	OSHA: 4 final violations, penalty $20,000, inspection 346039357 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346039357
-DOUGLAS PRODUCTS AND PACKAGING CO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042690932
+Douglas Press Inc		US	M3	OSHA: 4 final violations, penalty $20,000, inspection 346039357 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346039357	90
+DOUGLAS PRODUCTS AND PACKAGING CO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042690932	90
 Douglas Renewables Kft.		HU	N1
 Douglass Colony Group, Inc		US	N3
 DOUGLASS GROUP LTD		AE	N1
@@ -2987,7 +2884,7 @@ Douglass Pile Company, Inc		US	N3
 DOUGLASS SCREEN PRINTERS, INC		US	N3
 Douglas Steel Fabricating Corporation		US	N3
 DOUGLAS STEERS & COMPANY LIMITED		GB	N5
-Douglass Truck Bodies, Inc		US	M3	OSHA: 3 final violations, penalty $16,360, inspection 347241655 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347241655
+Douglass Truck Bodies, Inc		US	M3	OSHA: 3 final violations, penalty $16,360, inspection 347241655 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347241655	90
 DOUGLAS VALENTINE LIMITED		GB	N5
 Douglasville Nursing and Rehabilitation Center, LLC		US	N3
 Douglasville Operations LLC		US	N3
@@ -2996,14 +2893,14 @@ DOUGLAS WEST WIND FARM LTD		GB	N5
 DOUG PARK APAC AEROSPACE CONSULTING PTY LTD		AU	N5
 Doug Ross Inc		US	N3
 DOUGS		FR	N5
-DOUG'S AUTO RECYCLING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055103524
-Doug Smith Autoplex, Inc		US	M3	OSHA: 1 final violation, inspection 348425125 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348425125
+DOUG'S AUTO RECYCLING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055103524	90
+Doug Smith Autoplex, Inc		US	M3	OSHA: 1 final violation, inspection 348425125 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348425125	90
 Doug Smith Kia, LLC		US	N3
 Doug Smith Spanish Fork LLC		US	N3
 Doug. Tarry Limited		CA	N5
 Doug Veerkamp General Engineering Inc		US	N3
 doug wall construction inc		US	N3
-DOUG YOUNG NURSERY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013400658
+DOUG YOUNG NURSERY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013400658	90
 Doukas & Charlet GmbH		DE	N1
 ΔΟΥΚΑΣ ΧΑΤΖΗΔΟΥΚΑΣ ΚΑΙ ΣΙΑ Ε.Ε	DOUKAS HATZIDOUKAS & CO. EE	GR	N1
 ΔΟΥΚΑΣ ΣΥΣΤΗΜΑΤΑ ΑΛΟΥΜΙΝΙΟΥ ΚΑΙ ΣΙΔΗΡΟΥ ΑΝΩΝΥΜΟΣ ΒΙΟΜΗΧΑΝΙΚΗ - ΕΜΠΟΡΙΚΗ ΚΑΙ ΟΙΚΟΔΟΜΙΚΗ ΕΤΑΙΡΙΑ	DOUKAS SYSTIMATA ALOUMINIOU KAI SIDIROU ANONYMOS VIOMICHANIKI - EMPORIKI KAI OIKODOMIKI ETAIRIA	GR	N1
@@ -3011,7 +2908,7 @@ Doule s.r.o.		CZ	N1
 DOULIS GARMENTS		IN	N1
 ΔΟΥΛΟΥΦΑΚΗΣ Ν. ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.	DOULOUFAKIS N. MONOPROSOPE I.K.E	GR	N1
 DOULUX		FR	N5
-Doumak, Inc		US	M3	OSHA: 1 final violation, penalty $1,105, inspection 346462112 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018201676|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346462112
+Doumak, Inc		US	M3	OSHA: 1 final violation, penalty $1,105, inspection 346462112 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018201676|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346462112	90
 Doundrins Distilling		US	N3
 DOUNREAY SITE RESTORATION LIMITED		GB	N5
 DOUPEGO LOGISTICS s.r.o.		CZ	N1
@@ -3045,7 +2942,7 @@ doValue Greece Ανώνυμη Εταιρεία Διαχείρισης Απαιτ
 DOVANI SRL		RO	N1
 Dovas B.V.		NL	N1
 Dov BPD d.o.o. za usluge		HR	N1
-DOVE CANYON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013108902
+DOVE CANYON LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013108902	90
 DOVECHEM PACKAGING PTE. LTD.		SG	N1
 Dovechurch Limited		IE	N1
 DOVE CONSULTING FZE		AE	N1
@@ -3062,15 +2959,15 @@ Dove Legal		BE	N1
 DOVELLION LIMITED		GB	N5
 DOVE LOGISTICS PRIVATE LIMITED		IN	N1
 DOVEMA, družba za upravljanje z naložbami, d.o.o.		SI	N1
-Dove Plastics, Inc		US	M3	OSHA: 2 final violations, inspection 347930299 (2025); OSHA: 5 final violations, penalty $6,631, inspection 347930190 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930190|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930299
+Dove Plastics, Inc		US	M3	OSHA: 2 final violations, inspection 347930299 (2025); OSHA: 5 final violations, penalty $6,631, inspection 347930190 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930190|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347930299	90
 Dover Asia Trading Private Limited		SG	N1
 DOVER ATWOOD CORP		US	N3
 DÔVERA zdravotná poisťovňa, a. s.	DOVERA zdravotna poistovna, a. s.	SK	N1
 Dover Center for Health and Rehabilitation		US	N3
-Dover Chemical Corporation		US	M3	OSHA: 3 final violations, penalty $13,024, inspection 347950651 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741822|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347950651
+Dover Chemical Corporation		US	M3	OSHA: 3 final violations, penalty $13,024, inspection 347950651 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741822|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347950651	90
 DOVERCO INC.		CA	N5
 Dover Corporate Services Ltd.		KN	N1
-Dover Corporation		US	M7	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589499
+Dover Corporation		US	M7	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589499	90
 Dovercourt Limited		BS	N1
 DOVER CREDIT LIMITED		IE	N1
 Dover Downs, Inc		US	N3
@@ -3078,10 +2975,10 @@ Dover Europe Sàrl		CH	N1
 Dover Flexo Electronic Inc		US	N3
 Dover Fueling Solutions		US	N3
 DOVER FUELING SOLUTIONS UK LIMITED		GB	N5
-DOVER GREASE TRAPS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071467391
-DOVER GREENS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064187017
+DOVER GREASE TRAPS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071467391	90
+DOVER GREENS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064187017	90
 Dover High Performance Plastics		US	N3
-Dover Home Remodelers, Inc		US	M3	OSHA: 3 final violations, penalty $7,501, inspection 347110157 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347110157
+Dover Home Remodelers, Inc		US	M3	OSHA: 3 final violations, penalty $7,501, inspection 347110157 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347110157	90
 Dover Hydraulics Inc		US	N3
 ДОВЕРИЕ-БРИКО АД	DOVERIE-BRICO AD	BG	N1
 Dover Insulation, Inc		US	N3
@@ -3100,12 +2997,12 @@ DOVER STREET MARKET PARIS		FR	N5
 Dover Wipes Company		US	N3
 Dove Seacarriers Limited		LR	N1
 Dove Stamping, LLC		US	N3
-DOVETAIL ENERGY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070222736
+DOVETAIL ENERGY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070222736	90
 Dovetail Furniture and Designs, Inc		US	N3
 DOVETAIL FURNITURE PRIVATE LIMITED		IN	N1
 Dovetail General Contractors LLC		US	N3
 DOVETAIL POLYMERS LIMITED		GB	N5
-Dovetail/Woodwise Cabinets, LLC		US	M3	OSHA: 1 final violation, penalty $1,702, inspection 348222654 (2025); OSHA: 2 final violations, penalty $2,837, inspection 348219627 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348219627|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348222654
+Dovetail/Woodwise Cabinets, LLC		US	M3	OSHA: 1 final violation, penalty $1,702, inspection 348222654 (2025); OSHA: 2 final violations, penalty $2,837, inspection 348219627 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348219627|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348222654	90
 DOVE TECHNOLOGY PTY LTD		AU	N5
 DOVETEX PRIVATE LIMITED		IN	N1
 DOVE TIMBER LIMITED		GB	N5
@@ -3139,7 +3036,7 @@ DOW AGROSCIENCES GMBH		DE	N1
 DOW AGROSCIENCES HUNGARY NÖVÉNYVÉDŐSZER KERESKEDELMI KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
 DOW AGROSCIENCES IBERICA SA		ES	N1
 DOW AGROSCIENCES ITALIA S.R.L.		IT	N1
-DOW AGROSCIENCES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000889879
+DOW AGROSCIENCES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000889879	90
 DOW AGROSCIENCES POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 DOW AGROSCIENCES S.R.O.		CZ	N1
 DOW AGROSCIENCES SWITZERLAND S.A.		CH	N1
@@ -3154,7 +3051,7 @@ DOWAサーモテック株式会社	DOWA THERMOTECH CO., LTD.	JP	N1
 DOWAメタルマイン株式会社	DOWA METALS & MINING CO.,LTD	JP	N1
 DOW BENELUX B.V.		NL	N1
 DOWBIGGIN ENTERPRISES PTE LTD		SG	N1
-DOWBRANDS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001236779
+DOWBRANDS LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001236779	90
 Dowbuilt Inc		US	N3
 Dow Cameron Oil & Gas LLC		US	N3
 DOW Canada Material Sciences ULC		CA	N5
@@ -3182,17 +3079,17 @@ Dowd Deliveries LLC		US	N3
 DOWDENS GROUP PTY LTD		AU	N5
 Dowden Technical Services, Inc		US	N3
 DOWDING AND MILLS LIMITED		GB	N5
-Dowding Industries, Inc		US	M3	OSHA: 1 final violation, penalty $1,500, inspection 346272800 (2023); OSHA: 3 final violations, penalty $4,000, inspection 347689192 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689192|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346272800
+Dowding Industries, Inc		US	M3	OSHA: 1 final violation, penalty $1,500, inspection 346272800 (2023); OSHA: 3 final violations, penalty $4,000, inspection 347689192 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689192|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346272800	85
 Dowdle & Sons Mechanical, Inc		US	N3
 Dow Dot Corporation Limited		BS	N1
 Dowdy Construction, Inc		US	N3
 DOWDY CORP		US	N3
 Dow Electric, Inc		US	N3
-DOWELL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088577
+DOWELL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070088577	90
 DOWELL MOULDS PRIVATE LIMITED		IN	N1
 Dowell Schlumberger de Mexico SA de CV		MX	N1
 DOWELL WINDOWS PTY LTD		AU	N5
-DOWELS PINS & SHAFTS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071714711
+DOWELS PINS & SHAFTS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071714711	90
 DOW EUROPE GMBH		CH	N1
 Dow Europe GMBH		CA	N5
 DOWFORD INVESTMENTS PTY LTD		AU	N5
@@ -3204,13 +3101,13 @@ DOW HUNGARY Vegyipari Korlátolt Felelősségű Társaság	DOW HUNGARY KFT.	HU	N
 DOWINA, s.r.o.		SK	N1
 Dow Inc		US	N3
 Dow, Inc		US	N3
-DOW INFRACO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070620894
+DOW INFRACO, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070620894	90
 Dowin, s.r.o.		CZ	N1
 DOW INTERNACIONAL MEXICANA SA DE CV		MX	N1
 Dow International Finance Sàrl	Dow International Finance Sarl	CH	N1
 DOW INTERNATIONAL FINANCIAL SERVICES UNLIMITED COMPANY		IE	N1
 DOW ITALIA S.R.L.		IT	N1
-DOW JONES & COMPANY INC		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000866019
+DOW JONES & COMPANY INC		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000866019	90
 Dow Jones Energy Limited		CA	N5
 DOW JONES INTERNATIONAL LTD		GB	N5
 Dow Jones International LTD		CA	N5
@@ -3221,8 +3118,8 @@ Dowling Electric Inc		US	N3
 DOWLING FUEL OIL CO		US	N3
 Dow Motors (Ottawa) Limited		CA	N5
 Down2Earth Partners II		BE	N1
-DOWNARD HYDRAULICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001932302
-DOWN BY THE FALLS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071909635
+DOWNARD HYDRAULICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001932302	90
+DOWN BY THE FALLS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071909635	90
 DOWN BY THE SEA LIMITED		GB	N5
 Down Dog Lodge LLC		US	N3
 Downeast Cider House		US	N3
@@ -3242,22 +3139,22 @@ DOWNER GROUP FINANCE PTY LIMITED		AU	N5
 Downer New Zealand Limited		NZ	N1
 Downers Grove SLF, LLC		US	N3
 DOWNER UTILITIES HOLDINGS AUSTRALIA PTY LTD		AU	N5
-DOWNES BAIT & TACKLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006703175
+DOWNES BAIT & TACKLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006703175	90
 Downes Construction Company, LLC		US	N3
 Downes Forest Products LLC		US	N3
 DOWNEY CONTRACTING LLC		US	N3
 DOWNEY LANE O CONNOR LIMITED		IE	N1
 Downey Nissan		US	N3
 Downey Post Acute		US	N3
-DOWNEY RIDGE ENVIRONMENTAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055371501
+DOWNEY RIDGE ENVIRONMENTAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055371501	90
 SAPINIÈRE & PÉPINIÈRE DOWNEY INC.	DOWNEY TREE FARM & NURSERY INC.	CA	N5
 Downey Trucking Inc		US	N3
 DOWNFIELD TRADING LIMITED		GB	N5
 Downforce Oy		FI	N1
 DOWN HALL HOTEL LIMITED		GB	N5
 DOWNHAM MARINE SERVICE INC		US	N3
-DOWNHILL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071240778
-DOWNHOLE & DESIGN INTERNATIONAL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059788779
+DOWNHILL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071240778	90
+DOWNHOLE & DESIGN INTERNATIONAL CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110059788779	90
 Downhole & Design Intl Corp		US	N3
 DOWNHOLE PRODUCTS LIMITED		GB	N5
 DOWNHOLE TOOLS PRIVATE LIMITED		IN	N1
@@ -3288,7 +3185,7 @@ Downside Metalwork B.V.		NL	N1
 DOWNSIDEUP AS		NO	N1
 Downs (MHC) Limited Partnership		CA	N5
 Down South Crane & Rigging		US	N3
-Downs Racing, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038508914
+Downs Racing, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038508914	90
 DOWNSTOWN AERO CROP SERVICE INC		US	N3
 Downstream Services, Inc		US	N3
 Downsview Kitchens		CA	N5
@@ -3302,7 +3199,7 @@ Down to Earth Landscaping, Inc		US	N3
 Down to Earth Trailers		US	N3
 DOWN TO THE WIRE PTY LTD		AU	N5
 Downtown Athletic Club Inc		US	N3
-DOWNTOWN AUTO DISMANTLERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070091844
+DOWNTOWN AUTO DISMANTLERS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070091844	90
 DOWNTOWN AUTO PARTS INC		US	N3
 DOWNTOWN BEVÁSÁRLÓKÖZPONT Korlátolt Felelősségű Társaság		HU	N1
 Downtown Coffee Company Ltd		CA	N5
@@ -3340,7 +3237,7 @@ DOW SAUDI ARABIA PRODUCT MARKETING B.V.		NL	N1
 Dowse Manufacturing Ltd.		CA	N5
 Dow Services Inc		US	N3
 DOW SILICONES BELGIUM		BE	N1
-DOW SILICONES CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056956511|https://echo.epa.gov/detailed-facility-report?fid=110000593144
+DOW SILICONES CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056956511|https://echo.epa.gov/detailed-facility-report?fid=110000593144	90
 DOW SILICONES UK LIMITED		GB	N5
 DOW'S LAKE COURT INC.		CA	N5
 DOWSON 2024-1 PLC		GB	N5
@@ -3354,7 +3251,7 @@ DOXA Ardan, LLC		US	N3
 DOXA Beannaithe, LLC		US	N3
 DOXA Caca Mills, LLC		US	N3
 DOXA Caddo, LLC		US	N3
-DOXA Ciasto, LLC		US	M3	OSHA: 8 final violations, penalty $6,093, inspection 346611973 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346611973
+DOXA Ciasto, LLC		US	M3	OSHA: 8 final violations, penalty $6,093, inspection 346611973 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346611973	90
 DOXA Confection		US	N3
 DOXA ECO PRODUCTS PRIVATE LIMITED		IN	N1
 DOXA Flowood, LLC		US	N3
@@ -3397,7 +3294,7 @@ Doyle Group		IE	N1
 Doyle Hatfield Masonry, Inc		US	N3
 DOYLE JOHNSON'S AUTO REPAIR INC		US	N3
 Doyle Lock Supply, Inc		US	N3
-Doyle Manufacturing		US	M3	OSHA: 9 final violations, penalty $18,858, inspection 346196900 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346196900
+Doyle Manufacturing		US	M3	OSHA: 9 final violations, penalty $18,858, inspection 346196900 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346196900	85
 Doyle of Duluth Inc		US	N3
 DOYLE PRINTING & OFFSET CO., I		US	N3
 Doyle & Roth Mfg. Co., Inc		US	N3
@@ -3409,14 +3306,14 @@ Doyle Sign Works, Inc		US	N3
 Doyle Sims & Sons Trucking Inc		US	N3
 Doyles Sheehan		US	N3
 Doylestown Surgery Center		US	N3
-DOYLESTOWN WASTE RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070266632
-Doyle's Work Company, Inc		US	M3	OSHA: 3 final violations, penalty $1,170, inspection 345844591 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345844591
+DOYLESTOWN WASTE RECYCLING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070266632	90
+Doyle's Work Company, Inc		US	M3	OSHA: 3 final violations, penalty $1,170, inspection 345844591 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345844591	90
 Doyle Vineyard Management, LLC		US	N3
 DOYNE LIMITED		BS	N1
 DOYOGAWITHME LTD.		CA	N5
-Doyon Associated LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071434872
+Doyon Associated LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071434872	90
 Doyon Drilling, Inc		US	N3
-Doyon Utilities		US	M3	OSHA: 1 final violation, penalty $4,279, inspection 346256852 (2023); OSHA: 4 final violations, penalty $22,344, inspection 348281403 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348281403|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346256852
+Doyon Utilities		US	M3	OSHA: 1 final violation, penalty $4,279, inspection 346256852 (2023); OSHA: 4 final violations, penalty $22,344, inspection 348281403 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348281403|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346256852	90
 دويوس جلوبال - ش م ح	DOYOS GLOBAL - FZCO	AE	N1
 DOYS AGRI RESOURCES PRIVATE LIMITED		IN	N1
 DOZAFIC LIMITED		GB	N5
@@ -3496,9 +3393,9 @@ DPDGROUP UK LTD		GB	N5
 DP DIAMONDS SRL		IT	N1
 DP DIGITAL PRODUCTIONS ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	Dp Digital Productions Single Member Private Company	GR	N1
 DP DIGITAL PRODUCTIONS ΜΟΝΟΠΡΟΣΩΠΗ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	Dp Digital Productions Single Member Private Company	GR	N1
-DP Doors & Millwork, LLC		US	M3	OSHA: 2 final violations, penalty $2,032, inspection 346651490 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346651490
+DP Doors & Millwork, LLC		US	M3	OSHA: 2 final violations, penalty $2,032, inspection 346651490 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346651490	90
 D. Pearl & Sons Produce Ltd.		CA	N5
-D Peck Roofing Inc		US	M3	OSHA: 1 final violation, penalty $6,620, inspection 348224718 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348224718
+D Peck Roofing Inc		US	M3	OSHA: 1 final violation, penalty $6,620, inspection 348224718 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348224718	90
 DPEDESIGN		FR	N5
 DPE Deutschland II C GmbH & Co. KG		DE	N1
 DPE KART TECHNOLOGY PTY. LTD.		AU	N5
@@ -3535,7 +3432,7 @@ DPG DIGITAL MEDIA GROUP ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	D
 DP'GEST		FR	N5
 DPG - FORMFITTINGS PTY LTD		AU	N5
 DPG Holdings Limited		GB	N5
-DP GLYCINE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000499050
+DP GLYCINE LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000499050	90
 D&P Grain Ventures Inc.		CA	N5
 DP Group Developments Limited		GB	N5
 D.P. GROUP SOCIETA' PER AZIONI		IT	N1
@@ -3548,7 +3445,7 @@ D&P Handels GmbH		AT	N1
 DP Handels- und Vermittlungsagentur GmbH		DE	N1
 Dph Biologicals		US	N3
 DPH CONSTRUCTION LIMITED		IE	N1
-DPH Delivery LLC		US	M3	Wage and Hour: back wages $152; 1 violation, case 1988419 (2023)	https://dataportal.dol.gov/
+DPH Delivery LLC		US	M3	Wage and Hour: back wages $152; 1 violation, case 1988419 (2023)	https://dataportal.dol.gov/	90
 DPH DISPLAY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DPH DISPLAY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DPH DISPLAY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DPH DISPLAY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DPHFUND PTY LTD		AU	N5
@@ -3669,7 +3566,7 @@ DP PUMPS MANUFACTURERS Α.Ε.	DP PUMPS	GR	N1
 DPQR		FR	N5
 DP.R		FR	N5
 DPR Construction		US	N3
-DPR ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037410842
+DPR ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037410842	90
 D PRIME VANUATU LIMITED		VU	N1
 DPRODUITS VAL D'OISE		FR	N5
 D-PRODUKT-REALITY, s.r.o.		CZ	N1
@@ -3681,7 +3578,7 @@ DPRS POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DPRS POLAND SPOLKA Z OG
 DPRS POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DPRS POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DPS79 SOLAR ENERGY (RF) (PTY) LTD		ZA	N1
 D P S A ILE DE FRANCE SA		FR	N5
-DP SALES & SERVICE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051608658
+DP SALES & SERVICE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051608658	90
 DPS Automotive		US	N3
 DPS BEAUNE		FR	N5
 DPS (BROCKLEY) LIMITED		GB	N5
@@ -3717,9 +3614,9 @@ DPT ACCOUNTANTS		BE	N1
 Δ.Π. ΤΑΞΙΑΡΧΟΥ-ΑΜΑΞΩΜΑΤΑ-ΜΕΤΑΛΛΙΚΕΣ ΚΑΤΑΣΚΕΥΕΣ ΑΝΩΝΥΜΗ ΕΜΠΟΡΙΚΗ ΒΙΟΜΗΧΑΝΙΚΗ ΕΤΑΙΡΕΙΑ	D.P.TAXIARCHOU TRUCK BODY INDUSTRY SA	GR	N1
 ДиПи Технолоджи Сървисиз	DP Technology Services	BG	N1
 DPT GROUP S.R.L.		IT	N1
-DPT Laboratories LTD		US	M3	OSHA: 3 final violations, penalty $34,998, inspection 346139785 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346139785
+DPT Laboratories LTD		US	M3	OSHA: 3 final violations, penalty $34,998, inspection 346139785 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346139785	90
 DPTLAB S.R.L.		IT	N1
-DPT LAKEWOOD LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002360392
+DPT LAKEWOOD LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002360392	90
 D.P. Tool & Machine, Inc		US	N3
 DP Transport AB		SE	N1
 D & P TRASPORTI S.R.L.		IT	N1
@@ -3840,10 +3737,10 @@ DRACO 9 ENERGIA SPE LTDA		BR	N1
 DRACO-BIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	DRACO-BIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 DRACO-BIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	DRACO-BIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 DRACO BROS, s.r.o.		CZ	N1
-DRACO BUREN SHIPPING PTE. LTD.		SG	H1	On the US Treasury list of blocked persons (SDN List) as DRACO BUREN SHIPPING PTE. LTD.	https://sanctionssearch.ofac.treas.gov/
+DRACO BUREN SHIPPING PTE. LTD.		SG	H1	On the US Treasury list of blocked persons (SDN List) as DRACO BUREN SHIPPING PTE. LTD.	https://sanctionssearch.ofac.treas.gov/	100
 דראקו קומיוניקיישן בע"מ	DRACO COMMUNICATION LTD	IL	N1
 DRACO INC.		CA	N5
-DRACO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071737634
+DRACO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071737634	90
 DRACOLOSUS, a.s.		CZ	N1
 DRACO MACHINERY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA		PL	N1
 DRACO MANAGEMENT LIMITED		WS	N1
@@ -3913,7 +3810,7 @@ DRAFT CARGOWAYS INDIA PRIVATE LIMITED		IN	N1
 Draftco, LLC		US	N3
 Drafted Management GmbH		DE	N1
 DRAFT HOUSE HOLDING LIMITED		GB	N5
-DRAFT HOUSE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070777400
+DRAFT HOUSE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070777400	90
 DRAFT HOUSE NC LIMITED		GB	N5
 DRAFT HOUSE TB LIMITED		GB	N5
 Draftit OÜ		EE	N1
@@ -3991,10 +3888,113 @@ Dragondev OÜ		EE	N1
 DRAGONDOMAIN - UNIPESSOAL LDA		PT	N1
 DRAGON EMPEROR LIMITED		WS	N1
 DRAGON ESP LTD		US	N3
-DRAGON FAB-TECH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070647962
+DRAGON FAB-TECH, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070647962	90
 DRAGON FAME LIMITED		HK	N1
 DRAGONFLY 360 s.r.o.		CZ	N1
 Dragonfly Alliance, LLC		US	N3
 Dragonfly Consulting, SLU		AD	N1
 Dragonfly Energy Corp		US	N3
 DRAGONFLY ENTERPRISES INTERNATIONAL PTY LTD		AU	N5
+Dragon Fly, Inc		US	N3
+Dragonfly Lake, Unipessoal LDA		PT	N1
+Dragonfly Landscape Design Ltd		US	N3
+Dragonfly Limited		VC	N1
+Dragonfly Logistics Service, LLC		US	N3
+Dragonfly Mechanical		US	N3
+Dragonfly Programs, LLC		US	N3
+Dragonfly Therapeutics		US	N3
+Dragonfly Trade OÜ		EE	N1
+Dragonforce OÜ		EE	N1
+DRAGONGATE INTERNATIONAL SDN. BHD.		MY	N1
+DRAGONGATE MINERALS PRIVATE LIMITED		IN	N1
+"DRAGONGAZ" - SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"DRAGONGAZ" - SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+"DRAGONGAZ" - SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"DRAGONGAZ" - SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+DRAGON GLOBAL LIMITED		BS	N1
+DRAGON GmbH		AT	N1
+龍金資源有限公司	DRAGON GOLD MINING LIMITED	HK	N1
+Dragon Hoard - osoba rizikového kapitálu s.r.o.	Dragon Hoard s.r.o.	CZ	N1
+Dragon Hoard - osoba rizikového kapitálu s.r.o.	Dragon Hoard s.r.o.	CZ	N1
+DRAGONI LIMITED		GB	N5
+Dragon-i lounge restaurant B.V.		NL	N1
+Dragon Industrial Wrap, LLC		US	N3
+DRAGON INTERNATIONAL FZE		AE	N1
+Dragon Internet a.s.		CZ	N1
+龙堡食品（广东）有限公司	DRAGON ISLAND FOOD (GUANG DONG) CO LTD	CN	N1
+DRAGON JH s.r.o.		CZ	N1
+DRAGON LAND CORPORATION LIMITED		HK	N1
+DRAGONLINK SOURCING LTD.		CA	N5
+DRAGONLINK TRACTION PRODUCTS LTD.		CA	N5
+DRAGON LNG LIMITED		GB	N5
+Dragon Logistics LLC		US	N3
+DRAGON LUCK TRADING LIMITED		HK	N1
+Dragon Matrix Limited		WS	N1
+DRAGON MINING LIMITED		AU	N5
+DRAGON MOUNTAIN ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ		GR	N1
+DRAGON NEW ZEALAND LIMITED		NZ	N1
+DRAGON NOTES, S.A.		PT	N1
+Dragonpass Global Limited		HK	N1
+Dragon Pearl Services Pty Ltd		AU	N5
+Dragon Pig AB		SE	N1
+DragonPlus Game Limited		HK	N1
+Dragon Port Foods AB		SE	N1
+DRAGON POWER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DRAGON POWER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+DRAGON POWER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DRAGON POWER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+Dragon Products LLC		US	M3	OSHA: 3 final violations, penalty $5,000, inspection 347988032 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058334869|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347988032	85
+Dragon Propulsion, Lda		PT	N1
+DRAGON RETAIL PROPERTIES LIMITED		GB	N5
+Dragon Rich		WS	N1
+DRAGON ROCK PTY LTD		AU	N5
+DRAGON ROLLCO LIMITED		GB	N5
+DRAGON ROUGE		FR	N5
+DRAGON ROUGE GROUP		FR	N5
+DRAGONSBREATH CANDI LIMITED		GB	N5
+Dragon Scale Flooring Inc		US	N3
+DRAGONS EYE LIMITED		WS	N1
+DragonShield GmbH		CH	N1
+DRAGON SHIELD LIMITED		WS	N1
+DRAGON`S PARALLEL, LDA		PT	N1
+Dragon Star Oriental Foods Inc		US	N3
+Dragon Star Supermarket		US	N3
+Dragon Step Pty Ltd		AU	N5
+Dragonstone Forex Trading Limited		KM	N1
+龍石國際有限公司	DRAGON STONE INTERNATIONAL LIMITED	HK	N1
+DRAGON TIMBER & PLYWOOD LIMITED		GB	N5
+DRAGON TRADE DE MEXICO SA DE CV		MX	N1
+Dragon Trading OÜ		EE	N1
+DRAGONTREE SERVICES LIMITED		GI	N1
+DRAGON UK BIDCO LIMITED		GB	N5
+DRAGON UK HOLDCO LIMITED		GB	N5
+DRAGON UK MIDCO 1 LIMITED		GB	N5
+DRAGON UK MIDCO 2 LIMITED		GB	N5
+DRAGONVEST LIMITED		HK	N1
+Dragon Viper King KG		DE	N1
+DragonWave Inc.		CA	N5
+DRAGON WHOLESALING PTY. LIMITED		AU	N5
+DRAGON WINCH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DRAGON WINCH SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+DRAGON WINCH SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DRAGON WINCH SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+DRAGON WOODLAND SAWMILL CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006785719	90
+DRAGON WORLD MANAGEMENT LIMITED		HK	N1
+Dragon Worldwide Limited		BS	N1
+DRAGOON WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013024921	90
+DRAGOP III - Viana, Unipessoal, Lda		PT	N1
+DRAGOP II - Jardas, Unipessoal Lda		PT	N1
+DRAGOP, Unipessoal, Lda		PT	N1
+Dragør Mobile Dyrlæge ApS	Dragor Mobile Dyrlaege ApS	DK	N1
+Dragosav Corporation GmbH		AT	N1
+DRAGO SMD GMBH		CH	N1
+DRAGO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	DRAGO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
+DRAGO, spol. s r.o.		CZ	N1
+DRAGO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	DRAGO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
+Dragoste Systems OÜ		EE	N1
+DR. AGOSTINO CALO' SPEDIZIONI INTERNAZIONALI AGENZIA DOGANALE SRL		IT	N1
+DRAGOTEC agricultural machinery trading GmbH		AT	N1
+DRAGOX PTY LTD		AU	N5
+DR AGRO IMPEX		IN	N1
+DRAGSBÆK A/S	DRAGSBAEK A/S	DK	N1
+DRAGSBÆK A/S	DRAGSBAEK A/S	DK	N1
+DRAGSTAD AS		NO	N1
+DRAGSUND VERKSTEDSENTER AS		NO	N1
+DRAGØR HOTEL- & FERIEUDLEJNING ApS		DK	N1
+Dragør Mobile Dyrlæge ApS	Dragor Mobile Dyrlaege ApS	DK	N1
+DRAHOŇOVSKÝ s.r.o.	DRAHONOVSKY s.r.o.	CZ	N1
+DRAHOŠ s.r.o.	DRAHOS s.r.o.	CZ	N1
