@@ -105,7 +105,7 @@ BODY = r"""
     <div class="hero">
       <p class="title">ESG scores</p>
       <h1>Free Company ESG Scorecards</h1>
-      <p class="lede">Search <b id="total">more than 12,000</b> companies. The largest have an ESG scorecard with eight dimensions, page-cited evidence, and a grade against peers. The others have a labor disclosure rating from the statement they filed with the UK government.</p>
+      <p class="lede">Search <b id="total">more than 12,000</b> companies. The largest have an ESG scorecard with eight dimensions, page-cited evidence, and a grade against peers. The others have a labor disclosure rating from the statement they filed with the UK government. Another <b id="n-screened">986,700</b> companies are screened against government lists and official records.</p>
       <p class="meta" id="meta">Loading the scores.</p>
     </div>
 
@@ -133,6 +133,14 @@ BODY = r"""
         </table>
       </div>
       <p class="count" id="countr" role="status"></p>
+      <p class="tcap" id="cap3" hidden>Screened companies</p>
+      <div class="tw">
+        <table class="esg reg" id="tbls" hidden>
+          <thead><tr><th scope="col">Company</th><th scope="col">Country</th><th scope="col">Screening result</th><th scope="col">Checks run</th><th scope="col"><span class="sr">Correction</span></th></tr></thead>
+          <tbody id="scrb"></tbody>
+        </table>
+      </div>
+      <p class="count" id="counts" role="status"></p>
       <div class="detail" id="compare" hidden tabindex="-1"></div>
       <div class="detail" id="detail" hidden tabindex="-1"></div>
       <noscript><p>The scores and their sources are in <a href="companies.json">companies.json</a>.</p></noscript>
@@ -207,6 +215,15 @@ BODY = r"""
         <li>A topic the organization did not answer is left out. The level is the share of the available points: Advanced from 85%, Established from 55%, Basic from 30%, and Limited below that.</li>
         <li>Confidence is High when all nine topics were answered, Medium for seven or eight, and Low when only the six yes or no questions were answered. Those six alone can earn at most 58%.</li>
         <li>Contains public sector information from the <a href="https://modern-slavery-statement-registry.service.gov.uk/" rel="noopener">modern slavery statement registry</a>, licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="noopener">Open Government Licence v3.0</a> and downloaded on December 17, 2026.</li>
+      </ul>
+      <h3>Screened companies</h3>
+      <ul>
+        <li>A screening is a check of a company name against public lists and records. It is not a score, and it says nothing about what a company discloses.</li>
+        <li>Every company is checked against government lists: US and EU sanctions lists, US export control lists, US Customs orders on forced labor, and the US government restricted entity list. Companies in the United States are also checked against federal enforcement records on the environment, workplace safety, and wages. Companies that filed a modern slavery statement in the United Kingdom, Canada, or Australia are checked against those registers.</li>
+        <li>High means the company is on a government list, or is registered in a region covered by a US forced labor import law. Medium means an official record of a violation, a penalty, or a decided or settled case. Each one is shown with its source.</li>
+        <li>"No adverse record found" means only that the checks that were run found nothing. For most companies outside the United States the lists are the only check, so results cannot be compared between countries. The table shows which checks were run for each company.</li>
+        <li>Records are tied to a company by registration number, or by name and place. The ties were made by fixed rules and have not been reviewed one by one. Companies with a possible match that a person still has to check are left out.</li>
+        <li>Company names come from public registers, among them the Global Legal Entity Identifier index. The search finds names that begin with the letters typed. Type at least three.</li>
       </ul>
       <h3>Corrections</h3>
       <p>A company that finds an error or has published a newer document can ask for a correction. Open the company and choose "Request a correction".</p>
@@ -330,6 +347,47 @@ function renderRegister(q) {
   $("countr").innerHTML = !on ? "" : !REG ? "Loading the labor disclosure ratings."
     : hits.length > shown ? `${Math.min(shown, hits.length)} of ${hits.length.toLocaleString("en-US")} companies shown. <button type="button" class="mini" data-more="1">Show 100 more</button>`
     : q && !hits.length ? "No match in the labor disclosure ratings." : !q && sector < 0 ? `Choose a sector, or search by company or parent name. ${REG.rows.length.toLocaleString("en-US")} companies are rated.` : `${hits.length.toLocaleString("en-US")} ${hits.length === 1 ? "company" : "companies"}.`;
+}
+
+// Screened companies: 262 text files sorted by name key. The index gives the first key of each file.
+let SCR = null, scrLoad = null, scrSeq = 0;
+const SCRC = {};
+const skey = (s) => s.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+const SLV = { H: ["High", "#20305E", "#FFFFFF"], M: ["Medium", "#4AACDB", "#FFFFFF"], N: ["No adverse record found", "#EEF0F4", "#12213F"] };
+const scrFile = (i) => SCRC[i] ||= fetch(`screened/${String(i).padStart(3, "0")}.txt`).then((r) => { if (!r.ok) throw 0; return r.text(); }).then((t) => t.split("\n").filter(Boolean).map((l) => l.split("\t")));
+async function renderScreened(raw) {
+  const seq = ++scrSeq, k = skey(raw);
+  const show = (rows, note) => { if (seq !== scrSeq) return; $("cap3").hidden = !raw; $("tbls").hidden = !rows.length; $("scrb").innerHTML = rows.join(""); $("counts").innerHTML = note; };
+  if (!raw) return show([], "");
+  if (k.length < 3) return show([], "Type at least three letters to search the screened companies.");
+  try {
+    SCR ||= await (scrLoad ||= fetch("screened/index.json").then((r) => r.json()));
+    const f = SCR.first, end = k + "\uffff";
+    let lo = 0, hi = 0;
+    for (let i = 0; i < f.length; i++) { if (f[i] < k) lo = i; if (f[i] < end) hi = i; }
+    if (hi - lo > 3) return show([], "Too many companies begin with these letters. Type more of the name.");
+    const files = await Promise.all(Array.from({ length: hi - lo + 1 }, (_, j) => scrFile(lo + j)));
+    const seen = new Set(), hits = [];
+    for (const r of files.flat()) {
+      if (!(skey(r[0]).startsWith(k) || (r[1] && skey(r[1]).startsWith(k)))) continue;
+      const id = r.join("|");
+      if (!seen.has(id)) { seen.add(id); hits.push(r); }
+    }
+    const order = { H: 0, M: 1, N: 2 };
+    hits.sort((a, b) => order[a[3][0]] - order[b[3][0]] || a[0].localeCompare(b[0]));
+    const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+    const rows = hits.slice(0, shown).map((r) => {
+      const [label, bg, fg] = SLV[r[3][0]], fl = +r[3].slice(1);
+      const checks = [fl & 1 ? "Government lists" : "Government lists, in part", fl & 2 ? "US enforcement records" : "", fl & 4 ? "Statement register" : ""].filter(Boolean).join("; ");
+      const links = (r[5] || "").split("|").filter((u) => /^https:\/\//.test(u) && host(u)).map((u) => `<a href="${esc(u)}" rel="noopener nofollow">${esc(host(u))}</a>`).join(", ");
+      return `<tr><td>${esc(nice(r[0]))}${r[1] ? `<br><span class="muted">${esc(r[1])}</span>` : ""}</td><td>${esc(r[2])}</td>`
+        + `<td><span class="lv" style="background:${bg};color:${fg}">${label}</span>${r[4] ? `<br><span class="muted">${esc(r[4].replace(/\.$/, ""))}${links ? `. Source: ${links}` : ""}</span>` : ""}</td>`
+        + `<td>${checks}</td><td><button type="button" class="mini" data-fix="${esc(r[0])}">Request a correction</button></td></tr>`;
+    });
+    show(rows, !hits.length ? "No match in the screened companies. The search finds names that begin with the letters typed."
+      : hits.length > shown ? `${shown} of ${hits.length.toLocaleString("en-US")} screened companies shown. <button type="button" class="mini" data-more="1">Show 100 more</button>`
+      : `${hits.length.toLocaleString("en-US")} screened ${hits.length === 1 ? "company" : "companies"}.`);
+  } catch (e) { scrLoad = null; show([], "The screened companies could not be loaded. Reload the page to try again."); }
 }
 
 function openRegister(i) {
@@ -462,6 +520,7 @@ function render() {
   $("verticals").hidden = view !== "esg";
   if (q || view === "labor") loadRegister();
   renderRegister(q);
+  renderScreened($("q").value.trim());
   const scoredVerts = [...new Set(ALL.filter((c) => c.scoredFlag).map((c) => c.vertical))].sort();
   $("verticals").innerHTML = [""].concat(scoredVerts).map((v) =>
     `<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="${v === vertical}">${v ? esc(v) : "All verticals"}</button>`).join("");
