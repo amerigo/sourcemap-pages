@@ -176,7 +176,7 @@ BODY = r"""
       <h3>Court and agency findings on labor</h3>
       <ul>
         <li>A labor finding limits the grade to a B in every vertical while it is under appeal or for two years after the decision, unless the company's own report names it and says what was fixed.</li>
-        <li>Forced labor and child labor count at any size. Other findings count when they cover 100 workers or more, cost 1 million US dollars or more, or concern a practice across sites. A worker's death counts at any size when a court or agency finds the company at fault. Settlements on discrimination count the same way as other settlements. A case of one person is shown and does not limit the grade.</li>
+        <li>Forced labor and child labor count at any size. Other findings count when they cover 100 workers or more, cost 1 million US dollars or more, or concern a practice across sites. A worker's death counts at any size when a court or agency finds the company at fault. The date of the decision counts, also when the events are older. Settlements on discrimination count the same way as other settlements. A case of one person is shown and does not limit the grade.</li>
         <li>Only decisions of a court or agency, and settlements with an agency, count. Allegations, news reports, and lawsuits without a decision do not. A pending lawsuit on child labor, forced labor, or trafficking is shown on the card with the company's answer.</li>
         <li>Findings were searched for <span id="n-searched">94</span> companies, mostly in luxury, apparel, food, and retail. Every company with an A was also searched, with one or two searches each. For other companies, no finding shown means that no search was made.</li>
       </ul>
