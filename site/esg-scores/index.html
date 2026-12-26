@@ -456,7 +456,7 @@ table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; bord
     <div class="hero">
       <p class="title">ESG scores</p>
       <h1>Free Company ESG Scorecards</h1>
-      <p class="lede">Search <b id="total">more than 12,000</b> companies. The largest have an ESG scorecard with eight dimensions, page-cited evidence, and a grade against peers. The others have a labor disclosure rating from the statement they filed with the UK government. Another <b id="n-screened">986,308</b> companies are screened against government lists and official records.</p>
+      <p class="lede">Search <b id="total">more than 12,000</b> companies. The largest have an ESG scorecard with eight dimensions, page-cited evidence, and a grade against peers. The others have a labor disclosure rating from the statement they filed with the UK government. Another <b id="n-screened">1,531,757</b> companies are screened against government lists and official records.</p>
       <p class="meta" id="meta">Loading the scores.</p>
     </div>
 
@@ -570,10 +570,10 @@ table.cmp td span { display: inline-block; min-width: 40px; padding: 5px 0; bord
       <h3>Screened companies</h3>
       <ul>
         <li>A screening is a check of a company name against public lists and records. It is not a score, and it says nothing about what a company discloses.</li>
-        <li>Every company is checked against government lists: US and EU sanctions lists, US export control lists, US Customs orders on forced labor, and the US government restricted entity list. Companies in the United States are also checked against federal enforcement records on the environment, workplace safety, and wages. Companies that filed a modern slavery statement in the United Kingdom, Canada, or Australia are checked against those registers.</li>
+        <li>Every company is checked against government lists: US and EU sanctions lists, US export control lists, US Customs orders on forced labor, and the US government restricted entity list. Companies in the United States are also checked against federal enforcement records on the environment, workplace safety, and wages. Companies that filed a modern slavery statement in the United Kingdom, Canada, or Australia are checked against those registers. Companies taken from an official file of another country, such as a register of environmental penalties, safety convictions, or licensed plants, are checked against that file.</li>
         <li>High means the company is on a government list, or is registered in a region covered by a US forced labor import law. Medium means an official record of a violation, a penalty, or a decided or settled case. Each one is shown with its source.</li>
         <li>"No adverse record found" means only that the checks that were run found nothing. For most companies outside the United States the lists are the only check, so results cannot be compared between countries. The table shows which checks were run for each company.</li>
-        <li>Each High or Medium result has a match confidence from 0 to 100, set by fixed rules. 100: the registration number is the same, or the match was checked by hand. 95: an official case tied to the company by hand. 90: the name in the record is the company's name, or the link comes from the ownership file the company itself filed. 85: the names are the same apart from the legal form. Results under 85 are not shown, and neither are possible matches that a person still has to check. The ties have not been reviewed one by one.</li>
+        <li>Each High or Medium result has a match confidence from 0 to 100, set by fixed rules. 100: the registration number is the same, or the match was checked by hand. 95: an official case tied to the company by hand. 90: the name in the record is the company's name, or the link comes from the ownership file the company itself filed. 85: the names are the same apart from the legal form. Results under 85 are not shown, and neither are possible matches that a person still has to check. The rules were tested on a sample: readers who did not see the score compared 800 matches above 85 with the source record, and 796 were the same company. The ties have not been reviewed one by one.</li>
         <li>Ownership counts. A company with a parent or a subsidiary on a government list, or with a subsidiary or branch registered in a region covered by a US forced labor import law, is Medium, and the row names the related company. So is a company that owns more than half of a company with a decided or settled case. Ownership comes from the Global Legal Entity Identifier index and is known only where companies have filed it.</li>
         <li>Company names come from public registers, among them the Global Legal Entity Identifier index. The search finds names that begin with the letters typed. Type at least three.</li>
       </ul>
@@ -713,7 +713,7 @@ function renderRegister(q) {
     : q && !hits.length ? "No match in the labor disclosure ratings." : !q && sector < 0 ? `Choose a sector, or search by company or parent name. ${REG.rows.length.toLocaleString("en-US")} companies are rated.` : `${hits.length.toLocaleString("en-US")} ${hits.length === 1 ? "company" : "companies"}.`;
 }
 
-// Screened companies: 262 text files sorted by name key. The index gives the first key of each file.
+// Screened companies: text files sorted by name key. The index gives the first key of each file.
 let SCR = null, scrLoad = null, scrSeq = 0;
 const SCRC = {};
 const skey = (s) => s.normalize("NFKD").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
@@ -744,9 +744,9 @@ async function renderScreened(raw) {
     const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
     const rows = hits.slice(0, shown).map((r) => {
       const [label, bg, fg] = SLV[r[3][0]], fl = +r[3].slice(1);
-      const checks = [fl & 1 ? "Government lists" : "Government lists, in part", fl & 2 ? "US enforcement records" : "", fl & 4 ? "Statement register" : ""].filter(Boolean).join("; ");
+      const checks = [fl & 1 ? "Government lists" : "Government lists, in part", fl & 2 ? "US enforcement records" : "", fl & 4 ? "Statement register" : "", fl & 8 ? "Official files of its country" : ""].filter(Boolean).join("; ");
       const links = (r[5] || "").split("|").filter((u) => /^https:\/\//.test(u) && host(u)).map((u) => `<a href="${esc(u)}" rel="noopener nofollow">${esc(host(u))}</a>`).join(", ");
-      return `<tr><td>${esc(nice(r[0]))}${r[1] ? `<br><span class="muted">${esc(r[1])}</span>` : ""}</td><td>${esc(place(r[2]))}</td>`
+      return `<tr><td>${esc(nice(r[0]))}${r[1] ? `<br><span class="muted">${esc(r[1])}</span>` : ""}</td><td>${esc(place(r[2]))}${r[7] ? `<br><span class="muted">${esc(r[7])}</span>` : ""}</td>`
         + `<td><span class="lv" style="background:${bg};color:${fg}">${label}</span>${r[4] ? `<br><span class="muted">${esc(r[4].replace(/\.$/, ""))}${links ? `. Source: ${links}` : ""}${r[6] ? `<br>Match confidence: ${+r[6]} of 100` : ""}</span>` : ""}</td>`
         + `<td>${checks}</td><td><button type="button" class="mini" data-fix="${esc(r[0])}">Request a correction</button></td></tr>`;
     });
