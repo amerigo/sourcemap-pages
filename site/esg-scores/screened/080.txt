@@ -1,132 +1,3 @@
-FRAM REGNSKAP AS		NO	N1
-FRAM SEAFOOD AS		NO	N1
-FRAMSIA AS		NO	N1
-Fram Slokker 55 Port LP		CA	N5
-FRAM + Slokker Group of Companies		CA	N5
-FRAMTECH AS		NO	N1
-Framtíðareign ehf	Framtidareign ehf	IS	N1
-Framtíðarsjóðurinn hf.	Framtidarsjodurinn hf.	IS	N1
-Framtidsarvet AB		SE	N1
-Framtidsfabriken i Uppsala AB		SE	N1
-FRAMTIDSGRUPPA AS		NO	N1
-Framtill Korlátolt Felelősségű Társaság		HU	N1
-Framtíðarbrautin ehf.		IS	N1
-Framtíðareign ehf	Framtidareign ehf	IS	N1
-Framtíðarsjóðurinn hf.	Framtidarsjodurinn hf.	IS	N1
-FRAMTRE INDUSTRI AS		NO	N1
-Framupp AB		SE	N1
-FRAMUR S.A.		UY	N1
-Framvörður ehf.	Framvordur ehf.	IS	N1
-Framvörður ehf.	Framvordur ehf.	IS	N1
-FRANAGRO D.O.O.		HR	N1
-FRANANT PRODUCCIONES SL		ES	N1
-FRANAR 89 S.L.		ES	N1
-FRANBAR GLEN PTY LTD		AU	N5
-Franberg Consulting AB		SE	N1
-FRANBUS 2, S.L		ES	N1
-FRANCA FINANCE IFN S.A.		RO	N1
-FRANCAISE DE MECANIQUE		FR	N5
-FRANCAISE D'ORGANISATION DE MATERIEL EQUESTRE ET SPORTIF - FORMES EQUESTRES		FR	N5
-FRANCAIS IMPORTA REPRESENT ET EXPORTAT		FR	N5
-FRANCALIA PTY LIMITED		AU	N5
-FRANCALK LIMITED		IE	N1
-FRANCART-DELFOSSE PHARMA		BE	N1
-FRANCASA SOCIEDAD LIMITADA		ES	N1
-FRANCA & SIMÕES LDA		PT	N1
-FRANCA VIAGGI SRL		IT	N1
-FRANCBORD		FR	N5
-FRANC-COMTOISE PRESSE EDITION		FR	N5
-FRANCE ACHAT INTERNATIONAL		FR	N5
-FRANCE ACTIVE GARANTIE		FR	N5
-FRANCE AGRO INDUSTRIES		FR	N5
-FRANCE AIR		FR	N5
-FRANCE ALLIANCE 44		FR	N5
-FRANCE ALU COLOR		FR	N5
-FRANCE ALU FILM		FR	N5
-FRANCE AQUATIQUE		FR	N5
-FRANCE AT HOME PTY LTD		AU	N5
-FRANCE BILLET		FR	N5
-FRANCE BKR		FR	N5
-FRANCE BOIS CONSEIL		FR	N5
-FRANCE BOISSONS		FR	N5
-FRANCE BOISSONS ILE DE FRANCE		FR	N5
-FRANCE BOISSONS LOIRE SUD-OUEST		FR	N5
-FRANCE BOISSONS SUD-EST		FR	N5
-FRANCE CAMPUS GUYANCOURT SNC		FR	N5
-FRANCE CARGO SYSTEMS		FR	N5
-FRANCE CHALET RENTALS		FR	N5
-FRANCE CHIMIE GRAND EST		FR	N5
-FRANCE CHIMIE ILE DE FRANCE		FR	N5
-FRANCE CHIMIE NORD PAS DE CLAIS		FR	N5
-FRANCE CHIMIE NOUVELLE-AQUITAINE		FR	N5
-FRANCE CHIMIE PICARDIE CHAMPAGNE-ARDENNE		FR	N5
-FRANCE COLIS SANTE		FR	N5
-FRANCE COMMERCE		FR	N5
-FRANCE CONTAINER TRADING SARL		FR	N5
-FRANCE COURTAGE GESTION		FR	N5
-FRANCE CROCO		FR	N5
-FRANCE CULINAIRE DEVELOPPEMENT		FR	N5
-FRANCE DAY		FR	N5
-FRANCE DECORS		FR	N5
-FRANCE DECOUPE		FR	N5
-FRANCE DEFI		FR	N5
-FRANCE DENIM		FR	N5
-FRANCE DISTRIBUTION		FR	N5
-FRANCE DISTRIBUTION		FR	N5
-FRANCE ENERGIES MARINES		FR	N5
-FRANCE EUROPE INNOVATION		FR	N5
-FRANCE FERMETURES		FR	N5
-FRANCE FINANCE CONSULTING		FR	N5
-FRANCE FOOD		FR	N5
-FRANCE FRAIS AUVERGNE		FR	N5
-FRANCE FRAIS MEDITERRANEE		FR	N5
-FRANCE FRAIS OCCITANIE		FR	N5
-FRANCE FRAIS RHONE ALPES		FR	N5
-FRANCE FRAIS VAL DE SEINE		FR	N5
-FRANCE GALOP		FR	N5
-FRANCE GARDIENNAGE		FR	N5
-FRANCE HANDLING		FR	N5
-FRANCE HORIZON		FR	N5
-FRANCE INCENDIE		FR	N5
-FRANCE-JOINT		FR	N5
-FRANCE LINEAIRE INDUSTRIE		FR	N5
-FRANCE LNG SHIPPING		FR	N5
-FRANCE LOCATION		FR	N5
-FRANCE LOCAUX		FR	N5
-FRANCE LUZERNE UNION COOPER AGRIC DESHYD		FR	N5
-FRANCE MACHINES OUTILS		FR	N5
-FRANCE MEDIAS MONDE		FR	N5
-FRANCE MEDICAL DISTRIBUTION		FR	N5
-FRANCE MESSAGERIE		FR	N5
-FRANCE MONTAGE FABRICATION		FR	N5
-FRANCE NORD PAS DE CALAIS		FR	N5
-FRANCE NOUNOUS		FR	N5
-FRANCE OFFSET TYPO		FR	N5
-FRANCE OXYGENE		FR	N5
-FRANCE PARE BRISE SAS		FR	N5
-FRANCE PLANTE D'AQUARIUM		FR	N5
-FRANCE POLYMERES		FR	N5
-FRANCE POULTRY		FR	N5
-FRANCE PRODUCTION ELECTRONIQUE		FR	N5
-FRANCE RECHERCHE DEVELOPPEMENT		FR	N5
-FRANCE RECOMPENSES		FR	N5
-FRANCE REDUCTEURS SA		FR	N5
-FRANCE RESTAURATION RAPIDE		FR	N5
-FRANCE ROAD		FR	N5
-FRANCE ROUTAGE		FR	N5
-FRANCE SALAISONS		FR	N5
-FRANCE SALES KNITWEAR		FR	N5
-FRANCESCABRILLI SOCIETA' TRA AVVOCATI A RESPONSABILITA' LIMITATA		IT	N1
-FRANCESCA SOCIETA' A RESPONSABILITA' LIMITATA IN FORMA ABBREVIATA FRANCESCA S.R.L.		IT	N1
-FRANCESCHI LEOPOLDO E LIVIA S.S. SOCIETA' AGRICOLA IN SIGLA FRANCESCHI S.A. O FRA.L.L. S.A.		IT	N1
-FRANCESCO CANNAVO' S.R.L.		IT	N1
-FRANCESCO PARISI CASA DI SPEDIZIONI S.P.A.		IT	N1
-FRANCESCO RUSSO S.R.L.		IT	N1
-Francesco Salis BV		BE	N1
-FRANCESCO TOFFOLI - S.P.A.		IT	N1
-FRANCESCO VENTURA COSTRUZIONI FERROVIARIE - SRL		IT	N1
-FRANCESCO VINCITORE LTD		GB	N5
-FRANCESC SACREST PUJOLAR SL		ES	N1
 FRANCESC XAIRO I ASSOCIATS SLP		ES	N1
 FRANCESE AGRICOLTURA S.R.L.		IT	N1
 FRANCE SECURITE		FR	N5
@@ -229,7 +100,7 @@ FRANCISCO TORRES G. ELECTRICIDAD S.L.U.		ES	N1
 FRANCISCO VAZ DA COSTA MARQUES, FILHOS & CA., SA		PT	N1
 FRANCISCO VIERCI Y CIA. S.R.L.		PY	N1
 FRANCIS DIAMONDS		IN	N1
-Francis Enterprises, Inc		US	M3	OSHA: 4 final violations, penalty $15,000, inspection 347331514 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347331514
+Francis Enterprises, Inc		US	M3	OSHA: 4 final violations, penalty $15,000, inspection 347331514 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347331514	90
 FRANCIS HANLEY & COMPANY LIMITED		IE	N1
 Francis J Palo, Inc		US	N3
 FRANČIŠKANSKI SAMOSTAN LJUBLJANA CENTER		SI	N1
@@ -237,10 +108,10 @@ FRANCIS KLEIN MACHINE TOOLS		IN	N1
 Francislane A.V.V.		AW	N1
 FRANCIS LEFEBVRE AVOCATS, CABINET LEFEBVRE, CMS FRANCIS LEFEBVRE AVOCATS ET CMS CABINET LEFEBVRE		FR	N5
 Francis Lemey, geassocieerd notaris		BE	N1
-Francis Manufacturing		US	M3	OSHA: 1 final violation, penalty $7,831, inspection 345995278 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345995278
+Francis Manufacturing		US	M3	OSHA: 1 final violation, penalty $7,831, inspection 345995278 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345995278	85
 Francis Marion Hotel		US	N3
 Francis M. Dix Company, Inc		US	N3
-Francis Melvin Inc		US	M3	OSHA: 1 final violation, inspection 347395394 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347395394
+Francis Melvin Inc		US	M3	OSHA: 1 final violation, inspection 347395394 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347395394	90
 Francis O. Day Co., Inc		US	N3
 Francis Painting Pros		US	N3
 FRANCIS PALACE s.r.o.		CZ	N1
@@ -368,23 +239,23 @@ FRANK A/S		DK	N1
 FRANK AUBERY MEDIA LTD		GB	N5
 FRANKAVIR		FR	N5
 Frank Balton and Company, Inc		US	N3
-Frank B. Fuhrer Holdings, Inc		US	M3	OSHA: 3 final violations, penalty $8,750, inspection 347915092 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347915092
+Frank B. Fuhrer Holdings, Inc		US	M3	OSHA: 3 final violations, penalty $8,750, inspection 347915092 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347915092	90
 FRANK BIRD (POULTRY) LIMITED		GB	N5
 FRANK BLOEMEN BEDRIJFSREVISOR		BE	N1
-FRANK B MARKS SON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070089022
+FRANK B MARKS SON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070089022	90
 FRANK BOLAND LIMITED		IE	N1
 Frank Bold Advokáti, s.r.o.	Frank Bold Advokati, s.r.o.	CZ	N1
 Frank Brunchhorst Co LLC		US	N3
-Frank Brunckhorst CO LLC		US	M3	OSHA: 2 final violations, penalty $29,004, inspection 345886162 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345886162
+Frank Brunckhorst CO LLC		US	M3	OSHA: 2 final violations, penalty $29,004, inspection 345886162 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345886162	85
 Frank Calandra, Inc		US	N3
-Frank C. Alegre Trucking, Inc		US	M3	OSHA: 1 final violation, penalty $560, inspection 346130529 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346130529
-FRANK CAPASSO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214554
+Frank C. Alegre Trucking, Inc		US	M3	OSHA: 1 final violation, penalty $560, inspection 346130529 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346130529	90
+FRANK CAPASSO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070214554	90
 Frank Cargo Speditions-und Logistik- GmbH		DE	N1
-FRANK CASILIO & SONS INC		US	M3	OSHA: 4 final violations, penalty $9,845, inspection 346657596 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006694791|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346657596
-FRANK CHERVAN INC		US	M3	OSHA: 3 final violations, penalty $9,164, inspection 346488067 (2023); OSHA: 4 final violations, penalty $10,830, inspection 346499460 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876186|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346499460|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346488067
-FRANK CLIMER AND SONS ASPHALT MATERIALS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007188872
+FRANK CASILIO & SONS INC		US	M3	OSHA: 4 final violations, penalty $9,845, inspection 346657596 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006694791|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346657596	90
+FRANK CHERVAN INC		US	M3	OSHA: 3 final violations, penalty $9,164, inspection 346488067 (2023); OSHA: 4 final violations, penalty $10,830, inspection 346499460 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876186|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346499460|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346488067	90
+FRANK CLIMER AND SONS ASPHALT MATERIALS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110007188872	90
 FRANK CONTENT INC.		CA	N5
-FRANK CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072196529
+FRANK CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072196529	90
 FRANK COUSSEMENT		BE	N1
 FRANK C TRUCKING INC		US	N3
 Frank Dandy AB		SE	N1
@@ -393,10 +264,10 @@ Frank De Jonghe		BE	N1
 FRANK Diagnosztika Korlátolt Felelősségü Társaság	FRANK Diagnosztika Kft	HU	N1
 FRANK Diagnosztika Korlátolt Felelősségü Társaság	FRANK Diagnosztika Kft	HU	N1
 FRANK Digital Kommunikációs Tanácsadó és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
-FRANK DONIO INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110029580594
+FRANK DONIO INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110029580594	90
 Frank D Riggio Co. Inc		US	N3
 FRANK DUCA FUNERAL HOME INC		US	N3
-FRANK D VALCHECK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029582887
+FRANK D VALCHECK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110029582887	90
 Franke		BE	N1
 Franke Aquarotter GmbH		DE	N1
 Franke - Beratende Ingenieure für Brandschutz PartG mbB		DE	N1
@@ -404,7 +275,7 @@ Franke Coffee Systems GmbH		DE	N1
 Franke Dauerwerbung GmbH & Co. KG		DE	N1
 Franke Elektrotechnik GmbH		DE	N1
 Franke Estriche GmbH		DE	N1
-Franke Foodservice Systems Americas		US	M3	OSHA: 3 final violations, penalty $4,200, inspection 346267172 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346267172
+Franke Foodservice Systems Americas		US	M3	OSHA: 3 final violations, penalty $4,200, inspection 346267172 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346267172	85
 FRANKE FOODSERVICE SYSTEMS POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKE FOODSERVICE SYSTEMS POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRANKE FOODSERVICE SYSTEMS POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKE FOODSERVICE SYSTEMS POLAND SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRANKE-FRANCE		FR	N5
@@ -432,13 +303,13 @@ Frank Energie België		BE	N1
 "Franken" GmbH + Co KG Fabrik für Präzisionswerkzeuge	"Franken" GmbH + Co KG Fabrik fur Prazisionswerkzeuge	DE	N1
 Franken-Healthcare B.V.		NL	N1
 Frankenius Noterat AB		SE	N1
-Frankenmuth Bavarian Inn		US	M3	OSHA: 4 final violations, penalty $7,000, inspection 348233420 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348233420
+Frankenmuth Bavarian Inn		US	M3	OSHA: 4 final violations, penalty $7,000, inspection 348233420 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348233420	85
 Frankenmuth Brewing Company		US	N3
 Frankenmuth Cheese Haus		US	N3
 Frankensolar Americas Inc		CA	N5
 Frankenstein Consult GmbH		DE	N1
 Frank-Ép Builder Kft.		HU	N1
-Franke Plating Works, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000400931
+Franke Plating Works, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000400931	90
 FRANKE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRANKE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Franke Scientific Innovation Consulting GmbH		AT	N1
@@ -452,7 +323,7 @@ Franket OÜ		EE	N1
 Franke und Müller GmbH & Co. KG		DE	N1
 Frank Fair Industries Ltd		CA	N5
 Frank Family GmbH & Co. KG		DE	N1
-Frank Fiala Roofing, Inc		US	M3	OSHA: 1 final violation, penalty $10,800, inspection 348825100 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348825100
+Frank Fiala Roofing, Inc		US	M3	OSHA: 1 final violation, penalty $10,800, inspection 348825100 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348825100	90
 FRANK FISCHER DESIGN AIRE		US	N3
 Frankford		US	N3
 Frankford Candy LLC		US	N3
@@ -492,7 +363,7 @@ FRANKIE'S AUTO PARTS INC		US	N3
 Frankie's Fun Park of Charleston, LLC		US	N3
 Frankie's Fun Park of Charlotte, LLC		US	N3
 Frankie's Fun Park of Columbia, LLC		US	N3
-Frankie's Fun Park of Greenville, LLC		US	M3	Wage and Hour: penalty $11,225; 2 violations, case 2000328 (2025)	https://dataportal.dol.gov/
+Frankie's Fun Park of Greenville, LLC		US	M3	Wage and Hour: penalty $11,225; 2 violations, case 2000328 (2025)	https://dataportal.dol.gov/	90
 Frankie's Fun Park of Raleigh, LLC		US	N3
 FRANKIES NUMBER PTY LTD		AU	N5
 Frankiewicz Grains sp z o.o.		PL	N1
@@ -504,7 +375,7 @@ Frank I Rounds Co		US	N3
 Fränkische Industrial Pipes GmbH & Co. KG	Frankische Industrial Pipes GmbH & Co. KG	DE	N1
 FrankIT OÜ		EE	N1
 FRANK JEANS S.R.L.		IT	N1
-FRANK J FAZZIO & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006704334
+FRANK J FAZZIO & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006704334	90
 Frank J. Goettner Const. Co., Inc		US	N3
 Frank J Lamparelli Oil Co Inc		US	N3
 FRANK J MOTTER		CA	N5
@@ -532,8 +403,8 @@ Franklin Armory Inc		US	N3
 FRANKLIN ASPHALT, INC		US	N3
 FRANKLIN AZZI ARCHITECTURE		FR	N5
 Franklin Baking Company, LLC		US	N3
-FRANKLIN BAY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000398971
-FRANKLIN BENNETT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071062134
+FRANKLIN BAY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000398971	90
+FRANKLIN BENNETT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071062134	90
 Franklin Bioscience OH, LLC		US	N3
 Franklin Bronze Plaques		US	N3
 FRANKLIN CHEVROLET CO, INC		US	N3
@@ -543,7 +414,7 @@ FRANKLIN COLLISION CENTER, LLC		US	N3
 Franklin Community Co-op		US	N3
 FRANKLIN COUNTY CHEESE CORP		US	N3
 FRANKLIN COVEY MIDDLE EAST - BRANCH		AE	N1
-Franklin Development Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044442671
+Franklin Development Company		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044442671	90
 Franklin Display Group		US	N3
 FRANKLINE		FR	N5
 FRANKLIN ELECTRIC		US	N3
@@ -563,7 +434,7 @@ Franklin Fastener		US	N3
 Franklin Fibre		US	N3
 FRANKLIN FOLGER II LIMITED		IE	N1
 FRANKLIN FOLGER LIMITED		IE	N1
-FRANKLIN FUELING SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018882226
+FRANKLIN FUELING SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018882226	90
 Franklin Futures International Limited		HK	N1
 Franklin Grove Living and Rehabilitation Center LLC		US	N3
 Franklin Hamilton Counties Chapter NYSARC Inc		US	N3
@@ -571,31 +442,31 @@ Franklin Hamilton Counties Chapter of NYSARC, Inc		US	N3
 Franklin Hamilton Counties Chapters of NYSARC Inc		US	N3
 FRANKLIN HILLS LTD		BS	N1
 FRANKLIN HODGE INDUSTRIES LIMITED		GB	N5
-FRANKLIN HOMES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010108668
+FRANKLIN HOMES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010108668	90
 Franklin Hospitality Management		US	N3
 Franklin House		US	N3
 Franklin II Enterprises LLC		US	N3
 Franklin II Enterprises, LLC		US	N3
 Franklin Interiors		US	N3
-Franklin International, Inc		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347874844 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072347437|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874844|https://echo.epa.gov/detailed-facility-report?fid=110000487866
+Franklin International, Inc		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347874844 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072347437|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874844|https://echo.epa.gov/detailed-facility-report?fid=110000487866	90
 Franklin Iron LLC		US	N3
 FRANKLIN IRON & METAL CO INC		US	N3
-FRANKLIN IRON & METAL CORPORATION		US	M3	OSHA: 1 final violation, inspection 346017585 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346017585
+FRANKLIN IRON & METAL CORPORATION		US	M3	OSHA: 1 final violation, inspection 346017585 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346017585	85
 FRANKLIN IRON WORKS, INC		US	N3
 FRANKLIN LIMESTONE COMPANY		US	N3
 Franklin Logging, Inc		US	N3
 Franklin Lumber, LLC		US	N3
 Franklin Machine Enterprise, LLC		US	N3
 Franklin Machine Products		US	N3
-FRANKLIN MANAGEMENT COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012676522
+FRANKLIN MANAGEMENT COMPANY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012676522	90
 Franklin Markets LLC		US	N3
-FRANKLIN MECHANICAL CONTRACTORS INCORPORATED		US	M3	OSHA: 1 final violation, inspection 347147712 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347147712
+FRANKLIN MECHANICAL CONTRACTORS INCORPORATED		US	M3	OSHA: 1 final violation, inspection 347147712 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347147712	85
 FRANKLIN MEDICI FUND MANAGEMENT PTE. LTD.		SG	N1
 Franklin Memory Care LLC		US	N3
 FRANKLIN METAL TRADING CORP		US	N3
-FRANKLIN MILLER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032127222
+FRANKLIN MILLER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032127222	90
 FRANKLIN MORRIS SARL		FR	N5
-FRANKLIN MOUNTAIN PACKAGING		US	M3	OSHA: 1 final violation, inspection 348522988 (2026); OSHA: 1 final violation, penalty $7,380, inspection 346558372 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522988|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346558372
+FRANKLIN MOUNTAIN PACKAGING		US	M3	OSHA: 1 final violation, inspection 348522988 (2026); OSHA: 1 final violation, penalty $7,380, inspection 346558372 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522988|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346558372	85
 Franklin OPCO		US	N3
 Franklin Opco. LLC		US	N3
 Franklin Paint Company		US	N3
@@ -604,7 +475,7 @@ Franklin Pharmacy Inc		US	N3
 Franklin Plaza		US	N3
 Franklin Press, Inc		US	N3
 Franklin Primary Health Center		US	N3
-FRANKLIN READY MIX CONCRETE INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008509480
+FRANKLIN READY MIX CONCRETE INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008509480	90
 FRANKLIN REID & CO LIMITED		GB	N5
 Franklin Restorative Care Center		US	N3
 Franklin Sanitation LLC		US	N3
@@ -616,7 +487,7 @@ Franklins Industries of San Diego		US	N3
 FRANKLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKLIN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRANKLIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRANKLIN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Franklin Square, LLC		US	N3
-FRANKLINS RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038885365
+FRANKLINS RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038885365	90
 Franklins Tower AB		SE	N1
 FRANKLIN TEMPLETON (AUSTRALIA) HOLDINGS PTY LTD		AU	N5
 FRANKLIN TEMPLETON AUSTRALIA LIMITED		AU	N5
@@ -633,7 +504,7 @@ Franklin Valve, LP		US	N3
 Franklin Well Services LLC		US	N3
 Frank Liquor Co., Inc		US	N3
 FrankLotta AB		SE	N1
-FRANK LUMBER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001990338
+FRANK LUMBER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001990338	90
 Frank Lyman Design Inc		CA	N5
 FRANKLYN COMMERCIAL DEVELOPMENTS LIMITED		GB	N5
 FRANKLY TECHNOLOGY LIMITED		WS	N1
@@ -643,9 +514,9 @@ Frank M. Booth, Inc		US	N3
 Frank Mc Donagh (Mullingar) Limited		IE	N1
 FRANK MERTENS		BE	N1
 FRANK METALS RECYCLERS LIMITED		IN	N1
-Frank M Gargiulo & Son Inc		US	M3	Wage and Hour: back wages $4,155; 4 violations, case 2006073 (2025)	https://dataportal.dol.gov/
+Frank M Gargiulo & Son Inc		US	M3	Wage and Hour: back wages $4,155; 4 violations, case 2006073 (2025)	https://dataportal.dol.gov/	90
 Frank Miller Lumber Company		US	N3
-FRANK M WEEKS YACHT YARD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019373300
+FRANK M WEEKS YACHT YARD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019373300	90
 FRANK MYKLESTAD AS		NO	N1
 FN Salg & Rådgivning ApS	FRANK NORDGREN HOLDING ApS	DK	N1
 Franko GmbH Berlin		DE	N1
@@ -678,31 +549,31 @@ Frank's Appliance Inc		US	N3
 FRANK SAUL (FASHIONS) LIMITED		GB	N5
 FRANKS AUSTRALIA PTY LTD		AU	N5
 Franks Auto Body		US	N3
-FRANKS AUTO WRECKERS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110009147440
+FRANKS AUTO WRECKERS INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110009147440	90
 Frank Schneider Trading GmbH		DE	N1
 Frank Schwagten Management B.V.		NL	N1
-FRANK'S COLLISION CENTER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043323702
+FRANK'S COLLISION CENTER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043323702	90
 Frank's Commercial and Home Services		US	N3
 FRANK & SERAFICO SOCIETA' AGRICOLA A RESPONSABILITA' LIMITATA		IT	N1
-FRANKS FAMILY 7 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028274070
+FRANKS FAMILY 7 LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028274070	90
 Franks Färg Aktiebolag	Franks Farg Aktiebolag	SE	N1
 Frank Sharum Landscape Design Inc		US	N3
-FRANK'S INC		US	M3	Wage and Hour: back wages $40,955; 103 violations, case 1981719 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017884002|https://dataportal.dol.gov/
-Frank's International LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064033576
+FRANK'S INC		US	M3	Wage and Hour: back wages $40,955; 103 violations, case 1981719 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017884002|https://dataportal.dol.gov/	90
+Frank's International LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064033576	90
 FRANKS MARBLE & GRANITE LLC		US	N3
-Franks New Fresh Market LLC		US	M3	Wage and Hour: back wages $1,538; 3 violations, case 1979742 (2023)	https://dataportal.dol.gov/
+Franks New Fresh Market LLC		US	M3	Wage and Hour: back wages $1,538; 3 violations, case 1979742 (2023)	https://dataportal.dol.gov/	90
 Frank & Söhne GmbH	Albert Frank Gesellschaft m.b.H.	AT	N1
 FRANKSON INDUSTRIES, L.L.C.		US	N3
-FRANK & SONS AUTO WRECKING 11, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004476923
+FRANK & SONS AUTO WRECKING 11, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004476923	90
 FRANK'S PENNY PTY LTD		AU	N5
 FRANK S. SMITH MASONRY, INC		US	N3
-Franks Supermarket		US	M3	OSHA: 4 final violations, penalty $3,000, inspection 345823017 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345823017
+Franks Supermarket		US	M3	OSHA: 4 final violations, penalty $3,000, inspection 345823017 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345823017	85
 FRANKS SUPPLY COMPANY INC		US	N3
 FRANKSTAHL Rohr- und Stahlhandels-gesellschaft m.b.H.		AT	N1
 Frankston Packaging		US	N3
 Frankston Packing Company LLC		US	N3
 Frank's Truck Center, Inc		US	N3
-FRANK STUBBS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070265235
+FRANK STUBBS CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070265235	90
 Frank's Vacuum Truck Service, LLC		US	N3
 Frank Tangermann & Gregor Bondas KG		DE	N1
 FRANKTIAGO FOODS SOCIEDAD LIMITADA		ES	N1
@@ -729,7 +600,6 @@ Frank Young Construction, LLC		US	N3
 Frank Zimmerei und Holzbau GmbH & Co. KG		DE	N1
 FRANLAUJE		FR	N5
 FRANLU GESTIONES SL		ES	N1
-Franmar, Inc		US	M3	OSHA: 10 final violations, penalty $15,000, inspection 347942534 (2025); OSHA: 12 final violations, penalty $10,000, inspection 347942575 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347942534|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347942575
 FRANMAR MFG INC		US	N3
 FRANMELIC ASSESSORS SL		ES	N1
 Franne Affaires B.V.		NL	N1
@@ -1016,7 +886,7 @@ FRASER SEEDS LIMITED		CA	N5
 FRASERS GROUP FINANCIAL SERVICES LIMITED		GB	N5
 FRASERS GROUP PLC		GB	N5
 FRASERS GROUP TRADING LIMITED		GB	N5
-FRASER SHIPYARDS LLC		US	M3	OSHA: 1 final violation, penalty $15,469, inspection 346382906 (2023); OSHA: 1 final violation, penalty $17,389, inspection 347345993 (2024); OSHA: 11 final violations, penalty $16,684, inspection 348393521 (2026); OSHA: 2 final violations, penalty $15,470, inspection 346475817 (2023); OSHA: 2 final violations, penalty $4,882, inspection 345726459 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348393521|https://echo.epa.gov/detailed-facility-report?fid=110070635222|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347345993
+FRASER SHIPYARDS LLC		US	M3	OSHA: 1 final violation, penalty $15,469, inspection 346382906 (2023); OSHA: 1 final violation, penalty $17,389, inspection 347345993 (2024); OSHA: 11 final violations, penalty $16,684, inspection 348393521 (2026); OSHA: 2 final violations, penalty $15,470, inspection 346475817 (2023); OSHA: 2 final violations, penalty $4,882, inspection 345726459 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348393521|https://echo.epa.gov/detailed-facility-report?fid=110070635222|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347345993	90
 FRASERS PROPERTY AUSTRALIA PTY LIMITED		AU	N5
 FRASERS PROPERTY INDUSTRIAL AUSTRALIA PTY LIMITED		AU	N5
 FRASER SPY FINANCIAL SERVICES LIMITED		GB	N5
@@ -1041,7 +911,7 @@ Frasier Campbell Wire & Cable Inc		US	N3
 Frasier Meadows Manor, Inc		US	N3
 Frasier-Ousley Construction and Engineering, Inc		US	N3
 Frasit ApS		DK	N1
-Fras-le North America		US	M3	OSHA: 7 final violations, penalty $8,500, inspection 346693583 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693583
+Fras-le North America		US	M3	OSHA: 7 final violations, penalty $8,500, inspection 346693583 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346693583	90
 Frasör Aktiebolag	Frasor Aktiebolag	SE	N1
 FRASPEI SL		ES	N1
 FRASQUET PASCUAL SOCIEDAD LIMITADA		ES	N1
@@ -1117,17 +987,17 @@ FRATELLI RAVERA 1896 S.R.L.		IT	N1
 FRATELLI ROSSETTI - SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 FRATELLI ROSSI S.R.L.		IT	N1
 FRATELLI SALMOIRAGHI S.R.L.		IT	N1
-FRATELLIS ITALIAN GRILLE OF PRAIRIEVILLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344859
+FRATELLIS ITALIAN GRILLE OF PRAIRIEVILLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071344859	90
 FRATELLI SODINI S.R.L.		IT	N1
 FRATELLI SOIOLA SRL		IT	N1
-Fratellis Pastry Shop		US	M3	OSHA: 1 final violation, inspection 348124520 (2025); OSHA: 1 final violation, penalty $1,324, inspection 349010280 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349010280|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348124520
+Fratellis Pastry Shop		US	M3	OSHA: 1 final violation, inspection 348124520 (2025); OSHA: 1 final violation, penalty $1,324, inspection 349010280 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349010280|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348124520	85
 FRATELLI TIRELLI S.R.L.		IT	N1
 FRATELLI TRUSSONI - S.R.L.		IT	N1
 FRATELLI TURICCHI - S.R.L.		IT	N1
 FRATELLI WINES PRIVATE LIMITED		IN	N1
 FRATELLI ZAPPARONI SRL		IT	N1
 Fratello B.V.		NL	N1
-FRATELLOS PIZZA COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049612335
+FRATELLOS PIZZA COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049612335	90
 Fraterie Limited		HK	N1
 Fraternal Health Care LLC		US	N3
 FRATERNITE SERVICES LTD.		BB	N1
@@ -1152,7 +1022,7 @@ FRATRIA SPÓŁKA AKCYJNA	FRATRIA SPOLKA AKCYJNA	PL	N1
 Fratria S.R.L.		IT	N1
 Fratrie TN SA		CH	N1
 FRATTALI S.R.L.		IT	N1
-Frattalone Companies, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110068507565
+Frattalone Companies, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110068507565	90
 FRATURO SL		ES	N1
 Fratzscher Fleisch- und Wurstwaren GmbH		DE	N1
 fraud0 GmbH		DE	N1
@@ -1191,17 +1061,17 @@ Fraye's Custom Air Corporation		US	N3
 FRAYO GmbH		AT	N1
 FRAZÃO SARDINHA, LDA		PT	N1
 FRAZER DENTAL, IMPLANTS & ORTHODONTICS LIMITED		IE	N1
-FRAZER & JONES DIVISION OF THE EASTERN COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002094206
+FRAZER & JONES DIVISION OF THE EASTERN COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002094206	90
 Frazer LTD		US	N3
 FRAZER-NASH CONSULTANCY LIMITED		GB	N5
 Frazer-Nash Consultancy Limited		AU	N5
 Frazier History Museum		US	N3
-Frazier Industrial Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051033065|https://echo.epa.gov/detailed-facility-report?fid=110001674858|https://echo.epa.gov/detailed-facility-report?fid=110000325498
+Frazier Industrial Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051033065|https://echo.epa.gov/detailed-facility-report?fid=110001674858|https://echo.epa.gov/detailed-facility-report?fid=110000325498	90
 Frazier Installation Services		US	N3
-Frazier Machine & Production Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072053279
+Frazier Machine & Production Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072053279	90
 Frazier Management LLC		US	N3
-FRAZIER NUT FARMS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049675179
-FRAZIER QUARRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020668678
+FRAZIER NUT FARMS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049675179	90
+FRAZIER QUARRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020668678	90
 Frazier Sheet Metal, Inc		US	N3
 Frazier's Landscapes Inc		US	N3
 FRAZZI		FR	N5
@@ -1222,8 +1092,8 @@ FRC ApS		DK	N1
 FRC ARQUITECTURA Y OBRAS 2007 SL		ES	N1
 F R CARROLL INCORPORATED		US	N3
 F.R. CAR S.R.L."		IT	N1
-FRC Balance LLC		US	M3	Wage and Hour: back wages $131; 6 violations, case 5101188 (2026)	https://dataportal.dol.gov/
-FRC Component Products		US	M3	OSHA: 5 final violations, penalty $7,367, inspection 348181355 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348181355
+FRC Balance LLC		US	M3	Wage and Hour: back wages $131; 6 violations, case 5101188 (2026)	https://dataportal.dol.gov/	90
+FRC Component Products		US	M3	OSHA: 5 final violations, penalty $7,367, inspection 348181355 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348181355	90
 FRC, Inc		US	N3
 FRC LOGISTICS PRIVATE LIMITED		IN	N1
 FRC MACCHINE INDUSTRIALI S.R.L.		IT	N1
@@ -1242,8 +1112,8 @@ FREAP S.R.L.		IT	N1
 Frease Woodcraft LTD		US	N3
 FREASI AUSTRALIA PTY LTD		AU	N5
 FREASI PTY LTD		AU	N5
-FREAYA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071957441
-FREBA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071702896
+FREAYA INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071957441	90
+FREBA CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071702896	90
 Frebaran GmbH		CH	N1
 FRECA AS		NO	N1
 FreCa Oy		FI	N1
@@ -1304,7 +1174,7 @@ FREDE MADSEN A/S		DK	N1
 FREDEMAL		FR	N5
 Fred Emich Co, Inc		US	N3
 Fred Emich Company V Inc		US	N3
-Fred Emich IV Company Inc		US	M3	OSHA: 1 final violation, penalty $2,938, inspection 347403099 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347403099
+Fred Emich IV Company Inc		US	M3	OSHA: 1 final violation, penalty $2,938, inspection 347403099 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347403099	90
 FREDE MØLLER NIELSEN ApS	FREDE MOLLER NIELSEN ApS	DK	N1
 FREDE MØLLER NIELSEN ApS	FREDE MOLLER NIELSEN ApS	DK	N1
 Fredenbecker Technik & Handels GmbH		DE	N1
@@ -1331,13 +1201,13 @@ Fredericia Smederi ApS		DK	N1
 FREDERICIA STYRINGSTEKNIK ApS		DK	N1
 FREDERIC JEANJEAN		FR	N5
 Frederick and May Construction		US	N3
-FREDERICK AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003517427
+FREDERICK AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003517427	90
 Frederick Concrete Company		US	N3
 Frederick County Consumers Co-op		US	N3
 FREDERICK COUNTY CUSTOMS LLC		US	N3
-FREDERICK DERR & CO INC		US	M3	OSHA: 3 final violations, penalty $32,814, inspection 346938152 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346938152
+FREDERICK DERR & CO INC		US	M3	OSHA: 3 final violations, penalty $32,814, inspection 346938152 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346938152	85
 Frederick Endoscopy Center		US	N3
-Frederick Goldman, Inc		US	M3	OSHA: 1 final violation, penalty $1,400, inspection 348227802 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348227802
+Frederick Goldman, Inc		US	M3	OSHA: 1 final violation, penalty $1,400, inspection 348227802 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348227802	90
 FREDERICK GUMM CHEMICAL CO INC		US	N3
 Frederick Hart Company, Inc		US	N3
 Frederick Health, Inc		US	N3
@@ -1349,7 +1219,7 @@ Fredericksburg Food Cooperative		US	N3
 Fredericksburg Lockers, Inc		US	N3
 Fredericksburg NJ TE LLC		US	N3
 FREDERICK SCRAP, INC		US	N3
-Fredericks Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000817607
+Fredericks Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000817607	90
 FREDERICKS MACHINE & TOOL SHOP INC		US	N3
 Frederick Smart Services GmbH		DE	N1
 Frederickson Electric, Inc		US	N3
@@ -1411,16 +1281,16 @@ FRED HOLMBERG & CO POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRED HOLM
 FRED HOLMBERG & CO POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRED HOLMBERG & CO POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRED HUGO AS		NO	N1
 Fred Hutch		US	N3
-FRED HUTCHINSON CANCER CENTER		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012556402
+FRED HUTCHINSON CANCER CENTER		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012556402	90
 Frediani Vineyards, LLC		US	N3
 Fredicon Oy		FI	N1
 FREDILLE AS		NO	N1
 FREDIMAR S.A.		ES	N1
 Fredin Brothers, Inc		US	N3
 Fred JC & AAA Investments		US	N3
-FRED J. DION YACHT YARD, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069591926
+FRED J. DION YACHT YARD, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069591926	90
 FRED JEANDIN		FR	N5
-Fredman Bag		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000855343
+Fredman Bag		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000855343	90
 Fredman Packaging LLC		US	N3
 Fred Marshall Painting		US	N3
 Fred Martin Motor Company		US	N3
@@ -1428,10 +1298,10 @@ Fred Martin Nissan		US	N3
 FredMax		BE	N1
 Fred M Boerner Motor Company		US	N3
 FRED MC DOWELL INC		US	N3
-Fred Meyer Stores Inc		US	M3	OSHA: 1 final violation, inspection 347226771 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347226771
+Fred Meyer Stores Inc		US	M3	OSHA: 1 final violation, inspection 347226771 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347226771	90
 Fred M. Luth & Sons, Inc		US	N3
-Fred M. Schiavone Construction, Inc		US	M3	OSHA: 1 final violation, penalty $75,316, inspection 346435837 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346435837
-Fred Netterville Lumber Company		US	M3	OSHA: 2 final violations, penalty $13,126, inspection 346330509 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346330509
+Fred M. Schiavone Construction, Inc		US	M3	OSHA: 1 final violation, penalty $75,316, inspection 346435837 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346435837	90
+Fred Netterville Lumber Company		US	M3	OSHA: 2 final violations, penalty $13,126, inspection 346330509 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346330509	85
 FREDNIKO APS		DK	N1
 Fred Oliver Braunesberger Handels GmbH		AT	N1
 Fred Olivieri Construction Company		US	N3
@@ -1514,13 +1384,13 @@ FREDRIK ZACHARIASSEN AS		NO	N1
 Fredrik Z Konsult AB		SE	N1
 FREDRUFF		FR	N5
 Fred Salvucci Corporation		US	N3
-FREDS AMUSEMENTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017883986
+FREDS AMUSEMENTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017883986	90
 FredSchot B.V.		NL	N1
 Fred Shearer and Sons		US	N3
 Fred's Heating and Air Conditioning, Inc		US	N3
 FRED SHERWOOD & SONS (TRANSPORT) LIMITED		GB	N5
 FREDSHOLM GODS A/S		DK	N1
-FREDS PLUMBING & HEATING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024830478
+FREDS PLUMBING & HEATING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024830478	90
 Fred's Stamplan B.V.		NL	N1
 Fredsted Studio A/S		DK	N1
 Fred's Tents & Canopies, Inc		US	N3
@@ -1532,8 +1402,8 @@ Fred van Gijtenbeek Gas, Water en Sanitair B.V.		NL	N1
 Fred van Haaften Transport B.V.		NL	N1
 Fred Ventures AB		SE	N1
 FRED V. FOWLER COMPANY, L.L.C		US	N3
-Fred Wahl Marine Construction, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004806194
-FRED WEBER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012602102
+Fred Wahl Marine Construction, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004806194	90
+FRED WEBER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012602102	90
 Fred Welsh Ltd		CA	N5
 Fredwerk B.V.		NL	N1
 Fred Williams, Inc		US	N3
@@ -1606,7 +1476,7 @@ FREEDOM CERAMIC PRIVATE LIMITED		IN	N1
 FREEDOM CHEMTECH LLP		IN	N1
 Freedom Concrete, LLC		US	N3
 FREEDOM CONSULTING LIMITED		IE	N1
-Freedom Corrugated LLC		US	M3	OSHA: 1 final violation, penalty $13,066, inspection 347363814 (2024); OSHA: 2 final violations, penalty $2,199, inspection 346070527 (2022); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110057418879|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347363814|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346070527
+Freedom Corrugated LLC		US	M3	OSHA: 1 final violation, penalty $13,066, inspection 347363814 (2024); OSHA: 2 final violations, penalty $2,199, inspection 346070527 (2022); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110057418879|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347363814|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346070527	90
 Freedom Delivery Team LLC		US	N3
 FREEDOM DEVELOPMENTS PTY. LTD.		AU	N5
 FREEDOM ENERGY HOLDINGS PTY LTD		AU	N5
@@ -1624,7 +1494,7 @@ FREEDOM FİNANSAL HİZMETLER ANONİM ŞİRKET		TR	N1
 Freedom Finishing, Inc		US	N3
 Freedom Fire Pro, LLC		US	N3
 Freedom First Credit Union		US	N3
-Freedom Fish, LLC		US	M3	OSHA: 7 final violations, penalty $4,610, inspection 347328304 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347328304
+Freedom Fish, LLC		US	M3	OSHA: 7 final violations, penalty $4,610, inspection 347328304 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347328304	90
 Freedom Foods (2024) Inc		CA	N5
 Freedom Foods Group Financing Pty Ltd		AU	N5
 FREEDOM FROM SCRATCH		FR	N5
@@ -1650,8 +1520,8 @@ Freedom Mechanicals, LLC		US	N3
 FREEDOM METAL FINISHING INC		US	N3
 Freedom Mobile Home Movers LLC		US	N3
 Freedom Mobile Inc		CA	N5
-Freedom Motors USA, Inc		US	M3	OSHA: 14 final violations, penalty $20,810, inspection 346509086 (2023); OSHA: 4 final violations, penalty $1,200, inspection 346444987 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346444987|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346509086
-Freedom Munitions		US	M3	OSHA: 1 final violation, penalty $1,567, inspection 347695900 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347695900
+Freedom Motors USA, Inc		US	M3	OSHA: 14 final violations, penalty $20,810, inspection 346509086 (2023); OSHA: 4 final violations, penalty $1,200, inspection 346444987 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346444987|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346509086	90
+Freedom Munitions		US	M3	OSHA: 1 final violation, penalty $1,567, inspection 347695900 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347695900	85
 Freedom Outdoors & Armory LLC		US	N3
 FREEDOM PARAPENTE		FR	N5
 Freedom Pet Supplies Holdings Inc		CA	N5
@@ -1666,28 +1536,28 @@ Freedom Securities Trading Inc.		BZ	N1
 Freedom Senior Management		US	N3
 FREEDOM SHOE PRIVATE LIMITED		IN	N1
 FREEDOM SHOES LLP		IN	N1
-FREEDOMS IMAGE, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070562762
+FREEDOMS IMAGE, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070562762	90
 Freedom Solar, LLC		US	N3
 FREEDOM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREEDOM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FREEDOM SPORTSLINE LIMITED		GB	N5
 FREEDOM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREEDOM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-FREEDOM STORES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564699
+FREEDOM STORES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070564699	90
 FREEDOM THROUGH EDUCATION PTY. LTD.		AU	N5
 FREEDOM TO SCALE SA DE CV SOFOM ENR		MX	N1
-Freedom Trailers LLC		US	M3	OSHA: 1 final violation, penalty $4,148, inspection 347189425 (2024); OSHA: 6 final violations, penalty $10,578, inspection 346859648 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347189425|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346859648
+Freedom Trailers LLC		US	M3	OSHA: 1 final violation, penalty $4,148, inspection 347189425 (2024); OSHA: 6 final violations, penalty $10,578, inspection 346859648 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347189425|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346859648	90
 Freedom Transit LLC		US	N3
 Freedom Transportation INC		US	N3
 Freedom Transportation Systems LLC		US	N3
 Freedom Trucks, LLC		US	N3
 Freedom Tyres Pty Ltd		AU	N5
 Freedom Unlocked BV		BE	N1
-FREEDOM VALLEY NEXT GENERATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052483816
+FREEDOM VALLEY NEXT GENERATION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052483816	90
 Freedom Village		US	N3
 Freedom Village at Brandywine CCRC		US	N3
 Freedom Warehousing		US	N3
 Freedom Welding and Fabrication LLC		US	N3
 Freedom Work Opportunities, Inc		US	N3
-FREEDOM WORSHIP CENTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032819966
+FREEDOM WORSHIP CENTER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032819966	90
 FREEDOM YATIRIM MENKUL DEĞERLER ANONİM ŞİRKETİ		TR	N1
 Freedon Textil, S.A.		VE	N1
 Free Dragon OÜ	Free Dragon OU	EE	N1
@@ -1705,7 +1575,7 @@ FREEGEM S.R.L.		IT	N1
 FREEGOLD VENTURES LIMITED		CA	N5
 FREE GO OUEST		FR	N5
 free heating s.r.o.		CZ	N1
-FREEHOLD CARTAGE INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000912219
+FREEHOLD CARTAGE INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000912219	90
 Freehold Holdings Trust		CA	N5
 FREEHOLD HYUNDAI		US	N3
 FREEHOLD INEOS		US	N3
@@ -1722,7 +1592,7 @@ FREELANCERS, s.r.o.		CZ	N1
 FREELANCE SERVICES		FR	N5
 FREELANCE WRITTERS S.R.L.		RO	N1
 FREELAND AUTO RECYCLING LLC		US	N3
-FREELAND BEAN & GRAIN INC		US	M3	OSHA: 3 final violations, penalty $1,400, inspection 346340656 (2022)	https://echo.epa.gov/detailed-facility-report?fid=110000568001|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346340656
+FREELAND BEAN & GRAIN INC		US	M3	OSHA: 3 final violations, penalty $1,400, inspection 346340656 (2022)	https://echo.epa.gov/detailed-facility-report?fid=110000568001|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346340656	90
 Freeland Contracting Company		US	N3
 Freeland Electric LLC		US	N3
 Freeland Northside Community Ambulance		US	N3
@@ -1739,7 +1609,7 @@ Freely Agency s.r.o.		CZ	N1
 Freemac, Inc		US	N3
 Freeman & Assocaites, Inc		US	N3
 FREEMAN AUTOMOTIVE (UK) LTD		GB	N5
-FREEMAN BOATWORKS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070912953
+FREEMAN BOATWORKS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070912953	90
 Freeman Building Systems		US	N3
 裕承環球期貨有限公司	FREEMAN COMMODITIES LIMITED	HK	N1
 Freeman Companies		US	N3
@@ -1764,7 +1634,7 @@ Freeman's Auto Service, Inc		US	N3
 裕承環球市場有限公司	Freeman Securities Limited	HK	N1
 FREEMANS GRATTAN HOLDINGS LIMITED		GB	N5
 FREEMAN SHIPPING & OFFSHORE AS		NO	N1
-Freeman Signs Inc		US	M3	OSHA: 2 final violations, penalty $12,000, inspection 345850937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345850937
+Freeman Signs Inc		US	M3	OSHA: 2 final violations, penalty $12,000, inspection 345850937 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345850937	90
 FREEMANS OF NEWENT LIMITED		GB	N5
 FREEMANS PUBLIC LIMITED COMPANY		GB	N5
 FREEMAN SRL		RO	N1
@@ -1802,23 +1672,23 @@ FREEPOINT COMMODITIES ENTERPRISES LTD		GB	N5
 FREEPOINT COMMODITIES EUROPE LLP		GB	N5
 FREEPOINT COMMODITIES HOLDINGS LTD		GB	N5
 FREEPOINT COMMODITIES SINGAPORE PTE. LTD.		SG	N1
-FREEPOINT ECO-SYSTEMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004698140
+FREEPOINT ECO-SYSTEMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004698140	90
 FREEPOINT METALS & CONCENTRATES LLC		US	N3
 FREEPOINT PERU S.R.L.		PE	N1
 复瑞渤商贸（上海）有限公司	FREEPOINT TRADING (SHANGHAI) CO. LTD.	CN	N1
 FREE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FREE POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREE POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-FREEPORT AUTO PARTS & WRECKING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004475318
+FREEPORT AUTO PARTS & WRECKING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004475318	90
 FREEPORT FILM A/S		DK	N1
 Freeport Freight Systems Inc		US	N3
 Freeport Industrial Roofing, Inc		US	N3
-FREEPORT LAUNCH, LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071842442
+FREEPORT LAUNCH, LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071842442	90
 FREEPORT LEISURE (PORTUGAL), SOCIEDADE UNIPESSOAL, LDA		PT	N1
-FREEPORT LNG DEVELOPMENT LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072043351
+FREEPORT LNG DEVELOPMENT LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072043351	90
 Freeport Logistics		US	N3
 Freeport McMoRan		US	N3
 FREEPORT-MCMORAN SIERRITA, INC		US	N3
-FREEPORT MEMORIAL HOSPITAL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001810764
+FREEPORT MEMORIAL HOSPITAL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001810764	90
 FREEPORT MINERALS CORPORATION		US	N3
 Freeport Place		US	N3
 Freeport Press		US	N3
@@ -1826,7 +1696,7 @@ Freeport Resources Inc.		CA	N5
 Freeport Road Hotel Associates, LP		US	N3
 FREEPORT SAWMILL INC		US	N3
 Freeport Transport Industries, Inc		US	N3
-FREEPORT VILLAGE CG INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052553321
+FREEPORT VILLAGE CG INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052553321	90
 Freeport Welding & Fabricating, Inc		US	N3
 FREE PRO		FR	N5
 Free Rain Farms		US	N3
@@ -1925,11 +1795,11 @@ FREEZE ENGINEERING INDUSTRIES PRIVATE LTD		IN	N1
 FREEZE INDIA		IN	N1
 FreezeMan B.V.		NL	N1
 FREEZEMEMORY - LDA		PT	N1
-FREEZER SERVICES OF MICHIGAN, LLC		US	M3	OSHA: 3 final violations, penalty $3,000, inspection 348226242 (2025); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000562445|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348226242
+FREEZER SERVICES OF MICHIGAN, LLC		US	M3	OSHA: 3 final violations, penalty $3,000, inspection 348226242 (2025); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000562445|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348226242	90
 Freezer Services of Mich LLC		US	N3
 FREEZERSIG SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREEZERSIG SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FREEZERSIG SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREEZERSIG SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-FREEZETONE PRODUCTS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070329370
+FREEZETONE PRODUCTS, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070329370	90
 Freezing Cold Mountain SA		CH	N1
 Freezing Handyman Oy		FI	N1
 FREEZING SYSTEMS & SERVICE, INC		US	N3
@@ -1953,7 +1823,7 @@ Freiberger Compound Materials Gesellschaft mit beschränkter Haftung	Freiberger 
 Freiberger Lebensmittel GmbH		DE	N1
 FREIBERGER (UK) LIMITED		GB	N5
 FREIBERGER WERBE SERVICE GMBH		DE	N1
-FREIBORNE INDUSTRIES INC		US	M3	OSHA: 1 final violation, inspection 347897134 (2025); OSHA: 1 final violation, penalty $500, inspection 347889685 (2025); OSHA: 6 final violations, penalty $1,000, inspection 347734261 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347889685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347897134|https://echo.epa.gov/detailed-facility-report?fid=110000407337
+FREIBORNE INDUSTRIES INC		US	M3	OSHA: 1 final violation, inspection 347897134 (2025); OSHA: 1 final violation, penalty $500, inspection 347889685 (2025); OSHA: 6 final violations, penalty $1,000, inspection 347734261 (2025); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347889685|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347897134|https://echo.epa.gov/detailed-facility-report?fid=110000407337	90
 Freiburger Fachmarkt Sanitär Heizung GmbH		DE	N1
 FREIBURGHAUS AG		CH	N1
 Freier Hansekaufmann GmbH		DE	N1
@@ -1967,7 +1837,7 @@ FREIGHT AND COMMODITY TALENT LTD		GB	N5
 فرايت أند كوموديتي تالنت سوليوشنز - ش م ح	FREIGHT AND COMMODITY TALENT SOLUTIONS - FZCO	AE	N1
 FREIGHT ART SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREIGHT ART SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FREIGHT ART SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FREIGHT ART SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Freight Breakers		US	M3	Wage and Hour: 1 violation, case 1999972 (2025)	https://dataportal.dol.gov/
+Freight Breakers		US	M3	Wage and Hour: 1 violation, case 1999972 (2025)	https://dataportal.dol.gov/	85
 FREIGHTBRIDGE LOGISTICS PRIVATE LIMITED		IN	N1
 FREIGHTCAR AMERICA, INC.		US	N3
 FREIGHTCO 3PL PRIVATE LIMITED		IN	N1
@@ -1995,7 +1865,7 @@ Freight Line Europe B.V.		NL	N1
 FREIGHTLINER CUSTOM CHASSIS CORPORATION		US	N3
 FREIGHTLINER LIMITED		GB	N5
 Freightliner Manitoba Ltd		CA	N5
-FREIGHTLINER OF ARIZONA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004985936
+FREIGHTLINER OF ARIZONA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004985936	90
 Freightliner of Grand Rapids		US	N3
 Freightliner of Hartford, Inc		US	N3
 Freightliner of Maine Inc		US	N3
@@ -2106,7 +1976,7 @@ Fremantle Wool Trading Company Pty Ltd		AU	N5
 FreMar Consulting AB		SE	N1
 FreMarEkorren AB		SE	N1
 Fremar Industries		US	N3
-FreMarq Innovations		US	M3	OSHA: 3 final violations, penalty $4,517, inspection 347152753 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347152753
+FreMarq Innovations		US	M3	OSHA: 3 final violations, penalty $4,517, inspection 347152753 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347152753	85
 Fremary OÜ		EE	N1
 Fremato Equipment		BE	N1
 FREMATO GROUP		BE	N1
@@ -2128,12 +1998,12 @@ FREMMAN 2 SANTANDER PRIVATE BANKING, SCR, S.A.		ES	N1
 FREMMERS AS		NO	N1
 FREMO AS		NO	N1
 Fremoluc		BE	N1
-FREMONT 508 SEATTLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071732225
+FREMONT 508 SEATTLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071732225	90
 Fremont Beef Company		US	N3
 Fremont Care Center, Inc		US	N3
 FREMONT CONTRACT CARRIERS		US	N3
 Fremont Electric, Inc		US	N3
-Fremont Farms of Iowa LLP		US	M3	OSHA: 2 final violations, penalty $37,969, inspection 348179284 (2025); OSHA: 3 final violations, penalty $11,128, inspection 347174237 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179284|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174237
+Fremont Farms of Iowa LLP		US	M3	OSHA: 2 final violations, penalty $37,969, inspection 348179284 (2025); OSHA: 3 final violations, penalty $11,128, inspection 347174237 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348179284|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347174237	90
 Fremont Healthcare Center		US	N3
 Fremontia Horticultural Inc		US	N3
 FREMONT INDUSTRIES INC		US	N3
@@ -2146,7 +2016,7 @@ Fremont Paving Company Inc		US	N3
 Fremont SNF Opco LLC		US	N3
 Fremont Street Experience, LLC		US	N3
 FREM OSTEOPATIA S..L		ES	N1
-FREMOUW ENVIRONMENTAL SERVICES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064103973
+FREMOUW ENVIRONMENTAL SERVICES, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064103973	90
 FREM QUIMICA, S.L.		ES	N1
 FREMR AS		NO	N1
 FREM REAL AS		NO	N1
@@ -2158,10 +2028,10 @@ FREMTIND FORSIKRING AS		NO	N1
 Fremvind OÜ	Fremvind OU	EE	N1
 FRENCH BEE		FR	N5
 FRENCH BOOZE PROJECT		FR	N5
-FRENCH BROAD ELECTRIC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052896087
+FRENCH BROAD ELECTRIC CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052896087	90
 French Broad Electric Membership Corporation		US	N3
 Frenchburg Market, LLC		US	N3
-FRENCHBURG WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012913696
+FRENCHBURG WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012913696	90
 French Cleaners Inc		US	N3
 FRENCH COLOR & CHEMICAL CO., INC		US	N3
 FRENCH COLOR & FRAGRANCE CO., INC		US	N3
@@ -2172,24 +2042,24 @@ FrenchCreek Production		US	N3
 FRENCHCROFT INVESTMENTS LIMITED		GB	N5
 FRENCH DUNCAN LLP		GB	N5
 French Ellison Truck Center		US	N3
-FRENCHES GROVE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049262739
+FRENCHES GROVE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049262739	90
 FRENCH FARMS (HAXBY) LIMITED		GB	N5
 FRENCH FAVORITES PTY LTD		AU	N5
 FRENCH GOURMET FOOD		FR	N5
-French Gourmet, Inc		US	M3	OSHA: 2 final violations, penalty $4,345, inspection 348455270 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348455270
+French Gourmet, Inc		US	M3	OSHA: 2 final violations, penalty $4,345, inspection 348455270 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348455270	90
 FRENCH HOOS LIMITED		GB	N5
 FRENCH IMPORTS LIMITED		GB	N5
 FRENCH INVESTMENT PORTFOLIO ASSET MANAGEMENT PAR AVREVIATION FIPAM		FR	N5
 FRENCHI SL		ES	N1
-FRENCH LANDING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012300090
+FRENCH LANDING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012300090	90
 Frenchman's Creek Beach & Country Club		US	N3
 Frenchman Valley Produce, Inc		US	N3
 French Oil Mill Machinery Company		US	N3
-French Paper LLC		US	M3	OSHA: 7 final violations, penalty $3,750, inspection 348150087 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000733056|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348150087
+French Paper LLC		US	M3	OSHA: 7 final violations, penalty $3,750, inspection 348150087 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000733056|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348150087	85
 FRENCH PRODUCE TRADING		FR	N5
 French River 1 AB		SE	N1
-FRENCHS/M AND M AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070717519
-Frenchy's Sausage Co., Inc		US	M3	OSHA: 3 final violations, penalty $5,624, inspection 346897986 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346897986
+FRENCHS/M AND M AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070717519	90
+Frenchy's Sausage Co., Inc		US	M3	OSHA: 3 final violations, penalty $5,624, inspection 346897986 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346897986	90
 Frencken American Inc		US	N3
 FRENDAR AS		NO	N1
 FRENDE LIVSFORSIKRING AS		NO	N1
@@ -2221,7 +2091,7 @@ Frenxi OÜ		EE	N1
 FRENZ SRL		IT	N1
 FREO GROUP PTY LTD		AU	N5
 FREON 12 - TÉCNICA DE FRIO E AR CONDICIONADO, LDA		PT	N1
-FREON FREE INC		US	M3	OSHA: 3 final violations, penalty $4,950, inspection 346160286 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071378704|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346160286
+FREON FREE INC		US	M3	OSHA: 3 final violations, penalty $4,950, inspection 346160286 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071378704|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346160286	90
 FREOR Deutschland GmbH		DE	N1
 Frepal B.V.		NL	N1
 Frepeks OÜ		EE	N1
@@ -2239,7 +2109,7 @@ FREQUO BUSINESS COMPANY BG LTD		BG	N1
 FREREJEAN FRERES		FR	N5
 FREREJEAN PRODUCTION		FR	N5
 Freres Engineered Wood		US	N3
-FRERES LUMBER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012367394
+FRERES LUMBER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012367394	90
 FRERES WAN CHENG		FR	N5
 FREREUX TRANSPORTS		FR	N5
 Fresacher & Partner GmbH		AT	N1
@@ -2277,7 +2147,7 @@ FRESCOS DA QUINTA SUPERMERCADO, UNIPESSOAL LDA		PT	N1
 FRESCOS DA VILA, LDA		PT	N1
 FRESCOS GAFANHA SUPERMERCADOS, LDA		PT	N1
 FRESCOS Y CONGELADOS SA		ES	N1
-FRES CO SYS USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000335888
+FRES CO SYS USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000335888	90
 FRESDA PTY. LIMITED		AU	N5
 FRESDENTAL INNOVACION Y MANUFACTURAS SL		ES	N1
 FRESENIUS DIGITAL TECHNOLOGY POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRESENIUS DIGITAL TECHNOLOGY POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2311,7 +2181,7 @@ FRESENİUS KABİ İLAÇ SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 フレゼニウスカービジャパン株式会社	Fresenius Kabi Japan K.K.	JP	N1
 프레지니우스 카비 코리아	Fresenius Kabi Korea Ltd.	KR	N1
 FRESENIUS KABI LIMITED		GB	N5
-Fresenius Kabi, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070801554
+Fresenius Kabi, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070801554	90
 Fresenius Kabi Malaysia Sdn. Bhd.		MY	N1
 Fresenius Kabi Mexico, S.A. de C.V.		MX	N1
 فرينسينيس كابي ميديل ايست م م ح	FRESENIUS KABI MIDDLE EAST FZE	AE	N1
@@ -2333,7 +2203,7 @@ Fresenius Kabi s.r.o.		CZ	N1
 Fresenius Kabi SwissBioSim GmbH		CH	N1
 台灣費森尤斯卡比股份有限公司	Fresenius Kabi Taiwan Ltd.	TW	N1
 บริษัท เฟรเซนีอุส คาบี (ไทยแลนด์) จำกัด	Fresenius Kabi (Thailand) Limited	TH	N1
-Fresenius Kabi USA, LLC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 347981979 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042034161|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347981979
+Fresenius Kabi USA, LLC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 347981979 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042034161|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347981979	90
 CÔNG TY CỔ PHẦN FRESENIUS KABI VIỆT NAM	Fresenius Kabi Vietnam Joint Stock Company	VN	N1
 フレゼニウス川澄株式会社	Fresenius-Kawasumi Co., Ltd.	JP	N1
 Fresenius Kidney Care		US	N3
@@ -2393,14 +2263,14 @@ Fresh Advancements Limited		CA	N5
 ΑΙΚΑΤΕΡΙΝΗ ΤΣΑΠΑΛΗΡΑ-ΒΑΣΙΛΕΙΟΣ ΤΣΑΠΑΛΗΡΑΣ ΟΕ	FRESH ADVERTISING	GR	N1
 FRESH AGRO LLP		IN	N1
 Fresh Air Educators, Inc.		CA	N5
-Fresh Air Environmental Services, Inc		US	M3	OSHA: 2 final violations, penalty $275, inspection 346424278 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346424278
+Fresh Air Environmental Services, Inc		US	M3	OSHA: 2 final violations, penalty $275, inspection 346424278 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346424278	90
 Fresh Air Manufacturing Co (dba FAMCO)		US	N3
 FreshAir Respiratory Care Inc		CA	N5
 Fresh Air Ventilation i Uppsala Aktiebolag		SE	N1
 FRESHALICIOUS SUPER BAZAAR PRIVATE LIMITED		IN	N1
 Fresha LLC		US	N3
 Fresh Alliances B.V.		NL	N1
-Fresh Aloha Direct, Inc		US	M3	OSHA: 2 final violations, penalty $3,046, inspection 345708713 (2022); OSHA: 3 final violations, penalty $9,850, inspection 348604950 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348604950|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345708713
+Fresh Aloha Direct, Inc		US	M3	OSHA: 2 final violations, penalty $3,046, inspection 345708713 (2022); OSHA: 3 final violations, penalty $9,850, inspection 348604950 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348604950|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345708713	90
 Fresh And Fair Exports LLP		IN	N1
 FRESH AND GOOD		FR	N5
 FRESHARA AGRO EXPORTS LIMITED		IN	N1
@@ -2434,7 +2304,7 @@ FreshDent Oy		FI	N1
 FRESHDESTINY - LDA		PT	N1
 FRESH DIRECT LIMITED		GB	N5
 FRESH DIRECT LIMITED		NZ	N1
-FRESHDIRECT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070251569
+FRESHDIRECT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070251569	90
 Fresh Direct Produce Ltd		CA	N5
 FreshEdge		US	N3
 Fresh Encounter		US	N3
@@ -2445,8 +2315,8 @@ FRESHER PRODUCE PTE LIMITED		FJ	N1
 Freshes LTD.		CA	N5
 FRESH EUROPEAN CARGO SOCIEDAD LIMITADA		ES	N1
 FRESH EXPORT		FR	N5
-Fresh Express		US	M3	OSHA: 1 final violation, penalty $15,625, inspection 346552854 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346552854
-Fresh Express Inc		US	M3	OSHA: 4 final violations, penalty $3,450, inspection 346889058 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346889058
+Fresh Express		US	M3	OSHA: 1 final violation, penalty $15,625, inspection 346552854 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346552854	85
+Fresh Express Inc		US	M3	OSHA: 4 final violations, penalty $3,450, inspection 346889058 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346889058	90
 Fresh Express Inc		US	N3
 FRESH EXPRESS LOGISTICS PRIVATE LIMITED		IN	N1
 Fresh Express Produce Pty Ltd		AU	N5
@@ -2494,7 +2364,7 @@ FRESHGREEN AGRO EXPORTS PRIVATE LIMITED		IN	N1
 FRESH GREEN FARMS CORP.		CA	N5
 Fresh Guys Warehousing Corp		US	N3
 FRESH HARVEST, CA		US	N3
-Fresh Harvest, Inc		US	M3	Wage and Hour: back wages $100,000; penalty $38,660; 427 violations, case 1960093 (2022); Wage and Hour: penalty $4,090; 3 violations, case 1974331 (2023)	https://dataportal.dol.gov/
+Fresh Harvest, Inc		US	M3	Wage and Hour: back wages $100,000; penalty $38,660; 427 violations, case 1960093 (2022); Wage and Hour: penalty $4,090; 3 violations, case 1974331 (2023)	https://dataportal.dol.gov/	90
 ΦΡΕΣΚΟ ΕΛΛΗΝΙΚΟ ΚΟΤΟΠΟΥΛΟ ΕΜΠΟΡΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	FRESH HELLENIC CHICKEN SA	GR	N1
 Fresh Hemp Foods Ltd		CA	N5
 Fresh Home & Garden Inc		CA	N5
@@ -2504,7 +2374,7 @@ FreshHug ES, SIA		LV	N1
 Fresh id Products Berlin GmbH		DE	N1
 Fresh iD Products GmbH		DE	N1
 FRESH INC		CA	N5
-FRESH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005872092
+FRESH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005872092	90
 Fresh Industries Inc.		CA	N5
 Fresh Innovations		US	N3
 FRESH INSET SPÓŁKA AKCYJNA	FRESH INSET SPOLKA AKCYJNA	PL	N1
@@ -2515,20 +2385,20 @@ Freshko Produce Services		US	N3
 FRESHLABELS s.r.o.		CZ	N1
 FRESH LEAF FOODS LTD.		CA	N5
 FRESHLEAF MEDIA LIMITED		GB	N5
-FRESHLIGHT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071705917
+FRESHLIGHT, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071705917	90
 FRESHLINC LIMITED		GB	N5
 Freshline Foods Limited		CA	N5
 FRESH LINK AGRO COLD STORAGE PRIVATE LIMITED		IN	N1
 Fresh Link Logistics		US	N3
 ФРЕШ ЛОДЖИК	FRESH LOGIC	BG	N1
 Fresh Logistics		US	N3
-FRESH LOOK REMODEL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070916239
+FRESH LOOK REMODEL, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070916239	90
 FRESH MAKERS FOOD & BEVERAGES PRIVATE LIMITED		IN	N1
 Fresh Makers Ltd.		CA	N5
 FRESHMAN ApS		DK	N1
 FRESHMAN FOODS PRIVATE LIMITED		IN	N1
 FRESH MARKETING AUSTRALIA PTY LTD		AU	N5
-Fresh Mark, Inc		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 348191651 (2025); OSHA: 1 final violation, penalty $9,219, inspection 347370587 (2024); OSHA: 2 final violations, penalty $15,625, inspection 346366065 (2023); OSHA: 2 final violations, penalty $30,358, inspection 346491756 (2023); OSHA: 2 final violations, penalty $9,822, inspection 346527617 (2023); OSHA: 3 final violations, penalty $10,625, inspection 346250012 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348191651|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347370587|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346491756
+Fresh Mark, Inc		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 348191651 (2025); OSHA: 1 final violation, penalty $9,219, inspection 347370587 (2024); OSHA: 2 final violations, penalty $15,625, inspection 346366065 (2023); OSHA: 2 final violations, penalty $30,358, inspection 346491756 (2023); OSHA: 2 final violations, penalty $9,822, inspection 346527617 (2023); OSHA: 3 final violations, penalty $10,625, inspection 346250012 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348191651|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347370587|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346491756	85
 FRESHMAX GROUP PTY LIMITED		AU	N5
 FRESHMAX NATIONAL PTY LTD		AU	N5
 FRESH MEADOW CHILLER SERVICES, LLC		US	N3
@@ -2557,7 +2427,7 @@ FRESH PARTNER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRESH PARTNER SPOLKA 
 FRESH PARTNER SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRESH PARTNER SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FreshPath		CA	N5
 Fresh Perspectives B.V.		NL	N1
-Freshpet		US	M3	OSHA: 1 final violation, inspection 348217662 (2025); OSHA: 1 final violation, penalty $6,697, inspection 347070021 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348217662|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347070021
+Freshpet		US	M3	OSHA: 1 final violation, inspection 348217662 (2025); OSHA: 1 final violation, penalty $6,697, inspection 347070021 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348217662|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347070021	90
 Fresh Picks Cafe		US	N3
 FRESHPLANT Ι.Κ.Ε.	FRESHPLANT P.C.	GR	N1
 FRESHPLANT Ι.Κ.Ε.	FRESHPLANT P.C.	GR	N1
@@ -2567,7 +2437,7 @@ FreshPoint Dallas		US	N3
 Freshpoint Hawaii dba Armstrong Produce		US	N3
 FreshPoint Nashville		US	N3
 Freshpoint Puerto Rico		US	N3
-FreshPoint Southern California		US	M3	OSHA: 4 final violations, penalty $1,775, inspection 346137698 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346137698
+FreshPoint Southern California		US	M3	OSHA: 4 final violations, penalty $1,775, inspection 346137698 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346137698	85
 FreshPoint Vancouver, Ltd		CA	N5
 Fresh Prep Foods Inc		CA	N5
 FRESHPRO AGRI INFRA PRIVATE LIMITED		IN	N1
@@ -2579,11 +2449,11 @@ FRESH PRODUCE GROUP WESTERN AUSTRALIA PTY LIMITED		AU	N5
 FRESH PRODUCE PARTNERS LIMITED		GB	N5
 FRESH PRODUCE PTY LIMITED		AU	N5
 FRESH PRODUCE VALUE CREATION SERVICES PRIVATE LIMITED		IN	N1
-Fresh Products, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070345102
+Fresh Products, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070345102	90
 FRESHPRO IMPORTS LIMITED		GB	N5
 FRESH PROPERTY GROUP LTD		GB	N5
 Fresh Realm		US	N3
-FRESHREALM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070619956
+FRESHREALM, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070619956	90
 FRESH REAL s.r.o.		CZ	N1
 FRESH RETIRING PTY LTD		AU	N5
 Fresh River Lakes Corp.		PH	N1
@@ -2592,7 +2462,7 @@ Fresh Roasted Coffee LLC		US	N3
 FRESHROYAL, SOCIEDAD LIMITADA		ES	N1
 Fresh & Saucy Foods		BE	N1
 FRESH & SAVE FOOD WAREHOUSE PTY LTD		AU	N5
-Fresh Select LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070781031
+Fresh Select LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070781031	90
 Fresh Solution Farms		US	N3
 Fresh Solutions GmbH		DE	N1
 FRESH SOLUTIONS GROUP NEW ZEALAND LIMITED		NZ	N1
@@ -2621,16 +2491,16 @@ FRESH TRADING LIMITED		GB	N5
 FRESH TRAIN HEALTHCARE MARKETING LIMITED		IE	N1
 FRESH TRANSPORT ALMERIA SOCIEDAD LIMITADA		ES	N1
 FRESHTREE FOODS & BEVERAGES PRIVATE LIMITED		IN	N1
-FRESH VALLEY FOODS CORPORATION		US	M3	OSHA: 3 final violations, penalty $15,000, inspection 347689275 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689275
+FRESH VALLEY FOODS CORPORATION		US	M3	OSHA: 3 final violations, penalty $15,000, inspection 347689275 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689275	90
 Fresh Venture Foods, LLC		US	N3
 FRESH VENTURES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRESH VENTURES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FRESH VENTURES SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FRESH VENTURES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 فريش فاييب لتجارة المواد الغذائية ذ.م.م	FRESHVIBE FOODSTUFF TRADING L.L.C	AE	N1
-Fresh Wata, LLC		US	M3	OSHA: 2 final violations, penalty $18,751, inspection 346972268 (2023); OSHA: 7 final violations, penalty $3,073, inspection 346925969 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346972268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925969
+Fresh Wata, LLC		US	M3	OSHA: 2 final violations, penalty $18,751, inspection 346972268 (2023); OSHA: 7 final violations, penalty $3,073, inspection 346925969 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346972268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925969	90
 Fresh Watches s.r.o.		CZ	N1
 FRESHWATER ENTERPRISES PTY LTD		AU	N5
 Freshwater Family Farms LLC		US	N3
-FRESHWATER FARMS PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064224753
+FRESHWATER FARMS PRODUCTS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064224753	90
 FRESHWATER FINANCE PUBLIC LIMITED COMPANY		IE	N1
 Freshwater Fish Marketing Corporation		CA	N5
 FRESHWATER FUNDS MANAGEMENT PTY LIMITED		AU	N5
@@ -2639,7 +2509,7 @@ FRESH WATER NORWAY AS		NO	N1
 FRESHWATER STONE AND BRICK WORK INC		US	N3
 Freshwater Stone & Brickwork, Inc		US	N3
 FRESH WAVE HOSPITALITY LLP		IN	N1
-Freshway Farms LLC		US	M3	Wage and Hour: penalty $1,139; 1 violation, case 1970988 (2022)	https://dataportal.dol.gov/
+Freshway Farms LLC		US	M3	Wage and Hour: penalty $1,139; 1 violation, case 1970988 (2022)	https://dataportal.dol.gov/	90
 Freshway Foods LLC		US	N3
 Freshway Unlimited Company		IE	N1
 FRESH & WILD LIMITED		GB	N5
@@ -2662,7 +2532,7 @@ FRESNILLO SOLAR PV SA DE CV		MX	N1
 FRESNO		BE	N1
 FRESNO 94 S.L.		ES	N1
 Fresno Chaffee Zoo, Inc		US	N3
-Fresno Concrete Construction Inc		US	M3	OSHA: 2 final violations, penalty $21,260, inspection 346148992 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346148992
+Fresno Concrete Construction Inc		US	M3	OSHA: 2 final violations, penalty $21,260, inspection 346148992 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346148992	90
 FRESNO HEAVY INDUSTRIES PTY. LTD.		AU	N5
 Fresno Logistics, LLC		US	N3
 FRESNOMAQ INDUSTRIA DE MAQUINAS S/A		BR	N1
@@ -2730,7 +2600,7 @@ Freudenberg Medical		US	N3
 Freudenberg Medical Hemoteq GmbH		DE	N1
 Freudenberg Medical Ireland LIMITED		IE	N1
 Freudenberg Medical, LLC		CA	N5
-Freudenberg-NOK General Partnership		US	M3	OSHA: 1 final violation, inspection 348642752 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000396642|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348642752
+Freudenberg-NOK General Partnership		US	M3	OSHA: 1 final violation, inspection 348642752 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000396642|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348642752	90
 Freudenberg-NOK Inc		CA	N5
 Freudenberg-NOK Sealing Technologies		CA	N5
 Freudenberg-NOK Sealing Technologies de Mexico S.A. de C.V.		MX	N1
@@ -2750,7 +2620,7 @@ Freudenberg Sealing Technologies Korlátolt Felelősségű Társaság	Freudenber
 FREUDENBERG SEALING TECHNOLOGIES LIMITED		GB	N5
 Freudenberg Sealing Technologies Pty Ltd		AU	N5
 Freudenberg Sealing Technologies s.r.o.		CZ	N1
-FREUDENBERG TEXBOND LP		US	M3	OSHA: 1 final violation, inspection 347367831 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015656226|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347367831
+FREUDENBERG TEXBOND LP		US	M3	OSHA: 1 final violation, inspection 347367831 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015656226|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347367831	90
 台灣科德寶寶翎不織布股份有限公司	Freudenberg & Vilene Nonwovens (Taiwan) Co., Ltd.	TW	N1
 Freudenreich GmbH		DE	N1
 Freudenthal Home-Based Healthcare		US	N3
@@ -2797,12 +2667,12 @@ Frey & Campbell, Inc		US	N3
 FREYCAN MAJOR PROJECTS LTD		CA	N5
 FreyCap PJ AB		SE	N1
 Freycinet B.V.		NL	N1
-Frey Construction and Home Improvement, LLC		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 347689762 (2024); OSHA: 2 final violations, penalty $12,421, inspection 347306284 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689762|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347306284
+Frey Construction and Home Improvement, LLC		US	M3	OSHA: 1 final violation, penalty $10,000, inspection 347689762 (2024); OSHA: 2 final violations, penalty $12,421, inspection 347306284 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347689762|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347306284	90
 FREYDIS EXPLOITATION		FR	N5
 Freye Of Sweden AB		SE	N1
 FREYER INTERNATIONAL LOGISTICS PRIVATE LIMITED		IN	N1
 Freyfaxi ehf.		IS	N1
-FREY GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020693908
+FREY GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020693908	90
 Frey Holding Corporation		US	N3
 Frey, Inc		US	N3
 FREY INNOVATION AS		NO	N1
@@ -2819,7 +2689,7 @@ FREYLER Industriebau GmbH		DE	N1
 FREYLER Stahlbau GmbH		DE	N1
 Freyling Elektroindustriemontagengesellschaft mit beschränkter Haftung	Freyling Elektroindustriemontagengesellschaft mit beschrankter Haftung	DE	N1
 Frey Lumber Company Inc		US	N3
-Frey Lutz LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346126121 (2022); OSHA: 2 final violations, penalty $10,000, inspection 348522392 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522392|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346126121
+Frey Lutz LLC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 346126121 (2022); OSHA: 2 final violations, penalty $10,000, inspection 348522392 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348522392|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346126121	85
 Frey Metalltech GmbH		AT	N1
 F r e y Mode + Textil Gesellschaft mit beschränkter Haftung		DE	N1
 Frey-Moss Structures Inc		US	N3
@@ -2830,7 +2700,7 @@ FREYR BATTERY GIGA ARCTIC AS		NO	N1
 Freyr ehf.		IS	N1
 FREYROM SA		RO	N1
 FREYR OPPORTUNITIES AS		NO	N1
-Frey's Commissary		US	M3	OSHA: 5 final violations, penalty $12,688, inspection 346448442 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346448442
+Frey's Commissary		US	M3	OSHA: 5 final violations, penalty $12,688, inspection 346448442 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346448442	85
 Freysinger GMC, Buick Inc		US	N3
 FREYSSINET AERO GROUP		FR	N5
 FREYSSINET AUSTRALIA PTY LTD		AU	N5
@@ -2850,7 +2720,7 @@ CÔNG TY TNHH FREYSSINET VIỆT NAM	FREYSSINET VIETNAM COMPANY LIMITED	VN	N1
 F R E Y - Werbung & Mehr GmbH		DE	N1
 FREZHA GROUP OF INDUSTRIES		IN	N1
 Frez-N-Stor Greenville		US	N3
-Frez-N-Stor, Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000523210
+Frez-N-Stor, Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000523210	90
 FREZYDERM AΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΙΑ, ΚΑΛΛΥΝΤΙΚΑ - ΦΑΡΜΑΚΑ - ΕΙΔΗ ΔΙΑΤΡΟΦΗΣ	FREZYDERM A.B.E.E	GR	N1
 FREZYDERM AΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΙΑ, ΚΑΛΛΥΝΤΙΚΑ - ΦΑΡΜΑΚΑ - ΕΙΔΗ ΔΙΑΤΡΟΦΗΣ	FREZYDERM A.B.E.E	GR	N1
 FREZZA ARREDAMENTI S.R.L.		IT	N1
@@ -2866,7 +2736,7 @@ FRGM LLC		US	N3
 F&R GRAIN ASOCIATION GROUP SA DE CV		MX	N1
 Fr. Graß Gesellschaft mit beschränkter Haftung		DE	N1
 FR GROUP International SE Zártkörűen Működő Európai Részvénytársaság	FR GROUP International SE Zartkoruen Mukodo Europai Reszvenytarsasag	HU	N1
-FRG WASTE RESOURCES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041651003
+FRG WASTE RESOURCES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041651003	90
 FRH		BE	N1
 FRH AS		NO	N1
 F. R. Hauk Stahl- und Leichtmetallbau GmbH		DE	N1
@@ -2910,10 +2780,10 @@ Fricke Landtechnik GmbH		DE	N1
 Frick Elektrotechnik GmbH		DE	N1
 Fricke-Parks Press		US	N3
 FRICK GmbH bad & heizung		DE	N1
-Frick Services, Inc		US	M3	OSHA: 7 final violations, penalty $4,200, inspection 348898263 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348898263
+Frick Services, Inc		US	M3	OSHA: 7 final violations, penalty $4,200, inspection 348898263 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348898263	90
 Frick & Son AB		SE	N1
 Fricks Pallet Co		US	N3
-Fricks Quality Meats		US	M3	OSHA: 1 final violation, penalty $41,375, inspection 348701897 (2026); OSHA: 4 final violations, penalty $21,873, inspection 348411539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348701897|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348411539
+Fricks Quality Meats		US	M3	OSHA: 1 final violation, penalty $41,375, inspection 348701897 (2026); OSHA: 4 final violations, penalty $21,873, inspection 348411539 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348701897|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348411539	85
 FRICODAN SA		ES	N1
 FRICOM RECYCLING		FR	N5
 FRICOM SA		RO	N1
@@ -2921,7 +2791,7 @@ FRICOSIM SL		ES	N1
 FRICOT MALERBA DUBOST		FR	N5
 Fricoz		BE	N1
 فريكس هيريتيج فاند ش.م.ح	Frics Heritage Fund FZCO	AE	N1
-Friction Coating, Inc		US	M3	OSHA: 5 final violations, penalty $250, inspection 348595083 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348595083
+Friction Coating, Inc		US	M3	OSHA: 5 final violations, penalty $250, inspection 348595083 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348595083	85
 FRICTION FILMS		BE	N1
 FRICTION METAL FIBRES ( INDIA ) PRIVATE LIMITED		IN	N1
 Friction OÜ		EE	N1
@@ -2976,7 +2846,7 @@ Friedelio GmbH		DE	N1
 Friedemann Enterprises Inc		US	N3
 Friedenreich & Culen Versicherungsmakler GmbH		AT	N1
 Friedenreich Versicherungsmakler Gesellschaft m.b.H.		AT	N1
-FRIEDENS FIRE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051619085
+FRIEDENS FIRE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051619085	90
 Friedenstab Kunststofftechnik GmbH		DE	N1
 FRIEDEN TRADING PRIVATE LIMITED		IN	N1
 Frieders Tassul & Partner Rechtsanwälte	Frieders Tassul & Partner Rechtsanwalte	AT	N1
@@ -2992,12 +2862,12 @@ FRIEDHÖFE WIEN GmbH	FRIEDHOFE WIEN GmbH	AT	N1
 Friedhofswald Gehilfersberg GmbH		DE	N1
 Friedkin Aviation, Inc		US	N3
 Fried Kunststofftechnik GmbH		DE	N1
-FRIEDLAM PARTNERS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071316506
+FRIEDLAM PARTNERS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071316506	90
 FRIEDLANDER		FR	N5
 Friedland Industries, Inc		US	N3
 Friedl-Rotschopf Buchhaltungsgesellschaft mbH		AT	N1
 Friedl Transporte GmbH		AT	N1
-Friedman Industries, Inc		US	M3	OSHA: 1 final violation, penalty $1,950, inspection 348861154 (2026); OSHA: 2 final violations, penalty $8,740, inspection 348154105 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861154|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348154105|https://echo.epa.gov/detailed-facility-report?fid=110043274729
+Friedman Industries, Inc		US	M3	OSHA: 1 final violation, penalty $1,950, inspection 348861154 (2026); OSHA: 2 final violations, penalty $8,740, inspection 348154105 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861154|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348154105|https://echo.epa.gov/detailed-facility-report?fid=110043274729	90
 FRIEDMANN Feinlack GmbH		DE	N1
 FRIEDMANS HOME IMPROVEMENT PT		US	N3
 friedola Gebr. Holzapfel GmbH		DE	N1
@@ -3005,7 +2875,7 @@ Friedrich A. Reifenhäuser GmbH		DE	N1
 Friedrich Blaha Gesellschaft m.b.H.		AT	N1
 Friedrich Depping Gesellschaft mit beschränkter Haftung Kranarbeiten - Spezialtransporte		DE	N1
 Friedrich Deutsch Metallwerk Gesellschaft m.b.H.		AT	N1
-Friedrich & Dimmock Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070005209
+Friedrich & Dimmock Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070005209	90
 Friedrich Ebner GmbH.		AT	N1
 Friedrich Freund Gesellschaft mit beschränkter Haftung Kartonagenfabrik		DE	N1
 Friedrich GmbH		DE	N1
@@ -3070,7 +2940,6 @@ Friendlaser, Solda a Laser Lda.		PT	N1
 FRIENDLY ACRES FARM LLC		US	N3
 FRIENDLY AUTOMOTIVES (INDIA) PRIVATE LIMITED		IN	N1
 Friendly Binary LDA		PT	N1
-Friendly Chevrolet		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 348156597 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348156597
 Friendly Company OÜ	Friendly Company OU	EE	N1
 Friendly Energy s.r.o.		CZ	N1
 Friendly Faces Home Health and Senior Care		US	N3
@@ -3095,7 +2964,7 @@ Friends Aware, Inc		US	N3
 Friends Aware, Inc		US	N3
 FRIENDS BOX FACTORY PRIVATE LIMITED		IN	N1
 FRIENDS CONSOLIDATIONS PRIVATE LIMITED		IN	N1
-FRIENDS CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071177208
+FRIENDS CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071177208	90
 FRIENDS DETECTIVE SECURITY SERVICES		IN	N1
 FRIENDS ELECTRICALS		IN	N1
 FRIENDS ENGINEERING INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -3108,9 +2977,9 @@ Friendship Adult Day Care Center		US	N3
 Friendship Ark, Inc		US	N3
 Friendship Community		US	N3
 FRIENDSHIP COMMUNITY CARE		US	N3
-FRIENDSHIP DAIRIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019220573
+FRIENDSHIP DAIRIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019220573	90
 Friendship Dental Laboratories, LLC		US	N3
-FRIENDSHIP FARMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071822627
+FRIENDSHIP FARMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071822627	90
 杰友（赣州）电器配件有限公司	FRIENDSHIP(GANZHOU)ELECTRONICS CO.,LTD.	CN	N1
 Friendship Health and Rehab		US	N3
 Friendship Home of Lincoln		US	N3
@@ -3121,7 +2990,7 @@ Friendship.is GmbH		AT	N1
 Friendship Manor		US	N3
 Friendship Manor Group		US	N3
 Friendship Retirement Community		US	N3
-FRIENDSHIP VALLEY DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041698785
+FRIENDSHIP VALLEY DAIRY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041698785	90
 Friendship Village		US	N3
 Friendship Village Columbus		US	N3
 Friendship Village Retirement Community		US	N3
@@ -3130,14 +2999,14 @@ Friends House Retirement Community, Inc		US	N3
 FRIENDS IMPORTS INC.		CA	N5
 FRIENDS JEWELLERS LTD		GB	N5
 FRIENDS MARINE INDUSTRIES		IN	N1
-Friends Masonry Construction LLC		US	M3	Wage and Hour: back wages $129,371; 70 violations, case 1983287 (2023)	https://dataportal.dol.gov/
+Friends Masonry Construction LLC		US	M3	Wage and Hour: back wages $129,371; 70 violations, case 1983287 (2023)	https://dataportal.dol.gov/	90
 Friends Millwright Construction Inc		US	N3
 FRIENDS MINERALS AND CONSTRUCTIONS		IN	N1
 Friends Of Alberich Korlatolt Felelossegu Tarsasag		HU	N1
 FRIENDS OF BENENDEN HOSPITAL		GB	N5
 Friends of Dinosaur Ridge		US	N3
-FRIENDS OF FAIRFAX STATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050627443
-FRIENDS OF GLEN GRAY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049336731
+FRIENDS OF FAIRFAX STATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050627443	90
+FRIENDS OF GLEN GRAY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049336731	90
 Friends of Kansas Christian Home Inc		US	N3
 FRIENDS OF THE ELDERLY		GB	N5
 Friends of the Pittsburgh Urban Forest		US	N3
@@ -3159,7 +3028,7 @@ FRIENDS TRADING CORPORATION		IN	N1
 FRIENDS TRANS LOGISTICS		IN	N1
 FRIENDS TWISTERS PRIVATE LIMITED		IN	N1
 FRIENDS VENTURES		IN	N1
-FRIENDSVILLE DG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046847711
+FRIENDSVILLE DG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046847711	90
 Friends with Frank Group Pty Ltd		AU	N5
 Frienisberg - üses Dorf Genossenschaft		CH	N1
 Frient Construction		US	N3
@@ -3169,9 +3038,9 @@ Frierss Gesellschaft m.b.H.		AT	N1
 Friesen Elektra PV Sande I GmbH & Co. KG		DE	N1
 FRIESEN LIVESTOCK LTD.		CA	N5
 Friesens Corporation		CA	N5
-Friesen's Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008724559
+Friesen's Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008724559	90
 Friesenwarf GmbH & Co. KG		DE	N1
-FRIES FARMS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070152724
+FRIES FARMS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070152724	90
 FRIES GAVER OG BRUGSTING ApS		DK	N1
 FRIES Holz- und Bodensysteme GmbH		DE	N1
 Friesian Farms		US	N3
@@ -3339,7 +3208,7 @@ FRIMINUTT AS		NO	N1
 Frimo		BE	N1
 Frimodig Elektronik AB		SE	N1
 Frimo Hungary Ipari, Technikai, Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
-FRIMO, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024556470
+FRIMO, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024556470	90
 FRIMOLTRANS LOGISTICA, S.L.		ES	N1
 FRIMONT DISTRIBUTION		FR	N5
 FRIMO S.A.M		MC	N1
@@ -3412,7 +3281,7 @@ Frischmuth és Társa Kereskedelmi és Szolgáltató Korlátolt Felelősségű T
 Frisch Steuerberatungsgesellschaft mbH		DE	N1
 Frisch und Fruchtig Logistik GmbH		DE	N1
 FRISCO AUTOTRASPORTI S.R.L.		IT	N1
-FRISCO BAKING COMPANY INC		US	M3	OSHA: 4 final violations, penalty $890, inspection 347869612 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070204937|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347869612
+FRISCO BAKING COMPANY INC		US	M3	OSHA: 4 final violations, penalty $890, inspection 347869612 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070204937|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347869612	85
 FRISCO CONSTRUCTION CO INC		US	N3
 FRISCO INTERNATIONAL CLOTHING SA		ES	N1
 Frisco Ireland Ltd		IE	N1
@@ -3459,7 +3328,7 @@ Frisurenatelier Ciccarelli GmbH		DE	N1
 Frisuren Traum GmbH		DE	N1
 FRISØR DORTHE KJÆRGAARD ApS	FRISOR DORTHE KJAERGAARD ApS	DK	N1
 FRITA CERAMIC PRIVATE LIMITED		IN	N1
-Frit Car Inc		US	M3	OSHA: 3 final violations, penalty $1,407, inspection 348040130 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037224063|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348040130
+Frit Car Inc		US	M3	OSHA: 3 final violations, penalty $1,407, inspection 348040130 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037224063|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348040130	90
 Fritcher Utilities, LP		US	N3
 Fritch, Inc		US	N3
 FRITEC		FR	N5
@@ -3472,12 +3341,12 @@ Fritidshjemmet Fuglsang		DK	N1
 Fritigern JA III A B.V.		NL	N1
 Fritigern JA V A B.V.		NL	N1
 Fritigern JO VI A B.V.		NL	N1
-Frit Industries		US	M3	OSHA: 5 final violations, penalty $26,324, inspection 345720262 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345720262
+Frit Industries		US	M3	OSHA: 5 final violations, penalty $26,324, inspection 345720262 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345720262	85
 FRITNA		GP	N1
 FRITO AS		NO	N1
 FRITO-LAY DOMINICANA, S.A		DO	N1
 FRITO LAY GIDA SANAYI VE TICARET ANONIM ŞIRKETI	FRITO LAY GIDA SANAYI VE TICARET ANONIM SIRKETI	TR	N1
-FRITO LAY INC		US	M3	OSHA: 1 final violation, inspection 345892855 (2022); OSHA: 1 final violation, penalty $10,050, inspection 348309790 (2025); OSHA: 1 final violation, penalty $13,244, inspection 348596867 (2025); OSHA: 1 final violation, penalty $13,434, inspection 345712178 (2022); OSHA: 1 final violation, penalty $15,625, inspection 346383177 (2023); OSHA: 1 final violation, penalty $18,917, inspection 348596859 (2025); OSHA: 1 final violation, penalty $2,800, inspection 348277146 (2025); OSHA: 1 final violation, penalty $4,359, inspection 346023674 (2022); OSHA: 1 final violation, penalty $6,464, inspection 347677262 (2024); OSHA: 1 final violation, penalty $6,697, inspection 346917537 (2023); OSHA: 1 final violation, penalty $7,511, inspection 347774366 (2024); OSHA: 1 final violation, penalty $8,040, inspection 348735176 (2026); OSHA: 1 final violation, penalty $8,539, inspection 346811870 (2023); O	https://echo.epa.gov/detailed-facility-report?fid=110000607406|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348821745|https://echo.epa.gov/detailed-facility-report?fid=110001404864
+FRITO LAY INC		US	M3	OSHA: 1 final violation, inspection 345892855 (2022); OSHA: 1 final violation, penalty $10,050, inspection 348309790 (2025); OSHA: 1 final violation, penalty $13,244, inspection 348596867 (2025); OSHA: 1 final violation, penalty $13,434, inspection 345712178 (2022); OSHA: 1 final violation, penalty $15,625, inspection 346383177 (2023); OSHA: 1 final violation, penalty $18,917, inspection 348596859 (2025); OSHA: 1 final violation, penalty $2,800, inspection 348277146 (2025); OSHA: 1 final violation, penalty $4,359, inspection 346023674 (2022); OSHA: 1 final violation, penalty $6,464, inspection 347677262 (2024); OSHA: 1 final violation, penalty $6,697, inspection 346917537 (2023); OSHA: 1 final violation, penalty $7,511, inspection 347774366 (2024); OSHA: 1 final violation, penalty $8,040, inspection 348735176 (2026); OSHA: 1 final violation, penalty $8,539, inspection 346811870 (2023); O	https://echo.epa.gov/detailed-facility-report?fid=110000607406|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348821745|https://echo.epa.gov/detailed-facility-report?fid=110001404864	90
 Frito-Lay Trading Company (Europe) GmbH		CH	N1
 Frito-Lay Trading Company GmbH		CH	N1
 FRITOS TOTIS SA DE CV		MX	N1
@@ -3508,7 +3377,7 @@ Fritz Egger GmbH & Co. OG		AT	N1
 Fritz Ehrensberger GmbH		DE	N1
 FRITZ ELECTRICITE SA		FR	N5
 Fritzén Interior Oy		FI	N1
-FRITZ ENTERPRISES INC		US	M3	OSHA: 1 final violation, penalty $2,450, inspection 347333007 (2024); OSHA: 4 final violations, penalty $6,000, inspection 348583410 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061810036|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348583410|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347333007
+FRITZ ENTERPRISES INC		US	M3	OSHA: 1 final violation, penalty $2,450, inspection 347333007 (2024); OSHA: 4 final violations, penalty $6,000, inspection 348583410 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110061810036|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348583410|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347333007	90
 Fritz Finkernagel Drahtwerk-Besitz GmbH & Co.KG		DE	N1
 Fritz Finkernagel Drahtwerk GmbH & Co. Kommanditgesellschaft		DE	N1
 Fritz Fischer GmbH, Metallgußwerk		DE	N1
@@ -3558,7 +3427,7 @@ Fritz Staffing Group LLC		US	N3
 Fritz Stephan GmbH		DE	N1
 Fritz Stiefel Industrie-Vertretungen GmbH		DE	N1
 Fritz Strate GmbH & Co. KG. Metallwarenfabrik		DE	N1
-FRITZ STRUCTURAL STEEL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010106081
+FRITZ STRUCTURAL STEEL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010106081	90
 Fritz Studer AG		CH	N1
 Fritz Tschirschwitz Logistik GmbH		DE	N1
 Fritz, Vieh- und Fleischhandel, Gesellschaft mit beschränkter Haftung	Fritz, Vieh- und Fleischhandel, Gesellschaft mit beschrankter Haftung	DE	N1
@@ -3566,7 +3435,7 @@ Fritz Wenthe & Co. GmbH		DE	N1
 Fritz Werner Industrie-Ausrüstungen GmbH		DE	N1
 Fritz Werner Werkzeugmaschinen International GmbH		DE	N1
 FRITZ WIDENMEYER SAAR HEIZÖL Handelsgesellschaft mbH		DE	N1
-Fritz Winter North America LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070133311
+Fritz Winter North America LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070133311	90
 Fritz Zaunbau GmbH		AT	N1
 Fritz Zehnle Oberflächentechnik GmbH		DE	N1
 FRITZØE NXT AS	TF P6 AS	NO	N1
@@ -3626,7 +3495,7 @@ Frobisher International Enterprise Ltd.		CA	N5
 FROBISHERS JUICES LIMITED		GB	N5
 FROCH FOODS HOLDINGS LIMITED		GB	N5
 Frock Bros.Trucking Inc		US	N3
-Frock Brothers Trucking, Inc		US	M3	US Justice Department: Lancaster County Man and Long-Distance Trucking Company Sentenced for Violations of Clean Air Act (2025-03-07)	https://www.justice.gov/usao-mdpa/pr/lancaster-county-man-and-long-distance-trucking-company-sentenced-violations-clean-air
+Frock Brothers Trucking, Inc		US	M3	US Justice Department: Lancaster County Man and Long-Distance Trucking Company Sentenced for Violations of Clean Air Act (2025-03-07)	https://www.justice.gov/usao-mdpa/pr/lancaster-county-man-and-long-distance-trucking-company-sentenced-violations-clean-air	95
 Froda AB		SE	N1
 Fröde GmbH & Co. KG Umzugsspedition	Frode GmbH & Co. KG Umzugsspedition	DE	N1
 Frode Hagen AS		NO	N1
@@ -3646,7 +3515,7 @@ Frödinge Hällerum Timber AB	Frodinge Hallerum Timber AB	SE	N1
 FRÖDING Juristbyrå AB	FRODING Juristbyra AB	SE	N1
 F. Rodin Lead Generation & Marketing AB		SE	N1
 FRODL GROUP s.r.o.		CZ	N1
-FroDo Baking Company LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015800436
+FroDo Baking Company LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015800436	90
 FRODO ENTERPRISES LIMITED		BZ	N1
 FRODON LIMITED		GI	N1
 Frodo Optik & Akustik GmbH		DE	N1
@@ -3672,8 +3541,8 @@ FROGNER LAGER AS		NO	N1
 FROGNER REGNSKAPSKONTOR AS		NO	N1
 FROGNES AS		NO	N1
 FROGN NÆRINGSPARK AS		NO	N1
-FROGS LEAP WINERY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055854179
-FROG SONG, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041256191
+FROGS LEAP WINERY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055854179	90
+FROG SONG, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041256191	90
 FROGSTRANS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FROGSTRANS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FROGSTRANS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FROGSTRANS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 FROGUM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FROGUM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -3781,8 +3650,8 @@ FromGlobe International s.r.o.		SK	N1
 FromHereOnAfter B.V.		NL	N1
 Fromimer OÜ		EE	N1
 Fromin Ltd.		DM	N1
-FromJon-Price, LLC		US	M3	OSHA: 1 final violation, penalty $6,776, inspection 347636854 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347636854
-Fromkin Brothers		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030807134
+FromJon-Price, LLC		US	M3	OSHA: 1 final violation, penalty $6,776, inspection 347636854 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347636854	90
+Fromkin Brothers		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030807134	90
 Fromma AB		SE	N1
 Fromm Electric Supply		US	N3
 FROM MERCURY S.R.L.		IT	N1
@@ -3800,7 +3669,7 @@ Fromonti		BE	N1
 FromOx B.V.		NL	N1
 FROM - SOCIETA' AGRICOLA COOPERATIVA		IT	N1
 From the Earth		US	N3
-FROM THE FARM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094744
+FROM THE FARM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071094744	90
 From the Hearth Holdings, LLC		CA	N5
 Fronabarger Concreters, Inc		US	N3
 Fronalp Anlage und Finanz AG		CH	N1
@@ -3819,7 +3688,7 @@ FRONERI INTERNATIONAL LIMITED		GB	N5
 FRONERI LIMITED		GB	N5
 FRONERI VAYRES SAS		FR	N5
 FRONEX AGRO PRIVATE LIMITED		IN	N1
-Fronhofer Tool Company Inc		US	M3	OSHA: 3 final violations, penalty $4,061, inspection 346027485 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346027485
+Fronhofer Tool Company Inc		US	M3	OSHA: 3 final violations, penalty $4,061, inspection 346027485 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346027485	90
 Fronhoffs Polska Sp.z o.o.		PL	N1
 ΦΡΟΝΗΣΙΣ ΙΔΙΩΤΙΚΗ ΚΕΦΑΛΑΙΟΥΧΙΚΗ ΕΤΑΙΡΕΙΑ	FRONISIS IKE	GR	N1
 Fronius Australia Pty Ltd		AU	N5
@@ -3832,7 +3701,7 @@ Fronos Aktiebolag		SE	N1
 FRONTA AS		NO	N1
 Front Advisors AB		SE	N1
 FRONTAGE CANADA INC.		CA	N5
-FRONTAGE LABORATORIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071140039
+FRONTAGE LABORATORIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071140039	90
 FRONTAGE LABS INC		US	N3
 Frontage s.r.o.		SK	N1
 Frontagrow OÜ		EE	N1
@@ -3856,15 +3725,15 @@ Frontend Matters ApS		DK	N1
 FRONTEND VISION AS		NO	N1
 Frontera Energy Corporation		CA	N5
 Frontera Materials, Inc		US	N3
-FRONTERA PRODUCE LTD		US	M3	Wage and Hour: 1 violation, case 1968474 (2022)	https://dataportal.dol.gov/
-Frontera Textile Distributors LLC		US	M3	OSHA: 2 final violations, penalty $16,000, inspection 347041808 (2024); OSHA: 3 final violations, penalty $24,000, inspection 347076010 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347076010|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347041808
+FRONTERA PRODUCE LTD		US	M3	Wage and Hour: 1 violation, case 1968474 (2022)	https://dataportal.dol.gov/	90
+Frontera Textile Distributors LLC		US	M3	OSHA: 2 final violations, penalty $16,000, inspection 347041808 (2024); OSHA: 3 final violations, penalty $24,000, inspection 347076010 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347076010|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347041808	90
 FRONTERA VACANA S.A.S		CO	N1
 FRONTEXAR PTE. LTD.		SG	N1
 Фронтекс Интернешънъл	FrontEx International	BG	N1
 FRONT FOOT DEVELOPMENT LIMITED		GB	N5
 Frontgrade Colorado Springs		US	N3
 Frontgrade Technologies Inc		US	N3
-Frontida BioPharm LLc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070716838
+Frontida BioPharm LLc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070716838	90
 Frontida Inc		US	N3
 Frontida Management Group LLC		US	N3
 FRONTIERA AS		NO	N1
@@ -3875,24 +3744,24 @@ Frontier Advisers Limited		IE	N1
 Frontier Ag Co., Inc		US	N3
 FRONTIER AGRICULTURE LIMITED		GB	N5
 FRONTIER AGROTECH PRIVATE LIMITED		IN	N1
-Frontier Airlines		US	M3	Wage and Hour: 6 violations, case 1975807 (2024)	https://dataportal.dol.gov/
+Frontier Airlines		US	M3	Wage and Hour: 6 violations, case 1975807 (2024)	https://dataportal.dol.gov/	90
 FRONTIER ALLOY STEELS LIMITED		IN	N1
-FRONTIER ALUMINUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002939928
+FRONTIER ALUMINUM CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002939928	90
 FRONTIER AUTOMOTIVE		IN	N1
 FRONTIER AUTOMOTIVES PRIVATE LIMITED		IN	N1
 FRONTIER AUTOWORLD PRIVATE LIMITED		IN	N1
 Frontier Behavioral Health		US	N3
 Frontier Bridge INC		US	N3
 Frontier Camp		US	N3
-FRONTIER CAMPER PARK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052471044
+FRONTIER CAMPER PARK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052471044	90
 FRONTIER CEMENT SUPPLIES PTY LTD		AU	N5
-FRONTIER COMMUNICATION- MARION-RIVER VALLEY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004660162
+FRONTIER COMMUNICATION- MARION-RIVER VALLEY CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004660162	90
 Frontier Communications Parent, Inc		US	N3
 Frontier Community Services		US	N3
 FRONTIER COMPONENTS, s.r.o.		CZ	N1
 Frontier Construction Products Ltd.		CA	N5
-FRONTIER CONSTRUCTION SUPPLY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071543445
-FRONTIER COOLING		US	M3	OSHA: 3 final violations, penalty $1,055, inspection 348531393 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348531393
+FRONTIER CONSTRUCTION SUPPLY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071543445	90
+FRONTIER COOLING		US	M3	OSHA: 3 final violations, penalty $1,055, inspection 348531393 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348531393	90
 Frontier Cooperative		US	N3
 FRONTIER COUNTRY LTD.		BS	N1
 Frontier Dairy Junction		IN	N1
@@ -3904,9 +3773,9 @@ FRONTIER DISTRIBUTION SERVICES INC.		CA	N5
 Frontier Drywall Supply LLC		US	N3
 FRONTIER ECONOMICS LIMITED		GB	N5
 Frontier EG GmbH		DE	N1
-FRONTIER EL DORADO REFINING CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000446134
+FRONTIER EL DORADO REFINING CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000446134	90
 Frontier Electric of Washington, Inc		US	N3
-FRONTIER ELECTRONICS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071993588
+FRONTIER ELECTRONICS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071993588	90
 Frontier Electronic Systems, Corp		US	N3
 Frontiere Natural Meats, LLC		US	N3
 FRONTIER ENERGY LIMITED		AU	N5
@@ -3918,10 +3787,10 @@ Frontier Feedlot Dublin LLC		US	N3
 Frontier Fire Protection		US	N3
 Frontier Foods Cold and Storage		US	N3
 Frontier Forest Products		US	N3
-Frontier Forklifts and Service, Inc		US	M3	OSHA: 3 final violations, penalty $4,236, inspection 347130346 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347130346
+Frontier Forklifts and Service, Inc		US	M3	OSHA: 3 final violations, penalty $4,236, inspection 347130346 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347130346	85
 FRONTIER FRESH INC		CA	N5
-Frontier Glass Inc		US	M3	OSHA: 1 final violation, penalty $3,387, inspection 346470628 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346470628
-FRONTIER GRATINGS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058278849
+Frontier Glass Inc		US	M3	OSHA: 1 final violation, penalty $3,387, inspection 346470628 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346470628	90
+FRONTIER GRATINGS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058278849	90
 Frontier Group		US	N3
 Frontier Group Limited		AE	N1
 Frontier Holdings Limited		CA	N5
@@ -3930,13 +3799,13 @@ Frontier Hospitality Group		US	N3
 Frontier Hospitality Group		US	N3
 Frontier Hospitality Group of Illinois		US	N3
 Frontier Hospitlaity LLC		US	N3
-Frontier Hot-Dip Galvanizing		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000326905
+Frontier Hot-Dip Galvanizing		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000326905	90
 Frontier Industrial Corp		US	N3
 주식회사 프론티어유학원	Frontier International	KR	N1
 Frontier International Northern Pty Ltd		AU	N5
 FRONTIER IP GROUP PLC		GB	N5
 Frontier K2, LLC		US	N3
-Frontier-Kemper Constructors		US	M3	OSHA: 1 final violation, inspection 345984470 (2022); OSHA: 1 final violation, penalty $280, inspection 346885841 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346885841|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345984470
+Frontier-Kemper Constructors		US	M3	OSHA: 1 final violation, inspection 345984470 (2022); OSHA: 1 final violation, penalty $280, inspection 346885841 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346885841|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345984470	85
 FRONTIER KNITTERS PRIVATE LIMITED		IN	N1
 FRONTIER LEADERSHIP LIMITED		GB	N5
 Frontier Lithium Inc.		CA	N5
@@ -3945,19 +3814,19 @@ FRONTIER LOGISTICS		IN	N1
 Frontier Logistics Inc		US	N3
 Frontier Management, LLC		US	N3
 Frontier Markets Advisory		AE	N1
-Frontier Mechanical Inc		US	M3	OSHA: 2 final violations, inspection 347958977 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347958977
+Frontier Mechanical Inc		US	M3	OSHA: 2 final violations, inspection 347958977 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347958977	90
 Frontier Metals, Inc.		US	N3
 FRONTIER METALS LTD		GB	N5
 Frontier Metal Stamping, Inc		US	N3
-FRONTIER MULCH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064543374
+FRONTIER MULCH LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064543374	90
 FRONTIER NAVES INDUSTRIALES SA DE CV		MX	N1
-FRONTIER NORTH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064251438
+FRONTIER NORTH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064251438	90
 Frontier Oil and Gas Holdings Limited		CA	N5
 Frontier Packaging Ltd		CA	N5
 Frontier Paving Inc		US	N3
 Frontier Performance Lubricants Inc		US	N3
 FRONTIER PETS PTY LTD		AU	N5
-FRONTIER PLASTIC FABRICATORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000454883
+FRONTIER PLASTIC FABRICATORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000454883	90
 FRONTIER PLATING CO		US	N3
 FRONTIER POLYMERS PVT LTD		IN	N1
 Frontier Power Company		US	N3
@@ -3983,10 +3852,10 @@ Frontier Transport		US	N3
 Frontier Tubular Solutions		US	N3
 Frontier Valley Independent and Assisted Living		US	N3
 FRONTIER WAREHOUSING LIMITED		IN	N1
-Frontier Waste Solutions		US	M3	OSHA: 1 final violation, penalty $8,066, inspection 347658288 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347658288
-FRONTIER WASTE TRANSFER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013817557
+Frontier Waste Solutions		US	M3	OSHA: 1 final violation, penalty $8,066, inspection 347658288 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347658288	90
+FRONTIER WASTE TRANSFER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013817557	90
 Frontier West, LLC		US	N3
-FRONTIER WOOD PRESERVING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070830340
+FRONTIER WOOD PRESERVING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070830340	90
 Frontify AG		CH	N1
 FRONTINO ORTOFRUTTICOLI SOCIETA' AGRICOLA S.R.L. SIGLABILE IN: FRONTINO ORTOFRUTTICOLI SOC. AGRICOLA S.R.L.		IT	N1
 Frontinus Oy		FI	N1
@@ -3995,6 +3864,137 @@ Frontira Strategic Design GmbH		DE	N1
 Frontium Oy		FI	N1
 Frontix AB		SE	N1
 Frontline		BE	N1
-FRONTLINE AG SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050636255
+FRONTLINE AG SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050636255	90
 FRONTLINE BEVERAGES & AGROPRODUCTS PRIVATE LIMITED		IN	N1
 FRONTLINE COMMUNICATION CORPORATION		US	N3
+Frontline Concrete Contracting, LLC		US	M3	Wage and Hour: 1 violation, case 1965774 (2022)	https://dataportal.dol.gov/	90
+Frontline Construction Inc		US	N3
+FRONTLINE ELECTRONICS LIMITED		IN	N1
+Front Line EMS		US	N3
+FRONTLINE ENTERPRISES INC.		CA	N5
+Frontline Enterprises LLC		US	N3
+FRONTLINE EXPORTS PRIVATE LIMITED		IN	N1
+Frontline Express Solutions LLC		US	N3
+FRONTLINE FABRICS INC		US	N3
+Front Line Fabrics, Inc		US	N3
+Frontline Factoring Inc.		CA	N5
+FRONTLINE GROUP LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071752904	90
+Frontline Health, Inc		US	N3
+Frontline Industries Inc		US	N3
+FRONTLINE INDUSTRIES LIMITED		IN	N1
+Frontline King George LLC		US	N3
+FRONTLINE LIMITED		GB	N5
+FRONTLINE LOGISTICS LLC		US	N3
+FRONTLINE MACHINERY LTD.		CA	N5
+Frontline Management		US	N3
+FRONTLINE MANUFACTURING PTY LTD		AU	N5
+Frontline Medical Transports LLC		US	N3
+FRONTLINE PHILIPPINES PTY LTD		AU	N5
+FRONTLINE POLYMERS PVT LTD		IN	N1
+Frontline Products		IN	N1
+FRONTLINE RECRUITMENT PARTNERSHIPS LIMITED		GB	N5
+Frontline Resource Management		US	N3
+Frontline Richmond Medical Center LLC		US	N3
+FRONTLINE SECURITY AND GUARDING SERVICES LIMITED		NZ	N1
+FrontLine Service		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 348465709 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348465709	90
+FRONTLINE SHIPPING COMPANY LIMITED		LR	N1
+Front Line s.r.o.		CZ	N1
+Front Line Tours Inc		CA	N5
+FRONTLINE TRADING PTY. LTD.		AU	N5
+FRONTLINE VENTURES MANAGEMENT COMPANY LIMITED		IE	N1
+FRONTLINE VENTURES (SINGAPORE) PTE. LTD.		SG	N1
+FRONTLINE WEAVETECH PRIVATE LIMITED		IN	N1
+Frontline White Rock Medical		US	N3
+FRONT LINE ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΜΕΣΙΤΩΝ ΑΣΦΑΛΙΣΕΩΝ		GR	N1
+FRONTLITE VENTURES OÜ	FRONTLITE VENTURES OU	EE	N1
+FRONT LOT Zártkörűen Működő Részvénytársaság	FRONT LOT Zartkoruen Mukodo Reszvenytarsasag	HU	N1
+frontmark GmbH		DE	N1
+Frontmatec Skive A/S		DK	N1
+FRONT-NL SHIPPING PTE. LTD.		SG	N1
+FRONT NORTE AGROPECUARIA LTDA		BR	N1
+Front of Sweden AB		SE	N1
+FRONTONI PAOLO INDUSTRIALE S.R.L.		IT	N1
+Front osaühing	Front osauhing	EE	N1
+FRONTPAGE OÜ	FRONTPAGE OU	EE	N1
+ФРОНТПИЙК ТРЕЙДИНГ	Frontpeak Trading Ltd.	BG	N1
+FrontPoint Management B.V.		NL	N1
+FrontPoint Partners AG		CH	N1
+FrontPoint s.r.o.		SK	N1
+Front Porch		US	N3
+FRONTRA AS		NO	N1
+Front Range Concrete		US	N3
+Front Range Energy LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024579204	90
+FRONT RANGE ENGINEERING CO		US	N3
+Front Range Farms, LLC		US	N3
+Front Range Fire Protection, Inc		US	N3
+Front Range Health and Rehabilitation LLC		US	N3
+Front Range Roofing Systems, LLC		US	M3	OSHA: 1 final violation, penalty $4,750, inspection 345914881 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345914881	90
+FRONT RANGE STEEL INC		US	N3
+Front Range Stone		US	N3
+FRONT RANGE TIRE RECYCLE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022509506	90
+FRONT RANGE TOOLING INC		US	N3
+Front Range Wireless, Inc		US	N3
+FRONTRES J. BIAŁEK I K. STĘPIEŃ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	FRONTRES J. BIALEK I K. STEPIEN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
+FRONTRES J. BIAŁEK I K. STĘPIEŃ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	FRONTRES J. BIALEK I K. STEPIEN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
+FRONT ROW AS		NO	N1
+FRONT ROW FOODS SL		ES	N1
+Frontrow Lda.		PT	N1
+Front Row Media ApS		DK	N1
+Front Row Motorsports, Inc		US	N3
+FRONT ROW TMK		JP	N1
+Front Royal AL Operations LLC		US	N3
+FRONT ROYAL SELF STORAGE LLC		US	N3
+FRONT ROYAL TREATMENT SERVICES LLC		US	N3
+Frontrunner Aktiebolag		SE	N1
+FRONT RUNNER AU PTY LTD		AU	N5
+Front Runner Logistics, LLC		US	N3
+Frontside Electronics Aktiebolag		SE	N1
+Frontside Kft.		HU	N1
+FRONTSTAGE ΨΥΧΑΓΩΓΙΚΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ	FRONTSTAGE ENTERTAINMENT AE	GR	N1
+FRONTSTAGE ΨΥΧΑΓΩΓΙΚΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ	FRONTSTAGE ENTERTAINMENT AE	GR	N1
+FRONT ST LEASING LP		CA	N5
+Front Street Millwork & Lumber		US	N3
+Front Street Shipyard		US	N3
+Front-System Korlátolt Felelősségű Társaság	Front-System Kft.	HU	N1
+Front-System Korlátolt Felelősségű Társaság	Front-System Kft.	HU	N1
+FRONTTECH ApS		DK	N1
+FRONTTIERS FINE - FOODS, LDA		PT	N1
+FRONT TRAFIKKSKOLE AS		NO	N1
+Frontvale Limited		IE	N1
+Front Wave Construction Inc		US	N3
+FRONTWEB SRL		RO	N1
+FRONVILLE DERMATOLOGIE		BE	N1
+frooj aljazzera		SA	N1
+FROOTLE INDIA PRIVATE LIMITED		IN	N1
+FRØRUP ANDELSKASSE	FRORUP ANDELSKASSE	DK	N1
+Frösakull Revision AB	Frosakull Revision AB	SE	N1
+FROSCH CHEMIE S.L.		ES	N1
+Fröschl AG & Co. KG		AT	N1
+Fröschl Handels OG	Froschl Handels OG	AT	N1
+Frosch Project Consulting AG		CH	N1
+Fros International B.V.		NL	N1
+Fröslunda Lantbruk AB	Froslunda Lantbruk AB	SE	N1
+FROSOIN SL		ES	N1
+Frösö Minnesteknik Aktiebolag		SE	N1
+FRO SPV2 s.r.o.		CZ	N1
+FROSSET FOODS PRIVATE LIMITED		IN	N1
+FROSTA FROZEN FOODS PRIVATE LIMITED		IN	N1
+FROST AND SULLIVAN (INDIA) PRIVATE LIMITED		IN	N1
+Frostäpplet AB	Frostapplet AB	SE	N1
+Frost. ApS		DK	N1
+FROSTAR FOODS PRIVATE LIMITED		IN	N1
+Frostaskjól ehf.	Frostaskjol ehf.	IS	N1
+FROSTA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FROSTA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+FROSTA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	FROSTA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+FROST a.s. Prešov	FROST a.s. Presov	SK	N1
+Frostavetur ehf.		IS	N1
+Frostbay Limited		IE	N1
+FROSTBITE INDUSTRIES AS		NO	N1
+FROSTBLAND PTY LIMITED		AU	N5
+Frostbox ApS		DK	N1
+Frostburg Marine LLC		LR	N1
+FROST CLOTHINGS		IN	N1
+FROST CONCRETE, LLC		US	N3
+FROST CONSULTING AS		NO	N1
+Frost Cutlery Company		US	M3	OSHA: 19 final violations, penalty $5,925, inspection 347889198 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347889198	85
+Frost Cycling ApS		DK	N1

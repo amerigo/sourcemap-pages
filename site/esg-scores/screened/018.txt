@@ -1,41 +1,3 @@
-Arrowhead Industries		US	N3
-ARROWHEAD INVESTMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052976017
-ARROWHEAD IT PTE. LTD.		SG	N1
-Arrowhead Logistics, LLC		US	N3
-ARROWHEAD MACHINED PRODUCTS		US	N3
-Arrowhead Machining, Inc		US	N3
-Arrowhead Mechanical Inc		US	N3
-ARROWHEAD PACKAGING SOLUTIONS LIMITED		NZ	N1
-Arrowhead Pharmaceuticals		US	N3
-Arrowhead Plastic Engineering, Inc		US	N3
-Arrowhead Services & Rentals, LLC		US	N3
-ARROWHEAD SEWER CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010969844
-Arrowhead Solar, LLC		US	N3
-Arrowhead Springs Healthcare		US	N3
-Arrowhead Surgery Center		US	N3
-ARROWHEAD TRANSFER, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070519100
-ARROWHEAD WYOMING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050813116
-Arrow Home Products		US	N3
-ARROW HOME PRODUCTS CO LLC		US	N3
-ARROW HOME PRODUCTS CO MS		US	N3
-ARROW IBERIA ELECTRONICA SL		ES	N1
-Arrow Inc		US	N3
-ARROWIN METALTECH (INDIA) PRIVATE LIMITED		IN	N1
-ARROWINSIGHTS PTY LIMITED		AU	N5
-Arrow International, Inc		US	M3	Wage and Hour: 1 violation, case 1991881 (2024)	https://dataportal.dol.gov/
-Arrow J Landscape & Design Inc		US	N3
-ARROW LANE, LDA		PT	N1
-ARROW LEONARDO LIMITED		GB	N5
-Arrow Lift Rentals		US	N3
-Arrow Linen Supply CO, Inc		US	M3	OSHA: 9 final violations, penalty $52,020, inspection 348570110 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348570110
-Arrow Logistics		CA	N5
-Arrow Logistics		US	N3
-Arrow Lumber		US	N3
-Arrow Machine and Fabrication Group Inc		CA	N5
-ARROW MACHINE INDUSTRIES INC		US	N3
-Arrowmaker Advisory Ltd		GB	N5
-Arrow Manufacturing Co., Inc		US	N3
-Arrow Marine Services Inc		CA	N5
 Arrowmark LLC		US	N3
 ARROW MATTING SYSTEMS LIMITED		NZ	N1
 ARROW METALLIKS		IN	N1
@@ -48,13 +10,13 @@ ARROW MODERN FUTURE CO.		SA	N1
 Arrow Moving and Storage		US	N3
 Arrow Northern Services Inc		CA	N5
 ARROW NORWAY AS		NO	N1
-ARROWOOD COMMUNITY WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064358902
+ARROWOOD COMMUNITY WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064358902	90
 Arrowood Manufacturing LLC		US	N3
 Arrow Packaging Solutions		US	N3
-Arrow Paper Corporation		US	M3	OSHA: 3 final violations, penalty $6,000, inspection 346614407 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346614407
-ARROW PAVING COMPANY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007187481
+Arrow Paper Corporation		US	M3	OSHA: 3 final violations, penalty $6,000, inspection 346614407 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346614407	90
+ARROW PAVING COMPANY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007187481	90
 Arrow Plumbing Services LLC		US	N3
-ARROW POINT WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013190028
+ARROW POINT WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013190028	90
 ARROW POWDER COATS INDIA PRIVATE LIMITED		IN	N1
 ARROW POWERTECH PRIVATE LIMITED		IN	N1
 Arrow Project Services Ltd		CA	N5
@@ -65,18 +27,18 @@ Arrowquip USA Inc		CA	N5
 ARROW READY MIX CONCRETE		IN	N1
 Arrow Reliance Inc		US	N3
 Arrow Reload Systems Inc		CA	N5
-ARROW RELOAD WASHINGTON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055009770
+ARROW RELOAD WASHINGTON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055009770	90
 ArrowResources AG in Liquidation		CH	N1
 Arrow River Limited		NZ	N1
 Arrow Road Construction Company		US	N3
-ARROW ROCK PWS-SALINE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012965032
-Arrow Roofing and Supply Inc		US	M3	OSHA: 1 final violation, inspection 348667593 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348667593
+ARROW ROCK PWS-SALINE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012965032	90
+Arrow Roofing and Supply Inc		US	M3	OSHA: 1 final violation, inspection 348667593 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348667593	85
 Arrow Sciene and Technology		US	N3
-ARROW SCRAP CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004376425
+ARROW SCRAP CORP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004376425	90
 Arrow Senior Living MGMT, LLC		US	N3
 Arrow Services, Inc		US	N3
 Arrow Service Team		US	N3
-ARROW SHED LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011497193
+ARROW SHED LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011497193	90
 Arrow Sheet Metal Works, Inc		US	N3
 ARROW SHIPPING (MONACO) S.A.M.		MC	N1
 ARROW SHIPPING (U.K.) LIMITED		GB	N5
@@ -87,9 +49,9 @@ Arrow Speed Controls Ltd		CA	N5
 Arrow Striping Equipment		US	N3
 艾睿電子股份有限公司	ARROW STRONG ELECTRONICS COMPANY LIMITED	TW	N1
 Arrow Surat Pty Ltd		AU	N5
-Arrow Tank and Engineering Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071467522
+Arrow Tank and Engineering Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071467522	90
 Arrow Tank and Engineering Company LLC		US	N3
-ARROW TANK & ENGINEERING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000423621
+ARROW TANK & ENGINEERING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000423621	90
 ARROW TANKERS P/S		DK	N1
 ArrowTech Group B.V.		NL	N1
 Arrow Tech, L.L.C		US	N3
@@ -132,7 +94,7 @@ A R SALES INDIA		IN	N1
 ARS Aleut Analytical, LLC		US	N3
 ARS Aleut Construction, LLC		US	N3
 ARSAL OTOMOTİV SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
-ARS ANALYTICAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072162341
+ARS ANALYTICAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072162341	90
 Arsan Arıtma ve İnşaat Anonim Şirketi		TR	N1
 Arsan Car Rental Car Company		SA	N1
 Arsan Enerji Anonim Şirketi		TR	N1
@@ -160,7 +122,7 @@ ARS DENTAL SRL		IT	N1
 ARSDERMA s.r.o.		CZ	N1
 ARSEA		FR	N5
 ARSEA		FR	N5
-A & R SEALCOATING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071320966
+A & R SEALCOATING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071320966	90
 ARSE ISI SİSTEMLERİ PROJE MÜHENDİSLİK ENERJİ YÖNETİMİ MİMARLIK İNŞAAT HAYVANCILIK SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 АРСЕКО	ARSEKO Ltd.	BG	N1
 ARSEN		FR	N5
@@ -176,9 +138,9 @@ ARSENAL PL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA JAWNA	ARSENAL P
 ARSENAL PRODUCTION HOUSE OÜ		EE	N1
 Arsenal Road Logistics LLC		US	N3
 ARSENAL ROAD YORK LLC		US	N3
-Arsenal Scaffold Inc		US	M3	OSHA: 1 final violation, penalty $3,972, inspection 348692674 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348692674
+Arsenal Scaffold Inc		US	M3	OSHA: 1 final violation, penalty $3,972, inspection 348692674 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348692674	90
 ARSENAL SPORTS SAS		FR	N5
-Arsenal Strength LLC		US	M3	OSHA: 1 final violation, inspection 345837942 (2022); OSHA: 5 final violations, penalty $2,437, inspection 349087262 (2026); OSHA: 5 final violations, penalty $4,406, inspection 345837611 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349087262|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345837611|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345837942
+Arsenal Strength LLC		US	M3	OSHA: 1 final violation, inspection 345837942 (2022); OSHA: 5 final violations, penalty $2,437, inspection 349087262 (2026); OSHA: 5 final violations, penalty $4,406, inspection 345837611 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349087262|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345837611|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345837942	90
 ARSENAL YARDS 500 FORGE MEZZ LLC		US	N3
 Arsenberger Trucking		US	N3
 Arsenca 3000 Sociedade Unipessoal Lda		PT	N1
@@ -269,7 +231,7 @@ ARS,s.r.o.		CZ	N1
 ARS STEELS & ALLOY INTERNATIONAL PRIVATE LIMITED		IN	N1
 A.R.S. System Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	A.R.S. System Kft.	HU	N1
 A.R.S. System Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	A.R.S. System Kft.	HU	N1
-ARS SYSTEMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015687309
+ARS SYSTEMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015687309	90
 ARSTAD AS		NO	N1
 Årsta Farming & Construction AB	AB Cypressen nr 13984	SE	N1
 Årsta Lugnet Jord och Skog AB	Arsta Lugnet Jord och Skog AB	SE	N1
@@ -388,7 +350,7 @@ ART - CORRETORES SEGUROS, S.A.		PT	N1
 ART COTTON LIMITED OÜ	ART COTTON LIMITED OU	EE	N1
 Artcraf OÜ		EE	N1
 ARTCRAFT DECOR SRL		RO	N1
-Artcraft Fabricators inc		US	M3	OSHA: 1 final violation, penalty $5,065, inspection 346820749 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346820749
+Artcraft Fabricators inc		US	M3	OSHA: 1 final violation, penalty $5,065, inspection 346820749 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346820749	90
 Artcraft Granite Marble and Tile Co		US	N3
 ArtCraft Optical Co		US	N3
 ARTCRAFT PAINT INC		US	N3
@@ -447,7 +409,7 @@ ARTECHE NORTH AMERICA SA DE CV		MX	N1
 ARTECHE PRODUCTIONS SL		ES	N1
 ARTECH FURNITURE PRIVATE LIMITED		IN	N1
 ARTECH INFRACON PRIVATE LIMITED		IN	N1
-Artech, LLC		US	M3	Wage and Hour: 1 violation, case 1992230 (2024)	https://dataportal.dol.gov/
+Artech, LLC		US	M3	Wage and Hour: 1 violation, case 1992230 (2024)	https://dataportal.dol.gov/	90
 AR Technic OÜ	AR Technic OU	EE	N1
 ARTECHNIC s.r.o.		CZ	N1
 A.R.TECHNOLOGY S.R.L. O IN BREVE ART SRL		IT	N1
@@ -458,14 +420,14 @@ ARTECH SYSTEMS		BE	N1
 ARTECH TECNIQUE AND INDUSTRY LTD.		AE	N1
 Artec Industries LLC		US	N3
 ARTECO CONSULTING SL		ES	N1
-ARTECO II HOSPITAL MANAGEMENT LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071374404
+ARTECO II HOSPITAL MANAGEMENT LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071374404	90
 ARTECONFORT HOTEL SL		ES	N1
 ARTE CONSERVACIÓN Y RESTAURACIÓN, S.L.		ES	N1
 ARTE CONSULTORES TECNOLOGICOS SL		ES	N1
 ARTECO S.R.L.		IT	N1
 ARTE' COSTRUZIONI SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 ARTEC-TIME SA		CH	N1
-ARTED CHROME PLATING INC		US	M3	OSHA: 9 final violations, penalty $800, inspection 348197898 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197898|https://echo.epa.gov/detailed-facility-report?fid=110003582882
+ARTED CHROME PLATING INC		US	M3	OSHA: 9 final violations, penalty $800, inspection 348197898 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197898|https://echo.epa.gov/detailed-facility-report?fid=110003582882	90
 ARTEDECOR MSG SOCIEDAD LIMITADA		ES	N1
 ARTE DI CASA - F.Z.E		AE	N1
 Arte di Dolce HandelsgmbH		AT	N1
@@ -666,11 +628,11 @@ Artesian OÜ	Artesian LLC	EE	N1
 Artesian OÜ	Artesian LLC	EE	N1
 ARTESIAN (UK) LIMITED		GB	N5
 Artesian USCO Ltd		IE	N1
-ARTESIAN UTILITY COMPANY INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071538696
+ARTESIAN UTILITY COMPANY INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071538696	90
 ARTESIAN VENTURE PARTNERS PTY LTD		AU	N5
 Artesian Wastewater Management, Inc		US	N3
 Artesian Water Company, Inc		US	N3
-ARTESIAN WATER PA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051615329
+ARTESIAN WATER PA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051615329	90
 Artesia Sawdust Products		US	N3
 ARTESIA, spol. s r.o.		CZ	N1
 ARTESINA		FR	N5
@@ -713,7 +675,7 @@ Artex informační systémy		CZ	N1
 ARTEXIS		BE	N1
 Artex Knitting Mills		US	N3
 ARTEX KV OÜ		EE	N1
-Artex Label and Graphics		US	M3	OSHA: 2 final violations, penalty $3,500, inspection 346736192 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346736192
+Artex Label and Graphics		US	M3	OSHA: 2 final violations, penalty $3,500, inspection 346736192 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346736192	85
 ARTEX LOGISTICS PRIVATE LIMITED		IN	N1
 ARTEX MILLS PRIVATE LIMITED		IN	N1
 ART.EXPO D.SIKORSKI, M.SIKORSKI SPÓŁKA JAWNA	ART.EXPO D.SIKORSKI, M.SIKORSKI SPOLKA JAWNA	PL	N1
@@ -758,7 +720,7 @@ ARTFUL, s. r. o.		SK	N1
 Art & Future B.V.		NL	N1
 Art Fysio Oy		FI	N1
 ART GALLERY 66		BE	N1
-Art Galvanizing Works, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000814478
+Art Galvanizing Works, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000814478	90
 ART GAMES STUDIO SPÓŁKA AKCYJNA	ART GAMES STUDIO SPOLKA AKCYJNA	PL	N1
 ART GAMES STUDIO SPÓŁKA AKCYJNA	ART GAMES STUDIO SPOLKA AKCYJNA	PL	N1
 ArtGastronomy Catering Korlátolt Felelősségű Társaság	ArtGastronomy Catering Kft.	HU	N1
@@ -775,7 +737,7 @@ ARTGRI GROUP INTERNATIONAL PTE. LTD.		SG	N1
 ART Group Services Limited		GB	N5
 ART GROUP SERVICES LTD		AU	N5
 ART GROUP SERVICES UK LIMITED		GB	N5
-ART GUILD INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110031693647
+ART GUILD INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110031693647	90
 ARTGYS		FR	N5
 ARTH		BE	N1
 Artha Cargo A/S		DK	N1
@@ -837,7 +799,7 @@ ARTH PADARTH FACTORS AND FINANCE PRIVATE LIMITED		IN	N1
 AR THR33 LIMITED		GB	N5
 ARTHREX AUSTRALIA PTY LTD		AU	N5
 ARTHREX FRANCE		FR	N5
-ARTHREX INC		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055435033
+ARTHREX INC		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055435033	90
 Arthrex Swiss AG		CH	N1
 Arthrex Trauma Inc		US	N3
 Arthritis and Rheumatology Assocaites of South Jersey		US	N3
@@ -879,9 +841,9 @@ Arthur J. Gallagher Insurance Brokers (Ireland) LIMITED		IE	N1
 Arthur J Gallagher Nordic AB		SE	N1
 ARTHUR J. GALLAGHER SERVICES (UK) LIMITED		GB	N5
 Arthur J. Lager Monument Co		US	N3
-ARTHUR JORDAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004121245
+ARTHUR JORDAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004121245	90
 Arthur Kill Power LLC		US	N3
-ARTHUR L. MATHERNE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070561075
+ARTHUR L. MATHERNE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070561075	90
 Arthur Louis Steel Co		US	N3
 Arthur Lundgren Tecidos S.A. Casas Pernambucanas		BR	N1
 Arthur Mallon Foods Unlimited Company		IE	N1
@@ -900,7 +862,7 @@ ARTHUR STRAND AS		NO	N1
 Arthur Strolz GmbH & Co KG		AT	N1
 Arthur Tables Inc.		BS	N1
 Arthur Taylor Kft.		HU	N1
-ARTHUR TROVEI & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030488032
+ARTHUR TROVEI & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030488032	90
 Arthurve Ltd		IE	N1
 ARTHUR vpm B.V.		NL	N1
 ARTHUR WEBB (ENGINEERS) LIMITED		GB	N5
@@ -952,7 +914,7 @@ artience株式会社	artience Co., Ltd.	JP	N1
 artience株式会社	artience Co., Ltd.	JP	N1
 Artifaks ApS		DK	N1
 ARTIFEL - SOCIEDADE DE CONSTRUÇÕES, S.A.		PT	N1
-Artifex Designs LLC		US	M3	OSHA: 1 final violation, penalty $13,828, inspection 346954472 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954472
+Artifex Designs LLC		US	M3	OSHA: 1 final violation, penalty $13,828, inspection 346954472 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346954472	90
 ARTIFEX INTERIOR SYSTEMS LIMITED		GB	N5
 ARTIFEX MACHINERY PRIVATE LIMITED		IN	N1
 Artifex Millwork Inc		US	N3
@@ -975,7 +937,7 @@ Artificium IT AB		SE	N1
 Artifig OÜ		EE	N1
 ARTI Finans ApS		DK	N1
 Artifix		BE	N1
-ARTIFLEX MANUFACTURING, INC.		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347301467 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347301467
+ARTIFLEX MANUFACTURING, INC.		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347301467 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347301467	85
 Artiflex Mfg		US	N3
 ARTI FOOD AND FATS PRIVATE LIMITED		IN	N1
 ARTIGA FUSTEL SL		ES	N1
@@ -998,7 +960,7 @@ Artigo Spółka z ograniczoną odpowiedzialnością	Artigo Spolka z ograniczona 
 ARTI GRAFICHE CASTELLO S.P.A. SB		IT	N1
 ARTIGRAFICHE PAGANI S.R.L.		IT	N1
 ARTI GRAFICHE TURINI S.P.A.		IT	N1
-ART III HANDPRINTS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006171276
+ART III HANDPRINTS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006171276	90
 ARTIK		FR	N5
 ARTIKA Baumeister GmbH		AT	N1
 Artika For Living Inc		CA	N5
@@ -1038,14 +1000,14 @@ ARTIO CONSEIL		FR	N5
 ARTIPA		BE	N1
 ARTIQUE DESIGNS PTY LTD		AU	N5
 ARTI ROLLER FLOUR INDUSTRIES PRIVATE LIMITED		IN	N1
-Art Iron Works, Inc		US	M3	OSHA: 1 final violation, penalty $2,903, inspection 346975204 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346975204
+Art Iron Works, Inc		US	M3	OSHA: 1 final violation, penalty $2,903, inspection 346975204 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346975204	90
 ARTIS		FR	N5
 Общество с ограниченной ответственностью "Артис-агро Экспорт"	Artis-agro Export Ltd	RU	N1
 Artisanal Baker Inc		CA	N5
 ARTISANAL GOLD ENTERPRISES INC.		CA	N5
 Artisan Bakers		US	N3
 ARTISAN BISCUITS LIMITED		GB	N5
-ARTISAN BREAD CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062065900
+ARTISAN BREAD CO., LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062065900	90
 Artisan Builders LLC		US	N3
 Artisan Cafe		US	N3
 ARTISAN CARE CLEVEDON LIMITED		GB	N5
@@ -1060,25 +1022,25 @@ ARTISAN CARE NORWICH LIMITED		GB	N5
 ARTISAN CARE SHERINGHAM LIMITED		GB	N5
 ARTISAN CARE STAFFORD LIMITED		GB	N5
 ARTISAN CHARPENTIER EBENISTE MENUISIER EN ABREGE ACEM		FR	N5
-Artisan Chef Manufacturing Co		US	M3	OSHA: 3 final violations, penalty $41,200, inspection 347616260 (2024); OSHA: 4 final violations, penalty $55,804, inspection 346861040 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110042147539|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347616260|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861040
+Artisan Chef Manufacturing Co		US	M3	OSHA: 3 final violations, penalty $41,200, inspection 347616260 (2024); OSHA: 4 final violations, penalty $55,804, inspection 346861040 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110042147539|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347616260|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346861040	85
 Artisan Coatings Corp		US	N3
 ARTISAN CONSULTING PTY LTD		AU	N5
 Artisan Electric Inc		US	N3
 ARTISAN EU d.o.o. za proizvodnju i usluge		HR	N1
-ARTISAN FINISHING SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490193
+ARTISAN FINISHING SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000490193	90
 Artisan Glass and Design, Inc		US	N3
 Artisan Golden Wood GmbH		DE	N1
 Artisan II, LLC		US	N3
 Artisan, Inc		US	N3
 ARTISAN IND		US	N3
-ARTISAN INDUSTRIES INC		US	M3	OSHA: 2 final violations, inspection 346608193 (2023); OSHA: 5 final violations, penalty $6,642, inspection 346587389 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346587389|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346608193
+ARTISAN INDUSTRIES INC		US	M3	OSHA: 2 final violations, inspection 346608193 (2023); OSHA: 5 final violations, penalty $6,642, inspection 346587389 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346587389|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346608193	90
 ARTISAN IVY OPCO LIMITED		GB	N5
-ARTISAN MANAGEMENT GROUP, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071705956
+ARTISAN MANAGEMENT GROUP, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071705956	90
 ARTISAN MARBLE AND PORCELAIN WHOLESALE LTD		IE	N1
-Artisan Masonry Corp		US	M3	OSHA: 2 final violations, inspection 347865388 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347865388
+Artisan Masonry Corp		US	M3	OSHA: 2 final violations, inspection 347865388 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347865388	90
 Artisan Millwork LLC		US	N3
 Artisan OÜ		EE	N1
-ARTISAN PACKAGING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070874816
+ARTISAN PACKAGING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070874816	90
 ARTISAN PARK LIMITED		GB	N5
 Artisan Premades, LLC		US	N3
 Artisan Premades NW LLC		US	N3
@@ -1117,11 +1079,11 @@ ARTIS TEXTILE TRADING CORPORATION PRIVATE LIMITED		IN	N1
 ARTIST GUITARS PTY LTD		AU	N5
 ARTIST Hospitality GmbH		AT	N1
 Artisthuset Stockholm AB		SE	N1
-ARTISTIC COATINGS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673436
+ARTISTIC COATINGS LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071673436	90
 ARTISTIC DESIGN WORKS		IN	N1
-ARTISTIC DREAMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070209326
+ARTISTIC DREAMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070209326	90
 Artistic Drywall Textures, Inc		US	N3
-ARTISTIC FENCE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070213925
+ARTISTIC FENCE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070213925	90
 Artistic Interiors Inc		US	N3
 Artistic Lighting Electric Corp		US	N3
 Artistic Paver Manu		US	N3
@@ -1144,7 +1106,7 @@ Artius s.r.o.		SK	N1
 ARTİVA ENERJİ YÖNETİM VE TİCARET ANONİM ŞİRKETİ		TR	N1
 ARTivation UG (Haftungsbeschränkt)	ARTivation UG (Haftungsbeschrankt)	DE	N1
 Artivator Oy		FI	N1
-Artivion Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005715725
+Artivion Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005715725	90
 ARTIVO GmbH		DE	N1
 ARTIWOOD IMPORTERS PTY LTD		AU	N5
 ARTIW SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ARTIW SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1185,7 +1147,7 @@ Art Lua OÜ		EE	N1
 Art Luce Produktions GmbH		AT	N1
 Artma B.V.		NL	N1
 Art Management Group Limited		HK	N1
-Artman Lutheran Home		US	M3	OSHA: 4 final violations, penalty $3,990, inspection 348450370 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348450370
+Artman Lutheran Home		US	M3	OSHA: 4 final violations, penalty $3,990, inspection 348450370 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348450370	90
 Artmann & Co. Gesellschaft m.b.H.		AT	N1
 Artmann Technologies GmbH		DE	N1
 Artmann Werkzeug- und Maschinenvertriebsgesellschaft mit beschränkter Haftung	Artmann Werkzeug- und Maschinenvertriebsgesellschaft mit beschrankter Haftung	DE	N1
@@ -1343,12 +1305,12 @@ Artsana USA, Inc		US	N3
 Arts and Manufactures Consulting Sàrl	Arts and Manufactures Consulting Sarl	CH	N1
 Art's Auto & Truck Parts Inc		US	N3
 Arts Center of Coastal Carolina		US	N3
-Arts Center & Theatre of Schenectady, Inc		US	M3	OSHA: 4 final violations, penalty $12,188, inspection 346595499 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346595499
+Arts Center & Theatre of Schenectady, Inc		US	M3	OSHA: 4 final violations, penalty $12,188, inspection 346595499 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346595499	90
 ARTS Computer Technologies GmbH		AT	N1
 ARTS & CRAFTS VALLEY		IN	N1
 ARTS DE VIVRE		FR	N5
 ArtSell OÜ	ArtSell OU	EE	N1
-ARTSEN CHEMICAL AMERICA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070943592
+ARTSEN CHEMICAL AMERICA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070943592	90
 ARTS ENERGY		FR	N5
 ARTSENHUIS POSTHOORN		BE	N1
 ARTSENPRAKTIJK CAMAR		BE	N1
@@ -1376,7 +1338,7 @@ Art Soft FZE		AE	N1
 ArtSoft Számítástechnikai Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
 Art&Sokka Oy		FI	N1
 Art & Son Construction, Inc		US	N3
-Artsons Manufacturing Company, Inc		US	M3	OSHA: 3 final violations, penalty $2,775, inspection 346842149 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346842149
+Artsons Manufacturing Company, Inc		US	M3	OSHA: 3 final violations, penalty $2,775, inspection 346842149 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346842149	85
 Artspan Inc		CA	N5
 ARTSPAZIOS		PT	N1
 Artspect, a.s.		CZ	N1
@@ -1388,7 +1350,7 @@ ART-STAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚĆIĄ	ART-STAL SPOLKA Z OGRANIC
 ART-STAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚĆIĄ	ART-STAL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ARTSTATION II, LDA		PT	N1
 ART STEEL DANMARK ApS		DK	N1
-ART STONE PRODUCTS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004265615
+ART STONE PRODUCTS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004265615	90
 Arts-Trading B.V.		NL	N1
 АРТ Е СТРОЙ 3	ART STROY 3 EOOD	BG	N1
 АРТСТРОЙ ГРУП	ARTSTROY GROUP AD	BG	N1
@@ -1588,9 +1550,9 @@ ARUN CLOTHING COMPANY		IN	N1
 ARUN COLD STORAGE AND AGRO INDUSTRIES		IN	N1
 ARUNDEL AG		CH	N1
 Arundel Ambulatory Surgery Center		US	N3
-ARUNDEL CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002468589
+ARUNDEL CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002468589	90
 ARUNDEL GROUP LIMITED		GB	N5
-Arundel Recycling Center		US	M3	OSHA: 3 final violations, penalty $2,700, inspection 346098411 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346098411
+Arundel Recycling Center		US	M3	OSHA: 3 final violations, penalty $2,700, inspection 346098411 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346098411	85
 ARUNDHATI JEWELLERS PRIVATE LIMITED		IN	N1
 Arundo B.V.		NL	N1
 ARUNDO RE		FR	N5
@@ -1752,7 +1714,7 @@ Arva Trading Aktiebolag		SE	N1
 ARVAUTO ECOM PRIVATE LIMITED		IN	N1
 ÁRVAVÁR Gyógyszertár Betéti Társaság		HU	N1
 Árvay Family Kft		HU	N1
-Arvco Container Corp		US	M3	OSHA: 19 final violations, penalty $24,320, inspection 346784135 (2023); OSHA: 2 final violations, penalty $10,000, inspection 348847906 (2026); OSHA: 3 final violations, penalty $28,000, inspection 348587205 (2025); OSHA: 3 final violations, penalty $7,800, inspection 347853939 (2024); OSHA: 7 final violations, penalty $33,000, inspection 348584699 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348847906|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348584699|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348587205
+Arvco Container Corp		US	M3	OSHA: 19 final violations, penalty $24,320, inspection 346784135 (2023); OSHA: 2 final violations, penalty $10,000, inspection 348847906 (2026); OSHA: 3 final violations, penalty $28,000, inspection 348587205 (2025); OSHA: 3 final violations, penalty $7,800, inspection 347853939 (2024); OSHA: 7 final violations, penalty $33,000, inspection 348584699 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348847906|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348584699|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348587205	90
 Arveametnik OÜ		EE	N1
 ARVE BAKKEN AS		NO	N1
 ARVED ENTERTAINMENT AND HOSPITALITY PRIVATE LIMITED		IN	N1
@@ -1785,7 +1747,7 @@ Arve Receivables Limited		IE	N1
 Arvespets OÜ		EE	N1
 ARVESTA AGRIVENTURES PRIVATE LIMITED		IN	N1
 Arvestak OÜ		EE	N1
-Arvesta Sport Complex LLC		US	M3	OSHA: 5 final violations, penalty $3,000, inspection 347597114 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347597114
+Arvesta Sport Complex LLC		US	M3	OSHA: 5 final violations, penalty $3,000, inspection 347597114 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347597114	90
 Arvestein OÜ	Arvestein OU	EE	N1
 ARVESTUSABI OSAÜHING		EE	N1
 Arvestuskontor OÜ		EE	N1
@@ -1849,7 +1811,7 @@ Arvinio B.V.		NL	N1
 Arvin Medical AB		SE	N1
 ARVINMERITOR FINANCE IRELAND UNLIMITED COMPANY		IE	N1
 Arvin Sango Canada, Inc		CA	N5
-Arvin Sango, Inc		US	M7	OSHA: 1 final violation, penalty $7,000, inspection 346925126 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925126
+Arvin Sango, Inc		US	M7	OSHA: 1 final violation, penalty $7,000, inspection 346925126 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346925126	90
 ARVINTH LOGISTICS INDIA PRIVATE LIMITED		IN	N1
 Arvion Build & Logistics UG (haftungsbeschränkt)	Arvion Build & Logistics UG (haftungsbeschrankt)	DE	N1
 ARVION INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -1878,7 +1840,7 @@ Arvopaja Oy		FI	N1
 ARVOR NETTOYAGE		FR	N5
 ARVOSE LTD		GB	N5
 ARVOS GmbH		DE	N1
-ARVOS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002095027
+ARVOS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002095027	90
 アルヴォス 株式会社	ARVOS K.K.	JP	N1
 Arvos Ljungstrom LLC		US	N3
 ARVOS Ljungström s.r.o.	ARVOS Ljungstrom s.r.o.	CZ	N1
@@ -1930,7 +1892,7 @@ ARWEM FOOD DISTRIBUTION UK LIMITED		GB	N5
 AR WENDT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AR WENDT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AR WENDT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AR WENDT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ArWiKon Aktiebolag		SE	N1
-A R WILFLEY & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067046066
+A R WILFLEY & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067046066	90
 A.R. WILFLEY & SONS INC		US	N3
 ARWIN GmbH		AT	N1
 A&R WIRECUT SOCIEDAD LIMITADA		ES	N1
@@ -1939,7 +1901,7 @@ A.R.WIRE PRODUCTS PRIVATE LIMITED		IN	N1
 Arwo-kivitalot Oy Oulu		FI	N1
 ARWOLY AGENTE DE VALORES SA		UY	N1
 A R WOODCRAFTS PRIVATE LIMITED		IN	N1
-Arxada		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071151124|https://echo.epa.gov/detailed-facility-report?fid=110071722969
+Arxada		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071151124|https://echo.epa.gov/detailed-facility-report?fid=110071722969	90
 ARXADA AG		CH	N1
 Банк "Агентство расчетно-кредитная система" (акционерное общество)	ARXBANK (JSC)	RU	N1
 ARX Egészségügyi Központ Korlátolt Felelősségű Társaság	ARX Medical Center Limited Liability Company	HU	N1
@@ -2053,7 +2015,7 @@ Aryca-Dekor Kft.		HU	N1
 Aryeh Topco Holding Ltd		CA	N5
 ARYEN MARKETING		IN	N1
 ARY, Inc		US	N3
-Arylessence, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002101092
+Arylessence, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002101092	90
 ARYMAN FOOTWEAR EXPORTS PRIVATE LIMITED		IN	N1
 ARYNE		FR	N5
 ARY PULP & PAPER		IN	N1
@@ -2152,7 +2114,7 @@ AS Adminco		NO	N1
 AS ADMIRAL SHIPPING		NO	N1
 ASADOR ECUS .SL		ES	N1
 ASAD ROLLER FLOUR MILLS		IN	N1
-Asael Farr and Sons Company		US	M3	OSHA: 8 final violations, penalty $1,875, inspection 345848345 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345848345
+Asael Farr and Sons Company		US	M3	OSHA: 8 final violations, penalty $1,875, inspection 345848345 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345848345	85
 A/S af 01.10.1984		GL	N1
 A/S AF 10/5 1956		DK	N1
 A/S AF 17. DECEMBER 1984		DK	N1
@@ -2184,7 +2146,7 @@ AS AgroPlatforma		LV	N1
 A S AGRO TRADERS		IN	N1
 AS Agrova Baltics		LV	N1
 AS "Agrova International"		LV	N1
-ASAHI AMERICA INC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 348759127 (2026); OSHA: 1 final violation, penalty $816, inspection 347197303 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348759127|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347197303
+ASAHI AMERICA INC		US	M3	OSHA: 1 final violation, penalty $5,000, inspection 348759127 (2026); OSHA: 1 final violation, penalty $816, inspection 347197303 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348759127|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347197303	90
 ASAHI BEER ASIA LIMITED		HK	N1
 ASAHI BEVERAGES INDIA PRIVATE LIMITED		IN	N1
 ASAHI BEVERAGES (NZ) LIMITED		NZ	N1
@@ -2196,20 +2158,20 @@ ASAHI DIAMOND INDUSTRIAL AUSTRALIA PTY LTD		AU	N5
 ASAHI DIAMOND INDUSTRIAL EUROPE SAS		FR	N5
 旭エンジニアリング株式会社	ASAHI ENGINEERING CO.,LTD.	JP	N1
 ASAHI EUROPE & INTERNATIONAL LTD		GB	N5
-Asahi Forge of America, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067185931
+Asahi Forge of America, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067185931	90
 ASAHI GROUP COMPANY LIMITED		HK	N1
 アサヒグループ食品株式会社	Asahi Group Foods, Ltd.	JP	N1
 Asahi Holdings (Australia) Pty Ltd		AU	N5
 ASAHI INDIA GLASS LIMITED		IN	N1
 朝日インテック株式会社	Asahi Intecc Co.,LTD.	JP	N1
 朝日重電設備有限公司	ASAHI (JAPAN) HEAVY ELECTRIC EQUIPMENT CO., LIMITED	HK	N1
-Asahi Kasei Bioprocess America, Inc		US	M3	OSHA: 2 final violations, penalty $17,078, inspection 346328248 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346328248
+Asahi Kasei Bioprocess America, Inc		US	M3	OSHA: 2 final violations, penalty $17,078, inspection 346328248 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346328248	90
 旭化成株式会社	ASAHI KASEI CORPORATION	JP	N1
 ASAHI KASEI HOMES AUSTRALIA PTY LTD		AU	N5
 旭化成エレクトロニクス株式会社	Asahi Kasei Microdevices Corporation	JP	N1
 Asahi Kasei Pharma Denmark A/S		DK	N1
 ASAHI KASEI PLASTICS EUROPE SA		BE	N1
-ASAHI KASEI PLASTICS NORTH AMERICA, INC		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347766826 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017844154|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347766826
+ASAHI KASEI PLASTICS NORTH AMERICA, INC		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 347766826 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017844154|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347766826	90
 ASAHI MACHINERY EUROPE GmbH		DE	N1
 あさひマーケッツ株式会社	Asahi Markets Co., Ltd.	JP	N1
 アサヒメタルファイン株式会社	ASAHI METALFINE, Inc.	JP	N1
@@ -2217,7 +2179,7 @@ ASAHI MACHINERY EUROPE GmbH		DE	N1
 Asahi Partners Oy		FI	N1
 ASAHI PREMIUM BEVERAGES PTY LTD		AU	N5
 Asahi Refining Canada Limited		CA	N5
-ASAHI REFINING USA INC		US	M3	Wage and Hour: back wages $513; 2 violations, case 5096616 (2026)	https://dataportal.dol.gov/
+ASAHI REFINING USA INC		US	M3	Wage and Hour: back wages $513; 2 violations, case 5096616 (2026)	https://dataportal.dol.gov/	90
 旭ゴム株式会社	ASAHI RUBBER CO.,LTD.	JP	N1
 アサヒセイレン株式会社	ASAHI SEIREN CO.,LTD	JP	N1
 アサヒ飲料株式会社	Asahi Soft Drinks Co., Ltd.	JP	N1
@@ -2276,7 +2238,7 @@ AS AIR LEASE XXXVI (IRELAND) LIMITED		IE	N1
 AS AIR SYSTEMS PRIVATE LIMITED		IN	N1
 Asais S.A.S		CA	N5
 ASAI VISHWA SPECIALITY CHEMICALS PRIVATE LIMITED		IN	N1
-ASAJA (ASOC. ACUED. JUAN ASENCIO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013045784
+ASAJA (ASOC. ACUED. JUAN ASENCIO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013045784	90
 AS AJ Power Gas		LV	N1
 ASA KAYNAK VE METAL ALAŞIMLARI SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
 ASAK LOGISTICS PRIVATE LIMITED		IN	N1
@@ -2298,7 +2260,7 @@ ASAL SRL		IT	N1
 A + S Általános Kereskedelmi és Szolgáltató Korlátolt Felelősségü Társaság	A + S KFT	HU	N1
 AS ALTAMIRA		EE	N1
 ASALYA FOOD INGREDIENTS PRIVATE LIMITED		IN	N1
-ASAMA COLDWATER MANUFACTURING, INC		US	M3	OSHA: 2 final violations, penalty $2,000, inspection 349073577 (2026); OSHA: 3 final violations, penalty $21,000, inspection 346038805 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013287399|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349073577|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346038805
+ASAMA COLDWATER MANUFACTURING, INC		US	M3	OSHA: 2 final violations, penalty $2,000, inspection 349073577 (2026); OSHA: 3 final violations, penalty $21,000, inspection 346038805 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013287399|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349073577|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346038805	90
 AS AMALFI		EE	N1
 ASA MANORMADEVI WHEAT PRODUCTS PRIVATE LIMITED		IN	N1
 株式会社浅間製作所	Asama Seisakusho Co., Ltd.	JP	N1
@@ -2357,7 +2319,7 @@ ASÄNTIS Finanzen AG		CH	N1
 ASANTON GmbH		CH	N1
 ASAP		BE	N1
 ASAPAN		BE	N1
-ASAP Asphalt and Concrete, Inc		US	M3	OSHA: 2 final violations, inspection 347647190 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347647190
+ASAP Asphalt and Concrete, Inc		US	M3	OSHA: 2 final violations, inspection 347647190 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347647190	85
 ASAP BI Hungary Kft.		HU	N1
 ASAP CARGO LTD		GB	N5
 Asap Consultancy B.V.		NL	N1
@@ -2370,8 +2332,8 @@ ASAP HEALTH LTD		GB	N5
 ASAP Home Services, LLC		US	N3
 ASAP HUNGÁRIA Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 ASA PIMENTON Y ESPECIAS SL		ES	N1
-ASAP INDUSTRIES LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 347962870 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040077966|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347962870
-ASAP Industries Manufacturing, Inc		US	M3	OSHA: 1 final violation, penalty $24,342, inspection 348209230 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209230
+ASAP INDUSTRIES LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 347962870 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040077966|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347962870	90
+ASAP Industries Manufacturing, Inc		US	M3	OSHA: 1 final violation, penalty $24,342, inspection 348209230 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209230	90
 ASAP Installations LLC		US	N3
 Asap International Limited		BS	N1
 ASA PLASTICI S.R.L.		IT	N1
@@ -2386,10 +2348,10 @@ ASAP Response LLC		US	N3
 ASAPRINT TRADE s.r.o.		SK	N1
 ASA Produktions GmbH		DE	N1
 ASAP Scientists AB		SE	N1
-ASAP SCRAP RECYCLING, LLC		US	M3	OSHA: 7 final violations, penalty $11,172, inspection 348555962 (2026); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348555962|https://echo.epa.gov/detailed-facility-report?fid=110070626719
+ASAP SCRAP RECYCLING, LLC		US	M3	OSHA: 7 final violations, penalty $11,172, inspection 348555962 (2026); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348555962|https://echo.epa.gov/detailed-facility-report?fid=110070626719	90
 A.S.A.P. Services, Inc		US	N3
 ASAP Sheepskins Pty Ltd		AU	N5
-ASAP Shell Contracting, Inc		US	M3	OSHA: 3 final violations, penalty $8,702, inspection 345865661 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345865661
+ASAP Shell Contracting, Inc		US	M3	OSHA: 3 final violations, penalty $8,702, inspection 345865661 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345865661	90
 ASAP SRL		IT	N1
 Asap temporary Staffing		US	N3
 ASAP TRADING PTY LTD		AU	N5
@@ -2402,7 +2364,7 @@ ASAR		FR	N5
 AS ARA		NO	N1
 ASARA GROUP LIMITED		GB	N5
 A. Saranko Oy		FI	N1
-ASARCO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000471864|https://echo.epa.gov/detailed-facility-report?fid=110000743955|https://echo.epa.gov/detailed-facility-report?fid=110000906066
+ASARCO LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000471864|https://echo.epa.gov/detailed-facility-report?fid=110000743955|https://echo.epa.gov/detailed-facility-report?fid=110000906066	90
 Asard Productions AB		SE	N1
 Ásar ehf.	Asar ehf.	IS	N1
 АСАРЕЛ-МЕДЕТ	ASAREL MEDET	BG	N1
@@ -2486,10 +2448,10 @@ Asbell Trucking, Inc		US	N3
 AS BEMACS		NO	N1
 ASBERG AS		NO	N1
 Åsberg Industrikonsult i Nyköping AB	Asberg Industrikonsult i Nykoping AB	SE	N1
-Asbestos Abatement Inc		US	M3	OSHA: 1 final violation, inspection 346026396 (2022); OSHA: 1 final violation, penalty $500, inspection 348062860 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348062860|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346026396
-ASBESTOS CENTRAL LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071072973
-ASBESTOS MANAGEMENT GROUP OF CA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024450752
-Asbestos Specialists, Inc		US	M3	OSHA: 1 final violation, penalty $1,225, inspection 348360066 (2025); OSHA: 1 final violation, penalty $750, inspection 346042534 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348360066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346042534
+Asbestos Abatement Inc		US	M3	OSHA: 1 final violation, inspection 346026396 (2022); OSHA: 1 final violation, penalty $500, inspection 348062860 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348062860|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346026396	90
+ASBESTOS CENTRAL LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071072973	90
+ASBESTOS MANAGEMENT GROUP OF CA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024450752	90
+Asbestos Specialists, Inc		US	M3	OSHA: 1 final violation, penalty $1,225, inspection 348360066 (2025); OSHA: 1 final violation, penalty $750, inspection 346042534 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348360066|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346042534	90
 AS BETHLEEM		FR	N5
 AS BETONGINDUSTRI		NO	N1
 ASB Foods B.V.		NL	N1
@@ -2550,12 +2512,12 @@ AS Büropartner GmbH Software- und Systemhaus		DE	N1
 Asbury		US	N3
 Asbury Communities		US	N3
 Asbury Environmental Services, d/b/a World Oil Environmental Services, a California corporation		US	N3
-ASBURY GRAPHITE MILLS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049358011
-ASBURY LOUISIANA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006020135
-Asbury Machine Corporation		US	M3	OSHA: 8 final violations, penalty $7,501, inspection 346680085 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346680085
+ASBURY GRAPHITE MILLS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049358011	90
+ASBURY LOUISIANA INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006020135	90
+Asbury Machine Corporation		US	M3	OSHA: 8 final violations, penalty $7,501, inspection 346680085 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346680085	85
 Asbury Methodist Village		US	N3
 Asbury Normandie Ridge		US	N3
-ASBURY POINTE		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010967132
+ASBURY POINTE		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010967132	90
 Asbury Senior Care, LLC		US	N3
 Asbury Solomons		US	N3
 ASBURY STEEL, INC		US	N3
@@ -2604,7 +2566,7 @@ ASCELLA SHIPPING PTE. LTD.		SG	N1
 ASC EMPORIAS & ANTIPROSOPEFSIS SINGLE MEMBER P.C.		GR	N1
 Ascena Retail Group, Inc		US	N3
 ASCENCIO		BE	N1
-ascencione		US	M3	OSHA: 9 final violations, penalty $2,500, inspection 349064832 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349064832
+ascencione		US	M3	OSHA: 9 final violations, penalty $2,500, inspection 349064832 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349064832	85
 ASCEND1 PTY LTD		AU	N5
 ASCENDA AG		CH	N1
 Ascenda Logistics Inc		US	N3
@@ -2632,7 +2594,7 @@ Ascend Automation and controls		US	N3
 Ascend Commodities SA		CH	N1
 Ascend Construction Inc		CA	N5
 ASCEND DRAGON LIMITED		HK	N1
-Ascend Elements		US	M3	OSHA: 1 final violation, inspection 348808767 (2026); OSHA: 2 final violations, penalty $200, inspection 347083800 (2024); OSHA: 3 final violations, penalty $22,698, inspection 348063793 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348808767|https://echo.epa.gov/detailed-facility-report?fid=110072043100|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348063793
+Ascend Elements		US	M3	OSHA: 1 final violation, inspection 348808767 (2026); OSHA: 2 final violations, penalty $200, inspection 347083800 (2024); OSHA: 3 final violations, penalty $22,698, inspection 348063793 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348808767|https://echo.epa.gov/detailed-facility-report?fid=110072043100|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348063793	90
 ASCEND ENERGY TECHNOLOGY PTE. LTD.		SG	N1
 Ascendent, LLC		US	N3
 Ascendent Technology Group Inc.		CA	N5
@@ -2640,11 +2602,11 @@ ASCENDER AS		NO	N1
 ASCENDER CLOUD SERVICES PTY LTD		AU	N5
 ASCENDER FUND PARTNERS (IRELAND) LIMITED		IE	N1
 ASCEND FLUID TOOLS PRIVATE LIMITED		IN	N1
-Ascend Grocery LLC		US	M3	OSHA: 1 final violation, penalty $10,500, inspection 347580797 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347580797
+Ascend Grocery LLC		US	M3	OSHA: 1 final violation, penalty $10,500, inspection 347580797 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347580797	85
 Ascend Healthcare LLC		US	N3
 ASCEND HOME HEALTH - F430003		US	N3
 Ascendia		FR	N5
-ASCENDIA PHARMACEUTICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072000253
+ASCENDIA PHARMACEUTICALS INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072000253	90
 ASCENDIA S.A.		RO	N1
 ASCENDI BEIRAS LITORAL E ALTA, AUTO ESTRADAS DAS BEIRAS LITORAL E ALTA, S.A.		PT	N1
 ASCENDI COSTA DE PRATA, AUTO ESTRADAS DA COSTA DE PRATA, S.A.		PT	N1
@@ -2682,11 +2644,11 @@ Ascend New Jersey LLC		US	N3
 أسيندو للإستشارات دي دبليو سي ش.ذ.م.م	ASCENDO CONSULTING DWC-LLC	AE	N1
 ascendo Professionals Consulting GmbH		AT	N1
 ASCEND PARTNER SL		ES	N1
-Ascend Performance Materials		US	M3	OSHA: 1 final violation, penalty $4,788, inspection 348003880 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027373045|https://echo.epa.gov/detailed-facility-report?fid=110070377148|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348003880
-ASCEND PERFORMANCE MATERIALS OPERATIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040916113|https://echo.epa.gov/detailed-facility-report?fid=110046320478
+Ascend Performance Materials		US	M3	OSHA: 1 final violation, penalty $4,788, inspection 348003880 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110027373045|https://echo.epa.gov/detailed-facility-report?fid=110070377148|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348003880	90
+ASCEND PERFORMANCE MATERIALS OPERATIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040916113|https://echo.epa.gov/detailed-facility-report?fid=110046320478	90
 ASCENDRAMED SRL		RO	N1
 ASCENDRO TECHNOLOGIES SRL		RO	N1
-Ascend Services, Inc		US	M3	OSHA: 2 final violations, penalty $5,979, inspection 349014803 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349014803
+Ascend Services, Inc		US	M3	OSHA: 2 final violations, penalty $5,979, inspection 349014803 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349014803	90
 Ascends Global Markets Limited		LC	N1
 Ascend Sport Technology AG		CH	N1
 Ascend Transportation LLC		US	N3
@@ -2698,7 +2660,7 @@ Ascend Wellness Holdings LLC		US	N3
 ASCENDYS		FR	N5
 Ascend ZW Group Inc.		CA	N5
 ASC ENERGY PTY LTD		AU	N5
-ASC ENGINEERED SOLUTIONS		US	M3	OSHA: 3 final violations, penalty $16,743, inspection 346878002 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000333684|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346878002
+ASC ENGINEERED SOLUTIONS		US	M3	OSHA: 3 final violations, penalty $16,743, inspection 346878002 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000333684|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346878002	90
 ASC Engineered Solutions, LLC		CA	N5
 ASCENSÃO E RIBEIRO - ATIVIDADE FARMACÊUTICA, LDA		PT	N1
 ASCENSEURS MAXI INC.		CA	N5
@@ -2706,7 +2668,7 @@ ASCENSEURS MENÉTREY S.A.		CH	N1
 ASCENSEURS TRANSCO INC.		CA	N5
 ASCENSIO AS		NO	N1
 Ascension Construction Solutions		US	N3
-ASCENSION ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011170589
+ASCENSION ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011170589	90
 Ascension Genesys Health Club		US	N3
 Ascension Health ALEXIAN VILLAGE MILWAUKEE		US	N3
 Ascension Health ASCENSION CALUMET HOSPITAL		US	N3
@@ -2794,13 +2756,13 @@ Ascension Health VIA CHRISTI VILLAGE HAYS		US	N3
 Ascension Honda		US	N3
 Ascension Industries Inc		US	N3
 Ascension Oaks Nursing & Rehabilitation Center, LLC		US	N3
-Ascension Property Services, LLC		US	M3	Wage and Hour: back wages $264,521; 29 violations, case 1965238 (2022)	https://dataportal.dol.gov/
-Ascension Quality Materials LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012673507
+Ascension Property Services, LLC		US	M3	Wage and Hour: back wages $264,521; 29 violations, case 1965238 (2022)	https://dataportal.dol.gov/	90
+Ascension Quality Materials LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012673507	90
 Ascension Recovery Management, LLC		US	N3
-ASCENSION RV & BOAT STORAGE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070004274
+ASCENSION RV & BOAT STORAGE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070004274	90
 Ascension Sacred Heart Emerald Coast		US	N3
 Ascension Via Christi Emergency in Wellington		US	N3
-ASCENSION VIA CHRISTI HOSPITALS WICHITA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003157574
+ASCENSION VIA CHRISTI HOSPITALS WICHITA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003157574	90
 ASCENSIS AEGIS S.R.L.		RO	N1
 ASCENSIS GREEN SOLUTIONS S.R.L.		RO	N1
 ASCENSIVE EDUCARE LIMITED		IN	N1
@@ -2829,7 +2791,7 @@ Ascent Chemicals Cleveland, LLC		US	N3
 ASCENT CLEARFORM MOULDING PRIVATE LIMITED		IN	N1
 ASCENT COPPER		IN	N1
 ASCENTCORE TECHNOLOGY S.A.		RO	N1
-ASCENTEK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063694079
+ASCENTEK INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063694079	90
 Ascent Electric LLC		US	N3
 ASCENT ENGINEERS		IN	N1
 ASCENT FLIGHT TRAINING (MANAGEMENT) LIMITED		GB	N5
@@ -2850,7 +2812,7 @@ ASCENTI PHYSIO LIMITED		GB	N5
 Ascentist ASC Merriam, LLC		US	N3
 ASCENT LIVING PTY LTD		AU	N5
 Ascent Midwest		US	N3
-Ascent Pharmaceuticals		US	M3	OSHA: 1 final violation, penalty $8,700, inspection 345813554 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070205779|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813554
+Ascent Pharmaceuticals		US	M3	OSHA: 1 final violation, penalty $8,700, inspection 345813554 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070205779|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345813554	90
 ASCENT POWER ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	ASCENT POWER ANONYMI ETAIREIA	GR	N1
 ASCENT POWERTECH		IN	N1
 ASCENT POWER ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	ASCENT POWER ANONYMI ETAIREIA	GR	N1
@@ -2858,7 +2820,7 @@ ASCENT PRECISION MANUFACTURING PRIVATE LIMITED		IN	N1
 Ascentrade L.L.C-FZ		AE	N1
 ASCENTRAL ASSET SERVICES PTY LTD		AU	N5
 Ascent Resources, LLC		US	N3
-ASCENT RESOURCES- UTICA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070226526
+ASCENT RESOURCES- UTICA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070226526	90
 Ascentron		US	N3
 Ascent Solar		US	N3
 ASCENT SOLAR ENERGY		IN	N1
@@ -2904,7 +2866,7 @@ A. Schubbauer Gesellschaft m.b.H.		AT	N1
 A. Schuchmann Rohrleitungsbau- GmbH		DE	N1
 A. SCHULMAN DE MEXICO, S.A. DE C.V.		MX	N1
 A. SCHULMAN INC. LIMITED		GB	N5
-A SCHULMAN INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000399514
+A SCHULMAN INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000399514	90
 A. Schulman Nordic AB		SE	N1
 A. Schulman Plastics		BE	N1
 A. SCHULMAN PLASTICS S.R.L.		IT	N1
@@ -2914,7 +2876,7 @@ A. Schweitzer Gesellschaft m.b.H.		AT	N1
 A. Schweizer GmbH, Optische Fabrik		DE	N1
 Ascia Oy		FI	N1
 ASCI AS		NO	N1
-ASCI Federal Services, LLC		US	M3	Wage and Hour: back wages $1,037; 2 violations, case 1988879 (2024)	https://dataportal.dol.gov/
+ASCI Federal Services, LLC		US	M3	Wage and Hour: back wages $1,037; 2 violations, case 1988879 (2024)	https://dataportal.dol.gov/	90
 AS CII		NO	N1
 AŞÇIOĞLU İNŞAAT TAAHHÜT TURİZM TİCARET ANONİM ŞİRKETİ		TR	N1
 ASCIO LIMITED		GB	N5
@@ -3021,7 +2983,7 @@ ASCOT EMPLOYEES CORPORATE MEMBER LIMITED		GB	N5
 A.S. COTEX AND CLOTHING PRIVATE LIMITED		IN	N1
 Ascot FR. JO. ON. ApS		DK	N1
 ASCOT GRUPPO CERAMICHE S.R.L.		IT	N1
-Ascot Hotel LP		US	M3	OSHA: 9 final violations, penalty $3,475, inspection 347138802 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347138802
+Ascot Hotel LP		US	M3	OSHA: 9 final violations, penalty $3,475, inspection 347138802 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347138802	90
 ASCOT HOUSE 104 LTD		GB	N5
 ASCOT INDUSTRIAL S.R.L.		IT	N1
 ASCOT INSURANCE HOLDINGS LIMITED		GB	N5
@@ -3040,7 +3002,7 @@ ASCOT RACECOURSE LIMITED		GB	N5
 ASCO TRADING AS		NO	N1
 ASCOT REHABILITATION LIMITED		GB	N5
 Ascot Supply Corporation		US	N3
-ASCOT TAG & LABEL CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030656920
+ASCOT TAG & LABEL CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030656920	90
 ASCOTT ELECTRICALS PRIVATE LIMITED		IN	N1
 A. Scott Enterprises, Inc		US	N3
 ASCOTT INTERNATIONAL MANAGEMENT (AUSTRALIA) PTY LTD		AU	N5
@@ -3054,11 +3016,11 @@ ASCO UK LIMITED		GB	N5
 ASCO USA LLC		US	N3
 ASCOW		FR	N5
 ASC Process Systems		US	N3
-ASC Profiles LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015562611
+ASC Profiles LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015562611	90
 ASC Projectmanagement B.V.		NL	N1
 ASC PTY LTD		AU	N5
 Ascraeus ehf.		IS	N1
-ASC RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018159632
+ASC RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018159632	90
 Ascrolite Design Sdn. Bhd.		MY	N1
 Ascron GmbH		DE	N1
 ASC (Rymal) Facility Limited Partnership		CA	N5
@@ -3158,7 +3120,7 @@ ASEB SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ASEB SPOLKA Z OGRANICZONA ODPO
 ASE Bürger-Solarstrom I GmbH	NaGa Solar Project IV GmbH	DE	N1
 ASECAN XXI CONSULTORES Y ASESORES S.L.P		ES	N1
 AS "Eco Baltia"		LV	N1
-ASE CONTRACTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022535915
+ASE CONTRACTING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022535915	90
 AS EDEL		NO	N1
 Asedi Gesellschaft Landwirtschaftlicher Dienstleistung mbH		DE	N1
 ASEE BİLİŞİM TEKNOLOJİLERİ ANONİM ŞİRKETİ		TR	N1
@@ -3404,7 +3366,7 @@ ASE (U.S.) INC		US	N3
 A S EXPORT		IN	N1
 FÅRUP SOMMERLAND A/S	A/S FAARUP SOMMERLAND. SPORTS- OG FRITIDSPARK	DK	N1
 ASFABI SOLUTIONS SL		ES	N1
-A & S Fabricating Co		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008366446
+A & S Fabricating Co		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008366446	90
 Asfa Contracting Company		SA	N1
 ASF ACT DIGITAL		FR	N5
 AS FACTO		NO	N1
@@ -3460,7 +3422,7 @@ AS Finest Group		EE	N1
 ASFIN, finančno, računovodsko in davčno svetovanje, d.o.o.		SI	N1
 ASF INFRASTRUCTURE PRIVATE LIMITED		IN	N1
 ASF INFRASTRUCTURE SECONDARY (K) ACS L.P.		GB	N5
-A&S FINISHING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038873181
+A&S FINISHING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038873181	90
 AS FINKO group		LV	N1
 AS Finora Group		EE	N1
 AS FINTECH S.R.L.		RO	N1
@@ -3592,7 +3554,7 @@ asgrid OÜ		EE	N1
 AS GRINDHAUG FISKERISELSKAP		NO	N1
 ASG Roofing & Remodeling LLC		US	N3
 ASG Services GmbH		DE	N1
-ASG SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071062587
+ASG SERVICES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071062587	90
 ASG Steuerberatungsgesellschaft mbH		DE	N1
 Asgün Traktör Tarım Makinaları Otomotiv Taşımacılık Ticaret Limited Şirketi		TR	N1
 ASG VICTORIAN HOLDINGS PTY LTD		AU	N5
@@ -3626,7 +3588,7 @@ ASHA METALIKS PRIVATE LIMITED		IN	N1
 AS Handelsgesellschaft mbH		AT	N1
 AS-Handels GmbH		AT	N1
 Ashand LLC		US	N3
-ASHAN ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071546180
+ASHAN ENTERPRISES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071546180	90
 ASHA NEW EVO SRL		RO	N1
 ASHAN EXPORTS AND FURNISHERS		IN	N1
 ASHA NILAY LLP		IN	N1
@@ -3670,8 +3632,8 @@ ASHA SOLUTIONS LIMITED		GB	N5
 ÅSHAUGVEIEN 62 AS		NO	N1
 ASHAVAD INDUSTRIES PRIVATE LIMITED		IN	N1
 ASHAVARI TRADING PRIVATE LIMITED		IN	N1
-ASHAWAY LINE & TWINE MANUFACTURING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000819892
-Ashaway Line & Twine MFG		US	M3	OSHA: 5 final violations, penalty $11,911, inspection 348758558 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348758558
+ASHAWAY LINE & TWINE MANUFACTURING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000819892	90
+Ashaway Line & Twine MFG		US	M3	OSHA: 5 final violations, penalty $11,911, inspection 348758558 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348758558	85
 ASHAY MACHINES PRIVATE LIMITED		IN	N1
 ASHBEAN 1 LLP		GB	N5
 ASHBEE ENERGY SYSTEMS PRIVATE LIMITED		IN	N1
@@ -3692,23 +3654,23 @@ Ashburn Industries, Inc		US	N3
 Ashburton Fund Managers (Pty) Ltd		ZA	N1
 ASHBURTON LFR LIMITED		NZ	N1
 Ashburton Management Company (RF) (Pty) Ltd		ZA	N1
-ASHBURY SUBDIVISION FELIDA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071428558
+ASHBURY SUBDIVISION FELIDA LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071428558	90
 ASHBY EAST PTY LTD		AU	N5
-ASHBY LUMBER CO INC		US	M3	OSHA: 7 final violations, penalty $6,475, inspection 345978415 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345978415
+ASHBY LUMBER CO INC		US	M3	OSHA: 7 final violations, penalty $6,475, inspection 345978415 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345978415	85
 ASHBY WEST PTY LTD		AU	N5
-ASHCAKE ROAD LANDFILL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876878
+ASHCAKE ROAD LANDFILL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070876878	90
 ASH COMMODITIES LIMITED		GB	N5
 Ash Company Audit Limited		GB	N5
 ASH Company LLC		US	N3
 ASHCON LOGISTICS INDIA PRIVATE LIMITED		IN	N1
-ASH-CON PAVEMENT MAINTENANCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024436001
+ASH-CON PAVEMENT MAINTENANCE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024436001	90
 ASH Construction Services, LLC		US	N3
 ASHCOURT GROUP LIMITED		GB	N5
 Ashcraft/European Bakery, L.P		US	N3
 ASHCRAFT TIRE CO INC		US	N3
 Ash Creek Forest Management		US	N3
-ASH CREEK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013094695
-Ashcroft Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000610973
+ASH CREEK WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013094695	90
+Ashcroft Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000610973	90
 ASHCROFT PHARMA LIMITED		GB	N5
 אשדן מדיקל בע"מ	ASHDAN MEDICAL LTD	IL	N1
 ASHDEN TRADING PTY LTD		AU	N5
@@ -3717,7 +3679,7 @@ ASHDOWN TRADING LIMITED		GB	N5
 Ash Drivers / Bridgeport		US	N3
 AS HEALTHCARE IMPROVEMENT LTD		GB	N5
 A&S HEALTH LTD		GB	N5
-ASHEBORO COUNTRY CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051250409
+ASHEBORO COUNTRY CLUB INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051250409	90
 ASHEBORO ELASTICS CORPORATION		US	N3
 Asheboro Opco LLC		US	N3
 ASH EDITS LIMITED		GB	N5
@@ -3739,8 +3701,8 @@ AS HERT-TRANSPORT		EE	N1
 Ashes & Diamonds		US	N3
 ASHEVILLE AFFORDABLE TREE MEN LLC		US	N3
 Asheville Contracting Co., Inc		US	N3
-ASHEVILLE METAL FINISHING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012656731
-ASHEVILLE MICA COMPANY		US	M3	OSHA: 1 final violation, penalty $600, inspection 347789455 (2025); OSHA: 15 final violations, penalty $3,140, inspection 347791378 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347791378|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347789455
+ASHEVILLE METAL FINISHING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012656731	90
+ASHEVILLE MICA COMPANY		US	M3	OSHA: 1 final violation, penalty $600, inspection 347789455 (2025); OSHA: 15 final violations, penalty $3,140, inspection 347791378 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347791378|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347789455	90
 Asheville Rubber & Gasket Co., Inc		US	N3
 ASHFIELD EXTRUSION LIMITED		GB	N5
 ASHFIELD HEALTHCARE LIMITED		GB	N5
@@ -3752,9 +3714,9 @@ ASHFORD COURT		US	N3
 Ashford Electric and Construction Co		US	N3
 Ashford Formula Austria HandelsgesmbH		AT	N1
 Ashford Hall, Inc		US	N3
-ASHFORD HILLS ASSOCIATES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013184918
+ASHFORD HILLS ASSOCIATES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013184918	90
 Ashford Holdings LLC		US	N3
-ASHFORD-MANSFIELD LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009639659
+ASHFORD-MANSFIELD LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009639659	90
 Ashford Morgan OÜ	Ashford Morgan OU	EE	N1
 ASHFORD ORBITAL LIMITED		GB	N5
 Ashford Presbyterian Community Hospital		US	N3
@@ -3769,13 +3731,13 @@ A.S.H. GmbH		AT	N1
 ASH GmbH		DE	N1
 ASH GROVE AGGREGATES INC		US	N3
 ASH GROVE CEMENT CO		US	N3
-ASH GROVE CEMENT COMPANY		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 346752835 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110017417776|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346752835
+ASH GROVE CEMENT COMPANY		US	M3	OSHA: 1 final violation, penalty $3,500, inspection 346752835 (2023); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110017417776|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346752835	85
 ASH GROVE CEMENT COMPANY		US	N3
 Ash Grove Cement Company		CA	N5
-ASH GROVE CEMENT WEST INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000897085
-ASH GROVE FOREMAN CEMENT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011186812
+ASH GROVE CEMENT WEST INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000897085	90
+ASH GROVE FOREMAN CEMENT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011186812	90
 Ashgrove Holdings, LLC		US	N3
-ASH GROVE TEXAS LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000459192
+ASH GROVE TEXAS LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000459192	90
 Ashgrove Wholesale limited		IE	N1
 ASH GRUNWALD PTY LTD		AU	N5
 ASH HAULERS		US	N3
@@ -3863,19 +3825,19 @@ ASH & LACY HOLDINGS LIMITED		GB	N5
 ASH & LACY PERFORATING LIMITED		GB	N5
 ASH & LACY SOLUTIONS LIMITED		GB	N5
 ASHLA INDUSTRIES PVT LTD		IN	N1
-Ashland		US	M3	OSHA: 2 final violations, penalty $16,550, inspection 348101163 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020578196|https://echo.epa.gov/detailed-facility-report?fid=110002234617|https://echo.epa.gov/detailed-facility-report?fid=110006859765
-ASHLAND CHEMICAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000349329|https://echo.epa.gov/detailed-facility-report?fid=110000621792
+Ashland		US	M3	OSHA: 2 final violations, penalty $16,550, inspection 348101163 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020578196|https://echo.epa.gov/detailed-facility-report?fid=110002234617|https://echo.epa.gov/detailed-facility-report?fid=110006859765	90
+ASHLAND CHEMICAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000349329|https://echo.epa.gov/detailed-facility-report?fid=110000621792	90
 Ashland Comfort Control, Inc		US	N3
 Ashland Construction Company		US	N3
-Ashland Contractors Inc		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348409442 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409442
+Ashland Contractors Inc		US	M3	OSHA: 1 final violation, penalty $11,585, inspection 348409442 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348409442	85
 Ashland Conveyor Products		US	N3
-ASHLAND DIST. CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070381611
-ASHLAND DISTRIBUTION CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000456239
+ASHLAND DIST. CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070381611	90
+ASHLAND DISTRIBUTION CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000456239	90
 Ashland Eurasia Limited Liability Company		RU	N1
 Ashland Farm LLC		US	N3
 Ashland Feed & Seed Co		US	N3
 Ashland Food Cooperative		US	N3
-Ashland Foundry & Machine Works, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000334576
+Ashland Foundry & Machine Works, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000334576	90
 Ashland Hills Hotels		US	N3
 Ashland Industrial Services, LLC		US	N3
 ASHLAND INDUSTRIES AUSTRIA GMBH		AT	N1
@@ -3890,17 +3852,17 @@ ASHLAND INGREDIENTS POLAND SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 Ashland Mat		US	N3
 Ashland Place Health and Rehabilitation, LLC		US	N3
 Ashland Propane, Inc		US	N3
-ASHLAND SCENIC CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050660628
+ASHLAND SCENIC CAMPGROUND LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050660628	90
 ASHLAND SPECIALTIES FRANCE		FR	N5
 ASHLAND SPECIALTIES IRELAND LIMITED		IE	N1
 ASHLAND SPECIALTIES UK LIMITED		GB	N5
-ASHLAND SPECIALTY CHEMICAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000451626
+ASHLAND SPECIALTY CHEMICAL CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000451626	90
 Ashland Specialty Co LLC		US	N3
 Ashland Springs Hotel		US	N3
-ASHLAND TECHNOLOGIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052583557
+ASHLAND TECHNOLOGIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052583557	90
 ASHLAR COMMODITIES PRIVATE LIMITED		IN	N1
-ASHLAR OF NEWTOWN, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013188530
-Ashlaur Construction Company Inc		US	M3	Wage and Hour: 1 violation, case 2001123 (2025)	https://dataportal.dol.gov/
+ASHLAR OF NEWTOWN, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013188530	90
+Ashlaur Construction Company Inc		US	M3	Wage and Hour: 1 violation, case 2001123 (2025)	https://dataportal.dol.gov/	90
 ASHLEIGH (SCOTLAND) LIMITED		GB	N5
 ASHLER ET MANSON		FR	N5
 ASHLER HF LIMITED		IE	N1
@@ -3910,12 +3872,12 @@ Ashley Companies		US	N3
 Ashley Companies		US	N3
 Ashley Construction Inc		US	N3
 Ashley Court of Brighton Inc		US	N3
-Ashley Energy, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009878748
+Ashley Energy, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009878748	90
 Ashley Enterprises LLC		US	N3
 Ashley Furniture		US	N3
 ASHLEY FURNITURE INDIA PRIVATE LIMITED		IN	N1
 ASHLEY FURNITURE IND INC		US	N3
-ASHLEY FURNITURE INDUSTRIES INC		US	M3	OSHA: 1 final violation, penalty $11,385, inspection 347023830 (2023); OSHA: 1 final violation, penalty $12,500, inspection 346467715 (2023); OSHA: 1 final violation, penalty $7,543, inspection 347386559 (2024); Wage and Hour: penalty $7,723; 1 violation, case 1972540 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012507661|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347386559|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347023830
+ASHLEY FURNITURE INDUSTRIES INC		US	M3	OSHA: 1 final violation, penalty $11,385, inspection 347023830 (2023); OSHA: 1 final violation, penalty $12,500, inspection 346467715 (2023); OSHA: 1 final violation, penalty $7,543, inspection 347386559 (2024); Wage and Hour: penalty $7,723; 1 violation, case 1972540 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012507661|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347386559|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347023830	85
 Ashley Furniture Industries LLC		CA	N5
 Ashley Global Retail- Las Vegas, NV		US	N3
 Ashley Global Retail- Las Vegas, NV 89117		US	N3
@@ -3926,7 +3888,7 @@ Ashley Healthcare		US	N3
 ASHLEY HOMESTORE		US	N3
 Ashley House		US	N3
 Ashley Inc		US	N3
-Ashley Industrial Molding		US	M3	OSHA: 2 final violations, penalty $3,380, inspection 347226953 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043420964|https://echo.epa.gov/detailed-facility-report?fid=110039016775|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347226953
+Ashley Industrial Molding		US	M3	OSHA: 2 final violations, penalty $3,380, inspection 347226953 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043420964|https://echo.epa.gov/detailed-facility-report?fid=110039016775|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347226953	90
 ASHLEY MACH & TOOL CO		US	N3
 Ashley Manor Health & Rehabilitation		US	N3
 ASHLEY MANOR UPHOLSTERY LIMITED		GB	N5
@@ -3998,3 +3960,41 @@ ASHOKA KRAFT INDUSTRY LLP		IN	N1
 ASHOKA KRAFT PAPER MILLS LLP		IN	N1
 ASHOKA LOGISTICS		IN	N1
 ASHOKA MACHINE TOOLS CORPORATION		IN	N1
+ASHOKA MANUFACTURING PRIVATE LIMITED		IN	N1
+ASHOKA META CHEM INDUSTRIES		IN	N1
+ASHOKA MOTORS INDIA PRIVATE LIMITED		IN	N1
+ASHOKA OIL INDUSTRIES		IN	N1
+ASHOKA PHARMA		IN	N1
+ASHOKA PHARMACEUTICALS		IN	N1
+ASHOKA POLYMERS PRIVATE LIMITED		IN	N1
+ASHOKA PTE. LTD.		SG	N1
+ASHOKA P.U FOAM (INDIA) PRIVATE LIMITED		IN	N1
+ASHOKA PULP & PAPER PRIVATE LIMITED		IN	N1
+ASHOKA RESIDENCY		IN	N1
+ASHOKA ROLLS MANUFACTURERS LLP		IN	N1
+ASHOKA SCRAP TRADERS PRIVATE LIMITED		IN	N1
+ASHOKA'S EMPIRE		IN	N1
+ASHOKA SMOKELESS COAL INDUSTRIES PRIVATE LIMITED		IN	N1
+ASHOKA STEELS		IN	N1
+ASHOKA TRADE AND INDUSTRIES		IN	N1
+ASHOKA TRADERS		IN	N1
+ASHOKA UNIVERSAL WAREHOUSING LLP		IN	N1
+ASHOKA WAREHOUSING COMPANY		IN	N1
+ASHOKA WEAVING PRIVATE LIMITED		IN	N1
+ASHOK BRICKS INDUSTRIES PRIVATE LIMITED		IN	N1
+ASHOK CHEMICALS		IN	N1
+ASHOK DALL & OILS MILLS		IN	N1
+ASHOK EJYA TRADERS PRIVATE LIMITED		IN	N1
+ASHOK ELECTRIC COMPANY		IN	N1
+ASHOK ENTERPRISES		IN	N1
+ASHOK EXPORTERS & IMPORTERS		IN	N1
+ASHOK FOOD AND OIL INDUSTRIES		IN	N1
+ASHOK FREIGHT CARRIERS PRIVATE LIMITED		IN	N1
+ASHOK GOLD		IN	N1
+ASHOK INDUSTRIES		IN	N1
+ASHOK JADON SONS PRIVATE LIMITED		IN	N1
+ASHOK JEWELLERS		IN	N1
+ASHOK JEWELS PRIVATE LIMITED		IN	N1
+ASHOKJI FOODSTUFF LLP		IN	N1
+ASHOKKUMAR AND SONS		IN	N1
+ASHOKKUMAR PROJECTS INDIA PRIVATE LIMITED		IN	N1

@@ -1,58 +1,3 @@
-BIOENERGIE DE LA BRIE		FR	N5
-BIOENERGIE DU SUD-OUEST		FR	N5
-Bioenergie Fullen GmbH & Co. KG		DE	N1
-Bioenergie Heiligenblut GmbH		AT	N1
-Bio-Energie Köflach Gesellschaft m.b.H.	Bio-Energie Koflach Gesellschaft m.b.H.	AT	N1
-Bioenergie Nord Gesellschaft mbH		DE	N1
-Bioenergie Plus Handels GmbH		DE	N1
-BIOENERGIES 123		FR	N5
-BIOENERGIE Sallaberger GmbH		AT	N1
-Bioenergie Schlierbach eGen		AT	N1
-Bioenergie Steinkellner GmbH		AT	N1
-Bioenergieverbund Amstetten GmbH		AT	N1
-Bioenergie Wärmeservice GmbH		AT	N1
-BIO ENERGY (ALABAMA) LLC		US	N3
-BIOENERGY DEVELOPMENT GROUP LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110056986392
-BIOENERGY DEVO, LLC		US	N3
-BIO ENERGY (GEORGIA II) LLC		US	N3
-BIO ENERGY GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIO ENERGY GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIO ENERGY GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIO ENERGY GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOENERGY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOENERGY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOENERGY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOENERGY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOENERGY SUCEAVA S.A.		RO	N1
-BIOENERGY TOPOĽČANY s.r.o.	BIOENERGY TOPOLCANY SRO	SK	N1
-BIO ENERGY (UK) LIMITED		GB	N5
-Bioenergy Works i Sverige AB		SE	N1
-BIOENERPO s.r.o.		CZ	N1
-BIOENER S.P.A.		IT	N1
-BIOENOLOGIA 2.0 S.R.L.		IT	N1
-BioEn Petershagen GmbH & Co. KG		DE	N1
-BIOENUTRA S.R.L.		IT	N1
-ΒΙΟΕΡΓΕΞ ΑΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΛΙΠΑΣΜΑΤΩΝ ΚΑΙ ΓΕΩΡΓΙΚΩΝ ΕΙΔΩΝ	BIOERGEX ANONYME BIOMECHANIKE KAI EMPORIKE ETAIREIA LIPASMATON KAI GEORGIKON EIDON	GR	N1
-BIOESTIMULANTES AGRICOLAS SL		ES	N1
-BIO-EU Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	BIO-EU KFT.	HU	N1
-BIO-EU Szolgáltató és Kereskedelmi Korlátolt Felelősségű Társaság	BIO-EU KFT.	HU	N1
-BIOEXCEL		FR	N5
-BIO-EXCEL (AUSTRALIA) PTY LTD		AU	N5
-BIO EXTRACT		IN	N1
-BIOEXTRA Zártkörűen Működő Részvénytársaság		HU	N1
-Biofab ApS		DK	N1
-Bio Fab Technologies		US	N3
-BIOFA CZ s.r.o.		CZ	N1
-Bio Fair Trade Kft		HU	N1
-BIOFAQ LABORATOIRES		FR	N5
-BİOFARMA İLAÇ SANAYİ VE TİCARET ANONİM ŞİRKETİ		TR	N1
-BIOFARMA LOGISTIK A/S		DK	N1
-BIOFARMA S.R.L.		IT	N1
-BIO farma Těmice, s.r.o.	BIO farma Temice, s.r.o.	CZ	N1
-BIOFARM SA		RO	N1
-BIOFARM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOFARM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOFARM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOFARM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOFARM SRL		RO	N1
-BIOFEED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOFEED SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOFEED SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIOFEED SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOFERM CZ, spol. s r.o.		CZ	N1
-BIOFERM SK, s.r.o.		SK	N1
 Biofert Manufacturing Inc		CA	N5
 BIOFIBER-DAMINO A/S		DK	N1
 BIOFIL CHEMICALS AND PHARMACEUTICALS LIMITED		IN	N1
@@ -126,7 +71,7 @@ BIOG - Biogas-Sandhagen GmbH		DE	N1
 BIOGECROP SAS		FR	N5
 BioGem Express AG		CH	N1
 BIOGEM S.C. A R. L. (BIOLOGIA E GENETICA MOLECOLARE)		IT	N1
-Biogen		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028003835
+Biogen		US	M7	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028003835	90
 Biogena GmbH & Co KG		AT	N1
 Biogena Good Vibes AG		AT	N1
 Biogena Switzerland AG		CH	N1
@@ -146,8 +91,8 @@ BIOGEN FRANCE		FR	N5
 Biogenic Minerals ehf.		IS	N1
 BIOGENICO FARMERS PRODUCER COMPANY LIMITED		IN	N1
 BIOGEN IDEC LIMITED		GB	N5
-BIOGEN IDEC MA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003370272
-BIOGEN IDEC US LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000500958
+BIOGEN IDEC MA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003370272	90
+BIOGEN IDEC US LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000500958	90
 BIOGENIE FRANCE		FR	N5
 BIOGEN INTERNATIONAL GMBH		CH	N1
 BioGenix Kereskedelmi és Szolgáltató Kft.	BioGenix Kft.	HU	N1
@@ -195,7 +140,7 @@ BIO HABITAT		FR	N5
 BIOHACK Korlátolt Felelősségű Társaság	BIOHACK Korlatolt Felelossegu Tarsasag	HU	N1
 BIO HARVEST PTE LTD		SG	N1
 BIOHARVEST SCIENCES INC.		CA	N5
-BIOHAVEN PHARMACEUTICALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045571001
+BIOHAVEN PHARMACEUTICALS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045571001	90
 BIOHEALTH, S.L.		ES	N1
 BIOHEAP LIMITED		AU	N5
 Bioherb AG		CH	N1
@@ -204,7 +149,7 @@ BIOHUNGARICUM MEZŐGAZDASÁGI ÉS ÉLELMISZERIPARI KORLÁTOLT FELELŐSSÉGŰ TÁ
 BIOHUNGARICUM MEZŐGAZDASÁGI ÉS ÉLELMISZERIPARI KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	BIOHUNGARICUM KFT.	HU	N1
 BIOHYS		FR	N5
 ΒΙΟΙΑΤΡΙΚΗ ΙΔΙΩΤΙΚΟ ΠΟΛΥΙΑΤΡΕΙΟ ΙΑΤΡΙΚΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	BIOIATRIKI PRIVATE MEDICAL CENTER S.A.	GR	N1
-BIOIBERICA NEBRASKA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001509494
+BIOIBERICA NEBRASKA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001509494	90
 Bio-Implant HandelsGmbH		DE	N1
 Bio-Incubator Gent 2		BE	N1
 BIOINDUSTRIA LABORATORIO ITALIANO MEDICINALI S.P.A. (SIGLABILE BIOINDUSTRIA L.I.M. S.P.A.)		IT	N1
@@ -234,12 +179,12 @@ Biokratos Kft.		HU	N1
 BIOKR PHARMACEUTICAL PRIVATE LIMITED		IN	N1
 "BIO-KSEL" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BIO-KSEL" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "BIO-KSEL" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"BIO-KSEL" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BIOKYOWA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003950822
-Bio lab		US	M3	OSHA: 1 final violation, penalty $8,929, inspection 346598444 (2023); OSHA: 6 final violations, penalty $61,473, inspection 347783268 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007087213|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347783268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346598444
+BIOKYOWA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003950822	90
+Bio lab		US	M3	OSHA: 1 final violation, penalty $8,929, inspection 346598444 (2023); OSHA: 6 final violations, penalty $61,473, inspection 347783268 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007087213|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347783268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346598444	90
 BIOLAB AVENIR		FR	N5
 BIOLAB Diagnosztikai Laboratórium Zártkörűen Működő Részvénytársaság	BIOLAB Diagnosztikai Laboratorium Zartkoruen Mukodo Reszvenytarsasag	HU	N1
-BIO-LAB, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064611969
-BIOLAB INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008393149
+BIO-LAB, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064611969	90
+BIOLAB INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008393149	90
 BIO LABORATORIES PTE LTD		SG	N1
 BIOLAB - UNILABS		FR	N5
 BiolacUm AB		SE	N1
@@ -333,12 +278,12 @@ BIOMASS ENERGY PROJECT SPÓŁKA AKCYJNA	BIOMASS ENERGY PROJECT SPOLKA AKCYJNA	PL
 BIOMASSE VISION 2030		FR	N5
 BIOMASS GROUP LIMITED		GB	N5
 BIOMASSIVEFOCUS SL		ES	N1
-BIOMASS OIL SEPARATIONS SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071139337
+BIOMASS OIL SEPARATIONS SOLUTIONS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071139337	90
 Biomass One, LP		US	N3
 BIOMATRIX PACKAGING PRIVATE LIMITED		IN	N1
 BIOMATRIX WATER SOLUTIONS LIMITED		GB	N5
 BIOMATTERS		NZ	N1
-Biomat USA		US	M3	OSHA: 1 final violation, inspection 346683980 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346683980
+Biomat USA		US	M3	OSHA: 1 final violation, inspection 346683980 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346683980	85
 BIOMAVIX MANAGEMENT SERVICES LLP		IN	N1
 BioMaxima Spółka Akcyjna	BioMaxima Spolka Akcyjna	PL	N1
 BioMaxima Spółka Akcyjna	BioMaxima Spolka Akcyjna	PL	N1
@@ -361,7 +306,7 @@ BIOMEDICAL CONSULTING LIMITED		GB	N5
 BIOMEDICAL SHOES SL		ES	N1
 BIOMEDICAL SOLUTION a. s.		SK	N1
 BIOMEDICAL SUPPLY UK LTD		GB	N5
-BIOMEDICAL WASTE DISPOSAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071380036
+BIOMEDICAL WASTE DISPOSAL, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071380036	90
 BIOMEDICA Medizinprodukte GmbH		AT	N1
 BIOMEDICA S.R.L.		IT	N1
 BIOMEDITECH ApS		DK	N1
@@ -384,7 +329,7 @@ BIOMEN S.R.O. SPÓŁKA KOMANDYTOWA	BIOMEN S.R.O. SPOLKA KOMANDYTOWA	PL	N1
 BIOMEN S.R.O. SPÓŁKA KOMANDYTOWA	BIOMEN S.R.O. SPOLKA KOMANDYTOWA	PL	N1
 Biomerics Interventional Medical Plastics		US	N3
 Biomerics LLC		US	N3
-BIOMERICS NLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022307608
+BIOMERICS NLE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022307608	90
 BioMerieux		US	N3
 BIOMERIEUX ASIA PACIFIC PTE. LTD.		SG	N1
 bioMérieux Benelux	bioMerieux Benelux	BE	N1
@@ -392,10 +337,10 @@ Biomerieux China Limited		HK	N1
 BIOMÉRIEUX CZ S.R.O.	BIOMERIEUX CZ S.R.O.	CZ	N1
 BIOMERIEUX MEXICO SA DE CV		MX	N1
 BIOMERIEUX SA		FR	N5
-BIOMERIEUX VITEK, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017980069
+BIOMERIEUX VITEK, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017980069	90
 Biometan Energo a.s.		CZ	N1
 BIOME TECHNOLOGIES LIMITED		GB	N5
-BIOMET FAIR LAWN LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014892394
+BIOMET FAIR LAWN LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014892394	90
 BIOMET FRANCE		FR	N5
 بيوميت - ش م ح	BIOMET - FZCO	AE	N1
 Biomethane CE Trading Korlátolt Felelősségű Társaság	Biomethane CE Trading Korlatolt Felelossegu Tarsasag	HU	N1
@@ -470,7 +415,7 @@ Bionics Instrument GmbH		DE	N1
 BIONICVALE UK LIMITED		GB	N5
 BIONIME USA CORPORATION		US	N3
 BION, inc		US	N3
-BIONIQUE TESTING LABORATORIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071907204
+BIONIQUE TESTING LABORATORIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071907204	90
 BIONIX LLC		US	N3
 Bionomics B.V.		NL	N1
 Bio-Nomic Services, Inc		US	N3
@@ -495,7 +440,7 @@ BioNTech RNA Pharmaceuticals GmbH		DE	N1
 BioNTech UK Limited		GB	N5
 BIONTEC S.R.L.		IT	N1
 Bionuclear of Puerto Rico, Inc		US	N3
-BIONUTRIENTS AG LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071941728
+BIONUTRIENTS AG LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071941728	90
 BioNutrients USA		US	N3
 BionVest OÜ		EE	N1
 BIONXT SOLUTIONS INC.		CA	N5
@@ -685,19 +630,19 @@ BIOSNA ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΜΠΑΣΚΛΑΒΑΝΗΣ-ΠΕΡΡΟΣ, Δ
 BIOSNA ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΜΠΑΣΚΛΑΒΑΝΗΣ-ΠΕΡΡΟΣ, ΔΙΑΓΝΩΣΤΙΚΑ-ΧΗΜΙΚΑ	BIOSNA S.A.	GR	N1
 Biosolid i Sverige AB		SE	N1
 Bio Solutions Consulting Sweden AB		SE	N1
-BIOSOLUTIONS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070004869
-BioSpectra Inc		US	M3	OSHA: 3 final violations, penalty $13,023, inspection 348848243 (2026); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348848243|https://echo.epa.gov/detailed-facility-report?fid=110004839596
+BIOSOLUTIONS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070004869	90
+BioSpectra Inc		US	M3	OSHA: 3 final violations, penalty $13,023, inspection 348848243 (2026); EPA: penalty; EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348848243|https://echo.epa.gov/detailed-facility-report?fid=110004839596	85
 Bios Pharmaceuticals B.V.		NL	N1
 BIOSPHERE MEDICAL		FR	N5
 Biosphere One B.V.		NL	N1
 Biosphere Resorts (Gibraltar) Limited		GI	N1
-BioSpherix, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049379720
+BioSpherix, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049379720	90
 BIOSPINE ΕΙΣΑΓΩΓΕΣ ΕΜΠΟΡΙΑ ΙΑΤΡΙΚΩΝ ΕΙΔΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	BIOSPINE SINGLE S.A.	GR	N1
 BIOSPINE ΕΙΣΑΓΩΓΕΣ ΕΜΠΟΡΙΑ ΙΑΤΡΙΚΩΝ ΕΙΔΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	BIOSPINE SINGLE S.A.	GR	N1
 BIO SPIN INSTITUTE		US	N3
 BIO SPINNING PRIVATE LIMITED		IN	N1
 BIO SPRINGER		FR	N5
-BIOSPRINGER NORTH AMERICA CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037596063
+BIOSPRINGER NORTH AMERICA CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037596063	90
 Biošrot, a.s.	Biosrot, a.s.	CZ	N1
 BIOSS NEPREMIČNINE, nepremičnine in storitve, d.o.o.		SI	N1
 BIOS - SOCIETA' SEMPLICE		IT	N1
@@ -800,7 +745,7 @@ BioThinker s.r.o.		SK	N1
 Biothom Oy		FI	N1
 BIOTICNRG LTD		GB	N5
 BIOTICNRG PROPERTIES LIMITED		GB	N5
-Biotics Research Corp		US	M3	OSHA: 2 final violations, penalty $3,256, inspection 348815697 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348815697
+Biotics Research Corp		US	M3	OSHA: 2 final violations, penalty $3,256, inspection 348815697 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348815697	85
 BIO-TIFUL DAIRY LIMITED		GB	N5
 Biotika a.s.		SK	N1
 БИОТИКА - МП	BIOTIKA - MP	BG	N1
@@ -839,7 +784,7 @@ BIOUB UP		FR	N5
 BIOURJA ENERGY ALLOYS PRIVATE LIMITED		IN	N1
 Biourja Group, LLC		US	N3
 BIOURJA NEW TOWN TERMINAL, LLC		US	N3
-BIOURJA RENEWABLES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000438107
+BIOURJA RENEWABLES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000438107	90
 BIOURJA TRADING, LLC		US	N3
 BIOURJA TRADING PRIVATE LIMITED		IN	N1
 BIOUVA SOCIETA' AGRICOLA S.R.L.		IT	N1
@@ -850,7 +795,7 @@ BIOVANTAGE FUELS LLC		US	N3
 Biovärmesystem i Småland AB		SE	N1
 BIO VASCULAR GROUP S.R.L.		IT	N1
 Bio-Väst Ab		FI	N1
-Biovation Labs		US	M3	OSHA: 2 final violations, penalty $735, inspection 348194903 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348194903
+Biovation Labs		US	M3	OSHA: 2 final violations, penalty $735, inspection 348194903 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348194903	85
 BIOVAULT SCIENTIFIC LIMITED		GB	N5
 Biovea Energie		CI	N1
 BIOVECTRA Inc		CA	N5
@@ -883,7 +828,7 @@ BIOVET SRL		RO	N1
 BIOVIA - ENGENHARIA E GESTÃO AMBIENTAL, S.A.		PT	N1
 BIOVIA GLOBAL PACKAGING LLP		IN	N1
 BIOVIIIX S.R.L.		IT	N1
-BIOVIRE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070458692
+BIOVIRE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070458692	90
 БИО ВИС	BIO VIS	BG	N1
 BioVisio GmbH		DE	N1
 Biovita Limited		AE	N1
@@ -928,7 +873,7 @@ BIPA d.o.o.		HR	N1
 BIPA ROMANIA DROGHERIE S.R.L.		RO	N1
 BIPBRANDING SL		ES	N1
 BIP B.V.		NL	N1
-BIPCO, LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071147904
+BIPCO, LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071147904	90
 BIP DEVELOPERS PRIVATE LIMITED		IN	N1
 BiP Experimental Sàrl	BiP Experimental Sarl	CH	N1
 BiP GmbH		DE	N1
@@ -957,7 +902,7 @@ BIP SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIP SOLUTIONS SPOLKA 
 BIP SOLUTIONS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIP SOLUTIONS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Bip & Sons Services, LLC		US	N3
 BI.P S.R.L.		IT	N1
-BI-QEM INC		US	M3	OSHA: 18 final violations, penalty $100,000, inspection 346303233 (2023); OSHA: 5 final violations, penalty $30,000, inspection 345768147 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000308131|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346303233|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345768147
+BI-QEM INC		US	M3	OSHA: 18 final violations, penalty $100,000, inspection 346303233 (2023); OSHA: 5 final violations, penalty $30,000, inspection 345768147 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000308131|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346303233|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345768147	90
 BI-QEM S.R.L.		IT	N1
 BiQ Group a.s.		CZ	N1
 BiQ pux a.s.		CZ	N1
@@ -984,7 +929,7 @@ BIRBHUM CHEMICALS AND FERTILISERS LTD.		IN	N1
 BIRBHUM OILS INDUSTRIES PRIVATE LIMITED		IN	N1
 BIRBHUM RICE & GENERAL MILLS		IN	N1
 BİR-CAN İTHALAT OYUNCAK VE HEDİYELİK EŞYA SANAYİ TİCARET LİMİTED ŞİRKETİ		TR	N1
-BIRCH AND ALDER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050931694
+BIRCH AND ALDER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050931694	90
 BIRCH ApS		DK	N1
 Birchbranch Enterprise Consulting AB		SE	N1
 Birch Care Community, LLC		US	N3
@@ -997,12 +942,12 @@ Birch Community Services Inc		US	N3
 Birch Construction		US	N3
 BIRCHCRAFT AB		SE	N1
 BIRCHCRAFT KITCHENS INC		US	N3
-BIRCH CREEK CULINARY WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013061925
+BIRCH CREEK CULINARY WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013061925	90
 Birch Creek Post Acute and Rehabilitation		US	N3
 Birchcrest Tree and Landscape		US	N3
 BIRCHCROWN FINANCE LIMITED		GB	N5
 BIRCHEN FARMS INC		US	N3
-BIRCHES RESORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051914238
+BIRCHES RESORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051914238	90
 Birchfield Enterprises, Inc		US	N3
 Birchgood Limited		WS	N1
 BIRCHGROVE (BANSTEAD) LLP		GB	N5
@@ -1012,14 +957,14 @@ BIRCHGROVE LTD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIRCHGROVE LTD SPOLK
 BIRCHGROVE LTD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIRCHGROVE LTD SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 Birch Hill Equity Partners Management Inc		CA	N5
 Birch Hill SII (US) LP		CA	N5
-Birch Hill Terrace		US	M3	Wage and Hour: back wages $29,147; 114 violations, case 1974451 (2022)	https://dataportal.dol.gov/
+Birch Hill Terrace		US	M3	Wage and Hour: back wages $29,147; 114 violations, case 1974451 (2022)	https://dataportal.dol.gov/	90
 BIRCHILL CANADA LIMITED PARTNERSHIP		CA	N5
-Birch Investment Partners LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072051290
+Birch Investment Partners LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072051290	90
 Birchisland OÜ		EE	N1
 Birch Montering & Bilpleje ApS		DK	N1
 Birchover Limited		IE	N1
 Birchpen AB		SE	N1
-BIRCH POINT LODGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052551831
+BIRCH POINT LODGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052551831	90
 BIRCH ROSE ACRES LTD.		CA	N5
 Birch Solutions OÜ		EE	N1
 BIRCH SOLUTIONS UK LIMITED		GB	N5
@@ -1029,7 +974,7 @@ BIRCH VIEW HEALTH CARE LIMITED		GB	N5
 BirchviewMT LLC		US	N3
 BIRCH & WAITE FOODS PTY LTD		AU	N5
 BIRCH & WAITE HOLDINGS PTY LTD		AU	N5
-Birchwood		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050787724
+Birchwood		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050787724	90
 BIRCHWOOD ANAESTHETIC CONSULTANTS LIMITED		GB	N5
 Birchwood at Richland Hills		US	N3
 Birchwood Auto Group Partnership		CA	N5
@@ -1075,22 +1020,22 @@ Birdcore ehf.		IS	N1
 Bird Corporation		US	N3
 Birdcreek Roofing, LLC		US	N3
 Bird Design-Build Construction Inc		CA	N5
-BIRD DOG FAMILY LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013018821
+BIRD DOG FAMILY LTD		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013018821	90
 Bird Equipment LLC		US	N3
 Bird Foods Private Limited		IN	N1
 Birdgeton Hotel Management LLC		US	N3
 Birdground Productions AB		SE	N1
-BIRD GROUP, LLC		US	M3	OSHA: 5 final violations, penalty $5,931, inspection 346463722 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346463722
+BIRD GROUP, LLC		US	M3	OSHA: 5 final violations, penalty $5,931, inspection 346463722 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346463722	90
 BIRD HEALTHCARE PTY. LTD.		AU	N5
 Bird Heavy Civil Ltd		CA	N5
 BIRD HOTEL JEWAR PRIVATE LIMITED		IN	N1
 BIRDI CYCLE INDUSTRIES		IN	N1
-BIRDIE BEE, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011165381
+BIRDIE BEE, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011165381	90
 Birdie Booster Sportsnutrition GmbH		AT	N1
 Birdie ehf.		IS	N1
 Birdie Magyarország Közlekedési Szolgáltató Zártkörűen Működő Részvénytársaság	Birdie Magyarorszag Kozlekedesi Szolgaltato Zartkoruen Mukodo Reszvenytarsasag	HU	N1
 BIRDIES		FR	N5
-BIRDIES TRAVEL CENTER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041927993
+BIRDIES TRAVEL CENTER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041927993	90
 BIRDIE YAS INSURANCE LTD		KN	N1
 BIRD INCORPORATED		US	N3
 Bird-In-Hand LLC		US	N3
@@ -1107,7 +1052,7 @@ Birdmountain Trading AB		SE	N1
 Birdnest B.V.		NL	N1
 Birdo-Co		BE	N1
 BIRD OF PARADISE TECHNOLOGY CO., LIMITED		HK	N1
-Birdon America, Inc		US	M3	OSHA: 1 final violation, inspection 349088070 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349088070|https://echo.epa.gov/detailed-facility-report?fid=110071664084
+Birdon America, Inc		US	M3	OSHA: 1 final violation, inspection 349088070 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349088070|https://echo.epa.gov/detailed-facility-report?fid=110071664084	90
 BIRDON GLOBAL PTY LTD		AU	N5
 BIRDON HOLDINGS PTY LTD		AU	N5
 BIRDON PTY LTD		AU	N5
@@ -1115,18 +1060,18 @@ BIRD PRIVATE CLIENT WEALTHCARE (PTY) LTD		ZA	N1
 Bird Rock Hotel		US	N3
 Bird Rock, s. r. o.		SK	N1
 BIRDS BAKERY HOLDINGS LTD		GB	N5
-BIRDSBORO POWER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064550533
+BIRDSBORO POWER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064550533	90
 BIRDS (DERBY) LIMITED		GB	N5
 BIRDSEED AS		NO	N1
-Birdseye Building Company		US	M3	OSHA: 7 final violations, penalty $8,276, inspection 348884933 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348884933
+Birdseye Building Company		US	M3	OSHA: 7 final violations, penalty $8,276, inspection 348884933 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348884933	90
 BIRDS EYE FOODS LLC		US	N3
 BIRDSEYE INTERNATIONAL INC.		CA	N5
 BIRDS EYE IRELAND LIMITED		IE	N1
 BIRDS EYE LIMITED		GB	N5
 BIRDSEYEVIEW TECHNOLOGIES LTD		GB	N5
 BIRDSNEST PTY LIMITED		AU	N5
-Birdsong Corporation		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347513491 (2024); OSHA: 1 final violation, penalty $3,000, inspection 345815005 (2022); OSHA: 3 final violations, penalty $14,098, inspection 347324790 (2024); OSHA: 3 final violations, penalty $3,526, inspection 347344574 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347344574|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347324790|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347513491
-BIRDSONG INDUSTRIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792685
+Birdsong Corporation		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347513491 (2024); OSHA: 1 final violation, penalty $3,000, inspection 345815005 (2022); OSHA: 3 final violations, penalty $14,098, inspection 347324790 (2024); OSHA: 3 final violations, penalty $3,526, inspection 347344574 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347344574|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347324790|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347513491	90
+BIRDSONG INDUSTRIES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006792685	90
 BIRDSONG PEANUT COMPANY		US	N3
 Bird's Restoration & Cleaning		US	N3
 Bird-Stairs Ltd		CA	N5
@@ -1232,7 +1177,7 @@ BIRKETT FREIGHT SOLUTIONS INC		CA	N5
 BIRKETTS LLP		GB	N5
 BIRKETU PTY. LTD.		AU	N5
 BIRKEVEJ ApS		DK	N1
-Birkey's Farm Store, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005833321
+Birkey's Farm Store, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005833321	90
 BIRK-HANSEN ApS		DK	N1
 Birkhead Heating & Air Conditioning Co Inc		US	N3
 BIRKI AS		NO	N1
@@ -1247,7 +1192,7 @@ Birkland Farms Ltd.		CA	N5
 Birklbauer GmbH		DE	N1
 BIRK NIELSEN ApS		DK	N1
 BİRKO BİRLEŞİK KOYUNLULULAR MENSUCAT TİCARET VE SANAYİ ANONİM ŞİRKETİ		TR	N1
-BIRKO CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000466683
+BIRKO CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000466683	90
 Birk Paving		US	N3
 Birks Group Inc		CA	N5
 BIRK TEQ A/S		DK	N1
@@ -1260,7 +1205,7 @@ Birla Carbon Canada Ltd		CA	N5
 BIRLA CARBON HUNGARY KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
 비를라카본코리아(주)	Birla Carbon Korea Co.,Ltd	KR	N1
 Birla Carbon (Thailand) Public Company Limited		TH	N1
-Birla Carbon USA		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 348289356 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009971977|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348289356
+Birla Carbon USA		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 348289356 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009971977|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348289356	90
 BIRLA COPPER ASOJ PRIVATE LIMITED		IN	N1
 博拉经纬纤维有限公司	BIRLA JINGWEI FIBRES CO.,LTD.	CN	N1
 BIRLA METALS & ALLOYS PRIVATE LIMITED		IN	N1
@@ -1294,17 +1239,17 @@ Birmingham Fastener		US	N3
 BIRMINGHAM FINANCIAL CENTER, LLC		US	N3
 Birmingham Heart Clinic		US	N3
 Birmingham Hematology and Oncology LLC		US	N3
-BIRMINGHAM HIDE AND TALLOW, INC		US	M3	OSHA: 1 final violation, inspection 348291048 (2025); OSHA: 4 final violations, penalty $1,991, inspection 347695173 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064864268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348291048|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347695173
+BIRMINGHAM HIDE AND TALLOW, INC		US	M3	OSHA: 1 final violation, inspection 348291048 (2025); OSHA: 4 final violations, penalty $1,991, inspection 347695173 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110064864268|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348291048|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347695173	85
 BIRMINGHAM HIGHWAYS LIMITED		GB	N5
 BIRMINGHAM HIPPODROME THEATRE TRUST LIMITED		GB	N5
 Birmingham Hot Metal Coatings		US	N3
 BIRMINGHAM INDUSTRIES PRIVATE LIMITED		IN	N1
 BIRMINGHAM INNOVATION QUARTER LIMITED		GB	N5
 Birmingham Internal Medicine Associates PC		US	N3
-BIRMINGHAM LOGISTICS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000509557
+BIRMINGHAM LOGISTICS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000509557	90
 Birmingham Nursing and Rehabilitation Center		US	N3
 BIRMINGHAM ORGANISING COMMITTEE FOR THE 2022 COMMONWEALTH GAMES LTD		GB	N5
-BIRMINGHAM RAIL & LOCOMOTIVE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006378062
+BIRMINGHAM RAIL & LOCOMOTIVE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006378062	90
 BIRMINGHAM SURGICAL SERVICES LTD		GB	N5
 BIRMINGHAM TERMINAL RAILWAY, LLC		US	N3
 Birmingham-Toledo, Inc		US	N3
@@ -1314,7 +1259,7 @@ BIRMI WOOD PRODUCTS		IN	N1
 BİRMOD TURİZM İNŞAAT TİCARET ANONİM ŞİRKETİ		TR	N1
 Birn Entreprise ApS		DK	N1
 Birner Arkansas, LLC		US	N3
-BIRNER KANSAS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071339758
+BIRNER KANSAS LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071339758	90
 Birner Kunststoff Kästen & Flaschen GmbH		DE	N1
 BIRNER Leasing-GmbH		DE	N1
 BIRNER Logistik & Dienstleistungen GmbH		DE	N1
@@ -1410,7 +1355,7 @@ Biscayne Contractors, Inc		US	N3
 BISCAYNE RELOCATIONS, UNIPESSOAL LDA		PT	N1
 BISCAY SEAFOOD SL		ES	N1
 BISCEGLIA MUSIC		BE	N1
-Bischer Farms Partnership		US	M3	OSHA: 3 final violations, penalty $21,000, inspection 348516865 (2026); OSHA: 5 final violations, penalty $1,750, inspection 348521832 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348516865|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348521832
+Bischer Farms Partnership		US	M3	OSHA: 3 final violations, penalty $21,000, inspection 348516865 (2026); OSHA: 5 final violations, penalty $1,750, inspection 348521832 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348516865|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348521832	90
 Bischof Bau und Baustahl GmbH		AT	N1
 Bischofberger Transporte GmbH		AT	N1
 BISCHOFF AEROSPACE INC		US	N3
@@ -1525,12 +1470,12 @@ Bishop Cider Company, LLC		US	N3
 Bishop Co Korlátolt Felelősségű Társaság	Bishop Co Korlatolt Felelossegu Tarsasag	HU	N1
 Bishop Control Ltd		AI	N1
 Bishop Country Club		US	N3
-Bishop Distributing Company		US	M3	OSHA: 5 final violations, penalty $500, inspection 348078726 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348078726
-Bishop Fixture & Millwork		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001929370
+Bishop Distributing Company		US	M3	OSHA: 5 final violations, penalty $500, inspection 348078726 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348078726	90
+Bishop Fixture & Millwork		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001929370	90
 BISHOP FLEMING LLP		GB	N5
 Bishop Hardware and Supply, Inc		US	N3
 BISHOP INDUSTRIES LTD		GB	N5
-Bishop Lifting Products, Inc		US	M3	OSHA: 10 final violations, penalty $22,324, inspection 346522758 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346522758
+Bishop Lifting Products, Inc		US	M3	OSHA: 10 final violations, penalty $22,324, inspection 346522758 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346522758	90
 BISHOPP AVIATION PTY LTD		AU	N5
 BISHOP RED ROCK INC		US	N3
 Bishop's Aluminum		US	N3
@@ -1551,8 +1496,8 @@ BISHOPTHORPE WIND FARM LIMITED		GB	N5
 BISHOPVILLE SOLAR II LLC		US	N3
 BISHOPWATER INC.		CA	N5
 BISHOP WHOLESALE LIMITED		NZ	N1
-Bishop Wicke Health and Rehabilitation Center, Inc		US	M3	Wage and Hour: back wages $168; 6 violations, case 1992906 (2024)	https://dataportal.dol.gov/
-Bishop Wisecarver		US	M3	OSHA: 1 final violation, penalty $550, inspection 348097072 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348097072
+Bishop Wicke Health and Rehabilitation Center, Inc		US	M3	Wage and Hour: back wages $168; 6 violations, case 1992906 (2024)	https://dataportal.dol.gov/	85
+Bishop Wisecarver		US	M3	OSHA: 1 final violation, penalty $550, inspection 348097072 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348097072	90
 BISHWANATH FLOUR MILLS PVT LTD		IN	N1
 BISHWANATH FOOD		IN	N1
 BISHWESHWAR LAL STEELS		IN	N1
@@ -1597,7 +1542,7 @@ Bismarck Investment Group, LLC		US	N3
 Bismarck Management B.V.		NL	N1
 BISMARCK ND SU RE, LLC		US	N3
 BISMARCK NORTH DEVELOPERS, LLC		US	N3
-Bismarck Steel LLC		US	M3	OSHA: 3 final violations, penalty $10,000, inspection 345758585 (2022); OSHA: 3 final violations, penalty $10,200, inspection 347455578 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347455578|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345758585
+Bismarck Steel LLC		US	M3	OSHA: 3 final violations, penalty $10,000, inspection 345758585 (2022); OSHA: 3 final violations, penalty $10,200, inspection 347455578 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347455578|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345758585	90
 BISMARCK WORLD PRIVATE LIMITED		IN	N1
 Bismark Construction Company, Inc		US	N3
 Bismart Hotelbetriebs GmbH		AT	N1
@@ -1617,7 +1562,7 @@ Bisnett Wind Farm Limited Partnership		CA	N5
 BISNODE D&B DANMARK A/S		DK	N1
 BISNODE D&B NORWAY AS		NO	N1
 Bisnode Dun & Bradstreet Sverige Aktiebolag		SE	N1
-BiSN Oil Tools LLC		US	M3	OSHA: 8 final violations, penalty $41,377, inspection 347918385 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347918385
+BiSN Oil Tools LLC		US	M3	OSHA: 8 final violations, penalty $41,377, inspection 347918385 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347918385	90
 BISN OIL TOOLS LTD		GB	N5
 "BI-SOFT" Fejlesztő Kereskedelmi és Szolgáltató korlátolt felelősségű társaság		HU	N1
 BISOL Energija, upravljanje energije za trajnostno prihodnost, d.o.o.		SI	N1
@@ -1635,19 +1580,19 @@ BISOL PVPP 9, proizvodnja, prodaja, storitve, d.o.o.		SI	N1
 BISOL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BISOL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BISOL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BISOL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BISON ASPHALT LLC		US	N3
-Bison Bag		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015782973
+Bison Bag		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015782973	90
 BISON BANK, S.A.		PT	N1
 Bison Coatings and Foam Corp		US	N3
 Bison Coulee Contracting Inc.		CA	N5
 Bison Designs LLC		US	N3
-Bison Elevator Service Inc		US	M3	OSHA: 1 final violation, penalty $3,700, inspection 345897433 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345897433
+Bison Elevator Service Inc		US	M3	OSHA: 1 final violation, penalty $3,700, inspection 345897433 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345897433	90
 BISON EUROPEAN PARTNERS SOCIEDAD LIMITADA		ES	N1
 BISON FEEDER CO-OPERATIVE OF SASKATCHEWAN		CA	N5
-BISON LABORATORIES, INC		US	M3	OSHA: 3 final violations, penalty $6,200, inspection 346077829 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346077829
-Bison LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045713616
+BISON LABORATORIES, INC		US	M3	OSHA: 3 final violations, penalty $6,200, inspection 346077829 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346077829	90
+Bison LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045713616	90
 BISON MATERIALS, LLC		US	N3
-BISON MEADOWS DEVELOPMENT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071294895
-Bison Metals Technologies, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042003667
+BISON MEADOWS DEVELOPMENT, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071294895	90
+Bison Metals Technologies, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042003667	90
 BISON NETTOYAGE SERVICES		FR	N5
 Bisono Medical GmbH		DE	N1
 Bison Peak LLC		US	N3
@@ -1665,7 +1610,7 @@ Bison Transport Inc		CA	N5
 Bison Transport Inc. and Patricia Transportation Company Limited		CA	N5
 Bison USA		US	N3
 Bisou OÜ		EE	N1
-Bisousweet Confections, LLC		US	M3	OSHA: 2 final violations, penalty $3,516, inspection 346471121 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346471121
+Bisousweet Confections, LLC		US	M3	OSHA: 2 final violations, penalty $3,516, inspection 346471121 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346471121	90
 BIS-PAK SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
 BISPEBRYGGEN AS		NO	N1
 Bispegaardens Mink I/S Anette & Finn Toft Madsen		DK	N1
@@ -1861,7 +1806,7 @@ Bithaus društvo s ograničenom odgovornošću za usluge	Bithaus d.o.o.	HR	N1
 BitHawk AG		CH	N1
 BITHERM SL		ES	N1
 BITHIKA WOOD PRIVATE LIMITED		IN	N1
-BITHLO USED AUTO PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005610507
+BITHLO USED AUTO PARTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110005610507	90
 Bithopa		BE	N1
 BITHOS AS		NO	N1
 주식회사 빗썸	Bithumb Co,.Ltd	KR	N1
@@ -1904,7 +1849,7 @@ BITNOMIAL TRADING, LLC		US	N3
 BITNOVA IDENTIFICACION Y CONTROL SL		ES	N1
 Bitnuk AG		CH	N1
 BIT OF FUN LIMITED		GB	N5
-BIT O GREEN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013087603
+BIT O GREEN LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013087603	90
 Bito-Lagertechnik Bittmann AG		CH	N1
 Bitomer OÜ		EE	N1
 Bitopia AB		SE	N1
@@ -2002,10 +1947,10 @@ Bittermann & Weiss Holzhaus GmbH		DE	N1
 Bitter orange OÜ		EE	N1
 BITTERROOT RESOURCES LTD.		CA	N5
 Bitterroot Tool & Machine LLC		US	N3
-BITTERROOT WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013080502
+BITTERROOT WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013080502	90
 Bittersweet Brands GmbH		DE	N1
 Bittersweet, Inc		US	N3
-BITTERSWEET SKI RESORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070768817
+BITTERSWEET SKI RESORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070768817	90
 Bitter & Twisted		US	N3
 Bitterz LLC		VC	N1
 Bitte Ventures AB		SE	N1
@@ -2034,17 +1979,17 @@ BITU- JOINT Építőipari Kereskedelmi és Szolgáltató Korlátolt Felelősség
 BITU- JOINT Építőipari Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	BITU-JOINT Kft.	HU	N1
 BITUMAG INDUSTRIES PRIVATE LIMITED		IN	N1
 Bitumar (Hamilton) Inc.		CA	N5
-BITUMAR USA		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072075137
+BITUMAR USA		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072075137	90
 BITUMASTER Építőipari Korlátolt Felelősségű Társaság	BITUMASTER Kft.	HU	N1
 BITUMASTER Építőipari Korlátolt Felelősségű Társaság	BITUMASTER Kft.	HU	N1
 BITUMEN IMPORTERS AUSTRALIA PTY LTD		AU	N5
 Bitumen, sabiedrība ar ierobežotu atbildību	Bitumen, sabiedriba ar ierobezotu atbildibu	LV	N1
-BITUMEN SUPPLY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070668883
+BITUMEN SUPPLY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070668883	90
 BITUMER SP. Z O.O.		PL	N1
 BITU-MILL PTY LTD		AU	N5
 Bituminous Materials and Supply, LP		US	N3
-BITUMINOUS MATERIAL & SUPPLY LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001754726
-Bituminous Paving Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070051869
+BITUMINOUS MATERIAL & SUPPLY LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001754726	90
+Bituminous Paving Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070051869	90
 Bituminous Roadways, Inc		US	N3
 Bitum Logistic Spółka z ograniczoną odpowiedzialnością	Bitum Logistic Spolka z ograniczona odpowiedzialnoscia	PL	N1
 Bitum Logistic Spółka z ograniczoną odpowiedzialnością	Bitum Logistic Spolka z ograniczona odpowiedzialnoscia	PL	N1
@@ -2073,8 +2018,8 @@ BitXtreme Haberfellner & Weilguny OG		AT	N1
 BITZER Electronics A/S		DK	N1
 BITZER Kühlmaschinenbau GmbH	BITZER Kuhlmaschinenbau GmbH	DE	N1
 BITZER Kühlmaschinenbau Schkeuditz GmbH	BITZER Kuhlmaschinenbau Schkeuditz GmbH	DE	N1
-BITZER NORTH AMERICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070046059
-BITZER Scroll Inc		US	M3	OSHA: 1 final violation, penalty $3,831, inspection 347801722 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347801722|https://echo.epa.gov/detailed-facility-report?fid=110064101626
+BITZER NORTH AMERICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070046059	90
+BITZER Scroll Inc		US	M3	OSHA: 1 final violation, penalty $3,831, inspection 347801722 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347801722|https://echo.epa.gov/detailed-facility-report?fid=110064101626	90
 Bitzer Us Inc		US	N3
 bitZS Software Engineering GmbH		AT	N1
 BIUM INDUSTRIES PRIVATE LIMITED		IN	N1
@@ -2158,7 +2103,7 @@ BIUT BATH INDUSTRY LLP		IN	N1
 BIVA AGRO PRIVATE LIMITED		IN	N1
 BIVA FOOD PRODUCTS PRIVATE LIMITED		IN	N1
 BIVALTASA GLOVAL ANALYTICS SL		ES	N1
-BIVALVE PACKING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009838630
+BIVALVE PACKING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009838630	90
 Bivar		US	N3
 BIV Bau- und Industriegeräte Vertriebs-GmbH	BIV Bau- und Industriegerate Vertriebs-GmbH	DE	N1
 BIVEN, SA		PT	N1
@@ -2173,7 +2118,7 @@ BIVOUAC DATA LIMITED		GB	N5
 BIVOUAK		FR	N5
 Bivrant Marine Inc		LR	N1
 BIVUAC IMPEX SRL		RO	N1
-BIWAL MFG CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010133863
+BIWAL MFG CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010133863	90
 BIWARE SOCIETA' A RESPONSABILITA' LIMITATA SIGLABILE BIWARE S.R.L.		IT	N1
 Biwe AB		SE	N1
 BIWECO AG		CH	N1
@@ -2229,7 +2174,7 @@ Bizdras OÜ	Bizdras OU	EE	N1
 BIZEA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIZEA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BIZEA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BIZEA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BIZERBA FRANCE SA		FR	N5
-BIZERBA LABEL SOLUTIONS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055602593
+BIZERBA LABEL SOLUTIONS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055602593	90
 BIZETA S.R.L.		IT	N1
 BIZET COMPANY		FR	N5
 Bizet GmbH		DE	N1
@@ -2411,7 +2356,7 @@ BJÅSTADBAKKEN AS		NO	N1
 BJA TRADING LIMITED		GB	N5
 BJAZZCO AS		NO	N1
 BJ Baas Builders, Inc		US	N3
-B J BALDWIN ELECTRIC INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051883413
+B J BALDWIN ELECTRIC INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051883413	90
 B.J. Baldwin Electric Inc		US	N3
 BJ BALL LIMITED		NZ	N1
 BJB Architectural Metal Services		US	N3
@@ -2434,7 +2379,7 @@ BJ Commerce & Trading AB		SE	N1
 B&J Construction Consulting		US	N3
 BJ CORPORATION		US	N3
 B&J COURTAGE		FR	N5
-BJ COUVILLION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037931913
+BJ COUVILLION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110037931913	90
 BJC Services Inc		US	N3
 B J D (GB) LIMITED		GB	N5
 BJD Painting, Inc		US	N3
@@ -2451,7 +2396,7 @@ BJ Energy Solutions, LLC		US	N3
 BJENIK 1881 d.o.o. za trgovinu i usluge		HR	N1
 B. Jeppssons Lantbruk och Konsult Aktiebolag		SE	N1
 BJERCKEBO AS		NO	N1
-BJ&E Realty Company, LP		US	M3	OSHA: 2 final violations, penalty $14,500, inspection 347621740 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347621740
+BJ&E Realty Company, LP		US	M3	OSHA: 2 final violations, penalty $14,500, inspection 347621740 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347621740	85
 Bjerevik AB		SE	N1
 Bjerg ApS		DK	N1
 BJERGE AS		NO	N1
@@ -2485,7 +2430,7 @@ B.J Gage & H Gage & J.N Gage & L.E Gage		AU	N5
 BJG EHF.		IS	N1
 BJ GmbH		AT	N1
 B.J. Gris & Potatis AB		SE	N1
-B&J GROCERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024821932
+B&J GROCERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024821932	90
 B & J GROUP INC		US	N3
 BJH 2020 ApS		DK	N1
 BJ HAULING AND EXCAVATING COMPANY		US	N3
@@ -2501,7 +2446,7 @@ BJ Industries, Inc		US	N3
 B & J INDUSTRIES PRIVATE LIMITED		IN	N1
 B J INTERNATIONAL LIMITED		VU	N1
 BJJI B.V.		NL	N1
-BJK of Manitowoc County Inc		US	M3	OSHA: 4 final violations, penalty $5,992, inspection 347249112 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347249112
+BJK of Manitowoc County Inc		US	M3	OSHA: 4 final violations, penalty $5,992, inspection 347249112 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347249112	90
 BJ KONSULT AS		NO	N1
 BJL4 SOLAR S.A.		BR	N1
 BJ Leather Spółka z ograniczoną odpowiedzialnością	BJ Leather Spolka z ograniczona odpowiedzialnoscia	PL	N1
@@ -2509,7 +2454,7 @@ BJ Leather Spółka z ograniczoną odpowiedzialnością	BJ Leather Spolka z ogra
 B&J Lift Truck Services, Inc		US	N3
 B J M ACCOUNTANTS LIMITED		IE	N1
 BJ Marinas Ltd		IE	N1
-B&J MARTIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003278854
+B&J MARTIN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003278854	90
 BJMB Zorg B.V.		NL	N1
 BJM COACHING LIMITED		IE	N1
 B&J Medical, LLC		US	N3
@@ -2641,8 +2586,8 @@ BJS DISTRIBUTION STORAGE AND COURIERS LIMITED		GB	N5
 BJ's Embroidery Co Inc		US	N3
 BJ SERVICES		FR	N5
 BJ Skog Aktiebolag		SE	N1
-BJs Lawncare and Landscaping, Inc		US	M3	OSHA: 1 final violation, penalty $1,562, inspection 346202617 (2023); OSHA: 1 final violation, penalty $6,000, inspection 347518425 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347518425|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346202617
-BJ'S MEAT LOCKER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071524822
+BJs Lawncare and Landscaping, Inc		US	M3	OSHA: 1 final violation, penalty $1,562, inspection 346202617 (2023); OSHA: 1 final violation, penalty $6,000, inspection 347518425 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347518425|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346202617	85
+BJ'S MEAT LOCKER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071524822	90
 BJSN AGRO IMPEX PRIVATE LIMITED		IN	N1
 BJ Solutions B.V.		NL	N1
 B&J Specialty, INC		US	N3
@@ -2652,7 +2597,7 @@ BJS ROBB PTY LIMITED		AU	N5
 BJSS LIMITED		GB	N5
 BJS Teknik ApS		DK	N1
 B. J. Strahan & Co. Limited		IE	N1
-BJ's Wholesale Club, Inc		US	M3	OSHA: 3 final violations, penalty $25,000, inspection 348629460 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043186325|https://echo.epa.gov/detailed-facility-report?fid=110072118879|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348629460
+BJ's Wholesale Club, Inc		US	M3	OSHA: 3 final violations, penalty $25,000, inspection 348629460 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043186325|https://echo.epa.gov/detailed-facility-report?fid=110072118879|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348629460	90
 BJSZJ LIMITED		GB	N5
 BJ TALLERES SOCIEDAD LIMITADA		ES	N1
 BJT PARTNERS		FR	N5
@@ -2786,7 +2731,7 @@ BK Business Solutions OÜ		EE	N1
 B.K.C. ApS		DK	N1
 BKCARE		BE	N1
 BKC FROZEN FOODS		IN	N1
-BKC INDUSTRIES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001502927
+BKC INDUSTRIES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001502927	90
 BK COMMODITY PRIVATE LIMITED		IN	N1
 B. K. COMMOTRADE PRIVATE LIMITED		IN	N1
 B.K. COMPANY ApS		DK	N1
@@ -2807,7 +2752,7 @@ BKE a.s.		CZ	N1
 BKE HOLDINGS INC		CA	N5
 BK Electric LLC		US	N3
 B. K. ENGINEERS (INDIA) PRIVATE LIMITED		IN	N1
-BKEP MATERIALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002441929
+BKEP MATERIALS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002441929	90
 B&K Equipment Company		US	N3
 B.KERNRETAIL		BE	N1
 B KETHEESWARAN SERVICES LTD		GB	N5
@@ -2840,7 +2785,7 @@ BKG - úprava vody, a.s.	BKG - uprava vody, a.s.	CZ	N1
 BKH CONSULTING		BE	N1
 BKH CONTRACTORS GROUP PTY LTD		AU	N5
 BK HENGEREN AS		NO	N1
-BKH HOLDINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674877
+BKH HOLDINGS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070674877	90
 B.K.HI-TECH SPINNERS		IN	N1
 BK IDF		FR	N5
 B. Kiener Architektur GmbH		DE	N1
@@ -2860,7 +2805,7 @@ BKJ EXPORTS PRIVATE LIMITED		IN	N1
 B K J GENERAL TRADING L.L.C		AE	N1
 BKK AUSTRALIA PTY LIMITED		AU	N5
 BKK Budapesti Közlekedési Központ Zártkörűen Működő Részvénytársaság		HU	N1
-BKK CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000782840
+BKK CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000782840	90
 B & K KERRISK PTY LTD		AU	N5
 BKKM Medical Handels- und Projekt Gesellschaft m.b.H.		AT	N1
 BK-Konzult Slovakia, s.r.o.		SK	N1
@@ -2873,7 +2818,7 @@ BKL Baukran Logistik GmbH		DE	N1
 BKL Beton- und Kies-Logistik GmbH u. Co. KG		DE	N1
 BK Legal ehf.		IS	N1
 BKL GROUP		FR	N5
-B K LIGHTING INC		US	M3	OSHA: 2 final violations, penalty $3,410, inspection 347804916 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051190260|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347804916
+B K LIGHTING INC		US	M3	OSHA: 2 final violations, penalty $3,410, inspection 347804916 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051190260|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347804916	85
 BK Lighting Inc		US	N3
 BK LOGISTICS		IN	N1
 BK MANAGEMENT		BE	N1
@@ -2938,7 +2883,7 @@ BKR COMMODITY TRADING PRIVATE LIMITED		IN	N1
 BKRD İNŞAAT TAAHHÜT İÇ VE DIŞ TİCARET ANONİM ŞİRKETİ		TR	N1
 B&K Real GmbH		AT	N1
 BK.rekstur ehf.		IS	N1
-BK Resources		US	M3	OSHA: 1 final violation, penalty $6,091, inspection 345788277 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345788277
+BK Resources		US	M3	OSHA: 1 final violation, penalty $6,091, inspection 345788277 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345788277	85
 BK Retail Ekonomi AB		SE	N1
 BKR FISH FEED		IN	N1
 BKR FOOD S.R.L. SOCIETA' BENEFIT		IT	N1
@@ -2952,7 +2897,7 @@ BKRS PHARMA PRIVATE LIMITED		IN	N1
 BKR TRADING FZCO		AE	N1
 BK RØR AS		NO	N1
 B.K. SALES AUSTRALIA PTY. LTD.		AU	N5
-B K SALES CORPORATION		IN	H1	On the US Treasury list of blocked persons (SDN List) as B K SALES CORPORATION	https://sanctionssearch.ofac.treas.gov/
+B K SALES CORPORATION		IN	H1	On the US Treasury list of blocked persons (SDN List) as B K SALES CORPORATION	https://sanctionssearch.ofac.treas.gov/	100
 BKS AUTOMATION SRL		IT	N1
 BKS Bank AG		AT	N1
 BKSB LIMITED		GB	N5
@@ -3113,7 +3058,7 @@ Black B (EEA) PUBLIC LIMITED COMPANY		IE	N1
 BLACK BEE FILMS LTD		GB	N5
 BLACK BEE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BLACK BEE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BLACK BEE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BLACK BEE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Black Belt Gin, Inc		US	M3	Wage and Hour: 1 violation, case 1952537 (2022)	https://dataportal.dol.gov/
+Black Belt Gin, Inc		US	M3	Wage and Hour: 1 violation, case 1952537 (2022)	https://dataportal.dol.gov/	90
 BLACKBELT IT OY		FI	N1
 Black Belt Labs Oy		FI	N1
 BlackBelt Meta Zártkörűen Működő Részvénytársaság	BlackBelt Meta Zartkoruen Mukodo Reszvenytarsasag	HU	N1
@@ -3122,7 +3067,7 @@ BlackBelt Technology Korlátolt Felelősségű Társaság	BlackBelt Technology K
 BLACKBERG AS		NO	N1
 BLACK BERRY COMPUTING LIMITED		IE	N1
 BlackBerry Limited		CA	N5
-BLACKBERRY MOUNTAIN L.L.C		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784075
+BLACKBERRY MOUNTAIN L.L.C		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784075	90
 Blackberry Reinsurance Limited		TC	N1
 BLACKBERRY SINGAPORE PTE. LIMITED		SG	N1
 BlackBerry Windows & Doors		US	N3
@@ -3130,7 +3075,7 @@ BLACKBERRY WOOD GLAMPING LTD		GB	N5
 BLACK & BIANCO SRL		IT	N1
 Black Birch B.V.		NL	N1
 Blackbird B.V.		NL	N1
-BLACKBIRD CAFE & BAKING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070763766
+BLACKBIRD CAFE & BAKING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070763766	90
 Blackbird Consulting		BE	N1
 بلاكبيرد للتدريب المهني - م م ح	BLACKBIRD PROFESSIONAL TRAINING - FZE	AE	N1
 Blackbird Ventures Pty Ltd		AU	N5
@@ -3171,11 +3116,11 @@ Blackburn's Fabrication, Inc		US	N3
 BLACKBURNS METALS LIMITED		GB	N5
 Blackburn's Physicians Pharmacy Inc		US	N3
 BLACKBURN STARLING & COMPANY LIMITED		GB	N5
-BLACK BUTTE COAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050786761
+BLACK BUTTE COAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050786761	90
 Black Butte Ranch Corporation		US	N3
 Black Button Distilling		US	N3
 Blackby Group AB		SE	N1
-BLACK CANYON KOA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051114076
+BLACK CANYON KOA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051114076	90
 BLACK CANYON LIMITED		AU	N5
 Black Car Inc.		CA	N5
 Black Cat Dairy		US	N3
@@ -3188,13 +3133,13 @@ BLACKCHAIR S.R.L.		IT	N1
 BLACK CHORDS LIMITED		GB	N5
 BLACK CIRCLE RETAIL DESIGN LTD		GB	N5
 BLACKCIRCLES.COM LIMITED		GB	N5
-BLACK CLAWSON CONVERTING MACHINERY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001579783
+BLACK CLAWSON CONVERTING MACHINERY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001579783	90
 BLACK CLOTHING PRIVATE LIMITED		IN	N1
 Black Coal Australia Pty Ltd		AU	N5
 Blackcomb Glass Ltd.		CA	N5
 BLACKCOMB MEDICAL LIMITED		IE	N1
 Blackcomb Skiing Enterprises Limited Partnership		CA	N5
-BLACK CONCRETE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001485367
+BLACK CONCRETE INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001485367	90
 Black Consulting s.r.o.		CZ	N1
 BLACK COPPER INDIA PRIVATE LIMITED		IN	N1
 BLACKCORAL ENERGY		MC	N1
@@ -3247,7 +3192,7 @@ Black Diamond Partners, L.P.		US	N3
 Black Diamond Paver Stones & Landscape, Inc		US	N3
 Black Diamond Paving LLC		US	N3
 Black Diamond Plumbing & Mechanical, Inc		US	N3
-BLACK DIAMOND RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071134657
+BLACK DIAMOND RECYCLING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071134657	90
 BLACK DIAMOND RESOURCES		IN	N1
 BLACK DIAMOND ROCK PRODUCTS LLP		IN	N1
 BLACK DIAMOND SOLAR POWER, LLC		US	N3
@@ -3294,7 +3239,7 @@ BlackFish Federal, LLC		US	N3
 Blackfive OÜ		EE	N1
 Black Flag Contracting Est		SA	N1
 BLACK FLY BEVERAGE COMPANY INC.		CA	N5
-BLACK FLY COFFEE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071367716
+BLACK FLY COFFEE CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071367716	90
 Blackfoot Motorcycle Ltd		CA	N5
 Blackfoot Telephone Cooperative, Inc		US	N3
 BLACKFORD FARMING LIMITED		NZ	N1
@@ -3309,14 +3254,14 @@ BLACKFRIARS ADVISORS LTD		GB	N5
 BLACKFRIARS (UK) LTD		GB	N5
 Black Friday Bins, LLC		US	N3
 BLACK FROG ELEKTRO S.R.L.		RO	N1
-BLACK FROG GRILL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049695987
+BLACK FROG GRILL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049695987	90
 BLACK FROG STUDIO ADVERTISING L.L.C		AE	N1
 Black Gap LLC		US	N3
 Black Ghost 3DP AB		SE	N1
 BLACK GOD CHEMICAL INDUSTRIES (OPC) PRIVATE LIMITED		IN	N1
-Black Gold Compost Company		US	M3	OSHA: 3 final violations, penalty $20,313, inspection 347145542 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347145542
+Black Gold Compost Company		US	M3	OSHA: 3 final violations, penalty $20,313, inspection 347145542 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347145542	90
 BLACK GOLD ENERGY SERVICE FORMER TRANSWORLD TECHNOLOGIES INC		US	N3
-Black Gold Farms		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071346555
+Black Gold Farms		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071346555	90
 black gold for trading ESt		SA	N1
 BlackGold Group		US	N3
 BLACK GOLD INC		US	N3
@@ -3324,8 +3269,8 @@ BLACK GOLD INTERNATIONAL PRIVATE LIMITED		IN	N1
 BLACK GOLD MINERALS		IN	N1
 BLACK GOLD TRADERS LLC		AE	N1
 Black Gold Transport, Inc		US	N3
-BLACK GOLD VENTURES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051832479
-Black-Haak Heating, Inc		US	M3	OSHA: 2 final violations, penalty $5,917, inspection 345892871 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345892871
+BLACK GOLD VENTURES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051832479	90
+Black-Haak Heating, Inc		US	M3	OSHA: 2 final violations, penalty $5,917, inspection 345892871 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345892871	90
 BLACKHALL ASSOCIATES CONSULTING LIMITED		GB	N5
 BLACKHALL CONSULTING LIMITED		GB	N5
 BLACKHALL FACILITIES MANAGEMENT LIMITED		IE	N1
@@ -3339,11 +3284,11 @@ BLACKHAWK DE MEXICO SA DE CV		MX	N1
 Black Hawk Electric Co., Inc		US	N3
 Blackhawk Engineering LLC		US	N3
 Blackhawk Equipment Company		US	N3
-BLACKHAWK ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013048479
+BLACKHAWK ESTATES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013048479	90
 Black Hawk Farms Inc.		CA	N5
 Blackhawk Growth Corp.		CA	N5
 BLACK HAWK METALS PTY LTD		AU	N5
-BLACKHAWK MINING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044895682
+BLACKHAWK MINING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044895682	90
 Blackhawk Molding		US	N3
 Blackhawk Moving & Storage		US	N3
 Black Hawk NDT LLC		US	N3
@@ -3357,8 +3302,8 @@ Blackhawk Network Holdings, Inc		CA	N5
 BLACKHAWK ONE PTY LTD		AU	N5
 BlackHawk OÜ		EE	N1
 Blackhawk Professional Construction Services, Inc		US	N3
-Black Hawk Roof Co		US	M3	Wage and Hour: 1 violation, case 1981119 (2023)	https://dataportal.dol.gov/
-BLACKHAWK SPECIALTY TOOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070033185
+Black Hawk Roof Co		US	M3	Wage and Hour: 1 violation, case 1981119 (2023)	https://dataportal.dol.gov/	85
+BLACKHAWK SPECIALTY TOOLS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070033185	90
 BLACK HAWK TECNOLOGIA E SOLUCOES INDUSTRIAIS LTDA.		BR	N1
 Blackhawk Tower Communications		US	N3
 BLACKHAWK TRANSPORT		US	N3
@@ -3370,19 +3315,19 @@ BLACKHEATH TRADING LIMITED		GB	N5
 BLACK HEAVEN TRADING PRIVATE LIMITED		IN	N1
 Blackhem Labuan Ltd.		MY	N1
 BLACKHEM (M) SDN. BHD.		MY	N1
-Blackhill Energy, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039065533
+Blackhill Energy, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110039065533	90
 BLACK HILL FOLKS PTY LTD		AU	N5
 Black Hills Caverns, LLC		US	N3
 BLACK HILLS COLORADO ELECTRIC, LLC		US	N3
 BLACK HILLS CORP		US	N3
-BLACK HILLS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012375599
+BLACK HILLS CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012375599	90
 بلاكهيلز م.د.م.س	BLACKHILLS DMCC	AE	N1
 BLACK HILLS ELECTRIC GENERATION, LLC		US	N3
-Black Hills Exteriors		US	M3	Wage and Hour: back wages $126; 5 violations, case 1959903 (2022)	https://dataportal.dol.gov/
+Black Hills Exteriors		US	M3	Wage and Hour: back wages $126; 5 violations, case 1959903 (2022)	https://dataportal.dol.gov/	85
 Black Hills Metal Fabricators		US	N3
 Black Hills Roofing		US	N3
 Black Hills Surgical Hospital		US	N3
-BLACK HILLS TRUCKING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010825759
+BLACK HILLS TRUCKING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010825759	90
 BLACK HILLS VAPOR, LLC		US	N3
 Black Hills Works		US	N3
 BLACKHIVE SOLUTIONS LIMITED		IE	N1
@@ -3390,7 +3335,7 @@ BLACKHOLE CLEANING SERVICES PTY. LTD.		AU	N5
 BLACK HOLE DING AS		NO	N1
 BLACK HOLE, SL		AD	N1
 blackhoody Informatikai Korlátolt Felelősségű Társaság		HU	N1
-BLACKHORSE ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000906235
+BLACKHORSE ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000906235	90
 Black Horse Group		US	N3
 BLACK HORSE GROUP LIMITED		GB	N5
 Blackhorse Industrial Solutions		US	N3
@@ -3413,12 +3358,12 @@ Black Iron LLC		US	N3
 Black Iron Metalwork Inc		US	N3
 BLACKIRON NCR SCAFFOLDINGS PRIVATE LIMITED		IN	N1
 Black Iron Products		US	N3
-Black Iron Reinforcing, LLC		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347236788 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347236788
+Black Iron Reinforcing, LLC		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 347236788 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347236788	90
 BLACK ISLE GROUP LIMITED		GB	N5
 BLACK ISLE MANAGEMENT SERVICES LTD.		BS	N1
 BLACKJACK APPARELS PRIVATE LIMITED		IN	N1
-BLACKJACK ASPHALT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070007150
-BLACKJACK FARMS DE LA COSTA CENTRAL,INC		US	M3	OSHA: 2 final violations, penalty $1,310, inspection 348526526 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348526526
+BLACKJACK ASPHALT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070007150	90
+BLACKJACK FARMS DE LA COSTA CENTRAL,INC		US	M3	OSHA: 2 final violations, penalty $1,310, inspection 348526526 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348526526	90
 BLACKJACK MARINA, INC		US	N3
 Blackjack Paving, LLC		US	N3
 BLACKJET, UNIPESSOAL LDA		PT	N1
@@ -3427,18 +3372,18 @@ Black Kite Magellan Warehouse Pty Limited		AU	N5
 BLACK Könyvvizsgáló, Oktatási és Tanácsadó Korlátolt Felelősségű Társaság		HU	N1
 BLACKLAB 282, Izobraževanje In Svetovanje, D.o.o.	BLACKLAB 282, D.o.o.	SI	N1
 BLACKLAB 282, Izobraževanje In Svetovanje, D.o.o.	BLACKLAB 282, D.o.o.	SI	N1
-BLACK LAKE HAVEN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071065512
+BLACK LAKE HAVEN, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071065512	90
 BLACKLAKE INCORPORATED		CA	N5
 BLACKLAKE LIMITED		GB	N5
-BLACK LAKE PROPERTIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070562188
-BLACK LAKE QUARRY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054927745
+BLACK LAKE PROPERTIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070562188	90
+BLACK LAKE QUARRY, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054927745	90
 Blackland Building Supply, Inc		US	N3
 Blackland Partners		US	N3
 BLACKLAND SERVICES, LLC		US	N3
 Blackledge Furniture		US	N3
 BLACKLEDGE, UNIPESSOAL LDA (ZONA FRANCA DA MADEIRA)		PT	N1
 Blackless Trading GmbH		DE	N1
-BLACKLIDGE EMULSIONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045488806
+BLACKLIDGE EMULSIONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110045488806	90
 BLACKLIGHT DISTRIBUTION PTY LTD		AU	N5
 Blacklight PSC Pty Ltd		AU	N5
 Blacklight SA		CH	N1
@@ -3452,7 +3397,7 @@ Black Line Transporte GmbH		DE	N1
 BLACKLION AG		CH	N1
 Black Lion Group AG		CH	N1
 Black Lion Management B.V.		NL	N1
-Black Lion Products LLC		US	M3	OSHA: 1 final violation, penalty $330, inspection 347874919 (2025); OSHA: 1 final violation, penalty $4,800, inspection 347920837 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874919|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347920837
+Black Lion Products LLC		US	M3	OSHA: 1 final violation, penalty $330, inspection 347874919 (2025); OSHA: 1 final violation, penalty $4,800, inspection 347920837 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347874919|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347920837	90
 BLACKLITE ARENA GmbH		AT	N1
 BLACKLOCH LIMITED		GI	N1
 BLACKLOCK HARVESTING LTD		GB	N5
@@ -3466,20 +3411,20 @@ Black Mamba OÜ		EE	N1
 Black Mammoth Metals Corporation		CA	N5
 BLACK MANDRILL		FR	N5
 Blackman Inc		US	N3
-BLACKMAN UHLER CHEMICAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000359503
+BLACKMAN UHLER CHEMICAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000359503	90
 BLACK MARBLE LIMITED		IE	N1
-BLACK MARINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051620830
+BLACK MARINE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051620830	90
 Black & McDonald Engineering Services, LLC		US	N3
 Black & McDonald, Inc		US	N3
 Black & McDonald Limited		CA	N5
 BLACKMEAD INFRASTRUCTURE LIMITED		GB	N5
 Blackmer-A Dover Resources Co		US	N3
-BLACK MESA ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071655039
+BLACK MESA ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071655039	90
 BLACK MESA S.R.L.		RO	N1
 BLACKMETAL - FZCO		AE	N1
 BlackMetal s. r. o.		SK	N1
 BLACK METALS TRADING LIMITED		GB	N5
-BLACK MICRO CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071890999
+BLACK MICRO CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071890999	90
 Blackmill Energy Consultants, SIA		LV	N1
 Black Moda Oy		FI	N1
 Black Monday ApS		DK	N1
@@ -3501,7 +3446,7 @@ BLACKMORES INTERNATIONAL PTE. LIMITED		SG	N1
 BLACKMORES LIMITED		AU	N5
 BLACKMORE VALE FARM CREAM LIMITED		GB	N5
 BLACKMORE VALE GRAIN LIMITED		GB	N5
-BLACK MOUNTAIN ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071312519
+BLACK MOUNTAIN ENERGY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071312519	90
 Black Mountain Home for Children, Youth & Families, Inc		US	N3
 Black Mountain Metals Pty Ltd		AU	N5
 Black Mountain Mining (Pty) Ltd		ZA	N1
@@ -3518,14 +3463,14 @@ BLACK OAK GIN COMPANY INCORPORATED		US	N3
 BLACK OAK (MONACO)		MC	N1
 BLACK OAK RANCH INC		US	N3
 Black Ocean Development Aktiebolag		SE	N1
-BLACK OIL COMPANY, INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110013285382
+BLACK OIL COMPANY, INCORPORATED		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110013285382	90
 BLACK OLIVES Corp		BZ	N1
 Black Onyx (Suisse) SA		CH	N1
 BLACK OPAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BLACK OPAL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 BLACK OPAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	BLACK OPAL SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-BLACK OPS ASPHALT, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071846533
-BLACK OPS BREWING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070095572
-Black Ops Concrete Construction		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 347737934 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347737934
+BLACK OPS ASPHALT, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071846533	90
+BLACK OPS BREWING INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070095572	90
+Black Ops Concrete Construction		US	M3	OSHA: 2 final violations, penalty $2,100, inspection 347737934 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347737934	85
 BLACK OPS PRESCRIBED FIRE & FORESTRY SERVICES, LLC		US	N3
 BlackOrigin Technology Limited		HK	N1
 BLACK OSTREA LIMITED		BS	N1
@@ -3537,7 +3482,7 @@ BLACK PANTHER MINING PRIVATE LIMITED		IN	N1
 Black Panther OÜ		EE	N1
 BLACK PAPER		FR	N5
 BLACK PEARL AUTOMOTIVE SOLUTIONS PRIVATE LIMITED		IN	N1
-بلاك بيرل لتجارة الطاقة	Black Pearl Energy Trading L.L.C-FZ	AE	H1	On the US Treasury list of blocked persons (SDN List) as BLACK PEARL ENERGY TRADING LLC	https://sanctionssearch.ofac.treas.gov/
+بلاك بيرل لتجارة الطاقة	Black Pearl Energy Trading L.L.C-FZ	AE	H1	On the US Treasury list of blocked persons (SDN List) as BLACK PEARL ENERGY TRADING LLC	https://sanctionssearch.ofac.treas.gov/	100
 BLACKPEARL RESOURCES INC.		CA	N5
 BLACK PEARL SPÓŁKA AKCYJNA	BLACK PEARL SPOLKA AKCYJNA	PL	N1
 BLACK PEARL SPÓŁKA AKCYJNA	BLACK PEARL SPOLKA AKCYJNA	PL	N1
@@ -3560,7 +3505,7 @@ Blackpowder Products Inc		US	N3
 Black Prong Equestrian Village LLC		US	N3
 Black Quartz Construction LLC		US	N3
 BLACK RAIN LIMITED		BS	N1
-BLACK RASCAL WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012884771
+BLACK RASCAL WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012884771	90
 Black Raven Credit Union Limited		IE	N1
 BLACK RAVEN DIGITAL LLC		US	N3
 "BLACK RED WHITE" SPÓŁKA AKCYJNA	"BLACK RED WHITE" SPOLKA AKCYJNA	PL	N1
@@ -3572,7 +3517,7 @@ BLACK RIDGE LOGISTICS PRIVATE LIMITED		IN	N1
 Blackridge Trading Ltd.		LC	N1
 Black Rifle Coffee Company		US	N3
 Black River		US	N3
-Black River Commodities, LLC		US	M3	OSHA: 1 final violation, penalty $7,813, inspection 346580293 (2023); OSHA: 4 final violations, penalty $4,839, inspection 347485526 (2024); OSHA: 6 final violations, penalty $50,014, inspection 347462657 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347462657|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347485526|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346580293
+Black River Commodities, LLC		US	M3	OSHA: 1 final violation, penalty $7,813, inspection 346580293 (2023); OSHA: 4 final violations, penalty $4,839, inspection 347485526 (2024); OSHA: 6 final violations, penalty $50,014, inspection 347462657 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347462657|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347485526|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346580293	90
 Black River DWC-LLC		AE	N1
 Black River Electric Cooperative		US	N3
 BLACK RIVER ENERGY SERVICES LLC		US	N3
@@ -3583,7 +3528,7 @@ Black River Imaging		US	N3
 Black River Juice Company Inc.		CA	N5
 BLACK RIVER LASSO IRELAND II LIMITED		IE	N1
 BLACK RIVER LASSO IRELAND I LIMITED		IE	N1
-BLACK RIVER LODGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050748562
+BLACK RIVER LODGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050748562	90
 Black River Manufacturing, Inc		US	N3
 Black River Markets Sdn. Bhd.		MY	N1
 BLACK RIVER MEMORIAL HOSPITAL		US	N3
@@ -3618,7 +3563,7 @@ BLACKROCK INVESTMENT MANAGEMENT (UK) LIMITED		GB	N5
 BLACKROCK LIFE LIMITED		GB	N5
 Blackrock Logistics		US	N3
 بلاك روك للنقل الفاخر ش.ذ.م.م	BLACK ROCK LUXURY TRANSPORT L.L.C	AE	N1
-BLACK ROCK MARINA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054064347
+BLACK ROCK MARINA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054064347	90
 BLACK ROCK MARKETING LIMITED		AE	N1
 BLACKROCK MEXICO INFRAESTRUCTURA III, S. de R.L. de C.V.		MX	N1
 BLACKROCK MEXICO INFRAESTRUCTURA II S DE RL DE CV		MX	N1
@@ -3634,7 +3579,7 @@ Black Rock Roasting Company		US	N3
 БЛЯК РОКС	BLACK ROCKS	BG	N1
 شركة بلاك روك العربية السعودية مساهمة مقفلة	BlackRock Saudi Arabia Company	SA	N1
 BLACKROCK SENIOR INCOME SERIES V, LIMITED		IE	N1
-Black Rock Services		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066882136
+Black Rock Services		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110066882136	90
 BLACKROCK SILVER CORP.		CA	N5
 BLACKROCK SINGAPORE III PTE. LIMITED		SG	N1
 BLACKROCK (SINGAPORE) LIMITED		SG	N1
@@ -3714,7 +3659,7 @@ Black Sheep Retail Products B.V.		NL	N1
 BLACKSHEEP SOCIETA' DI GESTIONE DEL RISPARMIO SOCIETA' PER AZIONI O, IN FORMA ABBREVIATA, BLACKSHEEP SGR S.P.A.		IT	N1
 Blacksheep Woodlands LLC		US	N3
 Blackships - Consultoria, Lda		PT	N1
-Blackshirt Feeders LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050985243
+Blackshirt Feeders LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050985243	90
 BLACK SHOES		FR	N5
 BLACK SKULL PRODUCTIONS LIMITED		GB	N5
 Black's Link Trading B.V.		NL	N1
@@ -3759,7 +3704,7 @@ Blackstone Americas Logistics F.2 (ONT) L.P.		CA	N5
 Blackstone Americas Logistics (ONT) 2 L.P.		CA	N5
 BLACKSTONE ApS		DK	N1
 Black Stone Bau Korlátolt Felelősségű Társaság		HU	N1
-BLACKSTONE BUSINESS ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001567055
+BLACKSTONE BUSINESS ENTERPRISES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001567055	90
 Blackstone Dilworth		US	N3
 Blackstone Drilling Fluids Limited		CA	N5
 BLACKSTONE EDGE WIND FARM LIMITED		GB	N5
@@ -3767,7 +3712,7 @@ BLACKSTONE EUROPE LLP		GB	N5
 BLACKSTONE FUTURES		ZA	N1
 BLACKSTONE GEM AND JEWELLARY		IN	N1
 Blackstone Global Korlátolt Felelősségű Társaság	Blackstone Global Korlatolt Felelossegu Tarsasag	HU	N1
-BLACKSTONE I LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071541172
+BLACKSTONE I LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071541172	90
 Blackstone Industrial Holdings Ltd		CA	N5
 Blackstone Industrial Services Ltd		CA	N5
 Blackstone Industrial Services USA, Ltd		US	N3
@@ -3819,7 +3764,7 @@ Black Syndicate GmbH		AT	N1
 Black Tail AB		SE	N1
 Black Tea Motorbikes GmbH		DE	N1
 Blackthorax Limited		HK	N1
-BLACKTHORNE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049344456
+BLACKTHORNE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110049344456	90
 Blackthorne Industries LLC		US	N3
 Blackthorn Europe UAB		LT	N1
 BLACKTHORN FINANCIAL SERVICES LTD		GB	N5
@@ -3828,7 +3773,7 @@ Black Tie Janitor LLC		US	N3
 BLACK TIE VALET CLEANERS INC		US	N3
 BLACK TIGER EAF S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
 Blackton Inc		US	N3
-Blacktop Maintenance Corporation		US	M3	Wage and Hour: back wages $5,022; 8 violations, case 1995342 (2024)	https://dataportal.dol.gov/
+Blacktop Maintenance Corporation		US	M3	Wage and Hour: back wages $5,022; 8 violations, case 1995342 (2024)	https://dataportal.dol.gov/	85
 Blacktop Service Company		US	N3
 BLACK TOWER EVC		ZA	N1
 BLACKTOWER FINANCIAL MANAGEMENT (INTERNATIONAL) LIMITED		GI	N1
@@ -3842,19 +3787,19 @@ Black & Veatch Canada Company		CA	N5
 Black & Veatch Corporation		US	N3
 Black Venture B.V.		NL	N1
 BLACKVISION GmbH		AT	N1
-Black Warrior Electric Membership Corporation		US	M3	OSHA: 2 final violations, penalty $16,734, inspection 346432339 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346432339
+Black Warrior Electric Membership Corporation		US	M3	OSHA: 2 final violations, penalty $16,734, inspection 346432339 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346432339	90
 BLACKWATER AIRCRAFT LIMITED		JP	N1
 BLACKWATER BİLİŞİM HİZMETLERİ ANONİM ŞİRKETİ		TR	N1
 Blackwater Construction Services LLC		US	N3
-BLACKWATER CREEK RANCH		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050869645
+BLACKWATER CREEK RANCH		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050869645	90
 Blackwater Electric Inc		US	N3
-BLACK WATER ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071931181
+BLACK WATER ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071931181	90
 Black Waterfall Advisory OÜ		EE	N1
 BlackWaterFoot		BE	N1
-BLACKWATER HARVEY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448766
+BLACKWATER HARVEY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000448766	90
 Blackwater Management LLC		US	N3
 BLACKWATER MARYLAND, LLC		US	N3
-BLACKWATER SAND COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041947926
+BLACKWATER SAND COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041947926	90
 BLACK WATERS LIMITED		GI	N1
 BLACKWATER SOLAR		US	N3
 Blackwater Truss Systems		US	N3
@@ -3871,7 +3816,7 @@ Blackwell, LLC		US	N3
 Blackwell's Inc		US	N3
 Blackwell Supply East Inc		CA	N5
 Blackwell Supply West Inc		CA	N5
-BLACKWELL TECHNOLOGIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072028767
+BLACKWELL TECHNOLOGIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072028767	90
 BLACKWELL UK LIMITED		GB	N5
 BLACKWELL ZINC COMPANY INC		US	N3
 BLACK WHALE SL.		ES	N1
@@ -3884,7 +3829,7 @@ Blackwire Ventures Spółka z ograniczoną odpowiedzialnością	Blackwire Ventur
 BLACKWOLF COPPER AND GOLD LTD.		CA	N5
 BLACKWOLF DYNAMICS AS		NO	N1
 BLACK WOLF TRADING PTY LTD		AU	N5
-BLACKWOOD ASSOCIATES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055586593
+BLACKWOOD ASSOCIATES, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055586593	90
 Blackwood Builders, Inc		US	N3
 BLACKWOOD BUSINESS ANALYTICS AND MANAGEMENT SOLUTIONS LIMITED		IE	N1
 BLACKWOOD HOMES AND CARE		GB	N5
@@ -3970,31 +3915,86 @@ Blaine Brothers Maintenance, Inc		US	N3
 Blaine Construction Corporation		US	N3
 Blaine Enterprise LTD		AE	N1
 Blaine of Cascadia LLC		US	N3
-BLAINE WINDOW HARDWARE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052598685
+BLAINE WINDOW HARDWARE, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052598685	90
 Blains		US	N3
-BLAIN SAND AND GRAVEL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001473405
+BLAIN SAND AND GRAVEL INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001473405	90
 BLAINVIDIS		FR	N5
-BLAIN WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010208612
+BLAIN WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010208612	90
 Blair Associates LTD		KN	N1
 BLAIR BLOCK LLC		US	N3
-BLAIR BROTHERS INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001889528
+BLAIR BROTHERS INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001889528	90
 Blair Burke General Contractors, Inc		US	N3
 BLAIR CEDAR & NOVELTY WORKS INC		US	N3
-BLAIR CNTY STORAGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071309119
+BLAIR CNTY STORAGE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071309119	90
 BL AIR CONDITIONING PTY LTD		AU	N5
 Blair Construction		US	N3
 BLAIR COUNTY RECOVERY & TOWING INC		US	N3
-Blair Dumond, Inc		US	M3	OSHA: 1 final violation, penalty $2,125, inspection 348328048 (2025); OSHA: 2 final violations, inspection 348771163 (2026); OSHA: 6 final violations, penalty $9,184, inspection 347564817 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771163|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348328048|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347564817
+Blair Dumond, Inc		US	M3	OSHA: 1 final violation, penalty $2,125, inspection 348328048 (2025); OSHA: 2 final violations, inspection 348771163 (2026); OSHA: 6 final violations, penalty $9,184, inspection 347564817 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348771163|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348328048|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347564817	85
 Blair Family Solutions		US	N3
 BLAIRGROVE PTY. LIMITED		AU	N5
-BLAIR IMAGE ELEMENTS INC		US	M3	OSHA: 2 final violations, penalty $7,813, inspection 346338452 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346338452
+BLAIR IMAGE ELEMENTS INC		US	M3	OSHA: 2 final violations, penalty $7,813, inspection 346338452 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346338452	90
 BLAIR, LLC		US	N3
 Blair Logistics, LLC		US	N3
 Blair Painting and Contracting Co., Inc		US	N3
 BLAIR PARK SERVICES LLC		US	N3
-Blair Senior Services, Inc		US	M3	Wage and Hour: back wages $1,824; 4 violations, case 1988991 (2024)	https://dataportal.dol.gov/
+Blair Senior Services, Inc		US	M3	Wage and Hour: back wages $1,824; 4 violations, case 1988991 (2024)	https://dataportal.dol.gov/	90
 Blair's Fertilizer Ltd.		CA	N5
-Blair Strip Steel Company		US	M3	OSHA: 2 final violations, penalty $8,600, inspection 347981920 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347981920
+Blair Strip Steel Company		US	M3	OSHA: 2 final violations, penalty $8,600, inspection 347981920 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347981920	85
 BLAIR VENTURES LIMITED		GB	N5
 BLAISE ALEXANDER CDJR OF LEWISBURG		US	N3
 Blaise Alexander Family Dealerships		US	N3
+Blaise Alexander Hazleton Inc		US	N3
+BLAISE ALEXANDER LEWISTOWN		US	M3	OSHA: 2 final violations, penalty $2,486, inspection 345728497 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345728497	85
+Blaise Alexander Management INC		US	N3
+BLAISE MARINE (UK) LTD		GB	N5
+Blaise Reymondin SA		CH	N1
+BLAISE RIVOIRE PARTNER		FR	N5
+Blais-Landry inc.		CA	N5
+Blais & Langlois inc		CA	N5
+BLAITHNEAD MURTAGH LTD		IE	N1
+BLAIX AG		CH	N1
+BLAKAJ AS		NO	N1
+BLAKE, CASSELS & GRAYDON S.R.L.		CA	N5
+Blake Cemer Drywall Inc		US	N3
+BLAKE - CHARBONNIER SELECTIONS PTY. LTD.		AU	N5
+Blake Drilling Company, Inc		US	N3
+Blake elearning Pty Limited		AU	N5
+Blake Foods Inc		US	N3
+Blake Goode Welding and Construction, LC		US	N3
+Blake Hershberger Enterprises		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 345784789 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345784789	85
+BLAKEHILL HEALTHCARE LIMITED		GB	N5
+Blakeley Boatworks		US	M3	OSHA: 1 final violation, penalty $1,233, inspection 345891006 (2022); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010109373|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345891006	90
+Blakeley Builders LLC		US	N3
+BLAKELLE PTY. LTD.		AU	N5
+BLAKELY BARNS, LLC		US	N3
+BLAKELYNN HOMES LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015722903	90
+BLAKE MEDIA PRODUCTIONS LIMITED		IE	N1
+Blakemore Cotton & Grain LLC		US	N3
+BLAKE MORGAN GROUP LLP		GB	N5
+BLAKE MORGAN LLP		GB	N5
+BLAKEN FARMS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041254665	90
+BLAKE PRODUCTION CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072129260	90
+BLAKE SALES & SERVICES PTY. LIMITED		AU	N5
+Blakeslee Arpaia Chapman		US	N3
+Blakeslee Electric Inc		US	N3
+Blakeslee Prestress, Inc		US	N3
+Blakes Management Company		US	N3
+Blake Solutions, Inc		US	N3
+Blake & Sons Moving & Storage Inc		US	N3
+BLAKES RECYCLE & SALVAGE, INC		US	N3
+Blake Thermal Sales & Services, Inc		US	N3
+BLAKETORRE LIMITED		GB	N5
+BLAK FOODS		IN	N1
+BLAKISRUD AS		NO	N1
+Blakkhaus GmbH		AT	N1
+Blakkis, a.s.		CZ	N1
+Blakknes ehf.		IS	N1
+Blakley's Installation Services, Inc		US	N3
+Blåklockorna i Borås AB	Blaklockorna i Boras AB	SE	N1
+Blákolla ehf.	Blakolla ehf.	IS	N1
+BLAKSHAUGEN AS		NO	N1
+Bläkspin Oy		FI	N1
+BLAKSTAD MASKIN AS		NO	N1
+B LAL FABRICS PRIVATE LIMITED		IN	N1
+Blalock Companies		US	N3
+Blalock Equipment Corp		US	N3

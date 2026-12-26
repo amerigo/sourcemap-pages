@@ -1,95 +1,3 @@
-DESARROLLOS TANCHACTE SA DE CV		MX	N1
-DESARROLLOS TANKFER SOCIEDAD LIMITADA		ES	N1
-DESARROLLOS TURISTICOS COSTA TURQUESA SA DE CV		MX	N1
-DESARROLLOS TURISTICOS XTRA SA DE CV		MX	N1
-DESARROLLOS URBANISTICOS IVC SA DE CV		MX	N1
-DESARROLLOS URBANOS FOMEX SL		ES	N1
-DESARROLLOS VISTAS DE MITA II S A P I DE CV		MX	N1
-DESARROLLOS VISTAS DE MITA S A P I DE CV		MX	N1
-DESARROLLOS Y CONSTRUCCIONES DEL CENTRO SA DE CV		MX	N1
-DESARROLLOS Y FABRICACION D Y F SA		ES	N1
-DESARROLLOS Y PROMOCIONES LANTANA SL		ES	N1
-DESARROLLOS Y PROYECTOS LOMAS SA DE CV		MX	N1
-DESARROLLOS Y PROYECTOS S.A.S.		CO	N1
-DESARROLLOS Y UTILIZACIONES INDUSTRIALES, S.A.		ES	N1
-DESARROLLO TECNICAS INDUSTRIALES DE GALICIA, S.A.		ES	N1
-DESARROLLO TECNOLOGICO MANCHEGO S.L		ES	N1
-DESARROLLO TEHI S.L.		ES	N1
-DESARROLLO TRANSFORMACION Y MECANIZACION DE ESTRUCTURAS METALICAS AVANZADAS Y CALDERERIA SOCIEDAD LIMITADA		ES	N1
-DESARROLLO TRANSIMAR SA DE CV		MX	N1
-DESARROLLO VIAL AL MAR S.A.S		CO	N1
-DESARROLLO Y ADMINISTRACION DE INMUEBLES DEL CENTRO SA DE CV		MX	N1
-DESARROLLO Y APLICACIONES DE LA ÓSMOSIS DIRECTA S.L.	DESARROLLO Y APLICACIONES DE LA OSMOSIS DIRECTA S.L.	ES	N1
-DESARROLLO Y COMERCIALIZACION DE ARTICULOS TEXTILES SL		ES	N1
-DESARROLLO Y GESTIÓN INDUSTRIAL S.L.	DESARROLLO Y GESTION INDUSTRIAL S.L.	ES	N1
-DESARROLLO Y PROMOCION DE SOLARES SL		ES	N1
-DESARROLLO Y PROYECTOS DE LAS HUASTECAS SA DE CV		MX	N1
-DE SA SERRURERIE		FR	N5
-DESATASCOS BARCELONA SL		ES	N1
-DESATASCOS Y LIMPIEZAS BARRIDO SL		ES	N1
-"DESA-TEAM" Kereskedelmi Ipari Szolgáltató Korlátolt Felelosségu Társaság		HU	N1
-DeSaussure Equipment Company		US	N3
-DESAUTEL		FR	N5
-DESAUTELS POIRIER & FILS INC.		CA	N5
-DE SAUVEGARDE DE L ENFANT A L ADULTE NORD FRANCHE COMTE		FR	N5
-DES BIOBEEF		FR	N5
-DESBOIS BOTALAM INDUSTRIE		FR	N5
-DES Builders		US	N3
-DESC		US	N3
-DESCAFEINADORES MEXICANOS SA DE CV		MX	N1
-Descair Inc		CA	N5
-DESCAMPS		FR	N5
-DESCANSARTE MALLORCA SL		ES	N1
-Descanso Dairy LLC		US	N3
-DESCARBONIZE SOLUCOES S.A.		BR	N1
-DESCARIMMO		BE	N1
-DESCARO HONG KONG Pte Limited		HK	N1
-DESCARPACK DESCARTAVEIS DO BRASIL LTDA.		BR	N1
-DESCARTES BIOMASSE INDUSTRIE		FR	N5
-DESCARTES FINANCE AG		CH	N1
-Descartes Technologies GmbH		DE	N1
-DESCARTES UNDERWRITING SAS		FR	N5
-DesCase		US	N3
-DESCASSETTE		FR	N5
-DESCENDING AS		NO	N1
-Desch		BE	N1
-de Schaapjes		NL	N1
-De Schaapskooi B.V.		NL	N1
-DESCHACHT PLASTICS BELGIUM		BE	N1
-DESCHAMPS RESORT INC.		CA	N5
-DESCHAMPS, SPOL. S R.O.		SK	N1
-DESC Handels Gesellschaft m.b.H.		AT	N1
-DE SCHANS		BE	N1
-Deschard OÜ		EE	N1
-DESCHAUMES & ASSOCIES		FR	N5
-D'Esch B.V.		NL	N1
-DESCH Canada Ltd		CA	N5
-De Scheifel B.V.		NL	N1
-Deschênes & Fils Ltée		CA	N5
-Deschenes Group Inc		CA	N5
-De Schoone Slaapster in het Bosch B.V.		NL	N1
-De Schrans		BE	N1
-DE SCHRIJVER CAROLINE		BE	N1
-De Schryver		BE	N1
-DE SCHUIJMER HANS		BE	N1
-DESCHUTES BREWERY		US	N3
-De Schuur & De Ruif Grave B.V.		NL	N1
-開元合智科技有限公司	DESCI COLLABINT LIMITED	HK	N1
-DES CLOSETS		FR	N5
-DeSCo Architectural, Inc		US	M3	OSHA: 3 final violations, penalty $7,530, inspection 348126236 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348126236
-DESCOBERTANGULAR, UNIPESSOAL LDA		PT	N1
-DESCOBERTA UNÂNIME - LDA		PT	N1
-Desco Coatings, Inc		US	M3	OSHA: 2 final violations, penalty $5,906, inspection 346444573 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346444573
-Desco Floor Systems, LLC		US	N3
-Desco Industries Inc		US	N3
-Descon Conveyor Systems Corp.		CA	N5
-DESCONECTA TERAPEUTICO MADRID SL		ES	N1
-DesCon Engineering GmbH		AT	N1
-DESCON Engineering, s.r.o.		CZ	N1
-DESCON FRANCE		FR	N5
-DESCON INDUSTRIES PRIVATE LIMITED		IN	N1
-Descopedia AG		CH	N1
-Desco Plumbing and Heating Supply Inc		CA	N5
 DesCor Builders		US	N3
 DESCOR LIMITED PARTNERSHIP		CA	N5
 D.E. Scorpio Corporation		US	N3
@@ -119,11 +27,11 @@ DESEO S.R.L.		IT	N1
 desequence ehf.		IS	N1
 DESERANNO		BE	N1
 Deseret Cattle Feeders, LLC		US	N3
-Deseret Laboratories Incorporated		US	M3	OSHA: 1 final violation, penalty $875, inspection 346029150 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346029150
-DESERET RANCHES OF NORTH FLORIDA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070672109
+Deseret Laboratories Incorporated		US	M3	OSHA: 1 final violation, penalty $875, inspection 346029150 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346029150	85
+DESERET RANCHES OF NORTH FLORIDA, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070672109	90
 DESERT ADVENTURES TOURISM L.L.C		AE	N1
-Desert Air Conditioning		US	M3	OSHA: 1 final violation, penalty $400, inspection 347731689 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347731689
-DESERTAIRE WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013120130
+Desert Air Conditioning		US	M3	OSHA: 1 final violation, penalty $400, inspection 347731689 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347731689	85
+DESERTAIRE WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013120130	90
 Desert and Sands Trading Company		SA	N1
 Desert Area Corporation		US	N3
 Desert Blossom Health and Rehabilitation Center		US	N3
@@ -137,24 +45,24 @@ Desert Cove Assisted Living, LLC		US	N3
 Desert Cove Recovery		US	N3
 Desert Dump Truck Rental dba Desert Trucking		US	N3
 DESERTECH INC.		CA	N5
-DESERT ENVIRONMENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070630528
+DESERT ENVIRONMENTAL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070630528	90
 Desert Fire Extinguisher Co., INC		US	N3
 Desert Framing, LLC		US	N3
-DESERT GARDENS RV RESORT CO-OP, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051129765
+DESERT GARDENS RV RESORT CO-OP, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051129765	90
 ΝΤΕΖΕΡΤ ΓΚΛΟΡΥ-ΕΙΔΙΚΗ ΝΑΥΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ	DESERT GLORY - SPECIAL MARITIME ENTERPRISE	GR	N1
 DESERT GREENS EQUIPMENT INC		US	N3
 DESERT GROUP, INC		US	N3
 Desert Haven Enterprises, Inc		US	N3
 Desert Hills Electric Supply, Inc		US	N3
 Desert Hospitality Management LLC		US	N3
-Desert Infinity, Inc		US	M3	OSHA: 3 final violations, penalty $750, inspection 348826157 (2026); Wage and Hour: penalty $3,541; 3 violations, case 1983723 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348826157|https://dataportal.dol.gov/
+Desert Infinity, Inc		US	M3	OSHA: 3 final violations, penalty $750, inspection 348826157 (2026); Wage and Hour: penalty $3,541; 3 violations, case 1983723 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348826157|https://dataportal.dol.gov/	90
 Desert Isles Inc		US	N3
 Desert King De Mexico		MX	N1
 Desert Lakes Group OÜ	Desert Lakes Group OU	EE	N1
 Desert Lion Energy Inc.		CA	N5
 Desert Machines Trading Est		SA	N1
 DESERT MAROCAIN.		MA	N1
-DESERT METAL WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071274802
+DESERT METAL WORKS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071274802	90
 DESERT MINERALS LTD		AU	N5
 DESERT MIST FARMS LLC		US	N3
 Desert Moon Limited		BS	N1
@@ -167,17 +75,17 @@ Desert Oasis Dairy LP		US	N3
 ΝΤΕΖΕΡΤ ΟΑΣΙΣ - ΕΙΔΙΚΗ ΝΑΥΤΙΚΗ ΕΠΙΧΕΙΡΗΣΗ	DESERT OASIS - SPECIAL MARITIME ENTERPRISE	GR	N1
 Deserto oy		FI	N1
 Desert Palms Hotel & Suites		US	N3
-DESERT PARADISE MHP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013271262
+DESERT PARADISE MHP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013271262	90
 Desert Peaks Assisted Living		US	N3
 Desert Physicians Management		US	N3
 Desert Pines LP		US	N3
-Desert Plastering,LLC		US	M3	OSHA: 1 final violation, inspection 347341141 (2024); OSHA: 1 final violation, penalty $1,560, inspection 345825178 (2022); OSHA: 2 final violations, penalty $5,987, inspection 346031354 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347341141|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346031354|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345825178
-Desert Plumbing, Inc		US	M3	OSHA: 1 final violation, penalty $12,600, inspection 347451056 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347451056
-Desert Premium Group		US	M3	OSHA: 1 final violation, inspection 347997983 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070945826|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347997983
+Desert Plastering,LLC		US	M3	OSHA: 1 final violation, inspection 347341141 (2024); OSHA: 1 final violation, penalty $1,560, inspection 345825178 (2022); OSHA: 2 final violations, penalty $5,987, inspection 346031354 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347341141|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346031354|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345825178	90
+Desert Plumbing, Inc		US	M3	OSHA: 1 final violation, penalty $12,600, inspection 347451056 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347451056	90
+Desert Premium Group		US	M3	OSHA: 1 final violation, inspection 347997983 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070945826|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347997983	90
 ديزرت راين ش.م.ح	DESERT RAIN FZCO	AE	N1
 DESERT READY MIX OF NEVADA LLC		US	N3
 Desert Ridge Packaging, LLC		US	N3
-Desert Roofing, LLC		US	M3	OSHA: 1 final violation, penalty $7,259, inspection 347154759 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347154759
+Desert Roofing, LLC		US	M3	OSHA: 1 final violation, penalty $7,259, inspection 347154759 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347154759	90
 Desert Rose Osaühing	Desert Rose Osauhing	EE	N1
 Desert Sand Rental Program LLC		US	N3
 DESERT SAS		FR	N5
@@ -189,7 +97,7 @@ DESERT SKY FIRST CLASS INC.		BS	N1
 Desert Springs Healthcare and Wellness		US	N3
 DESERT SPRINGS LTD.		BS	N1
 Desert Springs Senior Living		US	N3
-DESERT SPRINGS WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013099565
+DESERT SPRINGS WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013099565	90
 Desert Steel, LLC		US	N3
 DESERT STRUCTURES INC		US	N3
 Desert Sun Patios Ltd		CA	N5
@@ -203,7 +111,7 @@ Desert View Construction, Inc		US	N3
 Desert View Dairy LLC		US	N3
 Desert View Homes, LLC		US	N3
 Desert View Painting, Inc		US	N3
-DESERT VIEW POWER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070480538
+DESERT VIEW POWER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070480538	90
 Desert Vista Concrete, LLC		US	N3
 Desert waves trading company		SA	N1
 Desert Well Water Treatment Company LLC		SA	N1
@@ -229,7 +137,7 @@ DESH AGRO PRIVATE LIMITED		IN	N1
 D. E. SHAW & CO. (SINGAPORE) PTE. LTD.		SG	N1
 德尚照明电器（建湖）有限公司	Deshawn Lighting Electrical (Jianhu) Co.,Ltd.	CN	N1
 DESHAYES - NEUVILLE		FR	N5
-DESHAZO CRANE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003376445
+DESHAZO CRANE COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003376445	90
 DESHBANDHU SUGAR MILLS LTD.		BD	N1
 DESHE LABS LTD		IL	N1
 Desheng International Trading Limited		HK	N1
@@ -283,7 +191,7 @@ DESIGN BYTES PRIVATE LIMITED		IN	N1
 DESIGN BY US ApS		DK	N1
 Design by Witt ApS		DK	N1
 DESIGNCASA PTY LTD		AU	N5
-Design Center At The Avenues		US	M3	OSHA: 1 final violation, penalty $993, inspection 348220138 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348220138
+Design Center At The Avenues		US	M3	OSHA: 1 final violation, penalty $993, inspection 348220138 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348220138	85
 DESIGN CLASSICS EXPORTS PRIVATE LIMITED		IN	N1
 DESIGN CLUB COLLECTION S.R.L.		IT	N1
 DESIGNCO EXPORT PRIVATE LIMITED		IN	N1
@@ -334,7 +242,7 @@ DESIGNER MOLECULES, INC		US	N3
 ΕΚΠΤΩΤΙΚΟ ΧΩΡΙΟ ΑΘΗΝΑΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	DESIGNER OUTLET ATHENS MAE	GR	N1
 Designer Outlet Centre Roermond B.V.		NL	N1
 DESIGNER RUGS PTY LTD		AU	N5
-DESIGNERS CHOICE CABINETRY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110067453669
+DESIGNERS CHOICE CABINETRY, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110067453669	90
 Designers Choice LLC		US	N3
 ديزاينر شيخ انكوربورايتد ذ.م.م.	Designer Shaik Inc. WLL	BH	N1
 Designer's Press LLC		US	N3
@@ -343,13 +251,13 @@ DESIGNER STONE SOLUTIONS AUSTRALIA PTY. LTD.		AU	N5
 DESIGNER STONE SOURCE, INC		US	N3
 Designers@Work		BE	N1
 DESIGNER TEAM Mérnökiroda és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
-Designer T's		US	M3	OSHA: 1 final violation, penalty $6,600, inspection 347892788 (2025); OSHA: 5 final violations, penalty $9,400, inspection 347907636 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347892788|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907636
+Designer T's		US	M3	OSHA: 1 final violation, penalty $6,600, inspection 347892788 (2025); OSHA: 5 final violations, penalty $9,400, inspection 347907636 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347892788|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347907636	90
 DesigneRx Pharmaceuticals Inc		US	N3
 Designetics, Inc		US	N3
 Design et Realisation M. Esnault Services Inc.		CA	N5
-Design Fabrications, Inc		US	M3	OSHA: 9 final violations, penalty $4,500, inspection 348727074 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348727074
+Design Fabrications, Inc		US	M3	OSHA: 9 final violations, penalty $4,500, inspection 348727074 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348727074	85
 Design Fabricators and Integrators, LLC		US	N3
-DESIGN FABRICATORS, INC		US	M3	OSHA: 4 final violations, penalty $4,548, inspection 346608532 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346608532
+DESIGN FABRICATORS, INC		US	M3	OSHA: 4 final violations, penalty $4,548, inspection 346608532 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346608532	90
 DESIGN FACTORY INDIA		IN	N1
 Design Features Limited		IE	N1
 Design Federation OÜ		EE	N1
@@ -371,7 +279,7 @@ DESIGNIA ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΠΡΑΚΤΟΡ
 DESIGNIA ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΜΕΣΙΤΕΙΑΣ ΑΣΦΑΛΙΣΕΩΝ	DESIGNIA INSURANCE BROKERS	GR	N1
 DESIGNIA ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΜΕΣΙΤΕΙΑΣ ΑΣΦΑΛΙΣΕΩΝ	DESIGNIA INSURANCE BROKERS	GR	N1
 DESIGNIA ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΟΣ ΕΤΑΙΡΕΙΑ ΠΡΑΚΤΟΡΕΥΣΗΣ ΑΣΦΑΛΙΣΕΩΝ	DESIGNIA INSURANCE AGENTS	GR	N1
-Design Imaging LLC		US	M3	OSHA: 2 final violations, penalty $950, inspection 347589475 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347589475
+Design Imaging LLC		US	M3	OSHA: 2 final violations, penalty $950, inspection 347589475 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347589475	90
 DESIGN IMPORTS PTY LIMITED		AU	N5
 DESIGN INDUSTRIES PTY LTD		AU	N5
 DESIGN & INDUSTRY PTY LTD		AU	N5
@@ -391,7 +299,7 @@ Designlink ApS		DK	N1
 DESIGN & LOC		FR	N5
 DESIGN LUXURY SOLUTIONS S.R.L.		RO	N1
 DESIGN MAGIC AS		NO	N1
-Design Manufacturing, LLC		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 349129213 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349129213
+Design Manufacturing, LLC		US	M3	OSHA: 3 final violations, penalty $1,500, inspection 349129213 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349129213	90
 Design Mark Industries		US	N3
 Design Master Displays		US	N3
 DESIGN MASTER PTY LTD		AU	N5
@@ -411,7 +319,7 @@ Designplan Lighting, Inc		US	N3
 DESIGN PLUS		FR	N5
 DESIGN PLUS HEALTH & BEAUTY LIMITED		GB	N5
 DESIGN PORT LIMITED		WS	N1
-DESIGN PRECAST AND PIPE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044654861
+DESIGN PRECAST AND PIPE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044654861	90
 DESIGN & PROJECTS architects		BE	N1
 Design Quest		US	N3
 Design Quest custom		US	N3
@@ -423,7 +331,7 @@ Design Resource Services Inc		US	N3
 Design Resources, Inc		CA	N5
 Designresurs Sverige AB		SE	N1
 DESIGN RETREATS AG		CH	N1
-DESIGN ROOFING AND SHEET METAL, LLC		US	M3	Wage and Hour: 1 violation, case 5106180 (2026)	https://dataportal.dol.gov/
+DESIGN ROOFING AND SHEET METAL, LLC		US	M3	Wage and Hour: 1 violation, case 5106180 (2026)	https://dataportal.dol.gov/	90
 Design Salt Outdoor GmbH		AT	N1
 Designscape Creative GmbH		DE	N1
 Designscapes		US	N3
@@ -431,7 +339,7 @@ Design Schemes of Florida, LLC		US	N3
 Design Science OÜ		EE	N1
 DESIGNSERVICE AS		NO	N1
 DESIGN SHEET METAL (AUST) PTY LTD		AU	N5
-Designs International LLC		US	M3	OSHA: 1 final violation, penalty $1,023, inspection 346665219 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346665219
+Designs International LLC		US	M3	OSHA: 1 final violation, penalty $1,023, inspection 346665219 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346665219	85
 Design Siri Huovila Oy		FI	N1
 DESIGNSMITH INTERIOR WORKS L.L.C		AE	N1
 Design Solutions & Integration		US	N3
@@ -439,7 +347,7 @@ DESIGN STANDARDS		US	N3
 Designstorm OÜ		EE	N1
 Design Storz GmbH		AT	N1
 DESIGN SUPPLY DOORS LLC		US	N3
-Design Tanks, LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 348357385 (2025); OSHA: 6 final violations, penalty $8,900, inspection 348210303 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348357385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348210303
+Design Tanks, LLC		US	M3	OSHA: 1 final violation, penalty $9,000, inspection 348357385 (2025); OSHA: 6 final violations, penalty $8,900, inspection 348210303 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348357385|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348210303	90
 Design Telecommunications, Inc		US	N3
 DESIGN TEX		IN	N1
 DesignTex NJ		US	N3
@@ -479,7 +387,7 @@ Desimpel-Trans		BE	N1
 DESINO LIMITED		IE	N1
 DESINOS SPACIO INTERIORS PRIVATE LIMITED		IN	N1
 DESINSEKTA s.r.o.		CZ	N1
-DES International Co., Ltd		TW	M1	US Justice Department: International Business Organizations Convicted of Criminal Conspiracy to Violate Iranian Sanctions (2023-04-18)	https://www.justice.gov/usao-dc/pr/international-business-organizations-convicted-criminal-conspiracy-violate-iranian
+DES International Co., Ltd		TW	M1	US Justice Department: International Business Organizations Convicted of Criminal Conspiracy to Violate Iranian Sanctions (2023-04-18)	https://www.justice.gov/usao-dc/pr/international-business-organizations-convicted-criminal-conspiracy-violate-iranian	95
 DESIO FOOD SOCIETA' PER AZIONI		IT	N1
 DESIO S.R.L.		IT	N1
 DESIPRO PTE. LTD.		SG	N1
@@ -494,7 +402,7 @@ DESIREE GROUP LIMITED		KN	N1
 DESIREE LIMITED		BS	N1
 DESIREE OF SCANDINAVIA A/S		DK	N1
 DESIREE SPA		IT	N1
-DESIRE FOR HEALING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110047788523
+DESIRE FOR HEALING, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110047788523	90
 DESIRE MOULDINGS PRIVATE LIMITED		IN	N1
 Desirepath Mississippi, LLC		US	N3
 DESIRE RENT s.r.o.		CZ	N1
@@ -600,18 +508,18 @@ Desor Oy		FI	N1
 DESOSSAGE VIANDES VOLAILLES - DVV		FR	N5
 DESOTEC GmbH Sondermaschinenbau		DE	N1
 D.E.S.O.T.E.C. INTERNATIONAL		BE	N1
-Desotec US LLC		US	M3	OSHA: 2 final violations, penalty $10,800, inspection 347091316 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002408591|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347091316
-DESOTO CONCRETE PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043576341
+Desotec US LLC		US	M3	OSHA: 2 final violations, penalty $10,800, inspection 347091316 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002408591|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347091316	90
+DESOTO CONCRETE PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043576341	90
 Desoto County Electric, Inc		US	N3
 DESOTO GAS SYSTEMS INC		US	N3
-DESOTO GATHERING CO, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067245779
+DESOTO GATHERING CO, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067245779	90
 Desoto Healthcare Center		US	N3
 Desoto I Enterprises, LLC		US	N3
 DeSoto II Enterprises		US	N3
 Desoto Investment Group, LLC		US	N3
 DESOTO LINE SERVICES, LLC		US	N3
 DeSoto Mac Haik Ford LTD		US	N3
-Desoto Treated Materials		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000748549
+Desoto Treated Materials		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000748549	90
 DESOT STEFANIE		BE	N1
 De Sousa Wines Toronto Inc		CA	N5
 DeSoutter Medical USA Inc		US	N3
@@ -666,8 +574,8 @@ DESSCODE		BE	N1
 DESSE DISTRIBUTION		FR	N5
 Dessercom inc.		CA	N5
 DESSERT FACTORY		BE	N1
-Dessert Holdings, LLC		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347306417 (2024); OSHA: 2 final violations, penalty $10,141, inspection 346935711 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347306417|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346935711
-DESSERT HOLDINGS US CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002028582
+Dessert Holdings, LLC		US	M3	OSHA: 1 final violation, penalty $11,292, inspection 347306417 (2024); OSHA: 2 final violations, penalty $10,141, inspection 346935711 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347306417|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346935711	85
+DESSERT HOLDINGS US CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002028582	90
 Desser Tire & Rubber Co, LLC		US	N3
 株式会社デザートランド	DESSERT LAND Co.,Ltd	JP	N1
 DESSERTO EUROPE SRL		IT	N1
@@ -731,7 +639,7 @@ Destilaria de Alcool Libra Ltda		BR	N1
 DESTILARIA LEVIRA, LDA		PT	N1
 Destilaria Londra Ltda		BR	N1
 Destileria Riopaila S.A.S.		CO	N1
-Destileria Serralles, Inc		US	M3	OSHA: 1 final violation, inspection 348174640 (2025); OSHA: 3 final violations, penalty $6,150, inspection 348707985 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348707985|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348174640
+Destileria Serralles, Inc		US	M3	OSHA: 1 final violation, inspection 348174640 (2025); OSHA: 3 final violations, penalty $6,150, inspection 348707985 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348707985|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348174640	90
 DESTILERIAS MANUEL ACHA FABRICA DE LICORES SA		ES	N1
 DESTILINK		BE	N1
 DESTILLERIE FRANZ BAUER GmbH		AT	N1
@@ -768,7 +676,7 @@ Destination West Builders, LLC		US	N3
 Destina Travel s.r.o.		CZ	N1
 DESTINAZIONE GUSTO S.R.L.		IT	N1
 Destin Components AB		SE	N1
-DESTINED TO WIN/SECOND CHANCE RANCH, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017377006
+DESTINED TO WIN/SECOND CHANCE RANCH, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017377006	90
 Destinencantado Unipessoal Lda		PT	N1
 DESTIN LOGISTICS LLC		US	N3
 DESTINO100FRONTEIRAS UNIPESSOAL LDA		PT	N1
@@ -780,7 +688,7 @@ DESTINOS ESPANTOSOS, LDA		PT	N1
 DESTINOS METÓDICOS, UNIPESSOAL LDA		PT	N1
 DESTINOVIVECAM S.A.		ES	N1
 DESTINO XCARET S A P I DE CV		MX	N1
-DESTIN PIPELINE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016787351
+DESTIN PIPELINE COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110016787351	90
 DESTIN PTE. LTD.		SG	N1
 Destin Senior Care, LLC		US	N3
 DESTIN SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DESTIN SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -793,7 +701,7 @@ DESTINY CONSULTING SERVICES S.L.		ES	N1
 DESTINY FRANCE ENTREPRISES		FR	N5
 DESTINY FRANCE PARTENAIRES		FR	N5
 Destiny Home Health Agency		US	N3
-DESTINY HOMES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070604872
+DESTINY HOMES, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070604872	90
 DESTINY INDUSTRIES, LLC		US	N3
 DESTINY LIFESTYLE PRIVATE LIMITED		IN	N1
 DESTINY LIVING LIMITED		GB	N5
@@ -861,7 +769,7 @@ DETAILTECH FARM ENGINEERING PRIVATE LIMITED		IN	N1
 "DETALIA" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"DETALIA" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DETALJEN DENMARK ApS		DK	N1
 Detaljhandelsutveckling i Västerås Aktiebolag		SE	N1
-Detalles en Madera		US	M3	OSHA: 1 final violation, penalty $2,450, inspection 348562638 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348562638
+Detalles en Madera		US	M3	OSHA: 1 final violation, penalty $2,450, inspection 348562638 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348562638	85
 DETALLISTAS DE ALIMENTACION DEL SEGURA, S.L.		ES	N1
 Detallmani Enterprises Inc.		CA	N5
 Detalo Instruments Aps		DK	N1
@@ -968,7 +876,7 @@ DETONO d.o.o. za proizvodnju, trgovinu i usluge		HR	N1
 Detor AB		SE	N1
 Deto-Rakennus Oy		FI	N1
 Detoronics Corporation		US	N3
-DETOTEC NORTH AMERICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063195518
+DETOTEC NORTH AMERICA, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063195518	90
 DE TOURGEVILLE		FR	N5
 DETOURNAY BRASSEUR		BE	N1
 DETOX INDIA PRIVATE LIMITED		IN	N1
@@ -987,42 +895,41 @@ DETRAY PLATING WORKS		US	N3
 DETREM LIMITED		IE	N1
 DE TRE MUSKETERER AS		NO	N1
 DETRE VARGA & PARTNERS OÜ	DETRE VARGA & PARTNERS OU	EE	N1
-Detrex Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000384995|https://echo.epa.gov/detailed-facility-report?fid=110018270020
+Detrex Corp		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000384995|https://echo.epa.gov/detailed-facility-report?fid=110018270020	90
 DETRIAVALL SL		ES	N1
 De Trimdiscounter		NL	N1
 DETROISEM		FR	N5
-Detroit Chassis LLC		US	M3	OSHA: 1 final violation, penalty $7,000, inspection 346140742 (2022); OSHA: 2 final violations, penalty $9,000, inspection 346140841 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346140742|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346140841
-DETROIT CHROME ELECTRO FORMING COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012705082
+Detroit Chassis LLC		US	M3	OSHA: 1 final violation, penalty $7,000, inspection 346140742 (2022); OSHA: 2 final violations, penalty $9,000, inspection 346140841 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346140742|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346140841	90
+DETROIT CHROME ELECTRO FORMING COMPANY		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012705082	90
 Detroit Coatings, LLC		US	N3
-DETROIT COKE CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041976519
+DETROIT COKE CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041976519	90
 Detroit Compaction, LLC		CA	N5
-Detroit Cornice and Slate Company, Inc		US	M3	OSHA: 2 final violations, inspection 346979743 (2023); OSHA: 4 final violations, penalty $500, inspection 348548827 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348548827|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346979743
-Detroit Diesel Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000407202|https://echo.epa.gov/detailed-facility-report?fid=110070252268
+Detroit Cornice and Slate Company, Inc		US	M3	OSHA: 2 final violations, inspection 346979743 (2023); OSHA: 4 final violations, penalty $500, inspection 348548827 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348548827|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346979743	85
+Detroit Diesel Corporation		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000407202|https://echo.epa.gov/detailed-facility-report?fid=110070252268	90
 DETROIT DIESEL REMANUFACTURING EAST INC		US	N3
 Detroit Diesel Remanufacturing LLC		US	N3
 Detroit Dismantling Corporation		US	N3
-Detroit Entertainment LLC		US	M3	OSHA: 7 final violations, penalty $4,050, inspection 346625767 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346625767
 Detroit Hoist & Crane Co. LLC		US	N3
 Detroit Institute of Arts		US	N3
 Detroit International Holding LLC		US	N3
 Detroit Iron & Metal		US	N3
 Detroit Legal News		US	N3
-Detroit Manufacturing Systems		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 348525403 (2026); OSHA: 10 final violations, penalty $3,650, inspection 346581903 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348525403|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346581903
+Detroit Manufacturing Systems		US	M3	OSHA: 1 final violation, penalty $2,000, inspection 348525403 (2026); OSHA: 10 final violations, penalty $3,650, inspection 346581903 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348525403|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346581903	90
 Detroit Name Plant Etching Co		US	N3
-DETROIT PETROLEUM PROPERTIES L, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062057928
+DETROIT PETROLEUM PROPERTIES L, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110062057928	90
 Detroit Poiwer Systems, LLC		US	N3
 Detroit Quality Solutions and Staffing		US	N3
 Detroit Ready Mix Concrete, Inc		US	N3
-DETROIT RECYCLED CONCRETE		US	M3	OSHA: 7 final violations, penalty $7,550, inspection 347548620 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347548620
-DETROIT RENEWABLE POWER, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028027926
+DETROIT RECYCLED CONCRETE		US	M3	OSHA: 7 final violations, penalty $7,550, inspection 347548620 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347548620	85
+DETROIT RENEWABLE POWER, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110028027926	90
 Detroit Stoker Company		US	N3
 Detroit Thermal		US	N3
-Detroit Thermal Systems LLC		US	M3	OSHA: 1 final violation, inspection 347163180 (2024); OSHA: 1 final violation, penalty $1,250, inspection 345746473 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347163180|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345746473
+Detroit Thermal Systems LLC		US	M3	OSHA: 1 final violation, inspection 347163180 (2024); OSHA: 1 final violation, penalty $1,250, inspection 345746473 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347163180|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345746473	85
 Detroit Tigers, Inc		US	N3
-Detroit Tool Metal Products		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347371577 (2024); OSHA: 4 final violations, penalty $16,593, inspection 347461188 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347461188|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347371577
+Detroit Tool Metal Products		US	M3	OSHA: 1 final violation, penalty $16,131, inspection 347371577 (2024); OSHA: 4 final violations, penalty $16,593, inspection 347461188 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347461188|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347371577	90
 DETROIT TRAINING CENTER_ INC		US	N3
 Detroit Tube Products, LLC		US	N3
-Detroit Tubing Mill, Inc		US	M3	OSHA: 12 final violations, penalty $18,120, inspection 348645045 (2026); OSHA: 2 final violations, penalty $4,200, inspection 348850520 (2026); OSHA: 25 final violations, penalty $7,200, inspection 345753818 (2022); OSHA: 3 final violations, penalty $2,400, inspection 345860175 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850520|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348645045|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345860175
+Detroit Tubing Mill, Inc		US	M3	OSHA: 12 final violations, penalty $18,120, inspection 348645045 (2026); OSHA: 2 final violations, penalty $4,200, inspection 348850520 (2026); OSHA: 25 final violations, penalty $7,200, inspection 345753818 (2022); OSHA: 3 final violations, penalty $2,400, inspection 345860175 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348850520|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348645045|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345860175	85
 DETROIT Web		US	N3
 Detronic Industries Inc		US	N3
 DE TROYE ELECTRIC SERVICE, INC		US	N3
@@ -1043,7 +950,7 @@ DETTEAM Szolgáltató Korlátolt Felelősségű Társaság	DETTEAM Szolgaltato K
 DET TEKNISKE HUS ApS		DK	N1
 Dettendorfer Maschinenbau GmbH		DE	N1
 Detterberg Imstedt Golf AB		SE	N1
-DETTINBURN TRANSPORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010872403
+DETTINBURN TRANSPORT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010872403	90
 Dettinger Bank eG Volks- und Raiffeisenbank		DE	N1
 Dettling		US	N3
 DETTLING & MARMOT AG		CH	N1
@@ -1054,11 +961,11 @@ DET TRONDHJEMSKE HANDELSHUS AS		NO	N1
 De Tulp Trading Aktiebolag		SE	N1
 De Tump B.V.		NL	N1
 De Twee Tellingen B.V.		NL	N1
-Detwiler Roofing		US	M3	OSHA: 1 final violation, penalty $10,151, inspection 345964381 (2022); OSHA: 1 final violation, penalty $12,000, inspection 346265259 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346265259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345964381
+Detwiler Roofing		US	M3	OSHA: 1 final violation, penalty $10,151, inspection 345964381 (2022); OSHA: 1 final violation, penalty $12,000, inspection 346265259 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346265259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345964381	90
 Detwiler's Farm Market		US	N3
 Detwiler's Operations, INC		US	N3
-DETYENS SHIPYARD INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001139857
-Detyens Shipyards Inc		US	M3	OSHA: 1 final violation, inspection 348642802 (2026); OSHA: 1 final violation, penalty $2,903, inspection 346630858 (2023); OSHA: 1 final violation, penalty $8,701, inspection 346083793 (2023); OSHA: 13 final violations, penalty $55,102, inspection 346637739 (2023); OSHA: 3 final violations, penalty $121,051, inspection 347098279 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348642802|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347098279|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346637739
+DETYENS SHIPYARD INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001139857	90
+Detyens Shipyards Inc		US	M3	OSHA: 1 final violation, inspection 348642802 (2026); OSHA: 1 final violation, penalty $2,903, inspection 346630858 (2023); OSHA: 1 final violation, penalty $8,701, inspection 346083793 (2023); OSHA: 13 final violations, penalty $55,102, inspection 346637739 (2023); OSHA: 3 final violations, penalty $121,051, inspection 347098279 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348642802|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347098279|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346637739	90
 Det Østasiatiske Kompagni A/S	Santa Fe Group A/S	DK	N1
 Deuber & Partner GmbH		DE	N1
 Deubl Glas-, Spiegel-, Metallbau GmbH		DE	N1
@@ -1318,7 +1225,6 @@ DEVAM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DEVAM SPOLKA Z OGRANICZONA OD
 DEVANAHALLI KOLAR HIGHWAY PRIVATE LIMITED		IN	N1
 DEVA NAKLİYAT TARIM GIDA İNŞAAT İTHALAT İHRACAT TİCARET LİMİTED ŞİRKETİ		TR	N1
 DEVAN CHEMICALS		BE	N1
-Devanco Foods		US	M3	OSHA: 1 final violation, penalty $6,000, inspection 347688616 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347688616
 DEVAN ENERGIES PRIVATE LIMITED		IN	N1
 Devaney Energy Inc		US	N3
 Devaney Engineering, Inc		US	N3
@@ -1338,7 +1244,7 @@ DEVANSH METALMART		IN	N1
 DEVANSH TRADERS		IN	N1
 DEVANSH TRADING COMPANY		IN	N1
 DEVANS MODERN BREWERIES LIMITED		IN	N1
-Devansoy LLC		US	M3	OSHA: 1 final violation, penalty $2,900, inspection 347329757 (2024); OSHA: 1 final violation, penalty $3,518, inspection 347975930 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347975930|https://echo.epa.gov/detailed-facility-report?fid=110070780454|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347329757
+Devansoy LLC		US	M3	OSHA: 1 final violation, penalty $2,900, inspection 347329757 (2024); OSHA: 1 final violation, penalty $3,518, inspection 347975930 (2025); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347975930|https://echo.epa.gov/detailed-facility-report?fid=110070780454|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347329757	90
 DEVANTHINIC PHARMA		BE	N1
 DEVANT MEDIA SRL		RO	N1
 Deva Nutrition a.s.		CZ	N1
@@ -1375,7 +1281,7 @@ Devaster OÜ	Devaster OU	EE	N1
 DEVASYA VINIMAY PVT LTD		IN	N1
 DEVATHA AGRO FARMS LLP		IN	N1
 DEVAUD		FR	N5
-DEVAULT PACKING COMPANY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020502543
+DEVAULT PACKING COMPANY, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020502543	90
 Devault Refrigeration, Inc		US	N3
 Devausta Consulting Oy		FI	N1
 Devazo B.V.		NL	N1
@@ -1413,7 +1319,7 @@ Devco Developments Corp		CA	N5
 DevCo Management Company LLC		US	N3
 DevCommerce OÜ		EE	N1
 DEV COMPONENTS PRIVATE LIMITED		IN	N1
-DEVCON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011169662
+DEVCON CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011169662	90
 DEV CONCRETE CO.		IN	N1
 Devcon-Solutions GmbH		DE	N1
 DEV CONSTRUCTION COMPANY		IN	N1
@@ -1621,7 +1527,7 @@ Deverb OÜ		EE	N1
 DE VERDRONKEN WEIDE		BE	N1
 DE VERE 2 LIMITED		GB	N5
 DEVEREAUX FARMS INC.		CA	N5
-DEVEREAUX SAW MILL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070786510
+DEVEREAUX SAW MILL		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070786510	90
 Devereaux Sawmill, Inc		US	N3
 DeVere Company, Inc		US	N3
 de Vereende N.V.		NL	N1
@@ -1733,8 +1639,8 @@ Devil Dog Delivery		US	N3
 DEVILLE AUTOMOTIVE SAFETY COMPONENTS SAS		FR	N5
 DEVILLE TECHNOLOGIES INC		CA	N5
 DEVIL MAN ENTERPRISES PTY. LTD.		AU	N5
-Devil Mountain Wholesale Nursery		US	M3	OSHA: 14 final violations, penalty $7,195, inspection 346576051 (2023); OSHA: 2 final violations, penalty $750, inspection 346986532 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346986532|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576051
-DEVILS BACKBONE BREWING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052763096
+Devil Mountain Wholesale Nursery		US	M3	OSHA: 14 final violations, penalty $7,195, inspection 346576051 (2023); OSHA: 2 final violations, penalty $750, inspection 346986532 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346986532|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346576051	85
+DEVILS BACKBONE BREWING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110052763096	90
 Devil's Gate Québec le Film Inc.	Devil's Gate Quebec le Film Inc.	CA	N5
 DE.VI.L. SHOES S.R.L.		IT	N1
 DEVIL, s.r.o.		CZ	N1
@@ -1744,7 +1650,7 @@ DEVIMA s.r.o.		CZ	N1
 Devi Media B.V.		NL	N1
 DEVI METAL PROCESS		IN	N1
 DEVINA Handels-GmbH		DE	N1
-Devincenzi Concrete Construction		US	M3	OSHA: 2 final violations, penalty $1,400, inspection 348547571 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348547571
+Devincenzi Concrete Construction		US	M3	OSHA: 2 final violations, penalty $1,400, inspection 348547571 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348547571	90
 Devince Oy		FI	N1
 De Vinding B.V.		NL	N1
 DEVINDO ALLOYTECH LLP		IN	N1
@@ -1818,7 +1724,7 @@ Devity Oy		FI	N1
 devium Group AB		SE	N1
 DE'VIVA JEWELS		IN	N1
 DEVIVIES TRANSPORT FLUVIAL		FR	N5
-DEVIVO INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018853828
+DEVIVO INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018853828	90
 DEVIX		FR	N5
 DEVIZES MANAGEMENT LTD.		CA	N5
 Devizová burza a.s.	Devizova burza a.s.	CZ	N1
@@ -1926,15 +1832,15 @@ De Vonder B.V.		NL	N1
 De Vonder Management B.V.		NL	N1
 Dev One		BE	N1
 Devoneks OÜ		EE	N1
-DEVON ENERGY PRODUCTION COMPANY, LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070359969
+DEVON ENERGY PRODUCTION COMPANY, LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070359969	90
 DEVON FOODS LIMITED		IN	N1
 DEVON FUNDS MANAGEMENT LIMITED		NZ	N1
 Devon Gables Rehabilitation Center, LLC		US	N3
-DEVON GAS SVC LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040504905
+DEVON GAS SVC LP		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040504905	90
 DEVONIA DEVELOPMENT, LP		CA	N5
 DEVONIAN DRILLING CONSULTANTS AS		NO	N1
 Devonian Health Group Inc		CA	N5
-DEVONIAN STONE OF NEW YORK INC		US	M3	OSHA: 3 final violations, penalty $10,369, inspection 346892896 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346892896
+DEVONIAN STONE OF NEW YORK INC		US	M3	OSHA: 3 final violations, penalty $10,369, inspection 346892896 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346892896	90
 DEVON IMP-EX Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	N1
 Devon Industrial Group		US	N3
 DEVON INFUSION LTD		GB	N5
@@ -1957,8 +1863,8 @@ DEVONSHIRES SOLICITORS LLP		GB	N5
 DEVON SHOES SL		ES	N1
 DEVON Systems s.r.o.		SK	N1
 DEVON VENTURES LTD		GB	N5
-DEVON WATER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012969172
-DEVON WOODS SEWER UTILITY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006765205
+DEVON WATER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012969172	90
+DEVON WOODS SEWER UTILITY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006765205	90
 De Voogt Systemen B.V.		NL	N1
 De Voorzorg B.V.		NL	N1
 "ДевОп.уан" ООД	Devop.One OOD	BG	N1
@@ -2049,7 +1955,7 @@ DEVRO AGENCY S.R.L.		RO	N1
 DEVROCK a.s.		CZ	N1
 Devroe Engineering		BE	N1
 DE VROEY JEWELS		BE	N1
-Devro, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000499755
+Devro, Inc		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000499755	90
 DEVRO LIMITED		GB	N5
 DEVRON Impex Korlátolt Felelősségű Társaság	DEVRON Impex Kft.	HU	N1
 DEVRON Impex Korlátolt Felelősségű Társaság	DEVRON Impex Kft.	HU	N1
@@ -2122,13 +2028,13 @@ De Waal Solid Foundations NV		BE	N1
 De Waarden B.V.		NL	N1
 DE.WA.CO. S.R.L.		IT	N1
 DE WAELE - VAN OSSELAER		BE	N1
-De Wafelbakkers		US	M3	OSHA: 1 final violation, penalty $4,150, inspection 347412538 (2024); OSHA: 3 final violations, penalty $20,428, inspection 347412546 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347412538|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347412546
+De Wafelbakkers		US	M3	OSHA: 1 final violation, penalty $4,150, inspection 347412538 (2024); OSHA: 3 final violations, penalty $20,428, inspection 347412546 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347412538|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347412546	85
 DEWAKI JEWELS AND GEMS PRIVATE LIMITED		IN	N1
 DEWAK LOGISTICS		FR	N5
 DE WAL		BE	N1
 Dewal B.V.		NL	N1
 DEWALCH TECHNOLOGIES INC		US	N3
-DEWAL INDUSTRIES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000312607
+DEWAL INDUSTRIES INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000312607	90
 De Wallen		BE	N1
 DE WALS		BE	N1
 DeWalt Logistics LLC		US	N3
@@ -2148,7 +2054,7 @@ DEWAN STEELS		IN	N1
 DEWAN SUGARS LIMITED		IN	N1
 DEWA POLYMERS PRIVATE LIMITED		IN	N1
 Deware River Basin Stone LLC		US	N3
-DEWAR FLORAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053804111
+DEWAR FLORAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053804111	90
 Dewar Nurseries, Inc		US	N3
 DEWAR PARTNERS PTY LIMITED		AU	N5
 DEWAS AGRITECH PRIVATE LIMITED		IN	N1
@@ -2157,7 +2063,7 @@ DEWAS TECHNO PRODUCTS PVT LTD		IN	N1
 DEWATERING,GENERAL MOTORS LLC		US	N3
 DE WATERMOLEN		BE	N1
 De Water Pharmasupport B.V.		NL	N1
-Dewayne's Quality Metal Coatings		US	M3	OSHA: 3 final violations, penalty $3,500, inspection 348680968 (2026); OSHA: 4 final violations, penalty $6,000, inspection 348680471 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680968|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680471|https://echo.epa.gov/detailed-facility-report?fid=110000374933
+Dewayne's Quality Metal Coatings		US	M3	OSHA: 3 final violations, penalty $3,500, inspection 348680968 (2026); OSHA: 4 final violations, penalty $6,000, inspection 348680471 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680968|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348680471|https://echo.epa.gov/detailed-facility-report?fid=110000374933	85
 DEWBERRY DEVELOPMENTS LIMITED		GI	N1
 DEWCON INDUSTRIES		IN	N1
 DEWDEN PTY. LIMITED		AU	N5
@@ -2183,11 +2089,11 @@ DEWESoft, LLC		US	N3
 DEWEX MEDIA ApS		DK	N1
 Dewey Barber Chevrolet		US	N3
 De Wey & Cie S.A.		CH	N1
-DEWEY ELECTRONICS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001541662
+DEWEY ELECTRONICS CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001541662	90
 Dewey Fire Company No.1		US	N3
 Dewey Pest Control		US	N3
 De Wezel Services		BE	N1
-DEW FRESH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070783765
+DEW FRESH INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070783765	90
 Dewhit Facility Services		US	N3
 DEWHURST GROUP LIMITED		GB	N5
 Dewhurst (Hungary) Gyártó Korlátolt Felelősségű Társaság	Dewhurst (Hungary) Gyarto Korlatolt Felelossegu Tarsasag	HU	N1
@@ -2225,7 +2131,7 @@ De Wit's Aannemingsbedrijf Beek B.V.		NL	N1
 DeWitt Animal Hospital		US	N3
 DeWitt & Associates, Inc		US	N3
 DeWitt & Company Incorporated		GB	N5
-DeWitt Custom Concrete Inc		US	M3	OSHA: 1 final violation, penalty $2,383, inspection 348157769 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348157769
+DeWitt Custom Concrete Inc		US	M3	OSHA: 1 final violation, penalty $2,383, inspection 348157769 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348157769	90
 De Witte		BE	N1
 DE WITTE ALUMINIUMCONSTRUCTIES		BE	N1
 DEWITTE EDDY & RODERIC		BE	N1
@@ -2235,7 +2141,7 @@ DE WITTE LIETAER INTERNATIONAL TEXTILES		BE	N1
 De witte metaalconstructie		BE	N1
 DE WITTE-VANDECAVEYE		BE	N1
 De Witte Vrouwe B.V.		NL	N1
-DeWitt Guam		US	M3	OSHA: 1 final violation, inspection 346279839 (2022); OSHA: 2 final violations, inspection 346279698 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279698|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279839
+DeWitt Guam		US	M3	OSHA: 1 final violation, inspection 346279839 (2022); OSHA: 2 final violations, inspection 346279698 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279698|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346279839	90
 Dewitt Medical District DBA: Diversicare of Luling		US	N3
 Dewitt Medical District DBA: Lampasas Nursing and Rehab		US	N3
 Dewitt Medical District ; DBA: Yorktown Nursing & Rehab Centr		US	N3
@@ -2259,12 +2165,11 @@ DEW PROJECTS AND CHEMICALS PRIVATE LIMITED		IN	N1
 Dewridge Construction Company		US	N3
 DEWSCOPE LIMITED		GB	N5
 DEW TEA PLANTATION PRIVATE LIMITED		IN	N1
-DEWTEX, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022406369
+DEWTEX, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022406369	90
 DEWTON INDUSTRIES		IN	N1
 De Wu (HK) Supply Chain Company Limited		HK	N1
 DEWULF		BE	N1
 Dew Valley Foods Unlimited Company		IE	N1
-DeWys Metal Solutions		US	M3	OSHA: 1 final violation, penalty $350, inspection 345853329 (2022); OSHA: 3 final violations, penalty $1,750, inspection 346686694 (2023); OSHA: 3 final violations, penalty $2,100, inspection 348663022 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348663022|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346686694|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345853329
 DEX		BE	N1
 DEXAMAR LIMITED		GB	N5
 DEX-BAU Bruckmüller GmbH	"DEX-BAU", Koblmiller Gesellschaft m.b.H.	AT	N1
@@ -2275,7 +2180,7 @@ DEXCEL ELECTRONICS DESIGNS PRIVATE LIMITED		IN	N1
 דקסל בע"מ	DEXCEL LTD.	IL	N1
 Dexcel Pharma GmbH		DE	N1
 דקסל פארמה טכנולוגיות בע"מ	Dexcel Pharma Technologies LTD	IL	N1
-DEXCOM		US	M7	OSHA: 1 final violation, penalty $5,000, inspection 346369507 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346369507
+DEXCOM		US	M7	OSHA: 1 final violation, penalty $5,000, inspection 346369507 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346369507	90
 Dexcom Canada, Co		CA	N5
 Dexcom India Operations Private Limited		IN	N1
 Dexcom International Limited		IE	N1
@@ -2335,7 +2240,7 @@ Dextech Medical AB		SE	N1
 Dexter		US	N3
 DEXTER APPARELS PRIVATE LIMITED		IN	N1
 Dextera Solutions Inc.		CA	N5
-DEXTER AXLE COMPANY		US	M3	OSHA: 1 final violation, penalty $4,550, inspection 346199409 (2022); OSHA: 2 final violations, penalty $2,100, inspection 348740770 (2026); OSHA: 2 final violations, penalty $2,210, inspection 348183849 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000399998|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348740770|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348183849
+DEXTER AXLE COMPANY		US	M3	OSHA: 1 final violation, penalty $4,550, inspection 346199409 (2022); OSHA: 2 final violations, penalty $2,100, inspection 348740770 (2026); OSHA: 2 final violations, penalty $2,210, inspection 348183849 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000399998|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348740770|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348183849	85
 DEXTER CLOTHING		IN	N1
 Dexter Construction Company Limited		CA	N5
 Dexter Construction Company Limited ("Dexter Construction") General Liquids Canada Limited		CA	N5
@@ -2355,10 +2260,10 @@ Dexterra on Demand Inc		CA	N5
 Dexterra Services LLC		CA	N5
 Dexter Russell, Inc		US	N3
 Dexter Services, Inc		US	N3
-DEXTER SITE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046292864
+DEXTER SITE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046292864	90
 DEXTERS LOGISTICS PRIVATE LIMITED		IN	N1
 DEXTERS LONDON LIMITED		GB	N5
-Dexter Stamping Company, LLC		US	M3	OSHA: 2 final violations, penalty $14,000, inspection 347618258 (2024); OSHA: 3 final violations, penalty $5,650, inspection 347099129 (2024); OSHA: 4 final violations, penalty $2,000, inspection 347476129 (2024); OSHA: 5 final violations, penalty $10,500, inspection 347634271 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347618258|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347634271|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347476129
+Dexter Stamping Company, LLC		US	M3	OSHA: 2 final violations, penalty $14,000, inspection 347618258 (2024); OSHA: 3 final violations, penalty $5,650, inspection 347099129 (2024); OSHA: 4 final violations, penalty $2,000, inspection 347476129 (2024); OSHA: 5 final violations, penalty $10,500, inspection 347634271 (2024); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347618258|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347634271|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347476129	90
 DEXTER TRADING LP		IE	N1
 Dexter Trailer Products of Canada Corporation		CA	N5
 DEXTER TRANSZ Korlátolt Felelősségű Társaság	DEXTER TRANSZ Korlatolt Felelossegu Tarsasag	HU	N1
@@ -2448,9 +2353,8 @@ DFA AUDIT Zártkörűen Működő Részvénytársaság	DFA AUDIT Zrt.	HU	N1
 DFA AUSTRALIA LIMITED		AU	N5
 d-Factory ApS		DK	N1
 DFA DAIRY BRANDS DISTRIBUTING SOUTH LLC		US	N3
-DFA DAIRY BRANDS DISTRIBUTING WEST LLC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 348145541 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348145541
-DFA DAIRY BRANDS FLUID LLC		US	M3	OSHA: 1 final violation, penalty $3,256, inspection 347916355 (2025); OSHA: 12 final violations, penalty $85,000, inspection 347296188 (2024); OSHA: 2 final violations, penalty $16,000, inspection 347294092 (2024); OSHA: 2 final violations, penalty $18,750, inspection 346937097 (2023); OSHA: 2 final violations, penalty $262, inspection 347940686 (2025); OSHA: 2 final violations, penalty $5,599, inspection 347380040 (2024); OSHA: 4 final violations, penalty $1,400, inspection 346246762 (2023); OSHA: 4 final violations, penalty $12,000, inspection 347134314 (2024); OSHA: 5 final violations, penalty $16,266, inspection 348573643 (2026); OSHA: 5 final violations, penalty $20,334, inspection 347760100 (2025); OSHA: 5 final violations, penalty $6,635, inspection 346775083 (2023); OSHA: 8 final violations, penalty $26,504, inspection 346019763 (2022); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348573643|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347916355|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347760100
-DFA DAIRY BRANDS ICE CREAM LLC		US	M3	OSHA: 1 final violation, inspection 347324527 (2024); OSHA: 1 final violation, penalty $5,674, inspection 349001297 (2026); OSHA: 1 final violation, penalty $875, inspection 346444599 (2023); OSHA: 2 final violations, penalty $11,823, inspection 349155150 (2026); OSHA: 3 final violations, penalty $28,000, inspection 347082224 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349001297|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349155150|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347324527
+DFA DAIRY BRANDS DISTRIBUTING WEST LLC		US	M3	OSHA: 1 final violation, penalty $7,093, inspection 348145541 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348145541	90
+DFA DAIRY BRANDS ICE CREAM LLC		US	M3	OSHA: 1 final violation, inspection 347324527 (2024); OSHA: 1 final violation, penalty $5,674, inspection 349001297 (2026); OSHA: 1 final violation, penalty $875, inspection 346444599 (2023); OSHA: 2 final violations, penalty $11,823, inspection 349155150 (2026); OSHA: 3 final violations, penalty $28,000, inspection 347082224 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349001297|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349155150|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347324527	90
 DFA Northeast Logistics, Inc		US	N3
 DFA Operations Inc		CA	N5
 DF ARCHITECTURE		FR	N5
@@ -2462,9 +2366,9 @@ DF Automotive GmbH		DE	N1
 D.F. Barnes Fabrication Limited		CA	N5
 D.F. Barnes Industrial Limited		CA	N5
 DFB AS		NO	N1
-DF BENANTI INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030663137
+DF BENANTI INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030663137	90
 D.F. BIOTECH		IN	N1
-DFB PROPERTIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024465363
+DFB PROPERTIES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024465363	90
 DFB TEXTILES		FR	N5
 DFC 1 PTY LTD		AU	N5
 DFC AUTO LTD.		CA	N5
@@ -2474,7 +2378,7 @@ DFCOL Ltd.		BS	N1
 D.F COMBUSTÍVEIS, S.A.		PT	N1
 D & F Commodity Trade B.V.		NL	N1
 D & F CONFEZIONI S.R.L.		IT	N1
-D & F CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067568162
+D & F CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067568162	90
 DFC PET İÇ VE DIŞ TİCARET LİMİTED ŞİRKETİ		TR	N1
 DFC (SERVICES) PTY LTD		AU	N5
 DFCU BANK LIMITED		UG	N1
@@ -2573,9 +2477,9 @@ DFM EUROPE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DFM EUROPE SPOLKA Z OGRA
 DFM FINANCIAL PLANNING LIMITED		GB	N5
 DFM FOODS LIMITED		IN	N1
 DFMI		BE	N1
-DF Michigan One Inc		US	M3	OSHA: 1 final violation, penalty $700, inspection 348560889 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348560889
-DFMMJ Investments LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070431465
-DFM PROCESSING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070826234
+DF Michigan One Inc		US	M3	OSHA: 1 final violation, penalty $700, inspection 348560889 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348560889	90
+DFMMJ Investments LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070431465	90
+DFM PROCESSING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070826234	90
 DFM SOLUTIONS		US	N3
 DFM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DFM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DFM SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DFM SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2647,7 +2551,7 @@ DFTRAVEL OÜ	DFTRAVEL OU	EE	N1
 DFT Rofex GmbH		DE	N1
 DFT Textil AB		SE	N1
 DFVU D.O.O.		SI	N1
-DFW Camper Corral		US	M3	OSHA: 3 final violations, penalty $16,876, inspection 346851926 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346851926
+DFW Camper Corral		US	M3	OSHA: 3 final violations, penalty $16,876, inspection 346851926 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346851926	90
 DFW Conveyor Installation LLC		US	N3
 DFW Games GmbH		DE	N1
 DFW Glazing		US	N3
@@ -2661,7 +2565,7 @@ DFX AG		CH	N1
 DFX TRADING LTD		GB	N5
 DFY Consulting AB		SE	N1
 DG 123 PTY LIMITED		AU	N5
-DG3 NORTH AMERICA INC		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 348891029 (2026); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348891029|https://echo.epa.gov/detailed-facility-report?fid=110013676637
+DG3 NORTH AMERICA INC		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 348891029 (2026); EPA: penalty	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348891029|https://echo.epa.gov/detailed-facility-report?fid=110013676637	90
 DGA Builders, LLC		US	N3
 DGA Construction Group, LLC		US	N3
 DGA CONSULT		BE	N1
@@ -2693,10 +2597,10 @@ DGC INDUSTRIES		FR	N5
 DGC INDUSTRIES PRIVATE LIMITED		IN	N1
 DG CITADELLE CONSEILS		BE	N1
 DGCODE VISION SRL		RO	N1
-DG Coleman		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070152682
-D G COLEMAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071427450
-DG & COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054143191
-D&G CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069423270
+DG Coleman		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070152682	90
+D G COLEMAN INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071427450	90
+DG & COMPANY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054143191	90
+D&G CONSTRUCTION LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110069423270	90
 D & G Contractors, Inc		US	N3
 DGC Operations LLC		US	N3
 D.G. COSTRUZIONI S.P.A.		IT	N1
@@ -2752,7 +2656,7 @@ D. & G. FERGUSON FARMS LIMITED		CA	N5
 DG FINANCE		FR	N5
 D.G.F. LIMITED		GB	N5
 DGF & MAM THOMPSON FARMS LIMITED		GB	N5
-DG Foods		US	M3	OSHA: 1 final violation, penalty $8,701, inspection 346221955 (2022); US Labor Department: child labor penalty USD 107,435 in 2 case(s), 3 minors (2024-07-13); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025342476|https://echo.epa.gov/detailed-facility-report?fid=110059356860|https://dataportal.dol.gov/
+DG Foods		US	M3	OSHA: 1 final violation, penalty $8,701, inspection 346221955 (2022); US Labor Department: child labor penalty USD 107,435 in 2 case(s), 3 minors (2024-07-13); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025342476|https://echo.epa.gov/detailed-facility-report?fid=110059356860|https://dataportal.dol.gov/	90
 Les Produits Forestiers D&G Ltée	D&G Forest Products Ltd	CA	N5
 D&G Fruit Business		BE	N1
 DGF TRADING CO. LIMITED		GB	N5
@@ -2817,7 +2721,7 @@ D.G. MACHINERY S.R.L.		IT	N1
 D. G. MACLACHLAN, LIMITED		CA	N5
 DGM AGILITY LIMITED		GB	N5
 DGM - Baustoffhandel & Vermietung OG		AT	N1
-DGMB Casino, LLC		US	M3	OSHA: 5 final violations, penalty $21,430, inspection 346313604 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346313604
+DGMB Casino, LLC		US	M3	OSHA: 5 final violations, penalty $21,430, inspection 346313604 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346313604	90
 DG Mc Ardle Poland spółka z ograniczoną odpowiedzialnością	DG Mc Ardle Poland spolka z ograniczona odpowiedzialnoscia	PL	N1
 DG Mc Ardle Poland spółka z ograniczoną odpowiedzialnością	DG Mc Ardle Poland spolka z ograniczona odpowiedzialnoscia	PL	N1
 DGMCP		FR	N5
@@ -2849,7 +2753,7 @@ DGP DOZORBUD GRUPA POLSKA - SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DGP DOZ
 DG PHARMA		FR	N5
 DG Pharma Management B.V.		NL	N1
 DG pharmaSolutions GmbH		DE	N1
-DGP Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494055
+DGP Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000494055	90
 DGPLEX PTY LTD		AU	N5
 DG POLYMER - S.R.L.		IT	N1
 D&G POP SRL		RO	N1
@@ -2862,7 +2766,7 @@ D GREEN FUEL INDUSTRIES		IN	N1
 D-GREEN Zártkörűen Működő Részvénytársaság	D-GREEN Zrt.	HU	N1
 D-GREEN Zártkörűen Működő Részvénytársaság	D-GREEN Zrt.	HU	N1
 DGR Elektrotechnik GmbH		DE	N1
-DG RETAIL LLC		US	M3	OSHA: final penalty USD 280,308, inspection 346329659 in ME (2023-05-02)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346329659
+DG RETAIL LLC		US	M3	OSHA: final penalty USD 280,308, inspection 346329659 in ME (2023-05-02)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346329659	95
 DGR GLOBAL LIMITED		AU	N5
 D. Grimm, Inc		US	N3
 DGRM Consulting SA		CH	N1
@@ -2957,7 +2861,7 @@ DHAJA RAM JAI DEV		IN	N1
 Dhaka Bank PLC		BD	N1
 Dhaka International Operation & Maintenance Co		BD	N1
 DHAKAN JEWELLERS		IN	N1
-DHAKA PETROLEUM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070518856
+DHAKA PETROLEUM LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070518856	90
 DHAKA TRADE FINANCE PTY LTD		AU	N5
 DHAKSHAN TEXTILES PRIVATE LIMITED		IN	N1
 DHALAVAI PATHIRA KALAIAMMAN MODERN RICE MILL		IN	N1
@@ -3370,7 +3274,7 @@ DH DEV SERVICES LTD		GB	N5
 DHD GROUP s.r.o.		CZ	N1
 D&H Distributing ULC		CA	N5
 DHDI Werte GmbH		CH	N1
-DHD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070052824
+DHD, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070052824	90
 DH Driftservice AB		SE	N1
 Dhealthy smile		BE	N1
 D HEALY TECHNOLOGIES LIMITED		IE	N1
@@ -3394,7 +3298,6 @@ D HENSBY LTD		GB	N5
 DHENUDHAN MILK PRODUCER COMPANY LIMITED		IN	N1
 DHENU INDUSTRIES LLP		IN	N1
 DHENUMANAS CBG INDUSTRIES PRIVATE LIMITED		IN	N1
-DHE Plumbing & Mechanical		US	M3	OSHA: 1 final violation, inspection 346404395 (2023); OSHA: 3 final violations, penalty $2,700, inspection 345822308 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346404395|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345822308
 DH Epoch Shipping B.V.		NL	N1
 D & H Equipment, Ltd		US	N3
 DHERA SINGH JEWELLERS		IN	N1
@@ -3420,7 +3323,7 @@ D.H. GIBSON PTY. LIMITED		AU	N5
 DHG Manager LLC		US	N3
 DH GmbH		AT	N1
 DHGM LTD		GB	N5
-DHG Nashville LLC		US	M3	Wage and Hour: 1 violation, case 1981609 (2023)	https://dataportal.dol.gov/
+DHG Nashville LLC		US	M3	Wage and Hour: 1 violation, case 1981609 (2023)	https://dataportal.dol.gov/	90
 DHG POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DHG POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 DHG POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DHG POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 D.H. Griffin Construction Co., LLC		US	N3
@@ -3428,7 +3331,7 @@ D.H. Griffin Construction, LLC		US	N3
 D. H. Griffin Contracting, Inc		US	N3
 D.H. Griffin Contracting Inc		US	N3
 D.H. Griffin Infrastructure LLC		US	N3
-D.H. GRIFFIN WRECKING COMPANY		US	M3	OSHA: 4 final violations, penalty $22,374, inspection 345763825 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345763825
+D.H. GRIFFIN WRECKING COMPANY		US	M3	OSHA: 4 final violations, penalty $22,374, inspection 345763825 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345763825	85
 D. H. Griffin Wrecking Company, Inc		US	N3
 DH Group Nyilvánosan Működő Részvénytársaság	DH Group Nyilvanosan Mukodo Reszvenytarsasag	HU	N1
 D&H Handels GmbH		DE	N1
@@ -3465,7 +3368,7 @@ DHIKKSHA EXPORTS		IN	N1
 DHILKRISH GARMENTS PRIVATE LIMITED		IN	N1
 DHILLON23 PTY LTD		AU	N5
 DHILLON & BATTA TRANSPORTS PTY LTD		AU	N5
-DHILLON FREIGHT CARRIER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071517334
+DHILLON FREIGHT CARRIER INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071517334	90
 DHILLON FREIGHT CARRIER LIMITED		IN	N1
 DHILLON GOODS TRANSPORT LOGISTICS PRIVATE LIMITED		IN	N1
 DHILLON SEEDS		IN	N1
@@ -3478,7 +3381,7 @@ DHIMAN STEEL ROLLING MILL S		IN	N1
 DHIMANT TRADING CO.		IN	N1
 DHINAKARAN IRON STEEL INDUSTRIES (INDIA) PRIVATE LIMITED		IN	N1
 D & H INDIA LIMITED		IN	N1
-DHINDSA TRANS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071414077
+DHINDSA TRANS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071414077	90
 D H Industries Inc		US	N3
 D.H. INDUSTRIES LIMITED		GB	N5
 DHINESH CLOTHING MILLS PRIVATE LIMITED		IN	N1
@@ -3534,7 +3437,7 @@ DH LEADERSHIP ALLIANCE LIMITED		GB	N5
 DH Leasing, družba za financiranje d.o.o.	DH-Storitve d.o.o.	SI	N1
 DHL eCommerce		US	N3
 DHL ECOMMERCE UK LIMITED		GB	N5
-DHL Express		US	M3	OSHA: 1 final violation, inspection 346671498 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070213362|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346671498
+DHL Express		US	M3	OSHA: 1 final violation, inspection 346671498 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070213362|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346671498	90
 DHL EXPRESS (AUSTRALIA) PTY LTD		AU	N5
 DHL Express (Canada), Ltd		CA	N5
 DHL EXPRESS (INDIA) PRIVATE LIMITED		IN	N1
@@ -3558,7 +3461,6 @@ DHL Project & Chartering Limited		HK	N1
 DHL REAL ESTATE (UK) LIMITED		GB	N5
 DHL SERVICE LOGISTICS		BE	N1
 DHL SERVICES LIMITED		GB	N5
-DHL Supply Chain		US	M3	OSHA: 1 final violation, penalty $1,000, inspection 348118647 (2025); OSHA: 1 final violation, penalty $1,800, inspection 346522766 (2023); OSHA: 1 final violation, penalty $13,394, inspection 346366370 (2023); OSHA: 1 final violation, penalty $4,500, inspection 348135641 (2025); OSHA: 1 final violation, penalty $450, inspection 346016959 (2022); OSHA: 2 final violations, penalty $800, inspection 347604613 (2024); OSHA: 2 final violations, penalty $896, inspection 347065856 (2023); Wage and Hour: back wages $8,142; 4 violations, case 1997737 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348118647|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348135641|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347604613
 DHL SUPPLY CHAIN (AUSTRALIA) PTY LIMITED		AU	N5
 DHL SUPPLY CHAIN (BELGIUM)		BE	N1
 DHL Supply Chain (Canada)		CA	N5
@@ -3566,7 +3468,7 @@ DHL SUPPLY CHAIN FRANCE		FR	N5
 DHL SUPPLY CHAIN FRANCE SERVICE CENTRAL		FR	N5
 DHL SUPPLY CHAIN INDIA PRIVATE LIMITED		IN	N1
 DHL SUPPLY CHAIN LIMITED		GB	N5
-DHL SUPPLY CHAIN RN (USA) LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071228587|https://echo.epa.gov/detailed-facility-report?fid=110070511621|https://echo.epa.gov/detailed-facility-report?fid=110070124165
+DHL SUPPLY CHAIN RN (USA) LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071228587|https://echo.epa.gov/detailed-facility-report?fid=110070511621|https://echo.epa.gov/detailed-facility-report?fid=110070124165	90
 D+H Ltd.		CA	N5
 DHL Transportörernas Intresse AB		SE	N1
 DHL WORLDWIDE NETWORK		BE	N1
@@ -3576,10 +3478,10 @@ DHM Agri AB		SE	N1
 DH MANSFIELD GROUP LIMITED		GB	N5
 D.H. MANSFIELD LIMITED		GB	N5
 DH MANUFACTURING INC.		CA	N5
-DH MANUFACTURING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070556058
+DH MANUFACTURING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070556058	90
 D H MARINE (SHETLAND) LIMITED		GB	N5
-D & H Masonry, INC		US	M3	Wage and Hour: 1 violation, case 1994024 (2024)	https://dataportal.dol.gov/
-D&H MATERIALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070546125
+D & H Masonry, INC		US	M3	Wage and Hour: 1 violation, case 1994024 (2024)	https://dataportal.dol.gov/	90
+D&H MATERIALS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070546125	90
 DH MIDWEST MEDIA, INC		US	N3
 DH Mobility B.V.		NL	N1
 DHM PLASTICS LIMITED		GB	N5
@@ -3619,7 +3521,7 @@ DHO s.r.o.		CZ	N1
 Dhouq El-Hala Company for Food Products		SA	N1
 DHOWN HOSIERY MILLS		IN	N1
 DHOWN WOOLLEN MILLS		IN	N1
-DH Pace Company, Inc		US	M3	Wage and Hour: 1 violation, case 2004372 (2025)	https://dataportal.dol.gov/
+DH Pace Company, Inc		US	M3	Wage and Hour: 1 violation, case 2004372 (2025)	https://dataportal.dol.gov/	90
 DHP A.E		GR	N1
 DHP ApS		DK	N1
 DHP CONCRETE		BE	N1
@@ -3800,9 +3702,9 @@ Diable Ltd		VC	N1
 DIABLIO RANGE FRAMING, INC		US	N3
 Diab Livsmedel Aktiebolag		SE	N1
 DIABLO RESOURCES LIMITED		AU	N5
-Diablo Roofing Inc		US	M3	OSHA: 1 final violation, penalty $400, inspection 346904287 (2024); OSHA: 1 final violation, penalty $410, inspection 346194012 (2023); OSHA: 2 final violations, penalty $1,460, inspection 348269010 (2025); OSHA: 3 final violations, penalty $2,875, inspection 349051821 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349051821|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348269010|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346904287
+Diablo Roofing Inc		US	M3	OSHA: 1 final violation, penalty $400, inspection 346904287 (2024); OSHA: 1 final violation, penalty $410, inspection 346194012 (2023); OSHA: 2 final violations, penalty $1,460, inspection 348269010 (2025); OSHA: 3 final violations, penalty $2,875, inspection 349051821 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349051821|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348269010|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346904287	90
 Diablo Telecom & Construction		US	N3
-DIABLO VILLAGE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013258036
+DIABLO VILLAGE WATER CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013258036	90
 DIABOLIKA SEGATRICI SRL		IT	N1
 DIABOLOCOM		FR	N5
 DIABOLO CORP PRODUCTIONS		FR	N5
@@ -3831,7 +3733,7 @@ DIACLUST		IN	N1
 DIACO ApS		DK	N1
 Diaco Contracting Inc		US	N3
 Diaco Food Service		US	N3
-DiaCom Corporation		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004092776
+DiaCom Corporation		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110004092776	90
 DIACONAT DE BORDEAUX		FR	N5
 DIACONAT PROTESTANT DE VALENCE		FR	N5
 ダイヤコンフェイト株式会社	Dia Confeito Ltd.	JP	N1
@@ -3868,7 +3770,7 @@ Diag Dienstleistungen AG		CH	N1
 DIAGEMS EXPORTS PRIVATE LIMITED		IN	N1
 DIAGENODE		BE	N1
 DIAGEN raziskave, razvoj, proizvodnja, uvoz-izvoz, d.o.o.		SI	N1
-DIAGEO AMERICAS SUPPLY DBA CASCADE HOLLOW DISTILLING COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001859285
+DIAGEO AMERICAS SUPPLY DBA CASCADE HOLLOW DISTILLING COMPANY		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110001859285	90
 DIAGEO AMERICAS SUPPLY QUEBEC DISTRIBUTION INC.		CA	N5
 DIAGEO AUSTRALIA LIMITED		AU	N5
 DIAGEO BELGIUM		BE	N1
@@ -3930,7 +3832,7 @@ DIAGNOSTIČNI CENTER ROGAŠKA, zdravstvene in druge storitve, d.o.o.		SI	N1
 DIAGNOSTICO DE INVESTIGACION FUNCIONAL, S.L.		ES	N1
 DIAGNOSTICO POR IMAGEN LA PALMA SL		ES	N1
 DIAGNOSTICO Y SOLUCIONES S.L.		ES	N1
-DIAGNOSTIC PATHOLOGY SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071380889
+DIAGNOSTIC PATHOLOGY SERVICES, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071380889	90
 DIAGNOSTIC POLYMERS LIMITED		IE	N1
 DIAGNOSTIC PROJECT SOCIETA' A RESPONSABILITA' LIMITATA		IT	N1
 Diagnostic Radiology & Imaging, LLC		US	N3
@@ -3998,3 +3900,101 @@ Diakonie ČCE - středisko Vsetín		CZ	N1
 Diakonie Českobratrské církve evangelické	Diakonie Ceskobratrske cirkve evangelicke	CZ	N1
 Diakonie für Bielefeld gemeinnützige GmbH		DE	N1
 Diakonie München und Oberbayern gGmbH		DE	N1
+Diakonie-Sozialstation Nienburg gemeinnützige GmbH	Diakonie-Sozialstation Nienburg gemeinnutzige GmbH	DE	N1
+Diakonie-Sozialstation Visselhövede-Bothel gemeinnützige GmbH		DE	N1
+Diakoniestation Barmstedt und Umgebung gemeinnützige Gesellschaft mit beschränkter Haftung	Diakoniestation Barmstedt und Umgebung gemeinnutzige Gesellschaft mit beschrankter Haftung	DE	N1
+Diakoniestation Bergen-Enkheim gemeinnützige Gesellschaft m. b. H.	Diakoniestation Bergen-Enkheim gemeinnutzige Gesellschaft m. b. H.	DE	N1
+Diakoniestation Hesel-Jümme-Uplengen gemeinnützige GmbH		DE	N1
+Diakoniestation Hüttenberg gemeinnützige GmbH		DE	N1
+Diakoniestation Leichlingen und Witzhelden gemeinnützige Gesellschaft mit beschränkter Haftung		DE	N1
+Diakoniestiftung Weimar Bad Lobenstein gemeinnützige GmbH		DE	N1
+DiakonieVerband Brackwede - Gesellschaft für Kirche und Diakonie mbH		DE	N1
+Diakoniewerkstätten Neubrandenburg gemeinnützige Gesellschaft mit beschränkter Haftung	Diakoniewerkstatten Neubrandenburg gemeinnutzige Gesellschaft mit beschrankter Haftung	DE	N1
+Diakoniezentrum Gols Betriebs GmbH		AT	N1
+Diakonisches Werk Altholstein GmbH		DE	N1
+Diakonisches Werk im Ev. Kirchenkreis Gladbeck-Bottrop-Dorsten gGmbH		DE	N1
+Diakonisches Werk im Kirchenkreis Herford gGmbH		DE	N1
+Diako Thüringen - Teilhabe und Inklusion gemeinnützige GmbH		DE	N1
+Diako Wohn- und Seniorenzentrum Käthe-Kollwitz gemeinnützige GmbH		DE	N1
+Diakrisis B.V.		NL	N1
+Dialab spol. s r.o.		CZ	N1
+dialane AG		CH	N1
+Dialan OÜ	Dialan OU	EE	N1
+DIAL BLOCK INC		US	N3
+Dial-Clive Assisted Living, LP		US	N3
+DIALCON SA		ES	N1
+DIAL CONTRACTS LIMITED		GB	N5
+DIAL CORP		US	N3
+Dialect, s.r.o.		CZ	N1
+DIALEM		FR	N5
+DIAL ENTERTAINMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DIAL ENTERTAINMENT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+DIAL ENTERTAINMENT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	DIAL ENTERTAINMENT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
+Dial Equities Inc		US	N3
+DIALES GROUP PLC		GB	N5
+DIALETO DE SOMBRAS, UNIPESSOAL LDA		PT	N1
+DIAL GmbH		DE	N1
+ダイヤリバ有限会社	Dia Liba Ltd.	JP	N1
+DIALI FOODS		FR	N5
+Dialight A/S		CA	N5
+DIALIGHT EUROPE LIMITED		GB	N5
+DIALIGHT PLC		GB	N5
+dialink Life Sciences Management GmbH		DE	N1
+Dialitypartners AG		CH	N1
+DIALIUM		BE	N1
+Diallo Amadou Ninguelande GmbH & Co. KG		AT	N1
+Dial Lubricants		US	N3
+DIAL MANUFACTURING, S.L.		ES	N1
+DIALMAZ EXPORTS		IN	N1
+DIÁLOGAOSOL - LDA		PT	N1
+Dialog Axiata PLC		LK	N1
+Dialog Designs Oy		FI	N1
+Dialog Dienstleistungen GmbH		DE	N1
+Dialog Direct - Highland Park		US	N3
+DIALOG FITZROY LIMITED		NZ	N1
+Dialogic Data-Science Marketing GmbH		AT	N1
+Dialogic Minds Oy		FI	N1
+DiALOGiFY AG		CH	N1
+DIALOG - Individuelle Suchthilfe gGmbH		AT	N1
+Dialóg Interaktív Informatikai Korlátolt Felelősségű Társaság		HU	N1
+Dialogis Oy		FI	N1
+DIA LOGISTICS AND WAREHOUSING PRIVATE LIMITED		IN	N1
+dialog-Mail eMarketing Systems GmbH		AT	N1
+DIALOG MEDIA AS		NO	N1
+Dialogo Erudito - Unipessoal Lda		PT	N1
+DIÁLOGO PURIFICANTE - UNIPESSOAL LDA		PT	N1
+DIÁLOGOSIMPLES- CONSULTORES FINANCEIROS LDA		PT	N1
+DIALOG-PLUSZ Számítástechnikai Korlátolt Felelősségű Társaság	DIALOG-PLUS Computer System Kft.	HU	N1
+DIALOG Plusz Audit Könyvvizsgáló Korlátolt Felelősségű Társaság		HU	N1
+DIALOG-PLUSZ Számítástechnikai Korlátolt Felelősségű Társaság	DIALOG-PLUS Computer System Kft.	HU	N1
+DIALOG PTY. LTD		AU	N5
+DIALOG SEMICONDUCTOR LIMITED		GB	N5
+DIALOG SOFT SRL		RO	N1
+DIALOG SOLUTIONS BELUX		BE	N1
+Dialog Solutions NL B.V.		NL	N1
+DIALOG telekom GmbH & Co KG		AT	N1
+Dialogue Creatives Korlátolt Felelősségű Társaság	Dialogue Creatives Korlatolt Felelossegu Tarsasag	HU	N1
+DIALOGUE STREET UNIPESSOAL, LDA.		PT	N1
+DIALOGUS AS		NO	N1
+Dialom Services Korlátolt Felelősségű Társaság		HU	N1
+DIALPAD AUSTRALIA PTY LTD		AU	N5
+DIAL PHARMACEUTICALS		IN	N1
+DIAL RAAMATUPIDAMINE OÜ	DIAL RAAMATUPIDAMINE OU	EE	N1
+Dial Senior Living		US	N3
+DIAL SQUARE LIMITED		GB	N5
+DIAL TRADING & MANAGEMENT S.A.		BZ	N1
+Dialyse-Ambulatorium Gesellschaft m.b.H.		AT	N1
+Dialyseinstitut Dr. Jilly GmbH		AT	N1
+DIALYSE SERVICES GIE		FR	N5
+Dialysis Clinic Inc		US	N3
+Diama Bank SA		GN	N1
+Diamabrush		US	N3
+DIAMAC		FR	N5
+Diamack Oy		FI	N1
+DIAMALT COLLOIDS PRIVATE LIMITED		IN	N1
+DIAMANT		FR	N5
+DIAMANT 4 SOLUTIONS		BE	N1
+Diamant Armaturen AG		CH	N1
+DIAMANT AS		NO	N1
+Diamantclub van Antwerpen		BE	N1
+DIAMANTE 2024 SA DE CV		MX	N1
+DIAMANTE EXPORTAÇÃO E IMPORTAÇÃO LTDA	DIAMANTE CAFE	BR	N1

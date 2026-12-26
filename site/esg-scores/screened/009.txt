@@ -1,22 +1,3 @@
-AKUSAN SUPER PTY LTD		AU	N5
-AKU SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AKU SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AKU SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AKU SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AKUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ		PL	N1
-A. Kuster Sirocco AG		CH	N1
-AKUSTIKA GROUP, družba za gospodarsko razvojno in organizacijsko upravljanje podjetij, d.o.o.		SI	N1
-Akustik Fellner GmbH		AT	N1
-Akustik Schweiz Elsässer Hörberatung AG		CH	N1
-Akustik & VVS Produkter i Jönköping Aktiebolag		SE	N1
-A. KUSTRA, E. TRYBUCHOWSKA, T. DUNIKOWSKI SPÓŁKA KOMANDYTOWA	A. KUSTRA, E. TRYBUCHOWSKA, T. DUNIKOWSKI SPOLKA KOMANDYTOWA	PL	N1
-A. KUSTRA, E. TRYBUCHOWSKA, T. DUNIKOWSKI SPÓŁKA KOMANDYTOWA	A. KUSTRA, E. TRYBUCHOWSKA, T. DUNIKOWSKI SPOLKA KOMANDYTOWA	PL	N1
-A. Kusuma B.V.		NL	N1
-AKUTAN DEVELOPMENTS LTD.		CA	N5
-Akvaario Piekkala Oy		FI	N1
-АКВА АВТОМАТИКА	AKVA AVTOMATIKA OOD	BG	N1
-AKVADOR AS		NO	N1
-A.KVA DRIFT AS		NO	N1
-AKVAFUTURE AS		NO	N1
-AKVaganza GmbH		DE	N1
 AKVA GROUP ASA		NO	N1
 AKVAHELSE AS		NO	N1
 AKVAKULTURPARTNER AS		NO	N1
@@ -53,15 +34,15 @@ AKWA-TERMA ANDRZEJ LICHOTA SPÓŁKA KOMANDYTOWO-AKCYJNA	AKWA-TERMA ANDRZEJ LICHO
 "AKWA" W. BISKUP, G. OWCZAREK SPÓŁKA JAWNA	"AKWA" W. BISKUP, G. OWCZAREK SPOLKA JAWNA	PL	N1
 "AKWA" W. BISKUP, G. OWCZAREK SPÓŁKA JAWNA	"AKWA" W. BISKUP, G. OWCZAREK SPOLKA JAWNA	PL	N1
 AKWEL AUTOMOTIVE PUNE INDIA PRIVATE LIMITED		IN	N1
-AKWEL CADILLAC USA, INC		US	M3	OSHA: 2 final violations, penalty $4,350, inspection 345935829 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345935829
+AKWEL CADILLAC USA, INC		US	M3	OSHA: 2 final violations, penalty $4,350, inspection 345935829 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345935829	90
 AKWEL RUDNIK CZECH REPUBLIC a.s.		CZ	N1
 AKWEL SA		FR	N5
 AKWEL VANNES FRANCE		FR	N5
 AKW-Energy B.V.		NL	N1
-AKW ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056314616
+AKW ENVIRONMENTAL LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110056314616	90
 AKWERDO		BE	N1
 AK Weyer Grund GmbH		DE	N1
-AK WHOLESALE LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072101843
+AK WHOLESALE LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072101843	90
 Akwisa GmbH		AT	N1
 AKW MEDI-CARE LIMITED		GB	N5
 akw professional services inc		US	N3
@@ -92,7 +73,7 @@ Akzo Nobel Car Refinishes (Singapore) Pte Ltd		SG	N1
 AKZO NOBEL COATINGS (HOLDINGS) PTY LIMITED		AU	N5
 Akzo Nobel Coatings (Holdings) Pty Ltd		AU	N5
 Akzo Nobel Coatings (Holdings) Pty Ltd		AU	N5
-AKZO NOBEL COATINGS INC		US	M3	OSHA: 1 final violation, penalty $1,306, inspection 345982045 (2022); OSHA: 1 final violation, penalty $1,306, inspection 345995401 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000355179|https://echo.epa.gov/detailed-facility-report?fid=110000345840|https://echo.epa.gov/detailed-facility-report?fid=110000487893
+AKZO NOBEL COATINGS INC		US	M3	OSHA: 1 final violation, penalty $1,306, inspection 345982045 (2022); OSHA: 1 final violation, penalty $1,306, inspection 345995401 (2022); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000355179|https://echo.epa.gov/detailed-facility-report?fid=110000345840|https://echo.epa.gov/detailed-facility-report?fid=110000487893	90
 AKZO Nobel Coatings International B.V.		NL	N1
 Akzo Nobel Coatings K.K.		JP	N1
 AkzoNobel Coatings Ltd		CA	N5
@@ -114,7 +95,7 @@ AKZO NOBEL PAKISTAN LIMITED		PK	N1
 AKZO NOBEL PTY LIMITED		AU	N5
 Akzo Nobel Pulp and Performance Chemicals AB Sploska Akcyjna Oddzial W Polsce		PL	N1
 Akzo Nobel Saudi Arabia Limited		SA	N1
-AKZO NOBEL SURFACE CHEMISTRY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000348936|https://echo.epa.gov/detailed-facility-report?fid=110000459389
+AKZO NOBEL SURFACE CHEMISTRY LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000348936|https://echo.epa.gov/detailed-facility-report?fid=110000459389	90
 阿克蘇諾貝爾漆油有限公司	Akzo Nobel Swire Paints Limited	HK	N1
 Akzo Nobel UAE Paints L.L.C.		AE	N1
 Akzo Nobel Wood Coatings Ltd		CA	N5
@@ -148,17 +129,17 @@ A.L.A. AUTOTRASPORTI LOCATELLI ANTONIO S.R.L. E, PER BREVITA', "A.L.A. S.R.L."		
 AL-AAYAT FOOD EXPO PRIVATE LIMITED		IN	N1
 A.L.A. AZIENDA LIVORNESE AUTOTRASPORTI SRL		IT	N1
 ALABALL SUMINISTROS INDUSTRIALES S.L.		ES	N1
-ALABAMA AIRCRAFT INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012596404
+ALABAMA AIRCRAFT INDUSTRIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012596404	90
 ALABAMA CASTING CO		US	N3
 ALABAMA CATFISH FEEDMILL LLC		US	N3
-Alabama Catfish LLC		US	M3	OSHA: 1 final violation, penalty $3,572, inspection 347513137 (2024); OSHA: 1 final violation, penalty $9,848, inspection 349054270 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349054270|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347513137
+Alabama Catfish LLC		US	M3	OSHA: 1 final violation, penalty $3,572, inspection 347513137 (2024); OSHA: 1 final violation, penalty $9,848, inspection 349054270 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349054270|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347513137	90
 ALABAMA CHIPS, INC		US	N3
-ALABAMA CONCRETE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012534007
-ALABAMA COPPER & BRONZE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000784919
+ALABAMA CONCRETE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012534007	90
+ALABAMA COPPER & BRONZE CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000784919	90
 ALABAMA COURTAGE		FR	N5
 Alabama Coushatta Tribe of Texas Tribal Economic Development Authority DBA Naskila Gaming		US	N3
 Alabama Crown Distributing Co		US	N3
-ALABAMA FARMERS COOPERATIVE, INC		US	M3	Wage and Hour: 1 violation, case 1952536 (2022); Wage and Hour: back wages $1,944; penalty $7,771; 26 violations, case 1980945 (2023)	https://dataportal.dol.gov/
+ALABAMA FARMERS COOPERATIVE, INC		US	M3	Wage and Hour: 1 violation, case 1952536 (2022); Wage and Hour: back wages $1,944; penalty $7,771; 26 violations, case 1980945 (2023)	https://dataportal.dol.gov/	85
 Alabama Farmers Cooperatives - Corporate, Currie Gin, Golden Gin		US	N3
 ALABAMA FOOD SL		ES	N1
 ALABAMA GAS CORPORATION		US	N3
@@ -167,34 +148,34 @@ Alabama Grading & Excavation LLC		US	N3
 ALABAMA GRAPHITE PRODUCTS, LLC		US	N3
 Alabama Gulf Coast Zoo		US	N3
 Alabama Healthcare Holdings LLC		US	N3
-Alabama Heat Exchangers, Inc		US	M3	OSHA: 10 final violations, penalty $3,188, inspection 346682255 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346682255
+Alabama Heat Exchangers, Inc		US	M3	OSHA: 10 final violations, penalty $3,188, inspection 346682255 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346682255	90
 ALABAMA INTER-FOREST CORP		US	N3
 ALABAMA LABEL & GRAPHICS INC		US	N3
 Alabama Metal Industries Corporation		CA	N5
-Alabama Metal Industries Corporation		US	M3	OSHA: 3 final violations, penalty $11,250, inspection 346567878 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018079336|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346567878
+Alabama Metal Industries Corporation		US	M3	OSHA: 3 final violations, penalty $11,250, inspection 346567878 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110018079336|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346567878	90
 alabama moulding and cabinet door		US	N3
-ALABAMA OIL & GAS RECOVERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003382893
+ALABAMA OIL & GAS RECOVERY, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003382893	90
 Alabama Orthopaedic Clinic, PC		US	N3
 Alabama Painting Inc		US	N3
-ALABAMA PAPER PRODUCTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013745206
+ALABAMA PAPER PRODUCTS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013745206	90
 Alabama Pipe & Supply Company, Inc		US	N3
-ALABAMA PLATING TECHNOLOGY LLC		US	M3	OSHA: 7 final violations, penalty $5,379, inspection 346671837 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346671837
-Alabama Power Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741270
+ALABAMA PLATING TECHNOLOGY LLC		US	M3	OSHA: 7 final violations, penalty $5,379, inspection 346671837 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346671837	90
+Alabama Power Company		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000741270	90
 Alabama Professional Serivces, Inc		US	N3
 Alabama Professional Services, Inc		US	N3
-ALABAMA RAILROAD CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010104038
-ALABAMA RIVER NEWSPRINT CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589612
-Alabama Roofing & Sheet Metal Co Inc		US	M3	OSHA: 1 final violation, penalty $11,787, inspection 346603251 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346603251
+ALABAMA RAILROAD CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010104038	90
+ALABAMA RIVER NEWSPRINT CO		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589612	90
+Alabama Roofing & Sheet Metal Co Inc		US	M3	OSHA: 1 final violation, penalty $11,787, inspection 346603251 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346603251	85
 ALABAMAS BEST FABRICATORS, INC		US	N3
-ALABAMA SCRAP METAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017888259
+ALABAMA SCRAP METAL, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017888259	90
 Alabama Shipyard, LLC		US	N3
 Alabama Space Science Exhibit Commission		US	N3
 Alabama Specialty Products, Inc		US	N3
-Alabama Steel Supply		US	M3	OSHA: 2 final violations, penalty $3,376, inspection 347939159 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347939159
+Alabama Steel Supply		US	M3	OSHA: 2 final violations, penalty $3,376, inspection 347939159 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347939159	85
 ALABAMA STONE COMPANY, INC		US	N3
 Alabama Supermarket Holdings, Inc		US	N3
-Alabama Timber Industries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007347852
-ALABAMA WILBERT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010107428
+Alabama Timber Industries, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007347852	90
+ALABAMA WILBERT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010107428	90
 A. Laban Betriebs GmbH		AT	N1
 ALABAQRA TRADING CONTRACTING CO. LTD.		SA	N1
 ALABARE		GB	N5
@@ -228,7 +209,7 @@ Alachua HighPoint LLC		US	N3
 A LA CLEF NEW		BE	N1
 ALACO LIMITED		GB	N5
 ALACOM S.R.L.		IT	N1
-ALACOTE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007233083
+ALACOTE CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007233083	90
 ALACRITY EXPORTS PRIVATE LIMITED		IN	N1
 Alacroft Trading DMCC		AE	N1
 A. LACROIX & FILS GRANIT LTÉE	A. LACROIX GRANIT	CA	N5
@@ -243,17 +224,17 @@ Aladdin Air Conditioning & Heating, Inc		US	N3
 ALADDIN CLEANERS INC		US	N3
 Aladdin Electric, Inc		US	N3
 Aladdin Equipment Co		US	N3
-ALADDIN METAL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071067234
+ALADDIN METAL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071067234	90
 ALADDIN MFG CORPORATION		US	N3
 Aladdin Nagy Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Aladdin Nagy Kft.	HU	N1
 Aladdin Nagy Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság	Aladdin Nagy Kft.	HU	N1
 ALADDIN ONSITE CLEANING SERVICES PTY LIMITED		AU	N5
 ALADDIN PACKAGING GROUP LLC		US	N3
-Aladdin Packaging LLC		US	M3	OSHA: 5 final violations, penalty $18,000, inspection 347552887 (2024); OSHA: 8 final violations, penalty $57,259, inspection 346496607 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044918417|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347552887|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346496607
+Aladdin Packaging LLC		US	M3	OSHA: 5 final violations, penalty $18,000, inspection 347552887 (2024); OSHA: 8 final violations, penalty $57,259, inspection 346496607 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044918417|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347552887|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346496607	85
 Aladdins Cleaning & Restoration		US	N3
 ALADDIN SIGNS INC		US	N3
 Aladdin Steel, LLC		US	N3
-Aladdin Temp-Rite		US	M3	OSHA: 6 final violations, penalty $11,200, inspection 348723602 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348723602
+Aladdin Temp-Rite		US	M3	OSHA: 6 final violations, penalty $11,200, inspection 348723602 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348723602	90
 Al-Adeeb United Trading Company is a one-person company		SA	N1
 A. LADEGAARD A/S		DK	N1
 Aladeron a.s.		CZ	N1
@@ -278,7 +259,7 @@ AL AFAQ INSURANCE BROKERS		QA	N1
 ALA FOODSTUFF PRIVATE LIMITED		IN	N1
 ALAGAR JEWELLERS PRIVATE LIMITED		IN	N1
 AlaGa Roll Off Containers		US	N3
-ALA-GA WOOD PRESERVING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589774
+ALA-GA WOOD PRESERVING CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000589774	90
 ALAGENDIRA EXPORTS		IN	N1
 Alager Oy		FI	N1
 ALA GmbH		CH	N1
@@ -305,7 +286,7 @@ Al-Ahsa artist workshop for car services		SA	N1
 Al-Ahsa Medical Services Company		SA	N1
 Alaia Oy		FI	N1
 ALAIMO GROUP S.R.L.		IT	N1
-ALA IMUA LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071309396
+ALA IMUA LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071309396	90
 ALAIN AFFLELOU FRANCHISEUR SAS		FR	N5
 شركة العين الاهلية للتأمين	ALAIN AHLIA INSURANCE COMPANY	AE	N1
 Alain BERENBOOM, avocat		BE	N1
@@ -372,7 +353,7 @@ ALALUNGA PTE. LTD.		SG	N1
 ALAMA AS		NO	N1
 ALAMA BAU Korlátolt Felelősségű Társaság	ALAMA BAU Kft.	HU	N1
 ALAMA BAU Korlátolt Felelősségű Társaság	ALAMA BAU Kft.	HU	N1
-ALAMAC AMERICAN KNITS LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000531826
+ALAMAC AMERICAN KNITS LIMITED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000531826	90
 ALAMACENS AGROCURTIS SL		ES	N1
 AL AMAD AL BAEED CO LTD		SA	N1
 ALAMADOR SRL		RO	N1
@@ -390,7 +371,7 @@ AL-AMANA GOLD AND DIAMONDS		IN	N1
 Al-Aman Car Rental Car Corporation		SA	N1
 Alamance Foods		US	N3
 Alamance House		US	N3
-Alamance Operator LLC		US	M3	Wage and Hour: back wages $3,312; 2 violations, case 2008037 (2025)	https://dataportal.dol.gov/
+Alamance Operator LLC		US	M3	Wage and Hour: back wages $3,312; 2 violations, case 2008037 (2025)	https://dataportal.dol.gov/	90
 ALAMANDA SINGAPORE PTE. LTD.		SG	N1
 Al Aman Factory Company for Alarms and Warning Devices One Person Company		SA	N1
 ALAM BINTANG SDN. BHD.		MY	N1
@@ -418,14 +399,14 @@ alam engaz logistics co ltd		SA	N1
 ALAMGIR AGENCIES		IN	N1
 Al Amin Medical Instruments Company Ltd		SA	N1
 ALAMIN RMC PRIVATE LIMITED		IN	N1
-ALAMITOS AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070527888
+ALAMITOS AUTO PARTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070527888	90
 Alamitos Belmont Rehabilitation Hospital		US	N3
 Alamitos West Health and Rehabilitation		US	N3
 ALAMITO TRUCKING INC		US	N3
 Al Amjad Professionals Car Rental Est		SA	N1
 AL AMMAR FROZEN FOODS EXPORTS PRIVATE LIMITED		IN	N1
-Alamo Ag Solutions, LLC		US	M3	Wage and Hour: penalty $1,733; 2 violations, case 2000573 (2025)	https://dataportal.dol.gov/
-Alamo Aircraft LLC		US	M3	OSHA: 8 final violations, penalty $25,820, inspection 348100108 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348100108
+Alamo Ag Solutions, LLC		US	M3	Wage and Hour: penalty $1,733; 2 violations, case 2000573 (2025)	https://dataportal.dol.gov/	90
+Alamo Aircraft LLC		US	M3	OSHA: 8 final violations, penalty $25,820, inspection 348100108 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348100108	85
 Alamo and National Car Rental		US	N3
 Alamo Area Veterinary Clinic		US	N3
 ALAMO CITY MOTORS		US	N3
@@ -441,7 +422,7 @@ Alamogordo Animal Hospital		US	N3
 Alamo Group Ag Americas LLC		CA	N5
 ALAMO GROUP AGRICULTURE FRANCE		FR	N5
 Alamo Group (Canada) Inc		CA	N5
-ALAMO GROUP (IL) INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001362766
+ALAMO GROUP (IL) INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001362766	90
 Alamo Group Texas		US	N3
 Alamo Group (USA) Inc		CA	N5
 ALAMO INDUSTRIAL SA		ES	N1
@@ -450,18 +431,18 @@ Alamo Interiors, Inc		US	N3
 Alamo Lumber Company		US	N3
 Alamo Lumber Company General Office		US	N3
 Alamon Inc		US	N3
-ALAMO NURSING HOME		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012973283
+ALAMO NURSING HOME		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012973283	90
 Alamo Oilfield Services		US	N3
 Alamo Outdoor Signs LTD		US	N3
 ALAMO PAINTING CO		US	N3
 Alamo Parcel Logistics, LLC		US	N3
-ALAMO RESTAURANTS, INC		US	M3	Wage and Hour: 2 violations, case 5096390 (2025)	https://dataportal.dol.gov/
+ALAMO RESTAURANTS, INC		US	M3	Wage and Hour: 2 violations, case 5096390 (2025)	https://dataportal.dol.gov/	90
 Alamo Roadway Materials, LLC		US	N3
 Alamos Gold Inc		CA	N5
-Alamo System Industries LLC		US	M3	OSHA: 1 final violation, penalty $4,256, inspection 348579194 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348579194
+Alamo System Industries LLC		US	M3	OSHA: 1 final violation, penalty $4,256, inspection 348579194 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348579194	90
 ALAMO TRANSPORT & DEVELOPMENT, LLC		US	N3
 ALAMO TRANSPORT, LLC		US	N3
-ALAMO TRUST, INC		US	M3	OSHA: 1 final violation, penalty $3,064, inspection 349140699 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349140699
+ALAMO TRUST, INC		US	M3	OSHA: 1 final violation, penalty $3,064, inspection 349140699 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349140699	90
 ALAMOUDI EXCHANGE COMPAMNY FOR SAID .M.A ALALAMOUDI AND PARTENERS		SA	N1
 ALAMOUDI GROUP AND PARTNERS COMPANY.		SA	N1
 ALAMO WORKFORCE DEVELOPMENT, INC		US	N3
@@ -491,7 +472,7 @@ Alan Buick Inc		US	N3
 ALAN BUTCHER COMPONENTS LIMITED		GB	N5
 Alan Byer Auto Sales, Inc		US	N3
 Alan Byer Foreign Auto Inc		US	N3
-Alan Cawthon, Inc		US	M3	OSHA: 1 final violation, penalty $1,702, inspection 349141861 (2026); OSHA: 4 final violations, penalty $2,114, inspection 346131329 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349141861|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346131329
+Alan Cawthon, Inc		US	M3	OSHA: 1 final violation, penalty $1,702, inspection 349141861 (2026); OSHA: 4 final violations, penalty $2,114, inspection 346131329 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349141861|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346131329	90
 ALANCHIM - S.R.L.		IT	N1
 ALANCIN SL		ES	N1
 ALAN COMMUNICATIONS S.A.		ES	N1
@@ -542,11 +523,11 @@ ALANGE FRUITS S.L.		ES	N1
 A. Lang GmbH		AT	N1
 ALANG STEEL RECYCLING PRIVATE LIMITED		IN	N1
 ALAN HILL FINANCIAL PLANNING LIMITED		GB	N5
-Alan Horticulture, LLC		US	M3	OSHA: 5 final violations, penalty $20,750, inspection 347422313 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347422313
+Alan Horticulture, LLC		US	M3	OSHA: 5 final violations, penalty $20,750, inspection 347422313 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347422313	90
 ALAN HOWARD (STOCKPORT) LIMITED		GB	N5
 Alan Industrie GmbH		DE	N1
 ALAN INSURANCE		FR	N5
-ALANI NUTRITION LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072091847
+ALANI NUTRITION LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072091847	90
 Alani Restoration Construction LLC		US	N3
 ALANIX PROYECTS SL		ES	N1
 Alaniz Construction Services LLC		US	N3
@@ -587,8 +568,8 @@ Al Ansari Exchange Company W.L.L		KW	N1
 الانصاري للصرافة ذ م م	AL ANSARI EXCHANGE L L C	AE	N1
 Al Ansari Financial Brokerage L.L.C.		AE	N1
 AL ANSARI INTERNATIONAL		QA	N1
-ALANSON MFG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003063782
-ALANSON RIVERSIDE BAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070772166
+ALANSON MFG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003063782	90
+ALANSON RIVERSIDE BAR INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070772166	90
 ALANSONS INDUSTRIES LTD		GB	N5
 ALANTANA AG		CH	N1
 ALANTAR S.A.		CH	N1
@@ -606,7 +587,7 @@ AL ANWAAR ALLOYS		IN	N1
 ALAN WALKER AS		NO	N1
 Al-Anwar Art Trading Company		SA	N1
 Al Anwar Ceramic Tiles Saog		OM	N1
-ALAN WIRE CO		US	M3	OSHA: 1 final violation, penalty $9,488, inspection 346490808 (2023); OSHA: 2 final violations, penalty $8,275, inspection 348341801 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003961785|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348341801|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346490808
+ALAN WIRE CO		US	M3	OSHA: 1 final violation, penalty $9,488, inspection 346490808 (2023); OSHA: 2 final violations, penalty $8,275, inspection 348341801 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003961785|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348341801|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346490808	90
 ALAN YATIRIM MENKUL DEĞERLER AŞ		TR	N1
 ALANYX s.r.o.		SK	N1
 ALA OFFICINE SPA		IT	N1
@@ -636,7 +617,7 @@ AL-ARAFAH ISLAMI BANK PLC.		BD	N1
 ALARA RESOURCES LIMITED		AU	N5
 AL ARBA ALMASYAH FOR RENT CAR		SA	N1
 ALARCA		FR	N5
-ALARCON PRO, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071520
+ALARCON PRO, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071520	90
 ALARCON TRADING SOCIEDAD LIMITADA		ES	N1
 A la Recherche du temps perdu "ARTP" B.V.		NL	N1
 و.ش.ش.م.م.ذ للتدوير الاء	ALA RECYCLING L.L.C	AE	N1
@@ -674,7 +655,7 @@ ALARMPRO PTY LTD		AU	N5
 Alarms Unlimited		US	N3
 Alarm-Tech Security Systems, Inc		US	N3
 ALARMTEK TECNOLOGIA AUTODEFESA LTDA		BR	N1
-Alar Nanjiang Carbon New Material Co., Ltd.		CN	H1	On a US government restricted entity list as Alar Nanjiang Carbon New Material Co., Ltd.	https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/useful-resources|https://www.dhs.gov/uflpa-entity-list
+Alar Nanjiang Carbon New Material Co., Ltd.		CN	H1	On a US government restricted entity list as Alar Nanjiang Carbon New Material Co., Ltd.	https://www.shu.ac.uk/helena-kennedy-centre-international-justice/research-and-projects/all-projects/useful-resources|https://www.dhs.gov/uflpa-entity-list	85
 ALARON AUTO CTR INC		US	N3
 Alaros Exploration Inc.		CA	N5
 Alarox Nordic Osaühing	Alarox Nordic Osauhing	EE	N1
@@ -693,7 +674,7 @@ Alasans s.r.o.		CZ	N1
 AlAsas Specialized Company Limited		SA	N1
 ALAS AVIATION 1 LIMITED		IE	N1
 ALAS AVIATION 2 LIMITED		IE	N1
-Alas-Co General Construction Co., Inc		US	M3	OSHA: 2 final violations, penalty $4,972, inspection 346206543 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346206543
+Alas-Co General Construction Co., Inc		US	M3	OSHA: 2 final violations, penalty $4,972, inspection 346206543 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346206543	85
 AlasConnect, LLC		US	N3
 Ala-Season, LLC		US	N3
 AL ASEEL FOOD SERVICES PTY LTD		AU	N5
@@ -705,54 +686,54 @@ ALASHRAF TEA PRIVATE LIMITED		IN	N1
 ΑLASIA ENERGY ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ	ALASIA ENERGY MONOPROSOPI ANONYMI ETAIREIA	GR	N1
 شركة الأصيلة للتحلية ش م ع م	AL ASILAH DESALINATION COMPANY SAOC	OM	N1
 Alasin Oy		FI	N1
-Alaska Abatement Corporation		US	M3	OSHA: 1 final violation, inspection 345741987 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345741987
+Alaska Abatement Corporation		US	M3	OSHA: 1 final violation, inspection 345741987 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345741987	90
 Alaska Aerofuel, Inc		US	N3
 Alaska Air Group MCGEE AIR SERVICES-CORPORATE		US	N3
 Alaska Airlines, Inc		CA	N5
 ALASKA A LA CARTE AG		CH	N1
 Alaska A/S		DK	N1
 Alaska Basic Industries		US	N3
-ALASKA BOAT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015549094
+ALASKA BOAT CO		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015549094	90
 ALASKA CAR CRUSHING AND RECYCLING, INC		US	N3
 Alaska Commercial Company 200		US	N3
-Alaska Commercial Contractors, Inc		US	M3	OSHA: 2 final violations, penalty $14,502, inspection 346102536 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346102536
+Alaska Commercial Contractors, Inc		US	M3	OSHA: 2 final violations, penalty $14,502, inspection 346102536 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346102536	90
 ALASKA COMMODITIES LTD		GB	N5
-ALaska Demolition LLC		US	M3	OSHA: 2 final violations, inspection 346805922 (2023); OSHA: 24 final violations, penalty $146,179, inspection 347290348 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347290348|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346805922
+ALaska Demolition LLC		US	M3	OSHA: 2 final violations, inspection 346805922 (2023); OSHA: 24 final violations, penalty $146,179, inspection 347290348 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347290348|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346805922	90
 Alaska Diesel Electric, Inc		US	N3
 Alaska Digestive and Liver Disease		US	N3
-Alaska Directional, LLC		US	M3	OSHA: 7 final violations, penalty $250,628, inspection 348128612 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348128612
+Alaska Directional, LLC		US	M3	OSHA: 7 final violations, penalty $250,628, inspection 348128612 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348128612	90
 Alaska Electric Light & Power		US	N3
 ALASKA EXPORT		IN	N1
 ALASKA EXPORTS		IN	N1
 ALASKA FUEL DISTRIBUTORS INC		US	N3
-ALASKA GARDEN AND PET SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070517638
+ALASKA GARDEN AND PET SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070517638	90
 Alaska Gear Company		US	N3
-ALASKA GENERAL SEAFOODS NAKNEK-FREEZING-TP FOR PAUG VIK, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050930668
-Alaska Glacier Seafoods		US	M3	OSHA: 2 final violations, inspection 348576182 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348576182
+ALASKA GENERAL SEAFOODS NAKNEK-FREEZING-TP FOR PAUG VIK, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110050930668	90
+Alaska Glacier Seafoods		US	M3	OSHA: 2 final violations, inspection 348576182 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348576182	85
 ALASKA GROUP		FR	N5
 Alaska Heart Institute LLC		US	N3
 Alaska Marine Lines		US	N3
-Alaska Marine Trucking, LLC		US	M3	OSHA: 1 final violation, inspection 346711435 (2023); OSHA: 1 final violation, inspection 347287393 (2024); OSHA: 1 final violation, penalty $3,689, inspection 346631344 (2023); OSHA: 1 final violation, penalty $4,256, inspection 348085531 (2025); OSHA: 1 final violation, penalty $4,822, inspection 346724198 (2023); OSHA: 1 final violation, penalty $519, inspection 348083759 (2025); OSHA: 2 final violations, penalty $3,615, inspection 346598998 (2023); OSHA: 2 final violations, penalty $7,171, inspection 346631146 (2023); OSHA: 3 final violations, penalty $1,050, inspection 346724214 (2023); OSHA: 3 final violations, penalty $6,629, inspection 347012981 (2023); OSHA: 4 final violations, penalty $16,459, inspection 346630734 (2023); OSHA: 4 final violations, penalty $21,330, inspection 346711328 (2023); OSHA: 5 final violations, penalty $26,786, inspection 346597164 (2023); OSHA: 6 final 	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348085531|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348083759|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347287393
+Alaska Marine Trucking, LLC		US	M3	OSHA: 1 final violation, inspection 346711435 (2023); OSHA: 1 final violation, inspection 347287393 (2024); OSHA: 1 final violation, penalty $3,689, inspection 346631344 (2023); OSHA: 1 final violation, penalty $4,256, inspection 348085531 (2025); OSHA: 1 final violation, penalty $4,822, inspection 346724198 (2023); OSHA: 1 final violation, penalty $519, inspection 348083759 (2025); OSHA: 2 final violations, penalty $3,615, inspection 346598998 (2023); OSHA: 2 final violations, penalty $7,171, inspection 346631146 (2023); OSHA: 3 final violations, penalty $1,050, inspection 346724214 (2023); OSHA: 3 final violations, penalty $6,629, inspection 347012981 (2023); OSHA: 4 final violations, penalty $16,459, inspection 346630734 (2023); OSHA: 4 final violations, penalty $21,330, inspection 346711328 (2023); OSHA: 5 final violations, penalty $26,786, inspection 346597164 (2023); OSHA: 6 final 	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348085531|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348083759|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347287393	85
 ALASKA MEDICAL WASTE, LLC		US	N3
 ALASKA MILK CORPORATION		PH	N1
 ALASKA MULTI POLYMERS PRIVATE LIMITED		IN	N1
 Alaska Native Justice Center, Inc		US	N3
-ALASKAN BREWING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011622057
+ALASKAN BREWING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011622057	90
 Alaskan Copper		US	N3
 Alaskan Leader Vessel, LLC		US	N3
-ALASKAN PIPELINE- WEST OLIVE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784044
+ALASKAN PIPELINE- WEST OLIVE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070784044	90
 ALASKAN WINDOWS LTD		GB	N5
-ALASKA OMEGA NUTRITION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009691388
+ALASKA OMEGA NUTRITION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009691388	90
 Alaska Oncology and Hematology, LLC		US	N3
 Alaska Pacific Beverage Company		US	N3
 Alaska Precast Solutions, Inc		US	N3
 Alaska Premier Services LLC		US	N3
-ALASKA RAILROAD CORP		US	M3	OSHA: 3 final violations, penalty $17,859, inspection 346642978 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070499784|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346642978
+ALASKA RAILROAD CORP		US	M3	OSHA: 3 final violations, penalty $17,859, inspection 346642978 (2023); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070499784|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346642978	90
 Alaska Response Corporation		US	N3
 ALASKA RUBBERS PVT LTD		IN	N1
 Alaska Sausage Company, Inc		US	N3
-Alaska's Best Seafood, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071276628
-ALASKA SEAFOOD HOLDINGS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071278270
+Alaska's Best Seafood, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071276628	90
+ALASKA SEAFOOD HOLDINGS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071278270	90
 ALASKA SILVER CORP.		CA	N5
 ALASKA SPORT AS		NO	N1
 Alaska Village Electric Coop		US	N3
@@ -760,7 +741,7 @@ Alaska Warehouse - American Seafoods Company		US	N3
 Alaska Waste-Interior, LLC		US	N3
 Alaska Waste-Kenai Peninsula, LLC		US	N3
 Alaska Waste Mat-Su, LLC		US	N3
-ALASKA WILD SEAFOOD PARTNERS, LLC		US	M3	OSHA: 4 final violations, penalty $16,385, inspection 348257932 (2025); OSHA: 7 final violations, penalty $4,351, inspection 346172034 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348257932|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346172034
+ALASKA WILD SEAFOOD PARTNERS, LLC		US	M3	OSHA: 4 final violations, penalty $16,385, inspection 348257932 (2025); OSHA: 7 final violations, penalty $4,351, inspection 346172034 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348257932|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346172034	90
 ALASLE TRIDING CO.		SA	N1
 ALAS MAQUINARIA Y PRODUCTOS DE LIMPIEZA E HIGIENE PROFESIONAL SL		ES	N1
 ALAS MUNDI SRL		IT	N1
@@ -779,7 +760,7 @@ Alastalo Group Oy		FI	N1
 Alastar Family & Senior In-Home Care		US	N3
 ALAS Tecnologia Ltda		BR	N1
 Alastin Skincare, Inc		US	N3
-ALASTOR GROUP, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071858049
+ALASTOR GROUP, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071858049	90
 ALASTOR, upravljanje družb d.o.o.		SI	N1
 ALASTRA SPORT LTD		GB	N5
 Alasur Interior Corp		US	N3
@@ -795,7 +776,7 @@ Alatis B.V.		NL	N1
 Al Atlal Land Transport corporation		SA	N1
 ALATOSCANA - SOCIETA' PER AZIONI		IT	N1
 alatqan aldaaem CO		SA	N1
-ALATRADE FOODS, INC		US	M3	OSHA: 2 final violations, penalty $6,030, inspection 347984395 (2025); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064870359|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347984395
+ALATRADE FOODS, INC		US	M3	OSHA: 2 final violations, penalty $6,030, inspection 347984395 (2025); EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110064870359|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347984395	90
 A. L. A TRADING PRIVATE LIMITED		IN	N1
 ALAT TECHNOLOGIES UK LTD.		GB	N5
 ΑΛΑΤΖΗΝΙΩΤΑΚΗΣ ΑΘΑΝΑΣΙΟΣ ΚΑΙ ΣΙΑ Ο.Ε.	ALATZINIOTAKIS ATHANASIOS KAI SIA O.E.	GR	N1
@@ -931,9 +912,9 @@ ALBAN ADAMO		FR	N5
 Albanasa Aktiebolag		SE	N1
 ALBAN CHAUSSAT AUTOMATISME INDUSTRIEL		FR	N5
 Albanco Oy		FI	N1
-Albanelli Cement Contractors, Inc		US	M3	OSHA: 1 final violation, inspection 348780388 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348780388
+Albanelli Cement Contractors, Inc		US	M3	OSHA: 1 final violation, inspection 348780388 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348780388	90
 Albanese Brothers, Inc		US	N3
-Albanese Confectionery Group		US	M3	OSHA: 1 final violation, penalty $2,340, inspection 348862046 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348862046
+Albanese Confectionery Group		US	M3	OSHA: 1 final violation, penalty $2,340, inspection 348862046 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348862046	90
 Albanese D&S, Inc		US	N3
 AlbaNet Informatika Korlátolt Felelősségű Társaság	AlbaNet Kft.	HU	N1
 AlbaNet Informatika Korlátolt Felelősségű Társaság	AlbaNet Kft.	HU	N1
@@ -961,11 +942,11 @@ Albany Helping Hands Inc		US	N3
 Albany Industries, LLC		US	N3
 Albany Industries, LLC		US	N3
 ALBANY INTERNATIONAL CANADA CORP.		CA	N5
-Albany International Corp		US	M7	OSHA: 3 final violations, penalty $945, inspection 348711516 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348711516|https://echo.epa.gov/detailed-facility-report?fid=110001665001
+Albany International Corp		US	M7	OSHA: 3 final violations, penalty $945, inspection 348711516 (2026); EPA: violation in the past 3 years	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348711516|https://echo.epa.gov/detailed-facility-report?fid=110001665001	90
 ALBANY LODGING GROUP, LLC		US	N3
 Albany Medical Center Hospital		US	N3
 Albany Memorial Hospital-SPHP-NY		US	N3
-ALBANY MINI MART LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058925891
+ALBANY MINI MART LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058925891	90
 Albany Molecular Research Singapore Research Centre, Pte. Ltd.		SG	N1
 ALBANY REDI MIX INC		US	N3
 ALBANY ROAD-QUARRY LLC		US	N3
@@ -1070,7 +1051,7 @@ ALBATUR ENDÜSTRİ ANONİM ŞİRKETİ		TR	N1
 ALBAUGH AGRO BRASIL LTDA.		BR	N1
 ALBAUGH AGRO PRIVATE LIMITED		IN	N1
 Albaugh Europe Sàrl		CH	N1
-Albaugh, LLC		US	M7	OSHA: 3 final violations, penalty $23,907, inspection 346771934 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017982290|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346771934
+Albaugh, LLC		US	M7	OSHA: 3 final violations, penalty $23,907, inspection 346771934 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110017982290|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346771934	90
 A L Baumgartner Construction Inc		US	N3
 ALBA URMET COMMUNICATION AND SECURITY PRIVATE LIMITED		IN	N1
 al bawabat al haditha limited company		SA	N1
@@ -1094,7 +1075,7 @@ ALB Consulting Üzleti Tanácsadó Korlátolt Felelősségű Társaság		HU	N1
 ALBC, podjetniško in poslovno svetovanje, d.o.o.		SI	N1
 ALBD Electric & Cable Inc		US	N3
 A.L.B.DEVELOPPEMENT SARL		FR	N5
-ALBEA AMERICAS, INC		US	M3	OSHA: 1 final violation, inspection 347499972 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002046606|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347499972
+ALBEA AMERICAS, INC		US	M3	OSHA: 1 final violation, inspection 347499972 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002046606|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347499972	90
 Albea B.V.		NL	N1
 ALBEA COSMETICS FRANCE		FR	N5
 ALBEA Metall-Oberflächentechnik GmbH	ALBEA Metall-Oberflaechentechnik GmbH	DE	N1
@@ -1135,7 +1116,7 @@ ALBELT Kereskedelmi és Műszaki Tanácsadó Korlátolt Felelősségű Társasá
 Albemarle Amendments, LLC		US	N3
 Albemarle Care Center LLC		US	N3
 ALBEMARLE CONSULTANCY LIMITED		GB	N5
-Albemarle Corporation		US	M3	OSHA: 1 final violation, penalty $13,711, inspection 347115743 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000743508|https://echo.epa.gov/detailed-facility-report?fid=110000606602|https://echo.epa.gov/detailed-facility-report?fid=110071087684
+Albemarle Corporation		US	M3	OSHA: 1 final violation, penalty $13,711, inspection 347115743 (2024); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000743508|https://echo.epa.gov/detailed-facility-report?fid=110000606602|https://echo.epa.gov/detailed-facility-report?fid=110071087684	90
 Albemarle Cotton Growers Cooperative, Inc		US	N3
 ALBEMARLE EUROPE		BE	N1
 Albemarle Finance Company B.V.		NL	N1
@@ -1146,7 +1127,7 @@ ALBEMARLE WOOD PRESERVING PLAN, INC		US	N3
 ALBEMUTH INWESTYCJE SPÓŁKA AKCYJNA		PL	N1
 ALBEN CHEMICALS PRIVATE LIMITED		IN	N1
 Alben Finale B.V.		NL	N1
-ALBENI FALLS BLDG SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054016747
+ALBENI FALLS BLDG SUPPLY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110054016747	90
 Albeni Falls Building Supply		US	N3
 ΑΛΜΠΕΝ ΠΑΡΑΓΩΓΗ ΕΜΠΟΡΕΙΑ ΕΣΩΡΟΥΧΩΝ ΚΑΙ ΕΤΟΙΜΩΝ ΕΝΔΥΜΑΤΩΝ ΜΟΝΟΠΡΟΣΩΠΗ ΕΤΑΙΡΕΙΑ ΠΕΡΙΟΡΙΣΜΕΝΗΣ ΕΥΘΥΝΗΣ	ALBEN PRODUCTION MERCHANDISING OF UNDERWEAR AND GENERAL CLOTHING LIMITED LIABILITY COMPANY	GR	N1
 Albensis Tudásközpont Zrt.		HU	N1
@@ -1264,23 +1245,23 @@ ALBERT AUTOMOTIVE MIDCO PTY LTD		AU	N5
 ALBERT AUTOMOTIVE OPERATIONS PTY LTD		AU	N5
 ALBERTA VA LLC		US	N3
 Alberta Wapiti Products Cooperative Ltd		CA	N5
-ALBERTA WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072202136
+ALBERTA WATER SYSTEM INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072202136	90
 ALBERT BARTLETT & SONS (AIRDRIE) LIMITED		GB	N5
 ALBERT BARTLETT & SONS (BOSTON) LIMITED		GB	N5
 ALBERT BARTLETT WESTWICK LIMITED		GB	N5
 ALBERT BASSE ASSOCIATES, INC		US	N3
 Albert Bässler jr. Baubeschlag und Blechwarenfabrik GmbH		DE	N1
 Albert BRILLE		BE	N1
-ALBERT BROS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030381487
+ALBERT BROS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030381487	90
 Albert Brothers inc		US	N3
 ALBERT BROWNE LIMITED		GB	N5
 ALBERT Orvosi Műszer Kereskedelmi Betéti Társaság	ALBERT Bt	HU	N1
 ALBERT ČESKÁ REPUBLIKA, S.R.O.	AHOLD CZECH REPUBLIC, A.S.	CZ	N1
-Albert C. Kobayashi Inc		US	M3	OSHA: 1 final violation, penalty $6,527, inspection 345916548 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345916548
+Albert C. Kobayashi Inc		US	M3	OSHA: 1 final violation, penalty $6,527, inspection 345916548 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345916548	90
 ALBERT & CO		FR	N5
 LES INDUSTRIES ALBERT DAVIDSON LTÉE	ALBERT DAVIDSON INDUSTRIES LTD.	CA	N5
 Albert Drachenberg Sachverständigenbüro GmbH		DE	N1
-Albert D. Seeno Construction Co		US	M3	OSHA: 4 final violations, penalty $13,480, inspection 346747397 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346747397
+Albert D. Seeno Construction Co		US	M3	OSHA: 4 final violations, penalty $13,480, inspection 346747397 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346747397	90
 ALBERT-E ENGINEERING SRL		RO	N1
 Albert ehf.		IS	N1
 ALBERTFALVI CÉRNÁZÓ Korlátolt Felelősségű Társaság	ALBERTFALVI KFT	HU	N1
@@ -1290,7 +1271,7 @@ Albert Fezer, Maschinenfabrik Gesellschaft mit beschränkter Haftung	Albert Feze
 Albert Fezer, Maschinenfabrik Gesellschaft mit beschränkter Haftung	Albert Fezer Maschinenfabrik GmbH Albert Fezer, Maschinenfabrik Gesellschaft mit beschraenkter Haftung	DE	N1
 ALBERT FOODS PRIVATE LIMITED		IN	N1
 Frank & Söhne GmbH	Albert Frank Gesellschaft m.b.H.	AT	N1
-ALBERT FREI & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007239880
+ALBERT FREI & SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007239880	90
 Albert Freytag, Inc		US	N3
 Albert Fuchs GmbH Werkzeugbau und Kunststoffspritzerei		DE	N1
 ALBERT GOODMAN LLP		GB	N5
@@ -1322,7 +1303,7 @@ ALBERTINI PACKAGING GROUP S.P.A.		IT	N1
 ALBERTI, Sabiedrība ar ierobežotu atbildību	ALBERTI, Sabiedriba ar ierobezotu atbildibu	LV	N1
 ALBERTI TRADING S.R.L.		IT	N1
 Albert Jahn's Wwe Metallwarenfabrik GmbH Marienberg		DE	N1
-ALBERT JENSEN AND SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010910611
+ALBERT JENSEN AND SONS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110010910611	90
 ALBERT LABS INTERNATIONAL CORP.		CA	N5
 Albert Lea Electro Plating, Inc		US	N3
 Albert Leisure Ltd.		IE	N1
@@ -1364,28 +1345,28 @@ Albert Perron Inc		CA	N5
 Albert Petzoldt Gesellschaft mit beschränkter Haftung & Co.Kommanditgesellschaft Textil-Export-Import		DE	N1
 Albert Redman s.r.o.		CZ	N1
 Albert Riem GesmbH		AT	N1
-ALBERTS ARMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070121053
+ALBERTS ARMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070121053	90
 ALBERT SCHAPER, HOCH-U. INGENIEURBAU GMBH		DE	N1
 Albert Schweizer GmbH & Co. KG		DE	N1
 ALBERTSLUND KOMMUNE		DK	N1
 ALBERTSLUND LILLE SKOLE		DK	N1
 ALBERTSLUND, VALLENSBÆK OG BRØNDBYERNES BEDEMANDSFORRETNINGER ApS	ALBERTSLUND M.FL. BEDEMANDSFORRETNINGER ApS.	DK	N1
 ALBERTSLUND, VALLENSBÆK OG BRØNDBYERNES BEDEMANDSFORRETNINGER ApS	ALBERTSLUND M.FL. BEDEMANDSFORRETNINGER ApS.	DK	N1
-ALBERTSONS COMPANIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071070653
-Albertsons LLC		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 348587759 (2026); OSHA: 1 final violation, penalty $4,831, inspection 345767693 (2022); OSHA: 1 final violation, penalty $5,400, inspection 348587734 (2026); OSHA: 1 final violation, penalty $600, inspection 347034480 (2024); OSHA: 1 final violation, penalty $621, inspection 348395120 (2025); OSHA: 1 final violation, penalty $635, inspection 349077396 (2026); OSHA: 1 final violation, penalty $635, inspection 349116566 (2026); OSHA: 2 final violations, penalty $11,162, inspection 346667199 (2023); OSHA: 2 final violations, penalty $4,383, inspection 346824972 (2023); OSHA: 3 final violations, penalty $10,225, inspection 346826563 (2023); OSHA: 3 final violations, penalty $15,626, inspection 346465206 (2023); OSHA: 3 final violations, penalty $2,800, inspection 347112807 (2024); OSHA: 3 final violations, penalty $9,662, inspection 346036	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349116566|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348828575|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349077396
+ALBERTSONS COMPANIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071070653	90
+Albertsons LLC		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 348587759 (2026); OSHA: 1 final violation, penalty $4,831, inspection 345767693 (2022); OSHA: 1 final violation, penalty $5,400, inspection 348587734 (2026); OSHA: 1 final violation, penalty $600, inspection 347034480 (2024); OSHA: 1 final violation, penalty $621, inspection 348395120 (2025); OSHA: 1 final violation, penalty $635, inspection 349077396 (2026); OSHA: 1 final violation, penalty $635, inspection 349116566 (2026); OSHA: 2 final violations, penalty $11,162, inspection 346667199 (2023); OSHA: 2 final violations, penalty $4,383, inspection 346824972 (2023); OSHA: 3 final violations, penalty $10,225, inspection 346826563 (2023); OSHA: 3 final violations, penalty $15,626, inspection 346465206 (2023); OSHA: 3 final violations, penalty $2,800, inspection 347112807 (2024); OSHA: 3 final violations, penalty $9,662, inspection 346036	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349116566|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348828575|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=349077396	85
 ALBERT S.R.L.		IT	N1
 ALBERT STREET HOTEL LIMITED		NZ	N1
 אלברט טכנולוגיות בע""מ	ALBERT TECHNOLOGIES LTD.	IL	N1
 Albert Tilly GmbH		DE	N1
 ALBERT VAN DEN BRAEMBUSSCHE & ZONEN		BE	N1
-ALBERTVILLE QUALITY FOODS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025357771
+ALBERTVILLE QUALITY FOODS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110025357771	90
 Albert Westebbe Drahtwarenfabrik GmbH & Co. Kommanditgesellschaft		DE	N1
 Albert Westerman Groep B.V.		NL	N1
 ALBERT Y GONZALVEZ SA		ES	N1
 AL BERWICK PTY LTD		AU	N5
 ALBE S.R.L.		IT	N1
 Albest Maastricht B.V.		NL	N1
-ALBETH REALTY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008996122
+ALBETH REALTY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110008996122	90
 ALBEX ASIA LIMITED		HK	N1
 Albflor Umwelt-Servicetechnik GmbH		DE	N1
 AlBF SOLUTION PTE. LTD.		SG	N1
@@ -1416,7 +1397,7 @@ ALBINATI AERONAUTICS TRADING SA		CH	N1
 ALBINE CONSEIL		FR	N5
 ALBINER SA		UY	N1
 ALBINGIA		FR	N5
-ALBIN HAGSTROM & SON, INC		US	M3	OSHA: 4 final violations, penalty $12,257, inspection 348742586 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348742586
+ALBIN HAGSTROM & SON, INC		US	M3	OSHA: 4 final violations, penalty $12,257, inspection 348742586 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348742586	90
 ALBIN INDUSTRIES PRIVATE LIMITED		IN	N1
 Albin Kistler AG		CH	N1
 Albin Koch AG		CH	N1
@@ -1433,7 +1414,7 @@ ALBIOMA SOLAIRE AMAZONIE		FR	N5
 ALBIOMA SOLAIRE HABITAT		FR	N5
 ALBIOMA SOLAIRE PIERRELATTE EN ABREGE A.S.P		FR	N5
 ALBION 4C LIMITED		GB	N5
-Albion Artone Investors, LLC		US	M3	Wage and Hour: back wages $6,654; penalty $1,961; 8 violations, case 1973965 (2022)	https://dataportal.dol.gov/
+Albion Artone Investors, LLC		US	M3	Wage and Hour: back wages $6,654; penalty $1,961; 8 violations, case 1973965 (2022)	https://dataportal.dol.gov/	90
 ALBION AUTOMOTIVE LIMITED		GB	N5
 ALBION AUTO PARTS INC		US	N3
 Albion Cars s.r.o.		CZ	N1
@@ -1447,11 +1428,11 @@ ALBION FOOTBALL CLUB(BURTON-ON-TRENT)LIMITED(THE)		GB	N5
 ALBION HALL PARTNERS LP		CA	N5
 ALBION HAWTHORN PTY LTD		AU	N5
 ALBION HEALTHCARE (OXFORD) LIMITED		GB	N5
-Albion Laboratories, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070435232
+Albion Laboratories, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070435232	90
 "Albion Languages" Fordítóiroda Korlátolt Felelősségű Társaság		HU	N1
 ALBION LIMITED		US	N3
 Albion Ltd		BZ	N1
-ALBION MUTUAL WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013143749
+ALBION MUTUAL WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013143749	90
 ALBION NO.7 PLC		GB	N5
 ALBION NO.8 PLC		GB	N5
 Albion Nordic AB		SE	N1
@@ -1560,10 +1541,10 @@ Albuquerque		US	N3
 Albuquerque Asphalt Inc		US	N3
 Albuquerque Equipment & Roofing Supplies, Inc		US	N3
 ALBUQUERQUE & FREITAS S.A.		PT	N1
-ALBUQUERQUE PUBLISHING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001554158
+ALBUQUERQUE PUBLISHING COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110001554158	90
 Albuquerque-Specialty Hospital LLC		US	N3
-ALBUQUERQUE STEEL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046240616
-ALBUQUERQUE VAULT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070105093
+ALBUQUERQUE STEEL PRODUCTS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046240616	90
+ALBUQUERQUE VAULT COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070105093	90
 Albuquerque Winair co		US	N3
 ALBURA EVENTS SL.		ES	N1
 Al-Buraimi Automotive Consortium Company		SA	N1
@@ -1619,15 +1600,15 @@ Alcala Logistics, LLC		US	N3
 Alcal Glass Systems Inc		US	N3
 ALCALHEIROS - CENTRO DA COLUNA E RADIOCIRURGIA, LDA		PT	N1
 Al California LLC		US	N3
-Alcal Specialty Contracting, Inc		US	M3	OSHA: 1 final violation, inspection 348851601 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348851601
+Alcal Specialty Contracting, Inc		US	M3	OSHA: 1 final violation, inspection 348851601 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348851601	90
 ALCAM		FR	N5
-ALCAMI CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004059964
+ALCAMI CORPORATION		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004059964	90
 Alcamino Tax Solutions GmbH Steuerberatungsgesellschaft		AT	N1
 ALCAM INTERNATIONAL S.R.L.		RO	N1
 ALCAMISSORT, S.L.		ES	N1
 ALCAMO - CONSULTORIA EM GESTÃO, LDA		PT	N1
 RÉEL ALESA LTD.	ALCAN ALESA TECHNOLOGIES LTD.	CA	N5
-ALCAN ALUMINUM CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000379135
+ALCAN ALUMINUM CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000379135	90
 Alcan Arabian Telecommunications Company		SA	N1
 Alcan Builders Inc		US	N3
 ALCANÇAR AO MILÍMETRO, S.A		PT	N1
@@ -1659,7 +1640,7 @@ ALCAR HERINGRAD GMBH		AT	N1
 ALCAR Hungária Abroncs- és Kerék Kereskedelmi Korlátolt Felelősségű Társaság		HU	N1
 ALCAR Inc		US	N3
 Alcar Logistik GmbH		DE	N1
-ALCARO & ALCARO PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002090291
+ALCARO & ALCARO PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002090291	90
 ALC ARORA INDUSTRIAL PARK PRIVATE LIMITED		IN	N1
 ALCARRIA NATURA SL		ES	N1
 ALCAR S.R.L.		IT	N1
@@ -1675,7 +1656,6 @@ ALCAS METAL SANAYİ ANONİM ŞİRKETİ		TR	N1
 ALCA S.R.L.		IT	N1
 ALCA S.R.L. SOCIETA' BENEFIT		IT	N1
 ALCAST DO BRASIL S/A		BR	N1
-Alcast LLC		US	M3	OSHA: 2 final violations, penalty $11,143, inspection 348019993 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348019993|https://echo.epa.gov/detailed-facility-report?fid=110001854743
 A&L Castors Limited		IE	N1
 ALCAST TRADING S.A.S.		UY	N1
 ALCASYS Slovakia, a.s.		SK	N1
@@ -1684,7 +1664,7 @@ Alcatel - Lucent Ireland Employees Share Ownership Plan		IE	N1
 ALCATEL LUCENT TELETAŞ TELEKOMÜNİKASYON ANONİM ŞİRKETİ		TR	N1
 ALCATEL SUBMARINE NETWORKS		FR	N5
 ALCATEL SUBMARINE NETWORKS UK LTD		GB	N5
-ALCATEL VACUUM PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043557148
+ALCATEL VACUUM PRODUCTS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110043557148	90
 Alcato Consulting AB		SE	N1
 ALCA TOOLS LIMITED		GB	N5
 ALCA-TOUR SRL		RO	N1
@@ -1742,7 +1722,7 @@ ALCESTE 2796 BAIL 28		FR	N5
 ALCESTIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ w likwidacji	ALCESTIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA w likwidacji	PL	N1
 ALCESTIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ w likwidacji	ALCESTIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA w likwidacji	PL	N1
 Alces velox OÜ		EE	N1
-ALC FAMILY CARE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013342141
+ALC FAMILY CARE INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013342141	90
 ALC Greeley Management LLC		US	N3
 ALCHELYST LIMITED		IE	N1
 AL CHEM & CY US AQUICO, INC		US	N3
@@ -1750,7 +1730,7 @@ AL CHEM & CY US AQUICO, INC		US	N3
 "ALCHEM GRUPA" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"ALCHEM GRUPA" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "ALCHEMIA" SPÓŁKA AKCYJNA	"ALCHEMIA" SPOLKA AKCYJNA	PL	N1
 "ALCHEMIA" SPÓŁKA AKCYJNA	"ALCHEMIA" SPOLKA AKCYJNA	PL	N1
-ALCHEMICAL SOLUTIONS PRIVATE LIMITED		IN	H1	On the US Treasury list of blocked persons (SDN List) as ALCHEMICAL SOLUTIONS PRIVATE LIMITED	https://sanctionssearch.ofac.treas.gov/
+ALCHEMICAL SOLUTIONS PRIVATE LIMITED		IN	H1	On the US Treasury list of blocked persons (SDN List) as ALCHEMICAL SOLUTIONS PRIVATE LIMITED	https://sanctionssearch.ofac.treas.gov/	100
 ALCHEMIE FINECHEM PRIVATE LIMITED		IN	N1
 ALCHEMIE SPECIALITY CHEMICALS PRIVATE LIMITED		IN	N1
 Alchemilla B.V.		NL	N1
@@ -1779,11 +1759,11 @@ ALCHEMY FINANCIAL PARTNERS LIMITED		IE	N1
 Alchemy Fuse Pty Ltd		AU	N5
 Alchemy Helath		US	N3
 ALCHEMY HOLDINGS PTY LTD		AU	N5
-ALCHEMY HOMES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020156962
+ALCHEMY HOMES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110020156962	90
 Alchemy International FZC		AE	N1
 ALCHEMY LAB PTY LTD		AU	N5
 Alchemy Labs Marketing Oy		FI	N1
-ALCHEMY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022418310
+ALCHEMY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022418310	90
 Alchemy Logistics Services LLC		US	N3
 إس إف إن تريدينغ ش.م.ح	Alchemy Markets DMCC	AE	N1
 ALCHEMY MARKETS LIMITED		GB	N5
@@ -1850,10 +1830,10 @@ Alcoa Canada Co		CA	N5
 Alcoa Energy Holdings Australia Pty Ltd		AU	N5
 Alcoa Fjarðaál sf.	Alcoa Fjardaal sf.	IS	N1
 Alcoa Fjarðaál sf.	Alcoa Fjardaal sf.	IS	N1
-ALCOA FUELS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011204749
-ALCOA HOME EXTERIORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000353046
+ALCOA FUELS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011204749	90
+ALCOA HOME EXTERIORS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000353046	90
 ALCOA INESPAL SL		ES	N1
-ALCOA KAMA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004156920
+ALCOA KAMA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110004156920	90
 ALCO ALUMINIUM LADDERS		IN	N1
 ALCO ALUMINIUM LADDERS PRIVATE LIMITED		IN	N1
 ALCOA NORWAY AS		NO	N1
@@ -1863,7 +1843,7 @@ ALCOA PORTLAND ALUMINIUM PTY LTD		AU	N5
 ALCO a.s.		CZ	N1
 ALCOA TECHNICAL CENTER LLC		US	N3
 Alcoa Traffic Control Inc		US	N3
-ALCOA USA CORP		US	M3	OSHA: 1 final violation, penalty $10,640, inspection 348630906 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070049979|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348630906
+ALCOA USA CORP		US	M3	OSHA: 1 final violation, penalty $10,640, inspection 348630906 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070049979|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348630906	90
 ALCOA WHEEL PRODUCTS EUROPE SERVICES AND TRADING LIMITED LIABILITY COMPANY		HU	N1
 Alcoa Wolinbec Company ULC		CA	N5
 ALCOA WORLD ALUMINA LLC		US	N3
@@ -1875,7 +1855,7 @@ ALCO BIO FUEL		BE	N1
 ALCOBOX SL		ES	N1
 ALCOBRE CONDUTORES ELECTRICOS SA		PT	N1
 ALCOBREW DISTILLERIES INDIA LIMITED		IN	N1
-ALCO CAD-NICKEL PLATING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000473345
+ALCO CAD-NICKEL PLATING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000473345	90
 ALCO CHEM, INC		US	N3
 Alcochem Minerals B.V.		NL	N1
 Alcochem Packaging B.V.		NL	N1
@@ -1890,9 +1870,9 @@ ALCO FOODS PRIVATE LIMITED		IN	N1
 ALCOGRAIN DISTILLERS PRIVATE LIMITED		IN	N1
 ALCOGROUP		BE	N1
 Alcogroup		CA	N5
-ALCO HARVESTING LLC		US	M3	OSHA: 1 final violation, penalty $750, inspection 347882557 (2025); OSHA: 2 final violations, penalty $1,030, inspection 348863986 (2026); OSHA: 4 final violations, penalty $1,050, inspection 348702333 (2026); Wage and Hour: back wages $13,019; penalty $10,397; 118 violations, case 1993923 (2024); Wage and Hour: penalty $2,599; 2 violations, case 2001859 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348863986|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348702333|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347882557
+ALCO HARVESTING LLC		US	M3	OSHA: 1 final violation, penalty $750, inspection 347882557 (2025); OSHA: 2 final violations, penalty $1,030, inspection 348863986 (2026); OSHA: 4 final violations, penalty $1,050, inspection 348702333 (2026); Wage and Hour: back wages $13,019; penalty $10,397; 118 violations, case 1993923 (2024); Wage and Hour: penalty $2,599; 2 violations, case 2001859 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348863986|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348702333|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347882557	90
 ΑΛΚΟ ΕΛΛΑΣ ΑΒΕΕ	ALCO HELLAS S.A.	GR	N1
-ALCO HIGH TECH PLASTICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071140093
+ALCO HIGH TECH PLASTICS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071140093	90
 Alcohol and Drug Services		US	N3
 Alcohol Countermeasure Systems Corp		CA	N5
 Alco Holding Corp		US	N3
@@ -1912,10 +1892,10 @@ ALCOLEA BROKER SL		ES	N1
 ALCOLEOS - ÓLEOS DE ALCARRAQUES, S.A.		PT	N1
 ALCO LINE M.G. SRL		RO	N1
 Alco Logicstics, LLC		US	N3
-ALCOMA CARETAKING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053909080
-Alco Machine Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009454170
+ALCOMA CARETAKING, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110053909080	90
+Alco Machine Company, Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009454170	90
 ALCOM ALLUMINIO S.R.L.		IT	N1
-Alco Manufacturing Corporation		US	M3	OSHA: 2 final violations, penalty $5,860, inspection 346758683 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070059006|https://echo.epa.gov/detailed-facility-report?fid=110070768311|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758683
+Alco Manufacturing Corporation		US	M3	OSHA: 2 final violations, penalty $5,860, inspection 346758683 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070059006|https://echo.epa.gov/detailed-facility-report?fid=110070768311|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346758683	90
 ALCOM CENTER S.A.		RO	N1
 אלקום יעוץ וניהול בע"מ	ALCOM CONSULTING AND MANAGEMENT LTD	IL	N1
 ALCOM CORPORATION (IRELAND) UNLIMITED COMPANY		IE	N1
@@ -1927,7 +1907,7 @@ ALCO METAL RECYCLING		IN	N1
 ALCOMEX SPRINGS PRIVATE LIMITED		IN	N1
 Alcomex Spring Works, s.r.o.		CZ	N1
 Alcomij Logistics B.V.		NL	N1
-ALCOM LLC		US	M3	OSHA: 1 final violation, penalty $1,688, inspection 348815259 (2026); OSHA: 1 final violation, penalty $3,522, inspection 346164445 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348815259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346164445
+ALCOM LLC		US	M3	OSHA: 1 final violation, penalty $1,688, inspection 348815259 (2026); OSHA: 1 final violation, penalty $3,522, inspection 346164445 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348815259|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346164445	90
 Alcommerz AG		CH	N1
 A&L Communications inc		US	N3
 Alcomo AG		CH	N1
@@ -1951,10 +1931,10 @@ Alcon Construction		US	N3
 ALCON ELECTRONICS PRIVATE LIMITED		IN	N1
 ALCONEST GARMENTS MULTIVENTURES PRIVATE LIMITED		IN	N1
 Alcon Inc		CA	N5
-Alcon Industries Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000386387
+Alcon Industries Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000386387	90
 アルコニックス株式会社	ALCONIX CORPORATION	JP	N1
 ALCON LABORATORIES (AUSTRALIA) PTY LTD		AU	N5
-ALCON LABORATORIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000824421
+ALCON LABORATORIES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000824421	90
 ALCON LABORATORIES (INDIA) PRIVATE LIMITED		IN	N1
 ALCON MANAGEMENT SA		CH	N1
 Alcon Mechanical Piping, Inc		US	N3
@@ -1963,7 +1943,7 @@ ALCONOR COMPANY SRL		RO	N1
 ALCON PANEL INDUSTRIES PRIVATE LIMITED		IN	N1
 ALCON PHARMACEUTICALS LTD		CH	N1
 Alcon Pharmaceuticals Ltd		CA	N5
-Alcon Research, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055189139
+Alcon Research, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110055189139	90
 ALCON SINGAPORE MANUFACTURING PTE. LTD.		SG	N1
 AL-CONSTRUCTIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	AL-CONSTRUCTIE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
 AL-CONSTRUCTIE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA	AL-CONSTRUCTIE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA KOMANDYTOWA	PL	N1
@@ -1973,7 +1953,7 @@ AL Consulting Oy		FI	N1
 AL-Consulting s.r.o.		CZ	N1
 AL Consult OÜ		EE	N1
 Alcon Tool Company		US	N3
-Alcon Vision LLC		US	M3	OSHA: 1 final violation, penalty $11,291, inspection 347212912 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347212912
+Alcon Vision LLC		US	M3	OSHA: 1 final violation, penalty $11,291, inspection 347212912 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347212912	90
 Alcoolvale S/A Alcool E Acucar		BR	N1
 ALCOPA		BE	N1
 ALCOPA AUCTION		FR	N5
@@ -1983,8 +1963,8 @@ ALCOPLAST SRL		IT	N1
 ALCOPPER TRANS LOGISTICS Spółka z ograniczoną odpowiedzialnością	ALCOPPER TRANS LOGISTICS Spolka z ograniczona odpowiedzialnoscia	PL	N1
 ALCOPPER TRANS LOGISTICS Spółka z ograniczoną odpowiedzialnością	ALCOPPER TRANS LOGISTICS Spolka z ograniczona odpowiedzialnoscia	PL	N1
 ALCOPRIME DISTILLERIES PRIVATE LIMITED		IN	N1
-AL CO PRODUCTS INC		US	M3	OSHA: 11 final violations, penalty $23,969, inspection 347080434 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041565801|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347080434
-ALCO PRODUCTS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000406800
+AL CO PRODUCTS INC		US	M3	OSHA: 11 final violations, penalty $23,969, inspection 347080434 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041565801|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347080434	90
+ALCO PRODUCTS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110000406800	90
 ALCO Pty LTD		AU	N5
 ALCOR		FR	N5
 ALCORA storitve in svetovanje d.o.o.		SI	N1
@@ -1998,7 +1978,7 @@ Alcorn Labs OÜ		EE	N1
 Alcoro II Private Limited		SG	N1
 ALCORTA FORGING GROUP, S.A.U		ES	N1
 ALCORTA MOTOR SL		ES	N1
-Alcorta USA, Inc		US	M3	OSHA: 2 final violations, penalty $2,400, inspection 348930629 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348930629
+Alcorta USA, Inc		US	M3	OSHA: 2 final violations, penalty $2,400, inspection 348930629 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348930629	90
 ALCOR YACHTING SA		CH	N1
 ALCOS MACHINERY INC.		CA	N5
 ALCOSMIK S.L. (SOCIEDAD UNIPERSONAL)		ES	N1
@@ -2034,7 +2014,7 @@ ALCUFER IPARI KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁ
 ALCUFER IPARI KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	ALCUFER KFT	HU	N1
 ALCU INDUSTRIES PRIVATE LIMITED		IN	N1
 ALCUM AG		CH	N1
-ALCUMET INC		US	M3	OSHA: 14 final violations, penalty $23,172, inspection 348022955 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032724069|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348022955
+ALCUMET INC		US	M3	OSHA: 14 final violations, penalty $23,172, inspection 348022955 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110032724069|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348022955	90
 ALCUMET TRADING LIMITED		GB	N5
 Alcumist Metals		IN	N1
 ALCUMUS BIDCO LIMITED		GB	N5
@@ -2051,7 +2031,7 @@ ALCUR FONDER AB		SE	N1
 AL - CU SERVICE Kereskedelmi és Szolgáltató Korlátolt Felelosségu Társaság		HU	N1
 ALCUTEQ SL		ES	N1
 ALC Ventures B.V.		NL	N1
-ALC Weaver Electric LLC		US	M3	OSHA: 2 final violations, penalty $450, inspection 345773873 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345773873
+ALC Weaver Electric LLC		US	M3	OSHA: 2 final violations, penalty $450, inspection 345773873 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345773873	90
 ALCYONE		FR	N5
 ALCYONE GLOBAL S.R.L.		RO	N1
 Alcyone labs OÜ		EE	N1
@@ -2177,10 +2157,10 @@ Alden Court Nursing		US	N3
 ALDENHAM LIMITED		GI	N1
 ALDENIS		FR	N5
 ALDEN LEEDS INC		US	N3
-ALDEN MANUFACTURING, LLC		US	M3	Wage and Hour: back wages $1,249; 5 violations, case 5094656 (2026)	https://dataportal.dol.gov/
+ALDEN MANUFACTURING, LLC		US	M3	Wage and Hour: back wages $1,249; 5 violations, case 5094656 (2026)	https://dataportal.dol.gov/	90
 Alden Network		US	N3
 Alden Plumbing LLC		US	N3
-ALDEN RESOURCES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071204777
+ALDEN RESOURCES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071204777	90
 Alden Shoe Co		US	N3
 ALDEN SQUARE LTD		GB	N5
 AL DENTE CATERING BERLIN GmbH		DE	N1
@@ -2199,10 +2179,10 @@ Alder Auto Parts Ltd		CA	N5
 ALDER BASSWOOD CLOVER LIMITED PARTNERSHIP		IE	N1
 Alderbay Consulting AB		SE	N1
 Alderbrook Corporation		BS	N1
-ALDERBROOK QUARRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013673257
+ALDERBROOK QUARRY INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013673257	90
 ALDERBURGH LIMITED		GB	N5
 Alder Construction Company		US	N3
-Alder Creek Beverages, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051208019
+Alder Creek Beverages, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051208019	90
 ALDERCREST HEALTH & REHAB		US	N3
 Alderditch UG (haftungsbeschränkt)	Alderditch UG (haftungsbeschrankt)	DE	N1
 Alder Electric LLC		US	N3
@@ -2229,7 +2209,7 @@ Alderon Industries		US	N3
 Alderon Iron Ore Corp.		CA	N5
 "ALDEROTECH S.R.L."		IT	N1
 ALDERPOINT LIMITED		GI	N1
-Aldersbridge Communities		US	M3	Wage and Hour: back wages $4,562; 3 violations, case 1980381 (2023); Wage and Hour: back wages $49,147; 63 violations, case 1980994 (2023); Wage and Hour: back wages $542; 6 violations, case 1980995 (2023)	https://dataportal.dol.gov/
+Aldersbridge Communities		US	M3	Wage and Hour: back wages $4,562; 3 violations, case 1980381 (2023); Wage and Hour: back wages $49,147; 63 violations, case 1980994 (2023); Wage and Hour: back wages $542; 6 violations, case 1980995 (2023)	https://dataportal.dol.gov/	90
 ALDERS electronic GmbH		DE	N1
 ALDERSGATE SMSF PTY LTD		AU	N5
 ALDERSHOT GREENHOUSES LIMITED		CA	N5
@@ -2270,13 +2250,12 @@ Aldicato B.V.		NL	N1
 ALDI CENTRALE D'ACHAT ET COMPAGNIE		FR	N5
 ALDI ENNERY		FR	N5
 ALDIERI AUTOTRASPORTI S.P.A.		IT	N1
-ALDIE WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012880276
+ALDIE WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110012880276	90
 Aldi Florida LLC		US	N3
 ALDI FOODS PTY LIMITED		AU	N5
 ALDI Global Business Services Hungary		HU	N1
 ALDI GmbH & Co. KG II		DE	N1
 ALDI IMMOBILIER		FR	N5
-Aldi Inc		US	M3	OSHA: 1 final violation, penalty $7,500, inspection 346485592 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346485592
 Aldi Indiana LP		US	N3
 ALDI International IT Services Korlátolt Felelősségű Társaság	ALDI International IT Services Korlatolt Felelossegu Tarsasag	HU	N1
 ALDILA		FR	N5
@@ -2292,7 +2271,7 @@ ALDI MARCHE DAMMARTIN		FR	N5
 ALDI MARCHE HONFLEUR		FR	N5
 ALDI MARCHE TOULOUSE		FR	N5
 ALDIM SA		BE	N1
-ALDINE OIL & GAS, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038376780
+ALDINE OIL & GAS, LP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038376780	90
 Aldinger Mineralöle GmbH		DE	N1
 Aldini World Trade AG		CH	N1
 Aldin SA		CH	N1
@@ -2338,7 +2317,7 @@ Aldon Electric, Inc		US	N3
 Aldon Food Corporation		US	N3
 Aldo-Nice B.V.		NL	N1
 Aldon Konsultatsioonid OÜ		EE	N1
-ALDORA ALUMINUM & GLASS PRODUCTS INC		US	M3	OSHA: 2 final violations, penalty $9,874, inspection 347290272 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347290272
+ALDORA ALUMINUM & GLASS PRODUCTS INC		US	M3	OSHA: 2 final violations, penalty $9,874, inspection 347290272 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347290272	90
 ALDORIA		FR	N5
 ALDORO RESOURCES LIMITED		AU	N5
 ALDOTA GLOBAL TRADING SL		ES	N1
@@ -2354,7 +2333,7 @@ A.L.D. PLASTERING COMPANY LIMITED (THE)		GB	N5
 Aldra Fenster und Türen GmbH		DE	N1
 AlDrees Industrial Trd Co		SA	N1
 Aldrich & Associates, Inc		US	N3
-Aldrich Chemical Co LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000605872
+Aldrich Chemical Co LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000605872	90
 Aldrich Company		US	N3
 Aldrich Contemporary Art Museum		US	N3
 Aldridge Traffic Controllers Pty. Ltd.		AU	N5
@@ -2473,7 +2452,7 @@ Alegra & Associados, Lda		PT	N1
 ALEGRA CO.S.A.		LR	N1
 ALEGRA IMPULSE		BG	N1
 ALEGRA SOCIETA' COOPERATIVA AGRICOLA		IT	N1
-Alegre Home Health Care, LLC		US	M3	Wage and Hour: back wages $277,131; 333 violations, case 1967177 (2022)	https://dataportal.dol.gov/
+Alegre Home Health Care, LLC		US	M3	Wage and Hour: back wages $277,131; 333 violations, case 1967177 (2022)	https://dataportal.dol.gov/	90
 Alegre Logistic Spółka z ograniczoną odpowiedzialnością	Alegre Logistic Spolka z ograniczona odpowiedzialnoscia	PL	N1
 Alegre Logistic Spółka z ograniczoną odpowiedzialnością	Alegre Logistic Spolka z ograniczona odpowiedzialnoscia	PL	N1
 ALEGRE Logistic Sp. z o.o.		PL	N1
@@ -2546,7 +2525,7 @@ ALEM ART LIMITED		GB	N5
 ALEMBIC METALS PRIVATE LIMITED		IN	N1
 ALEMBIC PHARMACEUTICALS LIMITED		IN	N1
 ALEMBIC PHARMACEUTICALS SPA		CL	N1
-A LEMBO COLLISION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015063660
+A LEMBO COLLISION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110015063660	90
 Ålem Energi Kraft AB		SE	N1
 ALEMENTARY MEDIA LIMITED		GB	N5
 ALEMI MANAGEMENT GROUP		BE	N1
@@ -2580,7 +2559,7 @@ ALEN DEL NORTE SA DE CV		MX	N1
 Alende Payments (Lithuanian Interactive Technologies) UAB		LT	N1
 ALEN d.o.o. za servis ugostiteljske opreme i trgovinu		HR	N1
 ALEND SAPI DE CVSOFOMENR		MX	N1
-ALENE CANDLES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023077310
+ALENE CANDLES LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110023077310	90
 AL Energie Effizienz Handels GmbH		AT	N1
 AL ENERJİ LİMİTED ŞİRKETİ		TR	N1
 ALEN GROUP S.R.L.		IT	N1
@@ -2616,7 +2595,7 @@ ALEPAR FOOD SOCIEDAD ANÓNIMA	ALEPAR FOOD SOCIEDAD ANONIMA	PY	N1
 Alephbet Ltd		KN	N1
 Aleph Cloute LLC		US	N3
 ALEPH COMMODITIES LTD		GB	N5
-ALEPH DAVIS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071755
+ALEPH DAVIS, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110072071755	90
 ALEPH DIGITAL INDUSTRY S.R.L.		IT	N1
 ALEPH GROUPE		FR	N5
 ALEPH LIBROS LIMITED		GB	N5
@@ -2647,8 +2626,8 @@ ALERION SAN MARCO S.R.L.		IT	N1
 ALERIS INTERNATIONAL INC		US	N3
 AlerisLife		US	N3
 ALERIS LTD		BS	N1
-ALERIS RECYCLING INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110056954345
-ALERIS ROLLED PRODUCTS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000321535|https://echo.epa.gov/detailed-facility-report?fid=110037519423
+ALERIS RECYCLING INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110056954345	90
+ALERIS ROLLED PRODUCTS, INC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000321535|https://echo.epa.gov/detailed-facility-report?fid=110037519423	90
 ALERIS SWITZERLAND GMBH		CH	N1
 Aleri Trading Oy		FI	N1
 Alero AB		SE	N1
@@ -2658,7 +2637,6 @@ Alert 360 Austin		US	N3
 Alert 360 San Antonio		US	N3
 ALERT AGRI DISTRIBUTORS INC.		CA	N5
 ALERTA Y CONTROL S.A.		ES	N1
-A-Lert Construction Services		US	M3	OSHA: 5 final violations, penalty $23,644, inspection 348250689 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348250689
 Alert Consulting B.V.		NL	N1
 Alertim OÜ	Alertim OU	EE	N1
 Alert Insulation of California, LLC		US	N3
@@ -2693,8 +2671,8 @@ ALESSANDRO VENTURES LIMITED		GB	N5
 AL ESSENDON PTY LTD		AU	N5
 ALESSIA SOCIETA' AGRICOLA A R.L.		IT	N1
 Alessia s.r.o.		CZ	N1
-Alessi Bakery		US	M3	OSHA: 5 final violations, penalty $30,643, inspection 348313206 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348313206
-Alessi Keyes Construction		US	M3	Wage and Hour: 2 violations, case 1991580 (2024)	https://dataportal.dol.gov/
+Alessi Bakery		US	M3	OSHA: 5 final violations, penalty $30,643, inspection 348313206 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348313206	90
+Alessi Keyes Construction		US	M3	Wage and Hour: 2 violations, case 1991580 (2024)	https://dataportal.dol.gov/	85
 ALESSIO IMBALLAGGI SRL		IT	N1
 ALESSIO VINCI LTD		GB	N5
 Alestalon Mattokutomo Oy		FI	N1
@@ -2773,15 +2751,15 @@ ALEXANDER BONHILL LIMITED		GB	N5
 Alexander Brands Pty Ltd		AU	N5
 Alexander Building Construction		US	N3
 Alexander Cepko KG		AT	N1
-Alexander Chemical Corporation		US	M3	OSHA: 3 final violations, penalty $16,400, inspection 347941569 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000745855|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347941569
-ALEXANDER COURT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071182229
+Alexander Chemical Corporation		US	M3	OSHA: 3 final violations, penalty $16,400, inspection 347941569 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000745855|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347941569	90
+ALEXANDER COURT LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071182229	90
 Alexander Cyon Consulting AB		SE	N1
 Alexander Dennis		US	N3
 ALEXANDER DENNIS LIMITED		GB	N5
 Alexander Early B.V.		NL	N1
 Alexander Ernst Ltd.		BB	N1
 ALEXANDER EXCAVATION, INC		US	N3
-ALEXANDER FABRICS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058049400
+ALEXANDER FABRICS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058049400	90
 Alexander F. Skrein Gesellschaft m.b.H.		AT	N1
 ALEXANDER FUNDS MANAGEMENT PTY LTD		AU	N5
 ALEXANDER Gastronomie GmbH		DE	N1
@@ -2796,7 +2774,7 @@ ALEXANDER HARLEY SEEDS LIMITED		GB	N5
 Alexander II Oy		FI	N1
 ALEXANDER KRISTOFF LIMITED		NO	N1
 alexander Kunststoffverarbeitung GmbH		DE	N1
-Alexander Labor Inc		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 346407075 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346407075
+Alexander Labor Inc		US	M3	OSHA: 1 final violation, penalty $18,000, inspection 346407075 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346407075	90
 Alexander Lysak s.r.o.		SK	N1
 Alexander Machine & Tool Co. LLC		US	N3
 Alexander Madison Consulting Group Inc		US	N3
@@ -2810,7 +2788,7 @@ ALEXANDER MANUFACTURING COMPANY INC		US	N3
 ALEXANDER MCQUEEN FRANCE		FR	N5
 Alexander Mechanical		US	N3
 Alexander Mik B.V.		NL	N1
-ALEXANDER MILL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000330650
+ALEXANDER MILL SERVICES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000330650	90
 Alexander Milne Developmental Services		US	N3
 Alexander Morgan & Co		US	N3
 Alexander Moses ehf.		IS	N1
@@ -2818,7 +2796,7 @@ Alexander Nicholson, Inc		US	N3
 Alexander Oberenzer GmbH		AT	N1
 Alexander of London Insurance Inc.		BB	N1
 Alexander Oil Company		US	N3
-Alexander Pacific Electrical Contractors, INC		US	M3	OSHA: 4 final violations, penalty $1,340, inspection 346940950 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346940950
+Alexander Pacific Electrical Contractors, INC		US	M3	OSHA: 4 final violations, penalty $1,340, inspection 346940950 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346940950	90
 Alexander Paziols Consulting OÜ		EE	N1
 Alexander Pfeifer Gesellschaft m.b.H.		AT	N1
 ALEXANDER PROUDFOOT INC.		CA	N5
@@ -2856,10 +2834,10 @@ ALEXANDER WILLOWRIDGE INDUSTRIAL SERVICES LIMITED PARTNERSHIP		CA	N5
 ALEXANDER WINES LTD		GB	N5
 Alexander WURZER KG		AT	N1
 Alexandra Dates Inc		US	N3
-ALEXANDRA DEVELOPMENT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040087205
+ALEXANDRA DEVELOPMENT CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110040087205	90
 ALEXANDRA DUBOIS, EXPERTISE COMPTABLE		BE	N1
 ALEXANDRA FARMS S.A.S.		CO	N1
-Alexandra Foods LLC		US	M3	OSHA: 7 final violations, penalty $23,718, inspection 347883191 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347883191
+Alexandra Foods LLC		US	M3	OSHA: 7 final violations, penalty $23,718, inspection 347883191 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347883191	90
 ALEXANDRA HAMBLING LIMITED		IE	N1
 ALEXANDRALOG FRN05		FR	N5
 ALEXANDRALOG HGC01 KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG	Alexandralog HGC01 Kft	HU	N1
@@ -2892,12 +2870,12 @@ Alexandria Hyundai		US	N3
 Alexandria Industries		US	N3
 ALEXANDRIA MINERAL OILS COMPANY (AMOC) S.A.E.		EG	N1
 Alexandria Minerals Corporation		CA	N5
-ALEXANDRIA MOTOR CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008738722
+ALEXANDRIA MOTOR CO		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110008738722	90
 Alexandria Nicole Cellars LLC		US	N3
 Alexandria NZ Limited Partnership		NZ	N1
 Alexandria Operator LLC		US	N3
 Alexandria Pest Services, Inc		US	N3
-ALEXANDRIA PINEVILLE REAL ESTATE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011170990
+ALEXANDRIA PINEVILLE REAL ESTATE LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011170990	90
 Alexandria Pro Fab		US	N3
 Alexandria Rahastoyhtiö Oy		FI	N1
 ALEXANDRIA RIVER LP		CA	N5
@@ -2918,7 +2896,7 @@ Alexandr Will s.r.o.		CZ	N1
 ALEXANIAN FLOORING LIMITED		CA	N5
 ALEXANIE		FR	N5
 ALEX ApS		DK	N1
-ALEXA SPRINGS WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051141251
+ALEXA SPRINGS WATER COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051141251	90
 Alex Assisted Living		US	N3
 Alex Auto Service S.R.L.		RO	N1
 AlexBank		EG	N1
@@ -2927,13 +2905,13 @@ ALEX BOLTON PARTNER		FR	N5
 ALEX BOWEN CARPETS PTY LTD		AU	N5
 Alex Brick & Stone		US	N3
 ALEX BUILDING SRL		RO	N1
-ALEX C FERGUSSON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022289003
+ALEX C FERGUSSON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110022289003	90
 ALEX & CO		FR	N5
 Alex Company GmbH		DE	N1
 Alex-cor Inc		US	N3
 ALEXCO SION SL		ES	N1
 Alex Coulombe Ltée	ALEX COULOMBE LTEE	CA	N5
-ALEX CREEK MINING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071963356
+ALEX CREEK MINING LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071963356	90
 Alexcy		BE	N1
 ALEX DALE LTD		GB	N5
 ALEX DOMO S.R.L.		IT	N1
@@ -2941,7 +2919,7 @@ Alex Downie & Sons Co		US	N3
 ALEXENA LIMITED		GB	N5
 Alex E Paris Contracting Co., Inc		US	N3
 ALEXERIN DAIRY INC.		CA	N5
-ALEXETER TECHNOLOGIES, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467902
+ALEXETER TECHNOLOGIES, LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071467902	90
 ALEX ET LAURE PTY LTD		AU	N5
 Alexey Kuznetsov AB		SE	N1
 ALEX FINANCE LIMITED		IE	N1
@@ -2962,7 +2940,7 @@ ALEX INTERNATIONAL SRL		RO	N1
 Alexion Pharma Canada Corp		CA	N5
 Alexion Pharmaceuticals Australasia Pty Limited		CA	N5
 Alexion Pharmaceuticals Australasia Pty Ltd		AU	N5
-Alexion Pharmaceuticals Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071678393
+Alexion Pharmaceuticals Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071678393	90
 Alexion Pharmaceuticals Limited		CA	N5
 ALEXION PHARMA FRANCE		FR	N5
 ALEXION PHARMA GMBH		CH	N1
@@ -2972,7 +2950,7 @@ ALEXION PHARMA UK LIMITED		GB	N5
 ALEXIS BIO ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.	ALEXIS BIO SINGLE MEMBER SA	GR	N1
 ALEXIS BIO ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.	ALEXIS BIO SINGLE MEMBER SA	GR	N1
 ALEXIS ELLIS PTY LTD		AU	N5
-ALEXIS ENVIRONMENTAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014377218
+ALEXIS ENVIRONMENTAL COMPANY		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110014377218	90
 Alexis Films		BE	N1
 ALEXIS FUND MANAGEMENT LLP		GB	N5
 Alexis Gardens		US	N3
@@ -3000,7 +2978,7 @@ Alexmann Company 2000 UG (haftungsbeschränkt)		DE	N1
 ALEXMANS LIMITED		GB	N5
 ALEXMANU		BE	N1
 ALEX MERCADO FLC		US	N3
-ALEX METAL, CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172605
+ALEX METAL, CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072172605	90
 Alex Metals Corp.		CA	N5
 Alexmit OÜ	Alexmit OU	EE	N1
 ALEXO CHEMICALS		IN	N1
@@ -3017,7 +2995,7 @@ Alex Project Engineering GmbH		DE	N1
 Alex Pro OÜ		EE	N1
 ALEX QUEENSLAND PTY LTD		AU	N5
 ALEX R GOLDSTEIN SECURITIES LIMITED		GB	N5
-Alex Roofing Co., Inc		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 347509960 (2024); OSHA: 5 final violations, penalty $3,700, inspection 348951591 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348951591|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347509960
+Alex Roofing Co., Inc		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 347509960 (2024); OSHA: 5 final violations, penalty $3,700, inspection 348951591 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348951591|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347509960	85
 ALEX SA		PY	N1
 Alexs B.V.		NL	N1
 Alex Service for Security Services		EG	N1
@@ -3036,7 +3014,7 @@ Alex Westeringh & Deborah Westeringh		CA	N5
 Alexy Consulting		BE	N1
 ALE YAPI İNŞAAT TAAHHÜT MİMARLIK MÜHENDİSLİK ELEKTRİK TEKSTİL GIDA TURİZM İTHALAT İHRACAT SANAYİ VE TİCARET LİMİTED ŞİRKETİ		TR	N1
 ALEYDA FIGUEIRA, UNIPESSOAL LDA		PT	N1
-ALEY & L GROUP CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070478546
+ALEY & L GROUP CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070478546	90
 ALEYSIA		FR	N5
 Alezan Inc		BE	N1
 Al-Ezdihar Diamond Operation and Maintenance Company		SA	N1
@@ -3075,7 +3053,7 @@ ALFA BETA FINANS AS		NO	N1
 Alfabeta SA		CH	N1
 "ΑΛΦΑ-ΒΗΤΑ" ΒΑΣΙΛΟΠΟΥΛΟΣ ΜΟΝΟΠΡΟΣΩΠΗ ΑΝΩΝΥΜΗ ΕΤΑΙΡΙΑ	"ALFA-BETA" VASSILOPOULOS SINGLE MEMBER SOCIETE ANONYME	GR	N1
 ALFABETS		FR	N5
-Alfab, Inc		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 346910862 (2023); OSHA: 2 final violations, penalty $3,984, inspection 346633043 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006652229|https://echo.epa.gov/detailed-facility-report?fid=110007882461|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346910862
+Alfab, Inc		US	M3	OSHA: 1 final violation, penalty $6,250, inspection 346910862 (2023); OSHA: 2 final violations, penalty $3,984, inspection 346633043 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006652229|https://echo.epa.gov/detailed-facility-report?fid=110007882461|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346910862	90
 ALFA-BIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ALFA-BIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ALFA-BIS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ALFA-BIS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ALFA Blades a.s.		CZ	N1
@@ -3107,8 +3085,8 @@ A&L FACTORY		FR	N5
 AL-FADA-TRADING AND CONTRACTING COMPANY		KW	N1
 ALFA dioničko društvo za izdavačke, grafičke i trgovačke poslove	ALFA d.d.	HR	N1
 ΑΛΦΑ-ΔΕΛΤΑ ΑΣΦΑΛΙΣΤΙΚΕΣ ΔΙΑΜΕΣΟΛΑΒΗΣΕΙΣ Α.Ε.	ALFA-DELTA ASFALISTIKES DIAMESOLAVISEIS A.E	GR	N1
-ALFA DEVELOPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051155637
-ALFA DEVELOPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071700778
+ALFA DEVELOPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051155637	90
+ALFA DEVELOPMENT INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071700778	90
 ALFAD FOOD		FR	N5
 ALFA DIGITAL PACKAGING LLP		IN	N1
 ALFA dioničko društvo za izdavačke, grafičke i trgovačke poslove	ALFA d.d.	HR	N1
@@ -3158,7 +3136,7 @@ ALFAGEN SEEDS PTY LTD		AU	N5
 ALFA-GÉP KERESKEDELMI ÉS SZOLGÁLTATÓ KORLÁTOLT FELELŐSSÉGŰ TÁRSASÁG		HU	N1
 ALFA GLOBAL TRADEMART PRIVATE LIMITED		IN	N1
 ALFA GLOBAL VENTURES LLP		IN	N1
-Alfagomma America		US	M3	OSHA: 1 final violation, penalty $4,144, inspection 346732852 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346732852
+Alfagomma America		US	M3	OSHA: 1 final violation, penalty $4,144, inspection 346732852 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346732852	90
 ALFAGOMMA ASIA SDN BHD		MY	N1
 ALFAGOMMA FRANCE		FR	N5
 ALFA GOMMA INDUSTRIAL S.P.A.		IT	N1
@@ -3213,11 +3191,11 @@ Alfa Land SRL		RO	N1
 ALFALATTE SOCIETA' SEMPLICE AGRICOLA		IT	N1
 Alfa Laval AB		SE	N1
 ALFA LAVAL (CHINA) LIMITED		HK	N1
-ALFA LAVAL DISTRIBUTION, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110058655780
+ALFA LAVAL DISTRIBUTION, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110058655780	90
 ALFA LAVAL FRANCE & NORTH WEST AFRICA SAS		FR	N5
 ALFA LAVAL GOLBEY SAS		FR	N5
 ALFA LAVAL INC.		CA	N5
-Alfa Laval, Inc		US	M3	OSHA: 8 final violations, penalty $25,038, inspection 346224629 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067713807|https://echo.epa.gov/detailed-facility-report?fid=110020670674|https://echo.epa.gov/detailed-facility-report?fid=110001652961
+Alfa Laval, Inc		US	M3	OSHA: 8 final violations, penalty $25,038, inspection 346224629 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067713807|https://echo.epa.gov/detailed-facility-report?fid=110020670674|https://echo.epa.gov/detailed-facility-report?fid=110001652961	90
 ALFA LAVAL KK		JP	N1
 ALFA LAVAL KOREA LTD.		KR	N1
 ALFA LAVAL MALAYSIA SDN. BHD.		MY	N1
@@ -3230,7 +3208,7 @@ ALFA LAVAL S A		CO	N1
 ALFA LAVAL S A		PE	N1
 ALFA LAVAL SA DE CV		MX	N1
 ALFA LAVAL SA (PTY) LTD		ZA	N1
-ALFA-LAVAL SEPARATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006457397
+ALFA-LAVAL SEPARATION INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006457397	90
 ALFA LAVAL SINGAPORE PTE LTD		SG	N1
 ALFA LAVAL SLOVAKIA S.R.O.		SK	N1
 ALFA LAVAL VICARB		FR	N5
@@ -3239,7 +3217,7 @@ Alfa-Lek Lecznica Profesorsko-Ordynatorska Małgorzata Jabłońska-Nowak Spółk
 Alfalfa Electric Cooperative, Inc		US	N3
 ALFALFA ENERGIA SRL SOCIETA' AGRICOLA		IT	N1
 Alfalfa Group S.A		CL	N1
-ALFALFA WATER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051628707
+ALFALFA WATER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051628707	90
 ALFALFA Y FORRAJE DE LA PATAGONIA S.A.		AR	N1
 ALFALINE SA		RO	N1
 AL-FALLAH COLD CHAIN PRIVATE LIMITED		IN	N1
@@ -3356,7 +3334,7 @@ ALFA STAR GLOBAL TRADING FZCO		AE	N1
 АЛФА СТАР	Alfa Star Ltd.	BG	N1
 АЛФАСТАР ВЕНЧЪРС	ALFASTAR VENTURES	BG	N1
 AL-FAS TRADING INTERNATIONAL PRIVATE LIMITED		IN	N1
-Акционерное общество "АльфаСтрахование"	"AlfaStrakhovanie" PLC	RU	H1	On the US Treasury list of blocked persons (SDN List) as ALFASTRAKHOVANIE GROUP	https://sanctionssearch.ofac.treas.gov/
+Акционерное общество "АльфаСтрахование"	"AlfaStrakhovanie" PLC	RU	H1	On the US Treasury list of blocked persons (SDN List) as ALFASTRAKHOVANIE GROUP	https://sanctionssearch.ofac.treas.gov/	100
 ALFASUMARENTO - UNIPESSOAL LDA		PT	N1
 AL-FAS WOOD PRODUCTS PRIVATE LIMITED		IN	N1
 ALFA-SYSTEM M. PIWOWARSKI, A. WIDERA SPÓŁKA JAWNA	ALFA-SYSTEM M. PIWOWARSKI, A. WIDERA SPOLKA JAWNA	PL	N1
@@ -3405,7 +3383,7 @@ ALFAZEMA RECORD UNIPESSOAL LDA		PT	N1
 ALF BJØRNSTAD AS	ALF BJORNSTAD AS	NO	N1
 ALF BJØRNSTAD AS	ALF BJORNSTAD AS	NO	N1
 Alf B.V.		NL	N1
-ALFCO - DIVISION OF HOME CARE IND. INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019006467
+ALFCO - DIVISION OF HOME CARE IND. INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110019006467	90
 alfcon GmbH		DE	N1
 ALF Consulting SA		CH	N1
 Alf Curtis Home Improvements Inc		CA	N5
@@ -3471,7 +3449,7 @@ ALFIN BUILDING SL		ES	N1
 ALFINCH SERVICES GMBH		CH	N1
 ALFINE KNIT PRIVATE LIMITED		IN	N1
 ALFineVestCorp FZ LLE		AE	N1
-ALFINITI INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042046684
+ALFINITI INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110042046684	90
 ALFIN PRODUCCIONES SL		ES	N1
 ALFINUM Strategische Finanzplanung GmbH & Co KG		AT	N1
 ALFIOR SOCIETA' AGRICOLA S.R.L.		IT	N1
@@ -3602,7 +3580,7 @@ Alfred K. O'Hare and Company Limited		IE	N1
 Alfred Kramer & Sohn Handels GmbH		DE	N1
 Alfred L Schiller Hardware Inc		US	N3
 ALFRED MATTHEWS INC		US	N3
-Alfred Nickles Bakery		US	M3	OSHA: 1 final violation, penalty $13,500, inspection 346375827 (2023); OSHA: 2 final violations, penalty $60,492, inspection 347751828 (2025); OSHA: 3 final violations, penalty $15,625, inspection 346696958 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347751828|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346696958|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346375827
+Alfred Nickles Bakery		US	M3	OSHA: 1 final violation, penalty $13,500, inspection 346375827 (2023); OSHA: 2 final violations, penalty $60,492, inspection 347751828 (2025); OSHA: 3 final violations, penalty $15,625, inspection 346696958 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347751828|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346696958|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346375827	85
 Alfred Nolte GmbH		DE	N1
 Alfredo Aiello Italian Foods, Inc		US	N3
 ALFREDO ARNAIZ, S.L.		ES	N1
@@ -3755,7 +3733,7 @@ ALGENATURA AS		NO	N1
 ALGEN EXPORTS PRIVATE LIMITED		IN	N1
 ALGENIO		BE	N1
 Algenol Biotech LLC		US	N3
-A.L. George, LLC		US	M3	OSHA: 3 final violations, penalty $4,341, inspection 348861626 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861626
+A.L. George, LLC		US	M3	OSHA: 3 final violations, penalty $4,341, inspection 348861626 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348861626	90
 Alge Patentanwalts GmbH		AT	N1
 ALGERA SOLID BULK SRL		RO	N1
 ALGER MANAGEMENT, LTD.		GB	N5
@@ -3875,7 +3853,7 @@ Algomind Algotrading LTD		IL	N1
 ALGOMINE GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ALGOMINE GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ALGOMINE GROUP SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	ALGOMINE GROUP SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 ALGO MOMENTUM LIMITED		IE	N1
-ALGONAC SAND & SUPPLY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070219315
+ALGONAC SAND & SUPPLY LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070219315	90
 ALGON AGRO FOODS		IN	N1
 Algona Manor Care Center		US	N3
 Algona Pty Ltd		AU	N5
@@ -3887,7 +3865,7 @@ AlgoNet s.r.o.		CZ	N1
 ALGON PLUS - AUTO, a.s.		CZ	N1
 Algonquin AB		SE	N1
 Algonquin Bridge Limited		CA	N5
-ALGONQUIN GAS TRANSMISSION, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003005159|https://echo.epa.gov/detailed-facility-report?fid=110004189253
+ALGONQUIN GAS TRANSMISSION, LLC		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110003005159|https://echo.epa.gov/detailed-facility-report?fid=110004189253	90
 ALGONQUIN INDUSTRIES INC		US	N3
 Algonquin Management, LLC		US	N3
 Algonquin Nursing Home of Mattawa		CA	N5
@@ -3980,9 +3958,9 @@ Algrim OÜ		EE	N1
 Algro Farms Inc.		CA	N5
 AL GROUP ENTERPRISES CORPORATION		US	N3
 ALGROW BIOTECH SL		ES	N1
-ALG Senior		US	M3	Wage and Hour: 1 violation, case 2000278 (2025)	https://dataportal.dol.gov/
+ALG Senior		US	M3	Wage and Hour: 1 violation, case 2000278 (2025)	https://dataportal.dol.gov/	85
 A.L.G Technology s.r.o.		CZ	N1
-ALGT LLC		US	M3	OSHA: 3 final violations, penalty $8,000, inspection 348325861 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348325861
+ALGT LLC		US	M3	OSHA: 3 final violations, penalty $8,000, inspection 348325861 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348325861	90
 ALGUANABANA - ACTIVIDADES TURÍSTICAS, LDA	ALGUANABANA - ACTIVIDADES TURISTICAS, LDA	PT	N1
 ALGUEÑA STONE SL		ES	N1
 Alguerra - Autoparts, Lda.		PT	N1
@@ -3998,3 +3976,25 @@ ALHADA FOR INSURANC AGENCY CO.		SA	N1
 Al-Hadath Al-Khaleeji Contracting Company		SA	N1
 alhadath almumayaz Factory Co for Industry		SA	N1
 Al Hadeel International Trading Company		SA	N1
+alhadeth EST		SA	N1
+Al Hael Building Materials Company		SA	N1
+Al-Haffar Contracting Company Ltd.		SA	N1
+Al Haitham Mining Co		SA	N1
+الحجر م.د.م.س	AL HAJAR DMCC	AE	N1
+Al Hajes Al Hadi Car Rental Est		SA	N1
+Al Halees Center Co. Ltd.		SA	N1
+Al Hamad General Contracting		SA	N1
+Al Hamad Trading Est		SA	N1
+Alhambra Administration I/S		DK	N1
+Alhambra Eidos America S.A.		UY	N1
+Alhambra Health and Rehab		US	N3
+Alhambra Healthcare and Wellness Centre LP		US	M3	OSHA: 4 final violations, penalty $3,270, inspection 347127409 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347127409	85
+ALHAMBRA HOSPITAL MEDICAL CENTER		US	N3
+ALHAMBRA MARINE REPAIRS, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071240833	90
+Alhambra Senior Villa, LLC		US	M3	Wage and Hour: back wages $233; 2 violations, case 1997085 (2024)	https://dataportal.dol.gov/	90
+AL-HAMD AGRO FOOD PRODUCTS PRIVATE LIMITED		IN	N1
+AL HAMD EXPORTS		IN	N1
+alhamidi cars company		SA	N1
+Alhamra Metals FZE		AE	N1
+Al-Hamrani Company for Drums Industry		SA	N1
+الحمرا اوفرسيس للتجارة ذ.م.م	AL HAMRA OVERSEAS TRADING L.L.C	AE	N1

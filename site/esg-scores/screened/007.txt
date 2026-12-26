@@ -1,20 +1,3 @@
-AGRO BUDDY ORGANICS PRIVATE LIMITED		IN	N1
-AGRO BULAR SOCIEDAD COOPERATIVA ANDALUZA		ES	N1
-АГРОБУЛ-Р	AGROBUL-R LLC	BG	N1
-AGRO-BURRIANA SL		ES	N1
-AGROBUSINESS Consulting GmbH		AT	N1
-AGRO-BUSINESS TRADE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO-BUSINESS TRADE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AGRO-BUSINESS TRADE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO-BUSINESS TRADE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AGRO BY RAX, UNIPESSOAL, LDA (ZONA FRANCA DA MADEIRA)		PT	N1
-AGRO CABELLO SL		ES	N1
-AGROCACERES, S..L.		ES	N1
-AGROCALAVERON SL		ES	N1
-AGROCAMPIL SA		ES	N1
-AGROCAMPING S.L.		ES	N1
-AGROCAMPO ALBACETE SOCIEDAD LIMITADA		ES	N1
-AGROCAMPO PENINSULAR SA DE CV		MX	N1
-AGROCAÑA E INDUSTRIA DEL VALLE S.A.S.	AGROCANA E INDUSTRIA DEL VALLE S.A.S.	CO	N1
-AGROCANDI SL		ES	N1
 AGROCAN S COOP AND		ES	N1
 AGROCAPELU S.COOP.		ES	N1
 AGROCAPITAL LEVANTE SL		ES	N1
@@ -78,7 +61,7 @@ AGROCHEM-MAKS d.o.o. za trgovinu, proizvodnju i usluge		HR	N1
 "AGROCHEM PUŁAWY" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AGROCHEM PULAWY" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "AGROCHEM PUŁAWY" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AGROCHEM PULAWY" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGROCHEM S.R.L.		IT	N1
-AgroChem USA LLC		US	M3	OSHA: 1 final violation, penalty $4,840, inspection 347352130 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347352130
+AgroChem USA LLC		US	M3	OSHA: 1 final violation, penalty $4,840, inspection 347352130 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347352130	85
 "Agrochest" Spółka z ograniczoną odpowiedzialnością	"Agrochest" Spolka z ograniczona odpowiedzialnoscia	PL	N1
 "Agrochest" Spółka z ograniczoną odpowiedzialnością	"Agrochest" Spolka z ograniczona odpowiedzialnoscia	PL	N1
 AGROCHILL OVERSEAS PRIVATE LIMITED		IN	N1
@@ -648,7 +631,7 @@ AGROLA ApS		DK	N1
 AGROLA ASESORES S.L.		ES	N1
 AGROLABOR AGPE SL		ES	N1
 AGROLABORATORIOS NUTRICIONALES SA		ES	N1
-Agro Labor Services Inc		US	M3	Wage and Hour: penalty $8,532; 7 violations, case 1990274 (2024)	https://dataportal.dol.gov/
+Agro Labor Services Inc		US	M3	Wage and Hour: penalty $8,532; 7 violations, case 1990274 (2024)	https://dataportal.dol.gov/	90
 AGROLABO - S.P.A.		IT	N1
 AGROLAB'S		FR	N5
 AGROL AGRO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGROL AGRO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1221,7 +1204,7 @@ AGROPECUARIA VI-CAR SOCIEDAD ANONIMA		AR	N1
 Agropecuária Vilela de Queiroz		BR	N1
 AGROPECUARIA VISTA ALEGRE LTDA		BR	N1
 AGROPECUARIA ZUFERRI, S.L.		ES	N1
-Agropecuarios Tom S.A. de C.V.		MX	H1	Named in a US Customs withhold release order on forced labor as Agropecuarios Tom S.A. de C.V.	https://www.cbp.gov/newsroom/stats/trade/withhold-release-orders-findings-dashboard
+Agropecuarios Tom S.A. de C.V.		MX	H1	Named in a US Customs withhold release order on forced labor as Agropecuarios Tom S.A. de C.V.	https://www.cbp.gov/newsroom/stats/trade/withhold-release-orders-findings-dashboard	100
 AGROPEC. Y COM. DEL PARANA S.A.PARAGUAY (AGROPECO S.A.)		PY	N1
 AGRO-PEDRAZA SOCIEDAD LIMITADA		ES	N1
 AGRO PEETERS		BE	N1
@@ -1246,7 +1229,7 @@ AGROPLAN DE GUASAVE SA DE CV		MX	N1
 AGRO PLANET IMPEX LLP		IN	N1
 AgroPlan Sverige AB		SE	N1
 AGRO PLANT		FR	N5
-AgroPlantae, Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071717912
+AgroPlantae, Inc		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071717912	90
 agroplanta GmbH & Co. KG		DE	N1
 AGROPLASMA SL		ES	N1
 AGROPLASTMET RUTKOWSKI SPÓŁKA JAWNA	AGROPLASTMET RUTKOWSKI SPOLKA JAWNA	PL	N1
@@ -1325,7 +1308,7 @@ Agro Pull Zártkörűen Működő Részvénytársaság	Agro Pull Zartkoruen Muko
 AGRO PULPING MACHINERY PRIVATE LIMITED		IN	N1
 AGROPUNKT - STARA WIEŚ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGROPUNKT - STARA WIES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGROPUNKT - STARA WIEŚ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGROPUNKT - STARA WIES SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-Agropur		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 347939084 (2025); OSHA: 1 final violation, penalty $4,000, inspection 348210774 (2025); OSHA: 1 final violation, penalty $5,000, inspection 348061102 (2025); OSHA: 1 final violation, penalty $8,036, inspection 347823791 (2024); OSHA: 2 final violations, penalty $11,348, inspection 348209586 (2025); OSHA: 5 final violations, penalty $22,000, inspection 347167561 (2024); OSHA: 6 final violations, penalty $21,667, inspection 347427395 (2024); OSHA: 8 final violations, penalty $25,000, inspection 347427429 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000594143|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209586|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347939084
+Agropur		US	M3	OSHA: 1 final violation, penalty $16,550, inspection 347939084 (2025); OSHA: 1 final violation, penalty $4,000, inspection 348210774 (2025); OSHA: 1 final violation, penalty $5,000, inspection 348061102 (2025); OSHA: 1 final violation, penalty $8,036, inspection 347823791 (2024); OSHA: 2 final violations, penalty $11,348, inspection 348209586 (2025); OSHA: 5 final violations, penalty $22,000, inspection 347167561 (2024); OSHA: 6 final violations, penalty $21,667, inspection 347427395 (2024); OSHA: 8 final violations, penalty $25,000, inspection 347427429 (2024); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000594143|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348209586|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347939084	90
 Agropur Coopérative		CA	N5
 AGROPUR GROUPE EXPORT INC.		CA	N5
 Agropur inc		CA	N5
@@ -1424,7 +1407,7 @@ AGROSATO SA		PY	N1
 Agros B.V.		NL	N1
 Agro Schmitt GmbH & Co Landhandel KG		DE	N1
 AGRO SCIENCE INDUSTRIE - A.S.I.		FR	N5
-AGROSCIENCE INTERNATIONAL, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070209402
+AGROSCIENCE INTERNATIONAL, INC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110070209402	90
 AGROS CZ spol. s r.o.		CZ	N1
 AGROSEC POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGROSEC POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGROSEC POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGROSEC POLSKA SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -1794,7 +1777,7 @@ A group AG		CH	N1
 AGRO UPAŁTY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO UPALTY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGRO UPAŁTY SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGRO UPALTY SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGROUPCO LTD		GB	N5
-A Group Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044359306
+A Group Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110044359306	90
 A Group, Inc		CA	N5
 A Group, Inc		GB	N5
 AGROURBANA FINANCIERA S.L.		ES	N1
@@ -1956,7 +1939,7 @@ AGRUPA FRUTAS SL		ES	N1
 A-Gruppen 2 AB		SE	N1
 AGRUPSA SA		UY	N1
 A.G. Russell Knives, Inc		US	N3
-A&G RV PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041930916
+A&G RV PARK LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041930916	90
 AGR WEAVETECH PRIVATE LIMITED		IN	N1
 AGRYL HOLDINGS LIMITED		AU	N5
 Agryl Holdings Limited		CA	N5
@@ -1973,7 +1956,7 @@ AGS ALPHA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGS ALPHA SPOLKA Z OGRANI
 AgSalt Processing		US	N3
 A G S ALUMINIUM ALLOY PRIVATE LIMITED		IN	N1
 AGS Aluminium Guss- und Schmiedeteile GmbH		DE	N1
-AGS America		US	M3	OSHA: 2 final violations, inspection 348038779 (2025); Wage and Hour: back wages $13,041; penalty $177,233; 25 violations, case 1970819 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348038779|https://dataportal.dol.gov/
+AGS America		US	M3	OSHA: 2 final violations, inspection 348038779 (2025); Wage and Hour: back wages $13,041; penalty $177,233; 25 violations, case 1970819 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348038779|https://dataportal.dol.gov/	85
 AGSAR MATCH INDUSTRIES		IN	N1
 AGSA SOFTWARE LIMITED		IE	N1
 AGS AUSTRALIA PTY LTD		AU	N5
@@ -1988,10 +1971,10 @@ AG-SEED Kereskedelmi és Szolgáltató Korlátolt Felelősségű Társaság		HU	
 AGSE, LLC		US	N3
 AGS-Engineering GmbH		AT	N1
 AGSENSE, A VALMONT COMPANY		US	N3
-AGSER CONTRACTING		US	M3	Wage and Hour: penalty $5,902; 3 violations, case 1983627 (2023)	https://dataportal.dol.gov/
+AGSER CONTRACTING		US	M3	Wage and Hour: penalty $5,902; 3 violations, case 1983627 (2023)	https://dataportal.dol.gov/	85
 AG SERVICE COMPANY LIMITED		GB	N5
 Ag Service Inc		US	N3
-AG SERVICE OF LOCKWOOD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011082005
+AG SERVICE OF LOCKWOOD INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110011082005	90
 AG SERVICES AUSTRALIA PTY LIMITED		AU	N5
 AG-SERVICES INC.		CA	N5
 AGSERV PTY. LIMITED		AU	N5
@@ -2009,9 +1992,9 @@ AGS GÜMRÜK MÜŞAVİRLİĞİ VE LOJİSTİK HİZMETLERİ ANONİM ŞİRKETİ		TR
 A.G. SHOES SL		ES	N1
 AGS HOLIDAY RESORTS		IN	N1
 AGS HRVATSKA d.o.o.		HR	N1
-ag sierra labor service inc		US	M3	OSHA: 2 final violations, penalty $390, inspection 348694696 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348694696
+ag sierra labor service inc		US	M3	OSHA: 2 final violations, penalty $390, inspection 348694696 (2026)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348694696	90
 A.G. Simpson Automotive Inc		CA	N5
-A G SIMPSON (USA), INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000405062
+A G SIMPSON (USA), INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000405062	90
 AG Simpson USA,Inc		US	N3
 AG Simpson Us,Inc		US	N3
 AGS Industries		IN	N1
@@ -2019,12 +2002,12 @@ AGS LLC		CA	N5
 AGS LLC		US	N3
 A G S MALL		IN	N1
 AGS MALL		IN	N1
-AGS MECHANICAL CONTRACTORS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063615681
+AGS MECHANICAL CONTRACTORS LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110063615681	90
 AGS MENUISERIES		FR	N5
 AGS Mérnökiroda Korlátolt Felelősségű Társaság	AGS Mernokiroda Korlatolt Felelossegu Tarsasag	HU	N1
 AGSM SYNERGY PTY LTD		AU	N5
 A & G S.N.C. DI ROSSETTINI GUIDO E POVOLO ANDREA E C.		IT	N1
-A-G Sod Farms, Inc		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346704646 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346704646
+A-G Sod Farms, Inc		US	M3	OSHA: 1 final violation, penalty $3,000, inspection 346704646 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346704646	90
 AGS OILFIELD SERVICES LIMITED		GB	N5
 agsolutions GmbH		AT	N1
 AGSON GLOBAL PRIVATE LIMITED		IN	N1
@@ -2046,7 +2029,7 @@ AGS SUPPORT SERVICES LIMITED		GB	N5
 A & G Stahlverarbeitungs und -vertriebs GmbH		DE	N1
 AG STAR HARVETING INC		US	N3
 Ag State		US	N3
-AGSTATE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007254023
+AGSTATE, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110007254023	90
 AGST Draht & Biegetechnik GmbH		DE	N1
 AGS TECHNOLOGY INC		US	N3
 AG Steel Trading Antwerp		BE	N1
@@ -2099,7 +2082,7 @@ A G TRADERS		IN	N1
 AG TRADE S.R.L.		IT	N1
 A G TRADING COMPANY		IN	N1
 AG Trading Limited		GI	N1
-AG TRANSFER LLC		US	M3	OSHA: 2 final violations, penalty $3,400, inspection 347926818 (2025); OSHA: 3 final violations, penalty $5,660, inspection 347925273 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041634817|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347925273|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347926818
+AG TRANSFER LLC		US	M3	OSHA: 2 final violations, penalty $3,400, inspection 347926818 (2025); OSHA: 3 final violations, penalty $5,660, inspection 347925273 (2025); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110041634817|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347925273|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347926818	90
 AG TRANSLATION SERVICES LTD		GB	N5
 AG TRANSPORT, s.r.o.		CZ	N1
 AG-TRANS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA JAWNA	AG-TRANS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA SPOLKA JAWNA	PL	N1
@@ -2126,7 +2109,7 @@ AGUADULCE INC.		BS	N1
 AGUA FABRICS LIMITED		GB	N5
 AGUA FRESCA ARRENDAMIENTO SL		ES	N1
 A.G.U. Agrargesellschaft Uckermark AG		DE	N1
-AGUAIR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071399369
+AGUAIR LLC		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110071399369	90
 Agua Leguas S.A.		UY	N1
 AGUALIFE-AGUAPURA SOCIEDAD LIMITADA		ES	N1
 Agua Link, Inc		US	N3
@@ -2216,7 +2199,7 @@ Aguro AB		SE	N1
 AGURUDAS AGRO PRIVATE LIMITED		IN	N1
 AGUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGUS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AGUS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AGUS SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AGUSTAWESTLAND PHILADELPHIA CORP		US	M3	OSHA: 1 final violation, inspection 346371891 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030983504|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346371891
+AGUSTAWESTLAND PHILADELPHIA CORP		US	M3	OSHA: 1 final violation, inspection 346371891 (2023); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110030983504|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346371891	90
 AGUSTIN LOPEZ SAEZ, S.L.		ES	N1
 AGUSTIN MAYO PARAMIO SL		ES	N1
 AGUSTIN TORRELLA SA		ES	N1
@@ -2227,7 +2210,7 @@ A G V		FR	N5
 A G VALORES SL		ES	N1
 A.G. van Dalen Stamrecht B.V.		NL	N1
 A.G. Van Metre Services		US	N3
-AG VANTAGE FARMING, INC		US	M3	OSHA: 1 final violation, penalty $185, inspection 346027261 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346027261
+AG VANTAGE FARMING, INC		US	M3	OSHA: 1 final violation, penalty $185, inspection 346027261 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346027261	90
 AG Värmepumpsmontage Aktiebolag	AG Varmepumpsmontage Aktiebolag	SE	N1
 AGV audit spol. s r.o.		SK	N1
 AG VAULT s.r.o.		SK	N1
@@ -2236,7 +2219,7 @@ AGV Electrix Engelfors Aktiebolag		SE	N1
 AG VENTURE COMMODITIES		IN	N1
 AG VENTURES		IN	N1
 AGVEST INCORPORATED		US	N3
-AG VIEW FS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051591005
+AG VIEW FS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051591005	90
 AGV Irish Equipment Leasing No. 5 Limited		IE	N1
 AGVİZYON BİLİŞİM SİSTEMLERİ DIŞ TİCARET LİMİTED ŞİRKETİ	AGVIZYON BILISIM SISTEMLERI DIS TICARET LIMITED SIRKETI	TR	N1
 A.G. Vooys Bloemenexport B.V.		NL	N1
@@ -2251,7 +2234,7 @@ AG Warehouse Pty Ltd		CA	N5
 Agway Metals Inc		CA	N5
 Agway of Cape Cod		US	N3
 AGWAY RESEARCH PRODUCTS		IN	N1
-AGWAY SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067630004
+AGWAY SYSTEMS INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067630004	90
 AGW DISTRIBUTORS INC.		CA	N5
 AGWE OÜ		EE	N1
 AgWest Inc		US	N3
@@ -2268,7 +2251,7 @@ AGWR Allgemeine Gummi-, Wertstoff- und Reifenhandels GmbH		DE	N1
 AGW SOLUTIONS		BE	N1
 ايه جي اكس ل لاستشارات ا لادارية - ش م ح	AGX MANAGEMENT CONSULTANCY - FZCO	AE	N1
 agxor Vertriebsgesellschaft Ost GmbH		AT	N1
-AgXplore International, LLC		US	M3	OSHA: 3 final violations, penalty $9,376, inspection 346658644 (2023); OSHA: 5 final violations, penalty $17,812, inspection 346605140 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346605140|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346658644
+AgXplore International, LLC		US	M3	OSHA: 3 final violations, penalty $9,376, inspection 346658644 (2023); OSHA: 5 final violations, penalty $17,812, inspection 346605140 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346605140|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346658644	90
 AGY '98. Kereskedelmi és Szolgáltató Betéti Társaság		HU	N1
 Agyag-Ásvány Bányászati és Feldolgozó Korlátolt Felelősségű Társaság		HU	N1
 AGYA SOFTWARE SOLUTIONS LIMITED		IE	N1
@@ -2351,7 +2334,7 @@ AHB-Agrarservice-, Handels- und Beratungsgesellschaft mbH		DE	N1
 A.H.B. Ambulante Hausbetreuung Elisabeth Reinholtz GmbH		DE	N1
 AHB Atlantis Hotelbetrieb GmbH		AT	N1
 AHB Finance B.V.		NL	N1
-AHB GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067023580
+AHB GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110067023580	90
 ايه اتش بي اتش ستراتيجي كونسالتينغ ش.ذ.م.م-منطقة حرة	AHBH Strategy Consulting L.L.C-FZ	AE	N1
 AHBJ ApS		DK	N1
 ÅHB konsult i Ljungbyhed AB		SE	N1
@@ -2385,7 +2368,7 @@ AHC of Henderson LLC		US	N3
 AHC of Las Vegas II lLC		US	N3
 AHC of Las Vegas LLC		US	N3
 AHC of Overland Park, LLC		US	N3
-AHC of Reno LLC		US	M3	OSHA: 1 final violation, penalty $6,329, inspection 347028474 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347028474
+AHC of Reno LLC		US	M3	OSHA: 1 final violation, penalty $6,329, inspection 347028474 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347028474	90
 AHC of Salem,LLC		US	N3
 AHCOM OÜ	AHCOM OU	EE	N1
 AH COMPANY LIMITED		CK	N1
@@ -2400,7 +2383,7 @@ AH-Control Oy		FI	N1
 AHCO OÜ		EE	N1
 AH Cornell & Son		US	N3
 A.H.C. Otte Weg- en Waterbouw B.V.		NL	N1
-A & H COUNTRY ESTATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013027429
+A & H COUNTRY ESTATES INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110013027429	90
 AHC Vanco Nursing & Rehabilitation Center		US	N3
 AHC VETERINARY UNLIMITED COMPANY		IE	N1
 AHC WESTERN HATTERS LLC		US	N3
@@ -2456,16 +2439,16 @@ AHF Group GmbH		DE	N1
 AH Fit Oy		FI	N1
 AHFjord ApS		DK	N1
 ÁHF Lízing Pénzügyi Zártkörűen Működő Részvénytársaság		HU	N1
-AHF, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071659196|https://echo.epa.gov/detailed-facility-report?fid=110000444797
+AHF, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071659196|https://echo.epa.gov/detailed-facility-report?fid=110000444797	90
 AHF Montgomery Inc		US	N3
 AHF Ohio, Inc		US	N3
 A&H Foods LLC		US	N3
-AHF Products		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070636935|https://echo.epa.gov/detailed-facility-report?fid=110000450967
+AHF Products		US	M3	EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070636935|https://echo.epa.gov/detailed-facility-report?fid=110000450967	90
 AHF TALL TIMBERS, LLC		US	N3
 A H FUEL OILS LTD		GB	N5
 AHG Agrarhandel GmbH Erfurt		DE	N1
 A.H.G. Allgemeine Handelsgesellschaft für Haushaltswaren GmbH		DE	N1
-A H GARDNER & SON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006640885
+A H GARDNER & SON INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110006640885	90
 AHG Armaturen & Hydraulische Ein-richtungen Handelsgesellschaft m.b.H.		AT	N1
 AH GARY TRANSPORT INC.		CA	N5
 AHG Autohandelsgesellschaft Gutmann mbH		DE	N1
@@ -2476,7 +2459,7 @@ AHG Des Moines Licensee LLC		US	N3
 AHG Detroit Licensee LLC		US	N3
 AH GEARS LIMITED		NZ	N1
 AHG Fargo Licensee LLC		US	N3
-AHG GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070097282
+AHG GROUP LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070097282	90
 AHG Hewing Licensee LLC		US	N3
 AHG Montclair Beverage LLC		US	N3
 AHG NEWCASTLE PTY LTD		AU	N5
@@ -2595,18 +2578,18 @@ Ahlrep Elektrogroßhandel Aktiengesellschaft		DE	N1
 AHL SHIPPING AS		NO	N1
 Ahlstrom		US	N3
 AHLSTROM BRIGNOUD		FR	N5
-AHLSTROM COATED PRODUCTS LLC		US	M3	OSHA: 2 final violations, penalty $26,906, inspection 347534869 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347534869
-AHLSTROM FILTRATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070834500|https://echo.epa.gov/detailed-facility-report?fid=110011266003|https://echo.epa.gov/detailed-facility-report?fid=110000381051
+AHLSTROM COATED PRODUCTS LLC		US	M3	OSHA: 2 final violations, penalty $26,906, inspection 347534869 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347534869	90
+AHLSTROM FILTRATION, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070834500|https://echo.epa.gov/detailed-facility-report?fid=110011266003|https://echo.epa.gov/detailed-facility-report?fid=110000381051	90
 Ahlstrom Glassfibre Oy		FI	N1
-AHLSTROM MOSINEE LLC		US	M3	OSHA: 1 final violation, penalty $4,823, inspection 348197112 (2025); OSHA: 1 final violation, penalty $9,222, inspection 348161084 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000422043|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348161084|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197112
+AHLSTROM MOSINEE LLC		US	M3	OSHA: 1 final violation, penalty $4,823, inspection 348197112 (2025); OSHA: 1 final violation, penalty $9,222, inspection 348161084 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000422043|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348161084|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348197112	90
 奥斯龙明士克复合纤维（滨州）有限公司	Ahlstrom-Munksjo Fibercomposites (Binzhou) Limited	CN	N1
 Ahlstrom-Munksjo Filtration LLC		US	N3
 (주)한국알스트롬뭉쇼	AHLSTROM-MUNKSJO KOREA CO., LTD.	KR	N1
 Ahlstrom NA		US	N3
-AHLSTROM NA SPECIALTY SOLUTIONS LLC		US	M3	OSHA: 1 final violation, penalty $5,762, inspection 346960966 (2024); OSHA: 2 final violations, penalty $9,931, inspection 348052853 (2025); OSHA: 4 final violations, penalty $16,551, inspection 348077850 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420973|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348077850|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348052853
-AHLSTROM NONWOVENS, LLC		US	M3	OSHA: 10 final violations, penalty $35,000, inspection 348636937 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035879608|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348636937
+AHLSTROM NA SPECIALTY SOLUTIONS LLC		US	M3	OSHA: 1 final violation, penalty $5,762, inspection 346960966 (2024); OSHA: 2 final violations, penalty $9,931, inspection 348052853 (2025); OSHA: 4 final violations, penalty $16,551, inspection 348077850 (2025); EPA: penalty; EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000420973|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348077850|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348052853	90
+AHLSTROM NONWOVENS, LLC		US	M3	OSHA: 10 final violations, penalty $35,000, inspection 348636937 (2026); EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035879608|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348636937	90
 Ahlstrom OYJ		FI	N1
-AHLSTROM POWER WINDSOR LOCKS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024519001
+AHLSTROM POWER WINDSOR LOCKS, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110024519001	90
 Ahlströms Livsmedel i Sunnanå Aktiebolag	Ahlstroms Livsmedel i Sunnana Aktiebolag	SE	N1
 AHLSTROM SPECIALTIES		FR	N5
 Ahlströms Risk- och Behovsbedömning AB	Ahlstroms Risk- och Behovsbedomning AB	SE	N1
@@ -2632,7 +2615,7 @@ Ahman pesä Oy		FI	N1
 Ahmaput Oy		FI	N1
 A + H Maschinen- und Anlagenbau GmbH & Co KG		DE	N1
 AHMAS statsautoriseret revisionsanpartsselskab		DK	N1
-AHMC SETON MEDICAL CENTER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071136268
+AHMC SETON MEDICAL CENTER LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110071136268	90
 AHMEDABAD CEMENT COMPANY		IN	N1
 AHMEDABAD CEMENT COMPANY PRIVATE LIMITED		IN	N1
 AHMEDABAD ELECTRIC CORPORATION		IN	N1
@@ -2675,7 +2658,7 @@ Ahmed Newairan Al Hasan Al Shamari For Trading Est.		SA	N1
 Ahmed Omar Al Amoudi Office		SA	N1
 AHMED OMAR BADHIDOUH AND PARTNERS TRADING CO.		SA	N1
 AH MEDORA LFG LLC		US	N3
-AH MEDORA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072028914
+AH MEDORA, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110072028914	90
 AHMED OUDAH ALHARBI EXCHANGE CO		SA	N1
 Ahmed Rushdi Alfarra & Partners Company		PS	N1
 Ahmed Saad bin Saleh Al Menhali Furniture Est		SA	N1
@@ -2694,7 +2677,7 @@ A. & H. Meyer GmbH Leuchten und Büroelektrik		DE	N1
 A.H. Meyer Maschinenfabrik GmbH		DE	N1
 A & H Mfg. Co		US	N3
 AHM GENISYS LTD		GB	N5
-AHMLFG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070890524
+AHMLFG LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070890524	90
 AHMM Pty Ltd		AU	N5
 A. H. Moyer, Inc		US	N3
 AH-MP LLC		US	N3
@@ -2710,7 +2693,7 @@ Ahner Fabricating & Sheet Metal, Inc		US	N3
 AHNER Ipari Szolgáltató Kft.		HU	N1
 주식회사 안랩블록체인컴퍼니	AhnLab Blockchain Company, INC.	KR	N1
 AHNL GmbH		DE	N1
-AHN NORTH AMERICA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035869165
+AHN NORTH AMERICA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110035869165	90
 AHO 3 GmbH & Co. KG		DE	N1
 AHO8 GmbH		DE	N1
 A Hober Life Science AB		SE	N1
@@ -2725,7 +2708,7 @@ ALBERT ČESKÁ REPUBLIKA, S.R.O.	AHOLD CZECH REPUBLIC, A.S.	CZ	N1
 Ahold Delhaize Coffee Company B.V.		NL	N1
 AHOLD DELHAIZE INTERNATIONAL SÀRL		CH	N1
 AHOLD DELHAIZE LICENSING SÀRL		CH	N1
-AHOLD DELHAIZE USA, INC		US	M3	Wage and Hour: 1 violation, case 1980607 (2023)	https://dataportal.dol.gov/
+AHOLD DELHAIZE USA, INC		US	M3	Wage and Hour: 1 violation, case 1980607 (2023)	https://dataportal.dol.gov/	85
 A. HOLDER AS		NO	N1
 A. Hollnbuchner GmbH		AT	N1
 Aholm ApS		DK	N1
@@ -2807,7 +2790,7 @@ AHS Device Hong Kong Limited		HK	N1
 AHSEN METAL HIRDAVAT İNŞAAT SANAYİ TİCARET LİMİTED ŞİRKETİ		TR	N1
 AH SERVICE AS		NO	N1
 AHS Henryetta Hospital LLC		US	N3
-AHS INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070026889
+AHS INCORPORATED		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070026889	90
 AH SINE RAZAIVELO		FR	N5
 AHS INWESTYCJE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AHS INWESTYCJE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 AHS INWESTYCJE SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	AHS INWESTYCJE SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
@@ -2826,7 +2809,7 @@ A & H Steel Ltd		CA	N5
 A & H Steel (Vancouver) Ltd		CA	N5
 AH Steuerberatungs- & Wirtschaftstreuhand GmbH		AT	N1
 A.H. Stock Mfg		US	N3
-A H STOCK MFG CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002037028
+A H STOCK MFG CORPORATION		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110002037028	90
 AH Studija, Sabiedrība ar ierobežotu atbildību	AH Studija, Sabiedriba ar ierobezotu atbildibu	LV	N1
 A.H. Sturgill Roofing, Inc		US	N3
 AHS Turlock		US	N3
@@ -2988,7 +2971,7 @@ AICB Financial Services GmbH		AT	N1
 AIC Casting GmbH		AT	N1
 AIC COPPER PTY LTD		AU	N5
 아이세로미림(주)	AICELLOMILIM CO.,LTD	KR	N1
-AIC ENERGY CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070929254
+AIC ENERGY CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070929254	90
 AICEP GLOBAL PARQUES-GESTÃO DE ÁREAS EMPRESARIAIS E SERVIÇOS, S.A.		PT	N1
 AIC Finance S.A.		CH	N1
 AI CHAMPDANY INDUSTRIES LIMITED		IN	N1
@@ -2996,7 +2979,7 @@ Aichele Werkzeuge GmbH		DE	N1
 Aichelin Ges.m.b.H.		AT	N1
 Aicher Architekten ZT GmbH		AT	N1
 株式会社あいち銀行	Aichi Bank, Ltd.	JP	N1
-AICHI FORGE USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000378813
+AICHI FORGE USA INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000378813	90
 AICHIKI SRL		RO	N1
 Aichinger GmbH		AT	N1
 愛知道路コンセッション株式会社	Aichi Road Concession Co.,Ltd.	JP	N1
@@ -3357,7 +3340,7 @@ AIKEN & COMPANY (INSURANCES) LIMITED		IE	N1
 AIK Energy Romania SRL		RO	N1
 AIK ENERGY S.R.L		MD	N1
 Aiken Insurances Ltd		IE	N1
-Aiken Memory Care		US	M3	Wage and Hour: back wages $2,070; 11 violations, case 1957838 (2022)	https://dataportal.dol.gov/
+Aiken Memory Care		US	M3	Wage and Hour: back wages $2,070; 11 violations, case 1957838 (2022)	https://dataportal.dol.gov/	90
 AIKEN PROMOTIONS		GB	N5
 Aiken Promotions (Ireland) Unlimited Company		IE	N1
 Aikens Lake Lodge Limited		CA	N5
@@ -3439,7 +3422,7 @@ AILSINGHANI SOLUTIONS PRIVATE LIMITED		IN	N1
 AILSINGHANI TRANSPORT PRIVATE LIMITED		IN	N1
 AIL Swiss-Austria Leasing AG		CH	N1
 AILSY		FR	N5
-AILYA CHEMICAL LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063587202
+AILYA CHEMICAL LTD		US	M3	EPA: penalty	https://echo.epa.gov/detailed-facility-report?fid=110063587202	90
 AILYTIC PTY LTD		AU	N5
 AIM		BE	N1
 AIM 4 You B.V.		NL	N1
@@ -3459,7 +3442,6 @@ AIM Automation für die Industrie Mirnig GmbH		AT	N1
 AIM Aviation LP		CA	N5
 AIMBITY AS		NO	N1
 Aimbridge		US	N3
-Aimbridge Hospitality		US	M3	OSHA: 3 final violations, penalty $7,900, inspection 347406027 (2024); Wage and Hour: 1 violation, case 5098480 (2026)	https://dataportal.dol.gov/|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347406027
 Aimbridge Hospitality manages this hotel		US	N3
 AIM CEDAR WORKS LTD.		CA	N5
 AIM CHEMICALS & INGREDIENTS		IN	N1
@@ -3498,7 +3480,7 @@ Aimia Inc		CA	N5
 AIMI EZIO - AUTOTRASPORTI DI FIAZZA MAURO & C. S.A.S.		IT	N1
 AIMIL PHARMACEUTICALS(INDIA) LIMITED		IN	N1
 AIM IMMUNOTECH INC		US	N3
-AIM Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051945053
+AIM Inc		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110051945053	90
 AIM INDUSTRIES		IN	N1
 株式会社Ａｉｍｉｎｇ	Aiming Inc.	JP	N1
 Aiming To Please AB		SE	N1
@@ -3528,7 +3510,6 @@ A.I.M. OVERSEAS PTC LIMITED		NZ	N1
 AIMPACTIFY LTD		GB	N5
 AIM Partner GmbH		DE	N1
 AIM PARTNERSHIP LLP		GB	N5
-AIM Plastics		US	M3	OSHA: 1 final violation, penalty $2,250, inspection 347755928 (2024); OSHA: 4 final violations, penalty $1,400, inspection 347619934 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347755928|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347619934
 Aimplay OÜ		EE	N1
 A.IMPORT.CZ spol. s r.o.		CZ	N1
 AIM Processing		US	N3
@@ -3540,7 +3521,7 @@ AIM Recyclage Bellechasse Inc		CA	N5
 AIM Recyclage Sorel Inc		CA	N5
 AIM Recycling		US	N3
 AIM Recycling Ajax Inc		CA	N5
-AIM RECYCLING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070093463
+AIM RECYCLING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070093463	90
 AIM Recycling, LLC		US	N3
 AIM Recycling NB HoldCo Inc		CA	N5
 AIM Recycling Pembroke Inc		CA	N5
@@ -3594,7 +3575,7 @@ Aina Creative Oy		FI	N1
 AI-NAJM AI-THAQAB MOTOR SHOW COMPANY		SA	N1
 Ainak, Inc		US	N3
 Ain Althiqah Company For electronic insurance brokerage		SA	N1
-Aina Ola LLC		US	M3	OSHA: 2 final violations, inspection 348192162 (2025); OSHA: 7 final violations, penalty $4,965, inspection 348198037 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348198037|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348192162
+Aina Ola LLC		US	M3	OSHA: 2 final violations, inspection 348192162 (2025); OSHA: 7 final violations, penalty $4,965, inspection 348198037 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348198037|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348192162	90
 AINARA MUEBLES SOCIEDAD LIMITADA		ES	N1
 Ainasjärvi Oy		FI	N1
 AIN DISTRIBUCIONES ELECTRICAS SOCIEDAD LIMITADA		ES	N1
@@ -3632,7 +3613,7 @@ Ain Projects General Contracting Est		SA	N1
 AINSCOUGH CRANE HIRE LTD		GB	N5
 AINS Group Oy		FI	N1
 AINSLEY.DEV LTD		GB	N5
-Ainsley Superior Warehouse		US	M3	OSHA: 1 final violation, penalty $3,629, inspection 347076994 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347076994
+Ainsley Superior Warehouse		US	M3	OSHA: 1 final violation, penalty $3,629, inspection 347076994 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347076994	90
 AINSLIE BULLION MELBOURNE PTY LTD		AU	N5
 AINSLIE BULLION PTY LTD		AU	N5
 A+ Insulation of Kansas City, LLC		US	N3
@@ -3716,7 +3697,7 @@ AION Management		US	N3
 AION SOFTWARE PTY LTD		AU	N5
 Aion Therapeutic Inc		CA	N5
 AIORSUS, UNIPESSOAL LDA		PT	N1
-Aiotec GmbH		DE	M1	US Treasury: penalty or settlement USD 14,550,000 (2024-12-03)	https://ofac.treasury.gov/system/files/2024-12/20241203_aiotec.pdf
+Aiotec GmbH		DE	M1	US Treasury: penalty or settlement USD 14,550,000 (2024-12-03)	https://ofac.treasury.gov/system/files/2024-12/20241203_aiotec.pdf	95
 AIOT FOUNDRY PRIVATE LIMITED		IN	N1
 AiOT Oy		FI	N1
 AIO VI Beta GmbH		AT	N1
@@ -3830,10 +3811,10 @@ AIRBNB UK LIMITED		GB	N5
 Air Bohemia s.r.o.		CZ	N1
 株式会社エアー・ボルドー	Air Bordeaux Co., Ltd.	JP	N1
 Air Borealis Limited Partnership		CA	N5
-AirBorn		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046050526
-Airborne Maintenance and Engineering Services		US	M3	OSHA: 2 final violations, penalty $18,414, inspection 346467111 (2023); OSHA: 4 final violations, penalty $12,000, inspection 346131022 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346467111|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346131022
+AirBorn		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110046050526	90
+Airborne Maintenance and Engineering Services		US	M3	OSHA: 2 final violations, penalty $18,414, inspection 346467111 (2023); OSHA: 4 final violations, penalty $12,000, inspection 346131022 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346467111|https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346131022	85
 AirBoss Defense Group Ltd		CA	N5
-Airboss Flexible Products		US	M3	OSHA: 1 final violation, penalty $17,500, inspection 347289571 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347289571
+Airboss Flexible Products		US	M3	OSHA: 1 final violation, penalty $17,500, inspection 347289571 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347289571	85
 Airboss Grupp OÜ		EE	N1
 Airboss Of America Corp		CA	N5
 Airboss Silicone LLC		US	N3
@@ -3847,12 +3828,12 @@ AIR BP SALES ROMANIA SRL		RO	N1
 AIR BRAKE CORPORATION OF AUSTRALIA PTY LTD		AU	N5
 AIR BREAK SWITCHGEAR PRODUCTS PRIVATE LIMITED		IN	N1
 AIRBREEZE LTD		JP	N1
-AIRBRIDGECARGO AIRLINES LIMITED LIABILITY COMPANY		RU	H1	On the US Treasury list of blocked persons (SDN List) as AIRBRIDGECARGO AIRLINES LIMITED LIABILITY COMPANY	https://sanctionssearch.ofac.treas.gov/
+AIRBRIDGECARGO AIRLINES LIMITED LIABILITY COMPANY		RU	H1	On the US Treasury list of blocked persons (SDN List) as AIRBRIDGECARGO AIRLINES LIMITED LIABILITY COMPANY	https://sanctionssearch.ofac.treas.gov/	100
 AirBro B.V.		NL	N1
 AIRBUS		FR	N5
 Airbus		US	N3
 AIRBUS AEROASSURANCES		FR	N5
-AIRBUS AEROSYSTEMS KINSTON, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038043989
+AIRBUS AEROSYSTEMS KINSTON, LLC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110038043989	90
 AIRBUS ATLANTIC		FR	N5
 AIRBUS ATLANTIC CADREAN		FR	N5
 Airbus Atlantic Canada Inc		CA	N5
@@ -3881,7 +3862,7 @@ AIRBUS DS SLC		FR	N5
 AIRBUS FINANCIAL SERVICES LIMITED		IE	N1
 AIRBUS HELICOPTERS		FR	N5
 Airbus Helicopters Canada Ltd		CA	N5
-Airbus Helicopters, Inc		US	M3	OSHA: 2 final violations, penalty $12,044, inspection 345990089 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345990089
+Airbus Helicopters, Inc		US	M3	OSHA: 2 final violations, penalty $12,044, inspection 345990089 (2022)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=345990089	90
 AIRBUS HELICOPTERS KOREA LIMITED		KR	N1
 AIRBUS HELICOPTERS MALAYSIA SDN. BHD.		MY	N1
 AIRBUS HELICOPTERS MEXICO S.A. DE C.V.		MX	N1
@@ -3914,7 +3895,7 @@ AIR CARAIBES		FR	N5
 AIR CARAIBES ATLANTIQUE		FR	N5
 AirCare Ambulance		US	N3
 AIR CARE ELECTRONICS		IN	N1
-Air Cargo Carriers LLC		US	M3	OSHA: 1 final violation, penalty $4,355, inspection 347349573 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347349573
+Air Cargo Carriers LLC		US	M3	OSHA: 1 final violation, penalty $4,355, inspection 347349573 (2024)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=347349573	90
 AIR CARGO INTERNATIONAL		FR	N5
 AIR CARGO SERVICES		FR	N5
 AIR CARGO - S.R.L.		IT	N1
@@ -3925,7 +3906,7 @@ Air Carolinas		US	N3
 AIRCAR TEKNOLOJİ VE HAVACILIK ANONİM ŞİRKETİ		TR	N1
 Air Cascades Inc		CA	N5
 AIRCASH d.o.o. za usluge		HR	N1
-Air Central LLC		US	M3	OSHA: 4 final violations, penalty $4,925, inspection 348580267 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348580267
+Air Central LLC		US	M3	OSHA: 4 final violations, penalty $4,925, inspection 348580267 (2025)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=348580267	90
 AIR CHARTER SERVICE LIMITED		GB	N5
 AIR CHEK INDUSTRIES INC.		CA	N5
 中国国际货运航空股份有限公司	Air China Cargo Co., Ltd.	CN	N1
@@ -3934,7 +3915,7 @@ AIRCITY SHOES PRIVATE LIMITED		IN	N1
 AIR CLAIM S.A.		RO	N1
 Air Clear LLC		US	N3
 エアー・クローバー	AIR CLOVER LTD	JP	N1
-AIRCOAT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058358110
+AIRCOAT, INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110058358110	90
 Aircode s. r. o.		SK	N1
 AIRCO DIET A/S		DK	N1
 AIRCO FASTENERS PTY LTD		AU	N5
@@ -3950,7 +3931,7 @@ Air Comm Corporation		US	N3
 Air Comm Corporation		US	N3
 AIR COMMODITIES, INC.		US	N3
 Air Components Inc		US	N3
-Air Compressor Energy Systems, Inc		US	M3	OSHA: 1 final violation, penalty $536, inspection 346634470 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346634470
+Air Compressor Energy Systems, Inc		US	M3	OSHA: 1 final violation, penalty $536, inspection 346634470 (2023)	https://www.osha.gov/ords/imis/establishment.inspection_detail?id=346634470	90
 Air Compressor Equipment Company		US	N3
 Aircom Technologies Inc.		CA	N5
 Air Conditioning Associates, Inc		US	N3
@@ -3978,7 +3959,7 @@ Air Cooled Engine Service Limited		CA	N5
 AIR COOLING ENGENHARIA E INSTALACAO LTDA		BR	N1
 "AIRCOOL" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AIRCOOL" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
 "AIRCOOL" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ	"AIRCOOL" SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA	PL	N1
-AIRCO PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000869187
+AIRCO PLATING CO INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000869187	90
 AirCorps Aviation, LLC		US	N3
 AIR CORSICA		FR	N5
 AIRCOS		FR	N5
@@ -3995,6 +3976,25 @@ AIRCRAFT CYLINDERS OF AMERICA INC		US	N3
 Aircraft Engineering & Installation Services Inc		US	N3
 AIRCRAFT ENGINEERING SERVICES LIMITED		GB	N5
 AIRCRAFT EQUIPMENT OVERHAULS & SALES (N.S.W.) PTY LTD		AU	N5
-AIRCRAFT FINISHING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000809518
+AIRCRAFT FINISHING CORP		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110000809518	90
 Aircraft Gear Corporation		US	N3
 Aircraft Gear Corporation		US	N3
+Aircraft Industries, a.s.		CZ	N1
+Aircraft Kompressorenbau GmbH		AT	N1
+AIRCRAFT LEASING SPAIN SL		ES	N1
+AIRCRAFT LOGISTICS PTY LTD		AU	N5
+AIRCRAFT MAINTENANCE AUSTRALIA PTY LTD		AU	N5
+AIRCRAFT MAINTENANCE & MANAGEMENT CO dba HAGGAN AVIATION		US	N3
+AIRCRAFT MSN 35942 LIMITED		IE	N1
+AIRCRAFT PLATING CORP		US	N3
+Aircraft Precision Products, Inc		US	N3
+AIRCRAFT PROTECTIVE SERVICES INC		US	N3
+AIRCRAFT RUBBER MANUFACTURING, INC		US	N3
+Aircraft Service Ges.m.b.H.		AT	N1
+AIRCRAFT SERVICE INTERNATIONAL INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110009983679	90
+AIRCRAFT SERVICES GROUP INC		US	M3	EPA: violation in the past 3 years	https://echo.epa.gov/detailed-facility-report?fid=110070221668	90
+Aircraft Servicing (Guernsey) Limited		GB	N5
+ЕЪРКРАФТС МЕНИДЖМЪНТ" ЕООД	Aircrafts Management EOOD	BG	N1
+AIRCRAFT STRUCTURES INC		US	N3
+AIRCRAFT TECHNIC		BE	N1
+Aircraft Technology		US	N3
